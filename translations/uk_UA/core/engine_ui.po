@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 16:23\n"
+"POT-Creation-Date: 2026-12-23 21:09+0000\n"
+"PO-Revision-Date: 2026-12-23 22:46\n"
 "Last-Translator: None\n"
 "Language-Team: Ukrainian\n"
 "Language: uk\n"
@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-Project: cataclysm-cleanwater-bomb\n"
 "X-Crowdin-Project-ID: 962213\n"
 "X-Crowdin-Language: uk\n"
-"X-Crowdin-File: /sources/core/01_engine_ui.pot\n"
+"X-Crowdin-File: /sources/core/engine_ui.pot\n"
 "X-Crowdin-File-ID: 12\n"
 
 #: data/core/help.lua
@@ -2953,6 +2953,7 @@ msgid ">Distance:%15.2f (km)\n"
 msgstr ">Дистанція:%15.2f (км)\n"
 
 #: src/domains/character/avatar_action.cpp
+#: src/domains/movement/grappling_grab.cpp
 #: src/legacy_frontends/menus/ranged_target_ui_cursor.cpp
 #, c-format
 msgid "Really attack %s?"
@@ -3012,24 +3013,6 @@ msgstr "У персонажа (<npcname>) влучає %s %s, %s."
 msgid "%s is hit by %s %s, %s."
 msgstr "У ціль (%s) влучає %s %s, %s."
 
-#. ~ Key binding name
-#: src/domains/character/avatar_action_items.cpp
-#: src/legacy_frontends/input/avatar_action_ui.cpp data/raw/keybindings.json
-msgid "Throw item"
-msgstr "Кинути предмет"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/combat/melee_reach_smash.cpp
-#: src/domains/movement/movement_vertical.cpp
-#: src/domains/movement/movement_walk.cpp
-#, c-format
-msgid "Your %s refuses to move as its batteries have been drained."
-msgstr "Ваш %s відмовляється рухатися - батарея розряджена."
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "That's part of your body, you can't throw that!"
-msgstr "Це частина вашого тіла, ви не можете це кинути!"
-
 #: src/domains/character/avatar_action_subtile.cpp
 #: src/domains/movement/movement_avatar.cpp
 msgid "That door is locked!"
@@ -3041,6 +3024,24 @@ msgstr "Ці двері зачинені!"
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "Ви відкриваєте %2$s (%1$s)."
+
+#. ~ Key binding name
+#: src/domains/character/avatar_action_throw.cpp
+#: src/legacy_frontends/input/avatar_action_ui.cpp data/raw/keybindings.json
+msgid "Throw item"
+msgstr "Кинути предмет"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/combat/melee_reach_smash.cpp
+#: src/domains/movement/movement_vertical.cpp
+#: src/domains/movement/movement_walk.cpp
+#, c-format
+msgid "Your %s refuses to move as its batteries have been drained."
+msgstr "Ваш %s відмовляється рухатися - батарея розряджена."
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "That's part of your body, you can't throw that!"
+msgstr "Це частина вашого тіла, ви не можете це кинути!"
 
 #: src/domains/character/bionic_activation.cpp
 #: src/domains/systems/bionics_activation.cpp
@@ -3197,7 +3198,7 @@ msgid "perception"
 msgstr "cприйняття"
 
 #: src/domains/character/char_items_use.cpp
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 #: src/legacy_frontends/menus/game_inventory_activatable.cpp
 #, c-format
 msgid "Your %s was broken and won't turn on."
@@ -3279,7 +3280,7 @@ msgstr "Біль"
 msgid "Thirst"
 msgstr "Спрага"
 
-#: src/domains/character/char_turn_actions.cpp
+#: src/domains/character/char_turn_process.cpp
 #, c-format
 msgid "You have learned a new style: %s!"
 msgstr "Ви вивчили новий стиль: %s!"
@@ -4090,10 +4091,6 @@ msgstr "Швидке патрання"
 #: src/domains/crafting/butchery_actions.cpp
 msgid "Full butchery"
 msgstr "Повне патрання"
-
-#: src/domains/crafting/butchery_actions.cpp
-msgid "Dismember corpse"
-msgstr "Розчленувати труп"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
@@ -6305,7 +6302,7 @@ msgstr "Ви брязкаєте гратами, але двері зачинен
 msgid "Dive into the water?"
 msgstr "Пірнути у воду?"
 
-#: src/domains/movement/movement_walk.cpp
+#: src/domains/movement/movement_walk_feedback.cpp
 #, c-format
 msgid "Moving onto this %s is slow!"
 msgstr "Рух тут повільний через %s!"

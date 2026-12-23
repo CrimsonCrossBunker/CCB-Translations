@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 16:26\n"
+"POT-Creation-Date: 2026-12-23 21:09+0000\n"
+"PO-Revision-Date: 2026-12-23 22:48\n"
 "Last-Translator: None\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-Project: cataclysm-cleanwater-bomb\n"
 "X-Crowdin-Project-ID: 962213\n"
 "X-Crowdin-Language: ko\n"
-"X-Crowdin-File: /sources/core/01_engine_ui.pot\n"
+"X-Crowdin-File: /sources/core/engine_ui.pot\n"
 "X-Crowdin-File-ID: 12\n"
 
 #: data/core/help.lua
@@ -8154,6 +8154,7 @@ msgid "This functionality cannot be constructed as no valid path to a swamp has 
 msgstr "최대 길이(20타일) 및 최대 범위(10타일) 내에서 늪으로 가는 유효한 경로를 찾을 수 없으므로 이 기능을 건설할 수 없습니다. 지원되는 지형은 숲, 들판, 도로입니다. 이 레시피는 이제 사용 가능한 레시피 세트에서 제거되며 다시 나타나지 않을 것입니다."
 
 #: src/domains/character/avatar_action.cpp
+#: src/domains/movement/grappling_grab.cpp
 #: src/legacy_frontends/menus/ranged_target_ui_cursor.cpp
 #, c-format
 msgid "Really attack %s?"
@@ -8272,69 +8273,6 @@ msgid "You're not wielding anything."
 msgstr "손에 들고 있는 것이 없습니다."
 
 #: src/domains/character/avatar_action_items.cpp
-#: src/legacy_frontends/input/avatar_action_ui.cpp
-msgid "You don't have any items to throw."
-msgstr "던질 것이 없습니다."
-
-#. ~ Key binding name
-#: src/domains/character/avatar_action_items.cpp
-#: src/legacy_frontends/input/avatar_action_ui.cpp data/raw/keybindings.json
-msgid "Throw item"
-msgstr "물품 투척"
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You can't effectively throw while you're in your shell."
-msgstr "껍질에 들어가있는 동안에는 제대로 던지기 어렵습니다."
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/combat/melee_attack.cpp
-#: src/domains/iexamine/iexamine_workbench.cpp
-#: src/legacy_frontends/input/action_dispatch.cpp
-msgid "You lack the substance to affect anything."
-msgstr "당신은 어떤 것에도 영향을 미칠 만한 물질이 없습니다."
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You are incapable of throwing anything!"
-msgstr "아무것도 던질 수 없습니다!"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/combat/melee_reach_smash.cpp
-#: src/domains/movement/movement_vertical.cpp
-#: src/domains/movement/movement_walk.cpp
-#, c-format
-msgid "Your %s refuses to move as its batteries have been drained."
-msgstr "%s의 배터리가 고갈되어 작동하지 않습니다."
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/character/char_items_use.cpp
-#: src/domains/character/character_attire.cpp
-#: src/domains/character/consumption.cpp
-msgid "You don't have that item."
-msgstr "그런 물품은 가지고 있지 않습니다."
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "That is too heavy to throw."
-msgstr "던지기엔 너무 무겁다."
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "That's part of your body, you can't throw that!"
-msgstr "자신의 몸은 던질 수 없습니다!"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/session/multiplayer/mp_throw.cpp
-msgid "You concentrate mightily, and your body obeys!"
-msgstr "힘껏 집중하자, 당신의 육신이 복종합니다!"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/session/multiplayer/mp_throw.cpp
-msgid "You can't muster up the effort to throw anything…"
-msgstr "뭔가를 던질만한 집중력을 발휘할 수가 없습니다…"
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You aren't holding something you can throw."
-msgstr "던질 수 있는 것을 들고 있지 않습니다."
-
-#: src/domains/character/avatar_action_items.cpp
 #: src/session/multiplayer/mp_inv_client_items.cpp
 msgid "This item is still wet and it will break if you turn it on.  Proceed?"
 msgstr "이 물품은 아직 젖어 있어서 켜면 고장 날 것입니다.  계속합니까?"
@@ -8365,6 +8303,70 @@ msgstr "문이 잠겼습니다!"
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "%1$s의 %2$s(을)를 열었습니다."
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/legacy_frontends/input/avatar_action_ui.cpp
+msgid "You don't have any items to throw."
+msgstr "던질 것이 없습니다."
+
+#. ~ Key binding name
+#: src/domains/character/avatar_action_throw.cpp
+#: src/legacy_frontends/input/avatar_action_ui.cpp data/raw/keybindings.json
+msgid "Throw item"
+msgstr "물품 투척"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You can't effectively throw while you're in your shell."
+msgstr "껍질에 들어가있는 동안에는 제대로 던지기 어렵습니다."
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/combat/melee_attack.cpp
+#: src/domains/iexamine/iexamine_workbench.cpp
+#: src/legacy_frontends/input/action_dispatch.cpp
+msgid "You lack the substance to affect anything."
+msgstr "당신은 어떤 것에도 영향을 미칠 만한 물질이 없습니다."
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You are incapable of throwing anything!"
+msgstr "아무것도 던질 수 없습니다!"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/combat/melee_reach_smash.cpp
+#: src/domains/movement/movement_vertical.cpp
+#: src/domains/movement/movement_walk.cpp
+#, c-format
+msgid "Your %s refuses to move as its batteries have been drained."
+msgstr "%s의 배터리가 고갈되어 작동하지 않습니다."
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/character/char_items_use.cpp
+#: src/domains/character/character_attire.cpp
+#: src/domains/character/consumption.cpp
+msgid "You don't have that item."
+msgstr "그런 물품은 가지고 있지 않습니다."
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "That is too heavy to throw."
+msgstr "던지기엔 너무 무겁다."
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "That's part of your body, you can't throw that!"
+msgstr "자신의 몸은 던질 수 없습니다!"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/movement/grappling_throw.cpp
+#: src/session/multiplayer/mp_throw.cpp
+msgid "You concentrate mightily, and your body obeys!"
+msgstr "힘껏 집중하자, 당신의 육신이 복종합니다!"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/session/multiplayer/mp_throw.cpp
+msgid "You can't muster up the effort to throw anything…"
+msgstr "뭔가를 던질만한 집중력을 발휘할 수가 없습니다…"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You aren't holding something you can throw."
+msgstr "던질 수 있는 것을 들고 있지 않습니다."
 
 #. ~ Key binding name
 #: src/domains/character/bionic_activation.cpp
@@ -9297,7 +9299,7 @@ msgid "You refill the %1$s's %2$s with %3$s."
 msgstr "%1$s의 %2$s에 %3$s(을)를 채웁니다."
 
 #: src/domains/character/char_items_use.cpp
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 #: src/legacy_frontends/menus/game_inventory_activatable.cpp
 #, c-format
 msgid "Your %s was broken and won't turn on."
@@ -9833,16 +9835,6 @@ msgstr "페널티 제한"
 
 #: src/domains/character/char_turn_actions.cpp
 #, c-format
-msgid "Your %s bionic comes back online."
-msgstr "%s 바이오닉이 다시 가동되었습니다."
-
-#: src/domains/character/char_turn_actions.cpp
-#, c-format
-msgid "You have learned a new style: %s!"
-msgstr "새 무술을 배웠습니다 : %s!"
-
-#: src/domains/character/char_turn_actions.cpp
-#, c-format
 msgid "Your practical skill in %s has increased to %d!"
 msgstr "%s의 실질적인 기술이 %d(으)로 상승했습니다!"
 
@@ -9947,6 +9939,16 @@ msgstr "출혈 부위에 지혈을 시도합니다…"
 #: src/domains/character/char_turn_actions.cpp
 msgid "<npcname> puts pressure on the bleeding wound…"
 msgstr "<npcname>(은)는 출혈 부위에 지혈을 시도합니다…"
+
+#: src/domains/character/char_turn_process.cpp
+#, c-format
+msgid "Your %s bionic comes back online."
+msgstr "%s 바이오닉이 다시 가동되었습니다."
+
+#: src/domains/character/char_turn_process.cpp
+#, c-format
+msgid "You have learned a new style: %s!"
+msgstr "새 무술을 배웠습니다 : %s!"
 
 #. ~ Select components from inventory to consume. %d = number of components
 #. left to consume.
@@ -10470,14 +10472,6 @@ msgid "It has a deep wound that looks to have a septic infection.  Antibiotics m
 msgstr "패혈증 감염으로 보이는 깊은 상처가 있습니다. 항생제가 필요할 수 있습니다."
 
 #: src/domains/character/character_body_stomach.cpp
-msgid "Healthy."
-msgstr "건강함"
-
-#: src/domains/character/character_body_stomach.cpp
-msgid "You don't expect any effect from using this."
-msgstr "이것을 사용해도 어떤 효과도 기대할 수 없습니다."
-
-#: src/domains/character/character_body_stomach.cpp
 msgid "No limb would benefit from it."
 msgstr "효과를 볼 수 있는 사지가 없습니다."
 
@@ -10501,6 +10495,14 @@ msgstr "효과를 볼 수 있는 사지가 없습니다."
 #: data/raw/keybindings.json
 msgid "Cancel"
 msgstr "취소"
+
+#: src/domains/character/character_body_stomach.cpp
+msgid "Healthy."
+msgstr "건강함"
+
+#: src/domains/character/character_body_stomach.cpp
+msgid "You don't expect any effect from using this."
+msgstr "이것을 사용해도 어떤 효과도 기대할 수 없습니다."
 
 #. ~ %s is bodypart
 #: src/domains/character/character_body_temp.cpp
@@ -12386,20 +12388,20 @@ msgstr "매우 강함"
 msgid "overpowered"
 msgstr "엄청나게 강함"
 
-#: src/domains/character/player_session_ops_core.cpp
-msgid "There's no one to take control of!"
-msgstr "제어할 사람이 없습니다!"
-
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 #: src/domains/creatures/monexamine.cpp
 #: src/session/multiplayer/mp_inv_client_items.cpp
 #, c-format
 msgid "What to do with your %s?"
 msgstr "%s(으)로 무엇을 합니까?"
 
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 msgid "Use relic"
 msgstr "유물 사용하기"
+
+#: src/domains/character/player_session_ops_core.cpp
+msgid "There's no one to take control of!"
+msgstr "제어할 사람이 없습니다!"
 
 #: src/domains/character/skill.cpp src/domains/map/mapdata_props.cpp
 #: src/domains/npc/npc.cpp
@@ -12859,6 +12861,22 @@ msgstr "물이 피부를 불태우는 것 같습니다."
 msgid "You feel the water runs on your skin, making you feel better."
 msgstr "피부에 물이 흐르는 것을 느끼며 기분이 나아집니다."
 
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're crushed against the walls!"
+msgstr "벽에 부딪혀 으스러졌습니다!"
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're suffocating!"
+msgstr "고통받고 있습니다!"
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You can't breathe with all this weight!"
+msgstr "무게에 짓눌려 숨을 쉴 수 없습니다!"
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're having difficulty breathing!"
+msgstr "숨 쉬기가 어렵습니다!"
+
 #: src/domains/character/suffer_mutations.cpp
 #, c-format
 msgid "You're too malnourished to keep your %s going."
@@ -12968,22 +12986,6 @@ msgid "You're drowning!"
 msgstr "물에 잠겨 죽어가고 있습니다!"
 
 #: src/domains/character/suffer_sun_env.cpp
-msgid "You're crushed against the walls!"
-msgstr "벽에 부딪혀 으스러졌습니다!"
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You're suffocating!"
-msgstr "고통받고 있습니다!"
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You can't breathe with all this weight!"
-msgstr "무게에 짓눌려 숨을 쉴 수 없습니다!"
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You're having difficulty breathing!"
-msgstr "숨 쉬기가 어렵습니다!"
-
-#: src/domains/character/suffer_sun_env.cpp
 msgid "The sunlight distracts you."
 msgstr "햇빛이 거슬립니다."
 
@@ -13050,7 +13052,7 @@ msgid "The %1$s embeds in %2$s!"
 msgstr "%1$s(이)가 %2$s에 박혔다!"
 
 #: src/domains/combat/ballistics_impact.cpp
-#: src/domains/map/map_vehicles_move.cpp
+#: src/domains/map/map_vehicle_step.cpp
 msgid "splash!"
 msgstr "철퍽!"
 
@@ -14484,7 +14486,7 @@ msgstr "%1$s(을)를 발사하려면 최소 %2$d kJ의 UPS가 필요합니다!"
 msgid "You must stand near acceptable terrain or furniture to fire the %s.  A table, a mound of dirt, a broken window, etc."
 msgstr "%s(을)를 발사하려면 탁자나 흙더미, 혹은 깨진 유리창처럼 가능한 지형이나 가구 근처에 있어야 합니다."
 
-#: src/domains/combat/teleport.cpp src/domains/map/map_vehicles_move.cpp
+#: src/domains/combat/teleport.cpp src/domains/map/map_vehicle_step.cpp
 #, c-format
 msgid "A towing cable snaps off of %s."
 msgstr "%s에서 견인 케이블이 튕겨져 나옵니다."
@@ -15486,14 +15488,6 @@ msgstr "4등분 도축"
 #: src/domains/crafting/butchery_actions.cpp
 msgid "By quartering a previously field dressed corpse you will acquire four parts with reduced weight and volume.  It may help in transporting large game.  This action destroys skin, hide, pelt, etc., so don't use it if you want to harvest them later."
 msgstr "이전에 내장을 들어낸 시체를 4등분해서 무게와 부피를 줄입니다. 큰 사냥감을 운반하는 데 도움이 됩니다. 피부와 가죽, 생가죽 등이 망가지므로 나중에 회수하고 싶다면 하지 않는 것이 좋습니다."
-
-#: src/domains/crafting/butchery_actions.cpp
-msgid "Dismember corpse"
-msgstr "시체 분할"
-
-#: src/domains/crafting/butchery_actions.cpp
-msgid "If you're aiming to just destroy a body outright and don't care about harvesting it, dismembering it will hack it apart in a very short amount of time but yields little to no usable flesh."
-msgstr "만약 그저 시체를 완전히 파괴하기만 하는데 목적이 있고 장기 회수에 신경을 쓰지 않는다면, 시체 분할은 매우 짧은 시간 안에 시체를 해체할 수 있지만 쓸모있는 고기덩이는 거의 얻을 수 없을 것입니다."
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
@@ -31992,7 +31986,7 @@ msgstr "쿵!"
 msgid "glass shattering."
 msgstr "쨍그랑!"
 
-#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicles_move.cpp
+#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
 msgid "crash!"
 msgstr "꽈지직!"
 
@@ -32115,10 +32109,6 @@ msgstr "%s(을)를 사용해 추락을 멈추려고 했지만 연료가 바닥�
 #: src/domains/map/map_falling_creatures.cpp
 msgid "<npcname> dives into water."
 msgstr "<npcname>(이)가 물속으로 뛰어듭니다."
-
-#: src/domains/map/map_falling_creatures.cpp
-msgid "You attach yourself to the nearby wall."
-msgstr "몸을 주변의 벽에 붙입니다."
 
 #: src/domains/map/map_falling_creatures.cpp
 msgid "<npcname> clings to the wall."
@@ -32382,6 +32372,11 @@ msgstr "불에 탈 수 있음."
 msgid "You've spotted a %1$s!"
 msgstr "%1$s(을)를 발견했습니다!"
 
+#: src/domains/map/map_vehicle_step.cpp
+#, c-format
+msgid "weight of %1$s"
+msgstr "%1$s의 무게"
+
 #. ~ %1$s: first vehicle name (without "the")
 #. ~ %2$s: first part name
 #. ~ %3$s: second vehicle display name (with "the")
@@ -32390,11 +32385,6 @@ msgstr "%1$s(을)를 발견했습니다!"
 #, c-format
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "%1$s의 %2$s(이)가 %3$s의 %4$s와 부딪힙니다."
-
-#: src/domains/map/map_vehicles_move.cpp
-#, c-format
-msgid "weight of %1$s"
-msgstr "%1$s의 무게"
 
 #: src/domains/map/mapbuffer.cpp
 #, c-format
@@ -33647,16 +33637,6 @@ msgid "Stepping into that %1$s looks risky.  Crouch and move into it if you wish
 msgstr "%1$s에 발을 들이는 것은 위험합니다. 무시하고 이동하려면 앉기 상태로 이동"
 
 #: src/domains/movement/movement_walk.cpp
-#, c-format
-msgid "Moving onto this %s is slow!"
-msgstr "%s 통과에 시간이 걸립니다!"
-
-#: src/domains/movement/movement_walk.cpp
-#, c-format
-msgid "Moving off of this %s is slow!"
-msgstr "%s에서 나가는데 시간이 걸립니다!"
-
-#: src/domains/movement/movement_walk.cpp
 msgid "You cannot pass obstacles whilst mounted."
 msgstr "타고 있는 중에는 장애물을 통과할 수 없습니다."
 
@@ -33680,6 +33660,16 @@ msgstr "당신이 들고 있는 모든 물건 때문에 이곳에서 움직이�
 #: src/domains/movement/movement_walk.cpp
 msgid "You cannot board a vehicle whilst riding."
 msgstr "타고 있는 중에는 차량에 탑승할 수 없습니다."
+
+#: src/domains/movement/movement_walk_feedback.cpp
+#, c-format
+msgid "Moving onto this %s is slow!"
+msgstr "%s 통과에 시간이 걸립니다!"
+
+#: src/domains/movement/movement_walk_feedback.cpp
+#, c-format
+msgid "Moving off of this %s is slow!"
+msgstr "%s에서 나가는데 시간이 걸립니다!"
 
 #: src/domains/movement/vertical_movement.cpp
 msgid "How would you prefer to climb down?"

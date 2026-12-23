@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 16:24\n"
+"POT-Creation-Date: 2026-12-23 21:09+0000\n"
+"PO-Revision-Date: 2026-12-23 22:46\n"
 "Last-Translator: None\n"
 "Language-Team: Indonesian\n"
 "Language: id\n"
@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-Project: cataclysm-cleanwater-bomb\n"
 "X-Crowdin-Project-ID: 962213\n"
 "X-Crowdin-Language: id\n"
-"X-Crowdin-File: /sources/core/01_engine_ui.pot\n"
+"X-Crowdin-File: /sources/core/engine_ui.pot\n"
 "X-Crowdin-File-ID: 12\n"
 
 #: data/core/help.lua
@@ -2551,20 +2551,20 @@ msgid "You sink like a rock!"
 msgstr "Kau tenggelam seperti batu!"
 
 #: src/domains/character/avatar_action_items.cpp
+#, c-format
+msgid "You pick up the %s."
+msgstr "Kau mengambil %s."
+
+#: src/domains/character/avatar_action_throw.cpp
 #: src/legacy_frontends/input/avatar_action_ui.cpp
 msgid "You don't have any items to throw."
 msgstr "Kau tidak punya barang untuk dibuang."
 
 #. ~ Key binding name
-#: src/domains/character/avatar_action_items.cpp
+#: src/domains/character/avatar_action_throw.cpp
 #: src/legacy_frontends/input/avatar_action_ui.cpp data/raw/keybindings.json
 msgid "Throw item"
 msgstr "Membuang barang"
-
-#: src/domains/character/avatar_action_items.cpp
-#, c-format
-msgid "You pick up the %s."
-msgstr "Kau mengambil %s."
 
 #. ~ 1$ = 2nd person pronoun (You), 2$ = body part (left arm)
 #: src/domains/character/bodygraph_data.cpp

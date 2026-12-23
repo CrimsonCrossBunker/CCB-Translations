@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 16:25\n"
+"POT-Creation-Date: 2026-12-23 21:09+0000\n"
+"PO-Revision-Date: 2026-12-23 22:47\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh\n"
@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-Project: cataclysm-cleanwater-bomb\n"
 "X-Crowdin-Project-ID: 962213\n"
 "X-Crowdin-Language: zh-TW\n"
-"X-Crowdin-File: /sources/core/01_engine_ui.pot\n"
+"X-Crowdin-File: /sources/core/engine_ui.pot\n"
 "X-Crowdin-File-ID: 12\n"
 
 #: data/core/help.lua
@@ -8486,6 +8486,7 @@ msgid "This functionality cannot be constructed as no valid path to a swamp has 
 msgstr "無法建造，因為無法找到通往直線範圍10格內、最長路徑20格內的沼澤的有效路徑。可建造地形為：森林、曠野、道路和沼澤。此選項將被從可用配方中刪除，不再顯示。"
 
 #: src/domains/character/avatar_action.cpp
+#: src/domains/movement/grappling_grab.cpp
 #: src/legacy_frontends/menus/ranged_target_ui_cursor.cpp
 #, c-format
 msgid "Really attack %s?"
@@ -8613,69 +8614,6 @@ msgid "You're not wielding anything."
 msgstr "你沒有手持任何東西。"
 
 #: src/domains/character/avatar_action_items.cpp
-#: src/legacy_frontends/input/avatar_action_ui.cpp
-msgid "You don't have any items to throw."
-msgstr "你沒有可以投擲的物品。"
-
-#. ~ Key binding name
-#: src/domains/character/avatar_action_items.cpp
-#: src/legacy_frontends/input/avatar_action_ui.cpp data/raw/keybindings.json
-msgid "Throw item"
-msgstr "投擲物品"
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You can't effectively throw while you're in your shell."
-msgstr "你在殼中無法有效率的投擲。"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/combat/melee_attack.cpp
-#: src/domains/iexamine/iexamine_workbench.cpp
-#: src/legacy_frontends/input/action_dispatch.cpp
-msgid "You lack the substance to affect anything."
-msgstr "你缺乏實體來影響任何東西。"
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You are incapable of throwing anything!"
-msgstr "你無法投擲！"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/combat/melee_reach_smash.cpp
-#: src/domains/movement/movement_vertical.cpp
-#: src/domains/movement/movement_walk.cpp
-#, c-format
-msgid "Your %s refuses to move as its batteries have been drained."
-msgstr "你的%s電量已被抽乾，拒絕進行動作。"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/character/char_items_use.cpp
-#: src/domains/character/character_attire.cpp
-#: src/domains/character/consumption.cpp
-msgid "You don't have that item."
-msgstr "你沒有那個物品。"
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "That is too heavy to throw."
-msgstr "太重了無法投擲。"
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "That's part of your body, you can't throw that!"
-msgstr "那是你身體的一部分無法投擲!"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/session/multiplayer/mp_throw.cpp
-msgid "You concentrate mightily, and your body obeys!"
-msgstr "你聚精會神, 你的身體開始服從大腦了!"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/session/multiplayer/mp_throw.cpp
-msgid "You can't muster up the effort to throw anything…"
-msgstr "你無法提起力氣投擲東西…"
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You aren't holding something you can throw."
-msgstr "你並未手持任何能夠投擲的物品。"
-
-#: src/domains/character/avatar_action_items.cpp
 #: src/session/multiplayer/mp_inv_client_items.cpp
 msgid "This item is still wet and it will break if you turn it on.  Proceed?"
 msgstr "這件物品仍然濕透，開啟後將會損壞。繼續嗎？"
@@ -8706,6 +8644,70 @@ msgstr "門鎖住了!"
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "你打開了 %1$s 的 %2$s。"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/legacy_frontends/input/avatar_action_ui.cpp
+msgid "You don't have any items to throw."
+msgstr "你沒有可以投擲的物品。"
+
+#. ~ Key binding name
+#: src/domains/character/avatar_action_throw.cpp
+#: src/legacy_frontends/input/avatar_action_ui.cpp data/raw/keybindings.json
+msgid "Throw item"
+msgstr "投擲物品"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You can't effectively throw while you're in your shell."
+msgstr "你在殼中無法有效率的投擲。"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/combat/melee_attack.cpp
+#: src/domains/iexamine/iexamine_workbench.cpp
+#: src/legacy_frontends/input/action_dispatch.cpp
+msgid "You lack the substance to affect anything."
+msgstr "你缺乏實體來影響任何東西。"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You are incapable of throwing anything!"
+msgstr "你無法投擲！"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/combat/melee_reach_smash.cpp
+#: src/domains/movement/movement_vertical.cpp
+#: src/domains/movement/movement_walk.cpp
+#, c-format
+msgid "Your %s refuses to move as its batteries have been drained."
+msgstr "你的%s電量已被抽乾，拒絕進行動作。"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/character/char_items_use.cpp
+#: src/domains/character/character_attire.cpp
+#: src/domains/character/consumption.cpp
+msgid "You don't have that item."
+msgstr "你沒有那個物品。"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "That is too heavy to throw."
+msgstr "太重了無法投擲。"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "That's part of your body, you can't throw that!"
+msgstr "那是你身體的一部分無法投擲!"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/movement/grappling_throw.cpp
+#: src/session/multiplayer/mp_throw.cpp
+msgid "You concentrate mightily, and your body obeys!"
+msgstr "你聚精會神, 你的身體開始服從大腦了!"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/session/multiplayer/mp_throw.cpp
+msgid "You can't muster up the effort to throw anything…"
+msgstr "你無法提起力氣投擲東西…"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You aren't holding something you can throw."
+msgstr "你並未手持任何能夠投擲的物品。"
 
 #. ~ Key binding name
 #: src/domains/character/bionic_activation.cpp
@@ -9656,7 +9658,7 @@ msgid "You refill the %1$s's %2$s with %3$s."
 msgstr "你對著 %1$s 的 %2$s 將 %3$s 加進去。"
 
 #: src/domains/character/char_items_use.cpp
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 #: src/legacy_frontends/menus/game_inventory_activatable.cpp
 #, c-format
 msgid "Your %s was broken and won't turn on."
@@ -10202,16 +10204,6 @@ msgstr "速度下限"
 
 #: src/domains/character/char_turn_actions.cpp
 #, c-format
-msgid "Your %s bionic comes back online."
-msgstr "你的%s生化插件重新恢復正常了。"
-
-#: src/domains/character/char_turn_actions.cpp
-#, c-format
-msgid "You have learned a new style: %s!"
-msgstr "你學到了新招式：%s！"
-
-#: src/domains/character/char_turn_actions.cpp
-#, c-format
 msgid "Your practical skill in %s has increased to %d!"
 msgstr "你實踐於%s技能，現在提升至等級%d！"
 
@@ -10316,6 +10308,16 @@ msgstr "你壓迫傷口來止血..."
 #: src/domains/character/char_turn_actions.cpp
 msgid "<npcname> puts pressure on the bleeding wound…"
 msgstr "<npcname>壓迫傷口來止血..."
+
+#: src/domains/character/char_turn_process.cpp
+#, c-format
+msgid "Your %s bionic comes back online."
+msgstr "你的%s生化插件重新恢復正常了。"
+
+#: src/domains/character/char_turn_process.cpp
+#, c-format
+msgid "You have learned a new style: %s!"
+msgstr "你學到了新招式：%s！"
 
 #. ~ Select components from inventory to consume. %d = number of components
 #. left to consume.
@@ -10843,14 +10845,6 @@ msgid "It has a deep wound that looks to have a septic infection.  Antibiotics m
 msgstr "深奧的傷口看來已經受膿毒症，也許該服用抗生素。"
 
 #: src/domains/character/character_body_stomach.cpp
-msgid "Healthy."
-msgstr "健康。"
-
-#: src/domains/character/character_body_stomach.cpp
-msgid "You don't expect any effect from using this."
-msgstr "你不認為使用它有任何效果。"
-
-#: src/domains/character/character_body_stomach.cpp
 msgid "No limb would benefit from it."
 msgstr "沒有任何肢體能從中受益。"
 
@@ -10874,6 +10868,14 @@ msgstr "沒有任何肢體能從中受益。"
 #: data/raw/keybindings.json
 msgid "Cancel"
 msgstr "取消"
+
+#: src/domains/character/character_body_stomach.cpp
+msgid "Healthy."
+msgstr "健康。"
+
+#: src/domains/character/character_body_stomach.cpp
+msgid "You don't expect any effect from using this."
+msgstr "你不認為使用它有任何效果。"
 
 #. ~ %s is bodypart
 #: src/domains/character/character_body_temp.cpp
@@ -12865,24 +12867,24 @@ msgstr "極強"
 msgid "Rating:"
 msgstr "評分："
 
-#: src/domains/character/player_session_ops_core.cpp
-msgid "There's no one to take control of!"
-msgstr "沒有可以操控的對象！"
-
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 #: src/domains/creatures/monexamine.cpp
 #: src/session/multiplayer/mp_inv_client_items.cpp
 #, c-format
 msgid "What to do with your %s?"
 msgstr "要對你的 %s 做什麼?"
 
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 msgid "Use scripted action"
 msgstr "執行腳本動作"
 
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 msgid "Use relic"
 msgstr "使用聖遺物"
+
+#: src/domains/character/player_session_ops_core.cpp
+msgid "There's no one to take control of!"
+msgstr "沒有可以操控的對象！"
 
 #: src/domains/character/skill.cpp src/domains/map/mapdata_props.cpp
 #: src/domains/npc/npc.cpp
@@ -13342,6 +13344,22 @@ msgstr "你感覺到水在灼傷你的皮膚。"
 msgid "You feel the water runs on your skin, making you feel better."
 msgstr "你感到水流過皮膚，這感覺真好。"
 
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're crushed against the walls!"
+msgstr "你被擠到牆上了！"
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're suffocating!"
+msgstr "你要窒息了！"
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You can't breathe with all this weight!"
+msgstr "你被掐得無法呼吸！"
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're having difficulty breathing!"
+msgstr "你呼吸困難！"
+
 #: src/domains/character/suffer_mutations.cpp
 #, c-format
 msgid "You're too malnourished to keep your %s going."
@@ -13456,22 +13474,6 @@ msgid "You're drowning!"
 msgstr "你溺水了!"
 
 #: src/domains/character/suffer_sun_env.cpp
-msgid "You're crushed against the walls!"
-msgstr "你被擠到牆上了！"
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You're suffocating!"
-msgstr "你要窒息了！"
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You can't breathe with all this weight!"
-msgstr "你被掐得無法呼吸！"
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You're having difficulty breathing!"
-msgstr "你呼吸困難！"
-
-#: src/domains/character/suffer_sun_env.cpp
 msgid "The sunlight distracts you."
 msgstr "陽光讓你分心。"
 
@@ -13538,7 +13540,7 @@ msgid "The %1$s embeds in %2$s!"
 msgstr "%1$s 嵌進了 %2$s!"
 
 #: src/domains/combat/ballistics_impact.cpp
-#: src/domains/map/map_vehicles_move.cpp
+#: src/domains/map/map_vehicle_step.cpp
 msgid "splash!"
 msgstr "啪啦!"
 
@@ -15026,7 +15028,7 @@ msgstr "你需要一個至少有 %2$d kj電量的UPS來射擊 %1$s！"
 msgid "You must stand near acceptable terrain or furniture to fire the %s.  A table, a mound of dirt, a broken window, etc."
 msgstr "你必須站在適合的地形或是傢俱附近才能發射%s。桌子、泥土堆、破窗戶等等。"
 
-#: src/domains/combat/teleport.cpp src/domains/map/map_vehicles_move.cpp
+#: src/domains/combat/teleport.cpp src/domains/map/map_vehicle_step.cpp
 #, c-format
 msgid "A towing cable snaps off of %s."
 msgstr "拖纜從%s上繃斷。"
@@ -16031,14 +16033,6 @@ msgstr "四等分屍體"
 #: src/domains/crafting/butchery_actions.cpp
 msgid "By quartering a previously field dressed corpse you will acquire four parts with reduced weight and volume.  It may help in transporting large game.  This action destroys skin, hide, pelt, etc., so don't use it if you want to harvest them later."
 msgstr "對經過去除內臟作業的屍體進行四等分, 你將獲得四個重量和體積較小的部件。它將有助於運輸大型獵物。這個動作會破壞皮膚、皮革、毛皮等, 因此你如果想在稍後割取它們, 就請不要使用這手法。"
-
-#: src/domains/crafting/butchery_actions.cpp
-msgid "Dismember corpse"
-msgstr "肢解屍體"
-
-#: src/domains/crafting/butchery_actions.cpp
-msgid "If you're aiming to just destroy a body outright and don't care about harvesting it, dismembering it will hack it apart in a very short amount of time but yields little to no usable flesh."
-msgstr "如果你只想徹底破壞屍體而且不關心屠宰收穫，那麼肢解它會在很短時間內將其砍碎，但是隻會產出沒用的殘渣。"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
@@ -33776,7 +33770,7 @@ msgstr "咚!"
 msgid "glass shattering."
 msgstr "玻璃破碎聲。"
 
-#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicles_move.cpp
+#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
 msgid "crash!"
 msgstr "轟隆!"
 
@@ -33903,10 +33897,6 @@ msgstr "你試圖用 %s 來減緩落地但是它沒燃料了！"
 #: src/domains/map/map_falling_creatures.cpp
 msgid "<npcname> dives into water."
 msgstr "<npcname>潛入水中。"
-
-#: src/domains/map/map_falling_creatures.cpp
-msgid "You attach yourself to the nearby wall."
-msgstr "你將自己緊貼在牆上。"
 
 #: src/domains/map/map_falling_creatures.cpp
 msgid "<npcname> clings to the wall."
@@ -34170,6 +34160,11 @@ msgstr "可燃"
 msgid "You've spotted a %1$s!"
 msgstr "你發現了一個%1$s！"
 
+#: src/domains/map/map_vehicle_step.cpp
+#, c-format
+msgid "weight of %1$s"
+msgstr "%1$s 的重量"
+
 #. ~ %1$s: first vehicle name (without "the")
 #. ~ %2$s: first part name
 #. ~ %3$s: second vehicle display name (with "the")
@@ -34178,11 +34173,6 @@ msgstr "你發現了一個%1$s！"
 #, c-format
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "%1$s 的 %2$s 碰撞到 %3$s 的 %4$s。"
-
-#: src/domains/map/map_vehicles_move.cpp
-#, c-format
-msgid "weight of %1$s"
-msgstr "%1$s 的重量"
 
 #: src/domains/map/mapbuffer.cpp
 #, c-format
@@ -35456,16 +35446,6 @@ msgid "Stepping into that %1$s looks risky.  Crouch and move into it if you wish
 msgstr "踏上 %1$s 看起來很危險。切換為蹲伏來強制移動。"
 
 #: src/domains/movement/movement_walk.cpp
-#, c-format
-msgid "Moving onto this %s is slow!"
-msgstr "慢慢進入 %s!"
-
-#: src/domains/movement/movement_walk.cpp
-#, c-format
-msgid "Moving off of this %s is slow!"
-msgstr "慢慢通過 %s!"
-
-#: src/domains/movement/movement_walk.cpp
 msgid "You cannot pass obstacles whilst mounted."
 msgstr "騎乘時無法越過障礙物。"
 
@@ -35489,6 +35469,16 @@ msgstr "身上的東西多到你幾乎擠不進來。"
 #: src/domains/movement/movement_walk.cpp
 msgid "You cannot board a vehicle whilst riding."
 msgstr "騎乘時無法登上車輛。"
+
+#: src/domains/movement/movement_walk_feedback.cpp
+#, c-format
+msgid "Moving onto this %s is slow!"
+msgstr "慢慢進入 %s!"
+
+#: src/domains/movement/movement_walk_feedback.cpp
+#, c-format
+msgid "Moving off of this %s is slow!"
+msgstr "慢慢通過 %s!"
 
 #: src/domains/movement/vertical_movement.cpp
 msgid "How would you prefer to climb down?"

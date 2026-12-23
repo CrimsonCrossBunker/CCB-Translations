@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 16:25\n"
+"POT-Creation-Date: 2026-12-23 21:09+0000\n"
+"PO-Revision-Date: 2026-12-23 22:47\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-Project: cataclysm-cleanwater-bomb\n"
 "X-Crowdin-Project-ID: 962213\n"
 "X-Crowdin-Language: ja\n"
-"X-Crowdin-File: /sources/core/01_engine_ui.pot\n"
+"X-Crowdin-File: /sources/core/engine_ui.pot\n"
 "X-Crowdin-File-ID: 12\n"
 
 #: data/core/help.lua
@@ -8319,6 +8319,7 @@ msgid "This functionality cannot be constructed as no valid path to a swamp has 
 msgstr "拡張施設から湿地への有効な経路が最大長(20タイル)、最大範囲(10タイル)を越えるため、この改良を利用できません。パイプ接続工事に対応している地形は森林、平野、道路です。この項目は利用可能な改良一覧から削除されます。"
 
 #: src/domains/character/avatar_action.cpp
+#: src/domains/movement/grappling_grab.cpp
 #: src/legacy_frontends/menus/ranged_target_ui_cursor.cpp
 #, c-format
 msgid "Really attack %s?"
@@ -8437,69 +8438,6 @@ msgid "You're not wielding anything."
 msgstr "何も装備していません。"
 
 #: src/domains/character/avatar_action_items.cpp
-#: src/legacy_frontends/input/avatar_action_ui.cpp
-msgid "You don't have any items to throw."
-msgstr "投擲できるアイテムを所持していません。"
-
-#. ~ Key binding name
-#: src/domains/character/avatar_action_items.cpp
-#: src/legacy_frontends/input/avatar_action_ui.cpp data/raw/keybindings.json
-msgid "Throw item"
-msgstr "投擲するアイテムを選択"
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You can't effectively throw while you're in your shell."
-msgstr "殻の中から投擲はできません。"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/combat/melee_attack.cpp
-#: src/domains/iexamine/iexamine_workbench.cpp
-#: src/legacy_frontends/input/action_dispatch.cpp
-msgid "You lack the substance to affect anything."
-msgstr "何かに干渉するための実体がありません。"
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You are incapable of throwing anything!"
-msgstr "投擲することができません！"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/combat/melee_reach_smash.cpp
-#: src/domains/movement/movement_vertical.cpp
-#: src/domains/movement/movement_walk.cpp
-#, c-format
-msgid "Your %s refuses to move as its batteries have been drained."
-msgstr "%sはバッテリーが尽きて動かなくなりました。"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/character/char_items_use.cpp
-#: src/domains/character/character_attire.cpp
-#: src/domains/character/consumption.cpp
-msgid "You don't have that item."
-msgstr "そのアイテムを所持していません。"
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "That is too heavy to throw."
-msgstr "重すぎて投擲できません。"
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "That's part of your body, you can't throw that!"
-msgstr "それは身体の一部なので、投げられませんよ！"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/session/multiplayer/mp_throw.cpp
-msgid "You concentrate mightily, and your body obeys!"
-msgstr "精神を強く集中し、体を動かしました！"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/session/multiplayer/mp_throw.cpp
-msgid "You can't muster up the effort to throw anything…"
-msgstr "投擲する気力が湧きません..."
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You aren't holding something you can throw."
-msgstr "投擲できるアイテムを所持していません。"
-
-#: src/domains/character/avatar_action_items.cpp
 #: src/session/multiplayer/mp_inv_client_items.cpp
 msgid "This item is still wet and it will break if you turn it on.  Proceed?"
 msgstr "このアイテムはまだ濡れており、起動すると故障します。続けますか？"
@@ -8530,6 +8468,70 @@ msgstr "ドアは施錠されています！"
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "%1$sの%2$sを開けました。"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/legacy_frontends/input/avatar_action_ui.cpp
+msgid "You don't have any items to throw."
+msgstr "投擲できるアイテムを所持していません。"
+
+#. ~ Key binding name
+#: src/domains/character/avatar_action_throw.cpp
+#: src/legacy_frontends/input/avatar_action_ui.cpp data/raw/keybindings.json
+msgid "Throw item"
+msgstr "投擲するアイテムを選択"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You can't effectively throw while you're in your shell."
+msgstr "殻の中から投擲はできません。"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/combat/melee_attack.cpp
+#: src/domains/iexamine/iexamine_workbench.cpp
+#: src/legacy_frontends/input/action_dispatch.cpp
+msgid "You lack the substance to affect anything."
+msgstr "何かに干渉するための実体がありません。"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You are incapable of throwing anything!"
+msgstr "投擲することができません！"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/combat/melee_reach_smash.cpp
+#: src/domains/movement/movement_vertical.cpp
+#: src/domains/movement/movement_walk.cpp
+#, c-format
+msgid "Your %s refuses to move as its batteries have been drained."
+msgstr "%sはバッテリーが尽きて動かなくなりました。"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/character/char_items_use.cpp
+#: src/domains/character/character_attire.cpp
+#: src/domains/character/consumption.cpp
+msgid "You don't have that item."
+msgstr "そのアイテムを所持していません。"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "That is too heavy to throw."
+msgstr "重すぎて投擲できません。"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "That's part of your body, you can't throw that!"
+msgstr "それは身体の一部なので、投げられませんよ！"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/movement/grappling_throw.cpp
+#: src/session/multiplayer/mp_throw.cpp
+msgid "You concentrate mightily, and your body obeys!"
+msgstr "精神を強く集中し、体を動かしました！"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/session/multiplayer/mp_throw.cpp
+msgid "You can't muster up the effort to throw anything…"
+msgstr "投擲する気力が湧きません..."
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You aren't holding something you can throw."
+msgstr "投擲できるアイテムを所持していません。"
 
 #. ~ Key binding name
 #: src/domains/character/bionic_activation.cpp
@@ -9462,7 +9464,7 @@ msgid "You refill the %1$s's %2$s with %3$s."
 msgstr "%1$sの%2$sに%3$sを補充しました。"
 
 #: src/domains/character/char_items_use.cpp
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 #: src/legacy_frontends/menus/game_inventory_activatable.cpp
 #, c-format
 msgid "Your %s was broken and won't turn on."
@@ -10003,16 +10005,6 @@ msgstr "ペナルティ上限"
 
 #: src/domains/character/char_turn_actions.cpp
 #, c-format
-msgid "Your %s bionic comes back online."
-msgstr "%sが再び機能するようになりました。"
-
-#: src/domains/character/char_turn_actions.cpp
-#, c-format
-msgid "You have learned a new style: %s!"
-msgstr "新しいスタイルを学びました！: %s"
-
-#: src/domains/character/char_turn_actions.cpp
-#, c-format
 msgid "Your practical skill in %s has increased to %d!"
 msgstr "%sスキルがレベル%dに上がりました！"
 
@@ -10117,6 +10109,16 @@ msgstr "出血している傷口を押さえました..."
 #: src/domains/character/char_turn_actions.cpp
 msgid "<npcname> puts pressure on the bleeding wound…"
 msgstr "<npcname>は出血している傷口を押さえました..."
+
+#: src/domains/character/char_turn_process.cpp
+#, c-format
+msgid "Your %s bionic comes back online."
+msgstr "%sが再び機能するようになりました。"
+
+#: src/domains/character/char_turn_process.cpp
+#, c-format
+msgid "You have learned a new style: %s!"
+msgstr "新しいスタイルを学びました！: %s"
 
 #. ~ Select components from inventory to consume. %d = number of components
 #. left to consume.
@@ -10640,14 +10642,6 @@ msgid "It has a deep wound that looks to have a septic infection.  Antibiotics m
 msgstr "深い傷が原因で化膿性感染症に罹ったようです。抗生物質を摂取する必要があります。"
 
 #: src/domains/character/character_body_stomach.cpp
-msgid "Healthy."
-msgstr "健康"
-
-#: src/domains/character/character_body_stomach.cpp
-msgid "You don't expect any effect from using this."
-msgstr "このアイテムを使っても効果は期待できません。"
-
-#: src/domains/character/character_body_stomach.cpp
 msgid "No limb would benefit from it."
 msgstr "このアイテムが役に立ちそうな部位がありません。"
 
@@ -10671,6 +10665,14 @@ msgstr "このアイテムが役に立ちそうな部位がありません。"
 #: data/raw/keybindings.json
 msgid "Cancel"
 msgstr "取消"
+
+#: src/domains/character/character_body_stomach.cpp
+msgid "Healthy."
+msgstr "健康"
+
+#: src/domains/character/character_body_stomach.cpp
+msgid "You don't expect any effect from using this."
+msgstr "このアイテムを使っても効果は期待できません。"
 
 #. ~ %s is bodypart
 #: src/domains/character/character_body_temp.cpp
@@ -12604,20 +12606,20 @@ msgstr "とてつもなく強い"
 msgid "Rating:"
 msgstr "評価:"
 
-#: src/domains/character/player_session_ops_core.cpp
-msgid "There's no one to take control of!"
-msgstr "操作できるキャラクターがいません！"
-
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 #: src/domains/creatures/monexamine.cpp
 #: src/session/multiplayer/mp_inv_client_items.cpp
 #, c-format
 msgid "What to do with your %s?"
 msgstr "%sの使用"
 
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 msgid "Use relic"
 msgstr "使う"
+
+#: src/domains/character/player_session_ops_core.cpp
+msgid "There's no one to take control of!"
+msgstr "操作できるキャラクターがいません！"
 
 #: src/domains/character/skill.cpp src/domains/map/mapdata_props.cpp
 #: src/domains/npc/npc.cpp
@@ -13077,6 +13079,22 @@ msgstr "水に皮膚を焼かれているような気がします。"
 msgid "You feel the water runs on your skin, making you feel better."
 msgstr "肌を撫でる水を感じ、気分がよくなりました。"
 
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're crushed against the walls!"
+msgstr "壁に押し付けられました！"
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're suffocating!"
+msgstr "窒息しています！"
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You can't breathe with all this weight!"
+msgstr "圧迫されており息ができません！"
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're having difficulty breathing!"
+msgstr "呼吸が苦しくなっています！"
+
 #: src/domains/character/suffer_mutations.cpp
 #, c-format
 msgid "You're too malnourished to keep your %s going."
@@ -13191,22 +13209,6 @@ msgid "You're drowning!"
 msgstr "溺れています！"
 
 #: src/domains/character/suffer_sun_env.cpp
-msgid "You're crushed against the walls!"
-msgstr "壁に押し付けられました！"
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You're suffocating!"
-msgstr "窒息しています！"
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You can't breathe with all this weight!"
-msgstr "圧迫されており息ができません！"
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You're having difficulty breathing!"
-msgstr "呼吸が苦しくなっています！"
-
-#: src/domains/character/suffer_sun_env.cpp
 msgid "The sunlight distracts you."
 msgstr "日光に視界を遮られました。"
 
@@ -13273,7 +13275,7 @@ msgid "The %1$s embeds in %2$s!"
 msgstr "%1$sは%2$sに深々とめり込みました！"
 
 #: src/domains/combat/ballistics_impact.cpp
-#: src/domains/map/map_vehicles_move.cpp
+#: src/domains/map/map_vehicle_step.cpp
 msgid "splash!"
 msgstr "ピチャッ！"
 
@@ -14733,7 +14735,7 @@ msgstr "%1$sを発射するには、%2$dkJ以上のUPS電力が必要です！"
 msgid "You must stand near acceptable terrain or furniture to fire the %s.  A table, a mound of dirt, a broken window, etc."
 msgstr "%sを発射するには、テーブル、畝、割れた窓など適切な地形にいる必要があります。"
 
-#: src/domains/combat/teleport.cpp src/domains/map/map_vehicles_move.cpp
+#: src/domains/combat/teleport.cpp src/domains/map/map_vehicle_step.cpp
 #, c-format
 msgid "A towing cable snaps off of %s."
 msgstr "%sの牽引ケーブルが外れました。"
@@ -15736,14 +15738,6 @@ msgstr "部位解体"
 #: src/domains/crafting/butchery_actions.cpp
 msgid "By quartering a previously field dressed corpse you will acquire four parts with reduced weight and volume.  It may help in transporting large game.  This action destroys skin, hide, pelt, etc., so don't use it if you want to harvest them later."
 msgstr "内臓を摘出した死体を部位ごとに分割することで、重量と体積を減らすことができます。大型動物を運びたい時に役立つかもしれません。この解体方法は皮や毛皮などを破壊してしまうため、それらを収穫したい場合は使用しないでください。"
-
-#: src/domains/crafting/butchery_actions.cpp
-msgid "Dismember corpse"
-msgstr "切断破壊"
-
-#: src/domains/crafting/butchery_actions.cpp
-msgid "If you're aiming to just destroy a body outright and don't care about harvesting it, dismembering it will hack it apart in a very short amount of time but yields little to no usable flesh."
-msgstr "死体の完全な破壊が目的であり収穫は気にしないなら、短時間で死体をバラバラに切断できます。ただし、利用できる肉類はほとんど残りません。"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
@@ -32586,7 +32580,7 @@ msgstr "ゴツン！"
 msgid "glass shattering."
 msgstr "[ガラスが砕ける音]"
 
-#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicles_move.cpp
+#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
 msgid "crash!"
 msgstr "ガチャン！"
 
@@ -32713,10 +32707,6 @@ msgstr "%sを起動して落下を防ごうとしましたが、燃料があり�
 #: src/domains/map/map_falling_creatures.cpp
 msgid "<npcname> dives into water."
 msgstr "<npcname>は水中に潜りました。"
-
-#: src/domains/map/map_falling_creatures.cpp
-msgid "You attach yourself to the nearby wall."
-msgstr "付近の壁に張り付きました。"
 
 #: src/domains/map/map_falling_creatures.cpp
 msgid "<npcname> clings to the wall."
@@ -32980,6 +32970,11 @@ msgstr "可燃性"
 msgid "You've spotted a %1$s!"
 msgstr "%1$sを発見しました！"
 
+#: src/domains/map/map_vehicle_step.cpp
+#, c-format
+msgid "weight of %1$s"
+msgstr "%1$sの重量"
+
 #. ~ %1$s: first vehicle name (without "the")
 #. ~ %2$s: first part name
 #. ~ %3$s: second vehicle display name (with "the")
@@ -32988,11 +32983,6 @@ msgstr "%1$sを発見しました！"
 #, c-format
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "%1$sの%2$sは%3$sの%4$sと衝突しました。"
-
-#: src/domains/map/map_vehicles_move.cpp
-#, c-format
-msgid "weight of %1$s"
-msgstr "%1$sの重量"
 
 #: src/domains/map/mapbuffer.cpp
 #, c-format
@@ -34274,16 +34264,6 @@ msgid "Stepping into that %1$s looks risky.  Crouch and move into it if you wish
 msgstr "%1$sへ進入するのは危険です。それでも移動したい場合は、屈んだ状態で進んでください。"
 
 #: src/domains/movement/movement_walk.cpp
-#, c-format
-msgid "Moving onto this %s is slow!"
-msgstr "%sへの移動に時間がかかります！"
-
-#: src/domains/movement/movement_walk.cpp
-#, c-format
-msgid "Moving off of this %s is slow!"
-msgstr "%sからの移動に時間がかかります！"
-
-#: src/domains/movement/movement_walk.cpp
 msgid "You cannot pass obstacles whilst mounted."
 msgstr "騎乗中は障害物を通り抜けられません。"
 
@@ -34307,6 +34287,16 @@ msgstr "所持アイテムが原因で、この場所での移動が困難にな
 #: src/domains/movement/movement_walk.cpp
 msgid "You cannot board a vehicle whilst riding."
 msgstr "騎乗中は車両に搭乗できません。"
+
+#: src/domains/movement/movement_walk_feedback.cpp
+#, c-format
+msgid "Moving onto this %s is slow!"
+msgstr "%sへの移動に時間がかかります！"
+
+#: src/domains/movement/movement_walk_feedback.cpp
+#, c-format
+msgid "Moving off of this %s is slow!"
+msgstr "%sからの移動に時間がかかります！"
 
 #: src/domains/movement/vertical_movement.cpp
 msgid "How would you prefer to climb down?"

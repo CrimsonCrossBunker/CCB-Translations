@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 16:25\n"
+"POT-Creation-Date: 2026-12-23 21:09+0000\n"
+"PO-Revision-Date: 2026-12-23 22:47\n"
 "Last-Translator: None\n"
 "Language-Team: Portuguese\n"
 "Language: pt\n"
@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-Project: cataclysm-cleanwater-bomb\n"
 "X-Crowdin-Project-ID: 962213\n"
 "X-Crowdin-Language: pt-PT\n"
-"X-Crowdin-File: /sources/core/01_engine_ui.pot\n"
+"X-Crowdin-File: /sources/core/engine_ui.pot\n"
 "X-Crowdin-File-ID: 12\n"
 
 #: data/core/help.lua
@@ -6542,39 +6542,6 @@ msgid "You can't fire your weapon, it's too heavy…"
 msgstr "Você não consegue disparar sua arma, ela é pesada demais…"
 
 #: src/domains/character/avatar_action_items.cpp
-msgid "You are incapable of throwing anything!"
-msgstr "Você é incapaz de arremessar qualquer coisa!"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/character/char_items_use.cpp
-#: src/domains/character/character_attire.cpp
-#: src/domains/character/consumption.cpp
-msgid "You don't have that item."
-msgstr "Você não tem esse item."
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "That is too heavy to throw."
-msgstr "Isso é pesado demais para arremessar."
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "That's part of your body, you can't throw that!"
-msgstr "Isso é parte do seu corpo, você não pode arremessar isso!"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/session/multiplayer/mp_throw.cpp
-msgid "You concentrate mightily, and your body obeys!"
-msgstr "Você se concentra com força, e seu corpo obedece!"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/session/multiplayer/mp_throw.cpp
-msgid "You can't muster up the effort to throw anything…"
-msgstr "Você não consegue reunir forças para arremessar nada…"
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You aren't holding something you can throw."
-msgstr "Você não está segurando algo que possa arremessar."
-
-#: src/domains/character/avatar_action_items.cpp
 #: src/session/multiplayer/mp_inv_client_items.cpp
 msgid "This item is still wet and it will break if you turn it on.  Proceed?"
 msgstr "Este item ainda está molhado e ele vai quebrar se você ligá-lo. Prosseguir?"
@@ -6588,6 +6555,40 @@ msgstr "Não consegui pegar o %s."
 #: src/domains/movement/movement_avatar.cpp
 msgid "That door is locked!"
 msgstr "Essa porta está trancada!"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You are incapable of throwing anything!"
+msgstr "Você é incapaz de arremessar qualquer coisa!"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/character/char_items_use.cpp
+#: src/domains/character/character_attire.cpp
+#: src/domains/character/consumption.cpp
+msgid "You don't have that item."
+msgstr "Você não tem esse item."
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "That is too heavy to throw."
+msgstr "Isso é pesado demais para arremessar."
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "That's part of your body, you can't throw that!"
+msgstr "Isso é parte do seu corpo, você não pode arremessar isso!"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/movement/grappling_throw.cpp
+#: src/session/multiplayer/mp_throw.cpp
+msgid "You concentrate mightily, and your body obeys!"
+msgstr "Você se concentra com força, e seu corpo obedece!"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/session/multiplayer/mp_throw.cpp
+msgid "You can't muster up the effort to throw anything…"
+msgstr "Você não consegue reunir forças para arremessar nada…"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You aren't holding something you can throw."
+msgstr "Você não está segurando algo que possa arremessar."
 
 #: src/domains/character/bionic_activation.cpp
 #: src/domains/character/bionics.cpp
@@ -6973,7 +6974,7 @@ msgid "The %1$s can't expand to fit any more %2$s."
 msgstr "O %1$s não pode se expandir mais %2$s."
 
 #: src/domains/character/char_items_use.cpp
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 #: src/legacy_frontends/menus/game_inventory_activatable.cpp
 #, c-format
 msgid "Your %s was broken and won't turn on."
@@ -7199,11 +7200,6 @@ msgstr "Limite de Penalidade"
 
 #: src/domains/character/char_turn_actions.cpp
 #, c-format
-msgid "Your %s bionic comes back online."
-msgstr "Seu %s biônico volta a ficar online. "
-
-#: src/domains/character/char_turn_actions.cpp
-#, c-format
 msgid "Your practical skill in %s has increased to %d!"
 msgstr "Sua habilidade prática em %s aumentou para %d!"
 
@@ -7299,6 +7295,11 @@ msgstr "Você pressiona o ferimento que está sangrando..."
 #: src/domains/character/char_turn_actions.cpp
 msgid "<npcname> puts pressure on the bleeding wound…"
 msgstr "<npcname> pressiona o ferimento que está sangrando..."
+
+#: src/domains/character/char_turn_process.cpp
+#, c-format
+msgid "Your %s bionic comes back online."
+msgstr "Seu %s biônico volta a ficar online. "
 
 #. ~ Select components from inventory to consume. %d = number of components
 #. left to consume.
@@ -7543,16 +7544,16 @@ msgid "It has a deep wound that looks to have a septic infection.  Antibiotics m
 msgstr "Possui um ferimento profundo que parece estar com uma infecção séptica. Antibióticos podem ser necessários."
 
 #: src/domains/character/character_body_stomach.cpp
+msgid "No limb would benefit from it."
+msgstr "Nenhum membro se beneficiaria disso."
+
+#: src/domains/character/character_body_stomach.cpp
 msgid "Healthy."
 msgstr "Saudável."
 
 #: src/domains/character/character_body_stomach.cpp
 msgid "You don't expect any effect from using this."
 msgstr "Você não espera nenhum efeito ao usar isso."
-
-#: src/domains/character/character_body_stomach.cpp
-msgid "No limb would benefit from it."
-msgstr "Nenhum membro se beneficiaria disso."
 
 #. ~ %s is bodypart
 #: src/domains/character/character_body_temp.cpp
@@ -9118,6 +9119,22 @@ msgstr "Você cai!"
 msgid "You feel the water runs on your skin, making you feel better."
 msgstr "Você sente a água escorrendo pela sua pele, fazendo você se sentir melhor."
 
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're crushed against the walls!"
+msgstr "Você está esmagado contra as paredes!"
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're suffocating!"
+msgstr "Você está sufocando!"
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You can't breathe with all this weight!"
+msgstr "Você não consegue respirar com todo este peso!"
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're having difficulty breathing!"
+msgstr "Você está tendo dificuldade para respirar!"
+
 #: src/domains/character/suffer_mutations.cpp
 #, c-format
 msgid "You don't have enough mana to keep your %s going."
@@ -9147,22 +9164,6 @@ msgstr "Seu MBC vaza radiação."
 #: src/domains/character/suffer_sun_env.cpp
 msgid "You're drowning!"
 msgstr "Você está se afogando!"
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You're crushed against the walls!"
-msgstr "Você está esmagado contra as paredes!"
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You're suffocating!"
-msgstr "Você está sufocando!"
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You can't breathe with all this weight!"
-msgstr "Você não consegue respirar com todo este peso!"
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You're having difficulty breathing!"
-msgstr "Você está tendo dificuldade para respirar!"
 
 #: src/domains/character/suffer_sun_env.cpp
 msgid "You fear the sunlight!"
@@ -21680,10 +21681,6 @@ msgstr "Você tenta quebrar a queda com %s porém falta combustível!"
 #: src/domains/map/map_falling_creatures.cpp
 msgid "<npcname> dives into water."
 msgstr "<npcname> mergulha na água."
-
-#: src/domains/map/map_falling_creatures.cpp
-msgid "You attach yourself to the nearby wall."
-msgstr "Você se prende a uma parede próxima."
 
 #: src/domains/map/map_falling_creatures.cpp
 msgid "<npcname> clings to the wall."

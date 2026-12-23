@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 16:24\n"
+"POT-Creation-Date: 2026-12-23 21:09+0000\n"
+"PO-Revision-Date: 2026-12-23 22:46\n"
 "Last-Translator: None\n"
 "Language-Team: Hungarian\n"
 "Language: hu\n"
@@ -13,7 +13,7 @@ msgstr ""
 "X-Crowdin-Project: cataclysm-cleanwater-bomb\n"
 "X-Crowdin-Project-ID: 962213\n"
 "X-Crowdin-Language: hu\n"
-"X-Crowdin-File: /sources/core/01_engine_ui.pot\n"
+"X-Crowdin-File: /sources/core/engine_ui.pot\n"
 "X-Crowdin-File-ID: 12\n"
 
 #: data/core/help.lua
@@ -5048,6 +5048,7 @@ msgid "Spiked pits must be built over existing trenches!"
 msgstr "A tüskés gödröket a meglévő árkok fölé kell építeni!"
 
 #: src/domains/character/avatar_action.cpp
+#: src/domains/movement/grappling_grab.cpp
 #: src/legacy_frontends/menus/ranged_target_ui_cursor.cpp
 #, c-format
 msgid "Really attack %s?"
@@ -5136,54 +5137,6 @@ msgid "You're not wielding anything."
 msgstr "Nincs a kezedben semmi."
 
 #: src/domains/character/avatar_action_items.cpp
-#: src/legacy_frontends/input/avatar_action_ui.cpp
-msgid "You don't have any items to throw."
-msgstr "Nincsen elhajítható tárgyad"
-
-#. ~ Key binding name
-#: src/domains/character/avatar_action_items.cpp
-#: src/legacy_frontends/input/avatar_action_ui.cpp data/raw/keybindings.json
-msgid "Throw item"
-msgstr "Tárgy eldobása"
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You can't effectively throw while you're in your shell."
-msgstr "A kagylódba bújva nem tudsz hatékonyan dobni."
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/combat/melee_reach_smash.cpp
-#: src/domains/movement/movement_vertical.cpp
-#: src/domains/movement/movement_walk.cpp
-#, c-format
-msgid "Your %s refuses to move as its batteries have been drained."
-msgstr "A(z) %s nem hajlandó megmozdulni, mivel az akkumulátorai lemerültek."
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/character/char_items_use.cpp
-#: src/domains/character/character_attire.cpp
-#: src/domains/character/consumption.cpp
-msgid "You don't have that item."
-msgstr "Nincs nálad az a tárgy."
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "That is too heavy to throw."
-msgstr "Az túl nehéz ahhoz, hogy elhajíthasd."
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "That's part of your body, you can't throw that!"
-msgstr "Az a tested része, nem tudod elhajítani!"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/session/multiplayer/mp_throw.cpp
-msgid "You concentrate mightily, and your body obeys!"
-msgstr "Erősen koncentrálsz, a tested pedig engedelmeskedik!"
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/session/multiplayer/mp_throw.cpp
-msgid "You can't muster up the effort to throw anything…"
-msgstr "Nem tudod annyira összeszedni magad, hogy bármit is elhajíthass."
-
-#: src/domains/character/avatar_action_items.cpp
 #, c-format
 msgid "You pick up the %s."
 msgstr "Felveszed a %s."
@@ -5204,6 +5157,55 @@ msgstr "Az az ajtó zárva!"
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "Kinyitod a(z) %1$s %2$st."
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/legacy_frontends/input/avatar_action_ui.cpp
+msgid "You don't have any items to throw."
+msgstr "Nincsen elhajítható tárgyad"
+
+#. ~ Key binding name
+#: src/domains/character/avatar_action_throw.cpp
+#: src/legacy_frontends/input/avatar_action_ui.cpp data/raw/keybindings.json
+msgid "Throw item"
+msgstr "Tárgy eldobása"
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You can't effectively throw while you're in your shell."
+msgstr "A kagylódba bújva nem tudsz hatékonyan dobni."
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/combat/melee_reach_smash.cpp
+#: src/domains/movement/movement_vertical.cpp
+#: src/domains/movement/movement_walk.cpp
+#, c-format
+msgid "Your %s refuses to move as its batteries have been drained."
+msgstr "A(z) %s nem hajlandó megmozdulni, mivel az akkumulátorai lemerültek."
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/character/char_items_use.cpp
+#: src/domains/character/character_attire.cpp
+#: src/domains/character/consumption.cpp
+msgid "You don't have that item."
+msgstr "Nincs nálad az a tárgy."
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "That is too heavy to throw."
+msgstr "Az túl nehéz ahhoz, hogy elhajíthasd."
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "That's part of your body, you can't throw that!"
+msgstr "Az a tested része, nem tudod elhajítani!"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/movement/grappling_throw.cpp
+#: src/session/multiplayer/mp_throw.cpp
+msgid "You concentrate mightily, and your body obeys!"
+msgstr "Erősen koncentrálsz, a tested pedig engedelmeskedik!"
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/session/multiplayer/mp_throw.cpp
+msgid "You can't muster up the effort to throw anything…"
+msgstr "Nem tudod annyira összeszedni magad, hogy bármit is elhajíthass."
 
 #. ~ Key binding name
 #: src/domains/character/bionic_activation.cpp
@@ -6167,16 +6169,6 @@ msgstr "Bio/Mut/Stb. hatások"
 
 #: src/domains/character/char_turn_actions.cpp
 #, c-format
-msgid "Your %s bionic comes back online."
-msgstr "A(z) %s  bionikád újra üzembe áll."
-
-#: src/domains/character/char_turn_actions.cpp
-#, c-format
-msgid "You have learned a new style: %s!"
-msgstr "Megtanultál egy új stílust: %s!"
-
-#: src/domains/character/char_turn_actions.cpp
-#, c-format
 msgid "Your practical skill in %s has increased to %d!"
 msgstr "A(z) %s gyakorlati készséged %d-re nőtt!"
 
@@ -6249,6 +6241,16 @@ msgstr "Megpróbálod kioltani magadon a tüzet!"
 #: src/domains/character/char_turn_actions.cpp
 msgid "<npcname> attempts to put out the fire on them!"
 msgstr "<npcname> megpróbálja kioltani magán a tüzet."
+
+#: src/domains/character/char_turn_process.cpp
+#, c-format
+msgid "Your %s bionic comes back online."
+msgstr "A(z) %s  bionikád újra üzembe áll."
+
+#: src/domains/character/char_turn_process.cpp
+#, c-format
+msgid "You have learned a new style: %s!"
+msgstr "Megtanultál egy új stílust: %s!"
 
 #: src/domains/character/character_ammo.cpp
 #: src/legacy_frontends/menus/game_inventory_actions.cpp
@@ -6521,14 +6523,6 @@ msgid "It has a deep wound that looks to have a septic infection.  Antibiotics m
 msgstr "Mély seb van rajta, amely elfertőződhet.  Antibiotikumokra lehet szükség."
 
 #: src/domains/character/character_body_stomach.cpp
-msgid "Healthy."
-msgstr "Egészséges."
-
-#: src/domains/character/character_body_stomach.cpp
-msgid "You don't expect any effect from using this."
-msgstr "Ennek semmiféle hatása sem lesz."
-
-#: src/domains/character/character_body_stomach.cpp
 msgid "No limb would benefit from it."
 msgstr "Egy végtag sem lesz jobban tőle."
 
@@ -6552,6 +6546,14 @@ msgstr "Egy végtag sem lesz jobban tőle."
 #: data/raw/keybindings.json
 msgid "Cancel"
 msgstr "Mégse"
+
+#: src/domains/character/character_body_stomach.cpp
+msgid "Healthy."
+msgstr "Egészséges."
+
+#: src/domains/character/character_body_stomach.cpp
+msgid "You don't expect any effect from using this."
+msgstr "Ennek semmiféle hatása sem lesz."
 
 #. ~ %s is bodypart
 #: src/domains/character/character_body_temp.cpp
@@ -7829,14 +7831,14 @@ msgstr "nagyon erős"
 msgid "overpowered"
 msgstr "legyőzhetetlen"
 
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 #: src/domains/creatures/monexamine.cpp
 #: src/session/multiplayer/mp_inv_client_items.cpp
 #, c-format
 msgid "What to do with your %s?"
 msgstr "Mit szeretnél ezzel tenni: %s?"
 
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 msgid "Use relic"
 msgstr "Relikvia használata"
 
@@ -8077,7 +8079,7 @@ msgid "The %1$s embeds in %2$s!"
 msgstr "A(z) %1$s beleáll a(z) %2$s testébe!"
 
 #: src/domains/combat/ballistics_impact.cpp
-#: src/domains/map/map_vehicles_move.cpp
+#: src/domains/map/map_vehicle_step.cpp
 msgid "splash!"
 msgstr "csobbanás!"
 
@@ -8970,7 +8972,7 @@ msgstr "A mech eleme lemerült, a(z) %s nem tud tüzelni."
 msgid "You must stand near acceptable terrain or furniture to fire the %s.  A table, a mound of dirt, a broken window, etc."
 msgstr "Egy erre alkalmas tereptárgy mellett kell állnod ahhoz, hogy a(z) %st használd. Ez lehet egy asztal, egy földkupac, egy kitört ablak, stb."
 
-#: src/domains/combat/teleport.cpp src/domains/map/map_vehicles_move.cpp
+#: src/domains/combat/teleport.cpp src/domains/map/map_vehicle_step.cpp
 #, c-format
 msgid "A towing cable snaps off of %s."
 msgstr "A vontatókábel leszakad a %s-ről."
@@ -9787,14 +9789,6 @@ msgstr "Tetem felnegyedelése"
 #: src/domains/crafting/butchery_actions.cpp
 msgid "By quartering a previously field dressed corpse you will acquire four parts with reduced weight and volume.  It may help in transporting large game.  This action destroys skin, hide, pelt, etc., so don't use it if you want to harvest them later."
 msgstr "Egy korábban kizsigerelt tetemet négy, könnyebb és kevesebb helyet foglaló részre bontasz. Ez segíthet nagyobb zsákmány elszállításánál. Ez a technika tönkreteszi a bőrt, szőrt és szőrmét, úgyhogy ha ezekre később szükséged lenne, ne ezt válaszd."
-
-#: src/domains/crafting/butchery_actions.cpp
-msgid "Dismember corpse"
-msgstr "Tetem feldarabolása"
-
-#: src/domains/crafting/butchery_actions.cpp
-msgid "If you're aiming to just destroy a body outright and don't care about harvesting it, dismembering it will hack it apart in a very short amount of time but yields little to no usable flesh."
-msgstr "Ha csak a test megsemmisítésére törekszel, és nem érdekel a szervek kinyerése,  akkor a testet nagyon rövid idő alatt feldarabolhatod, de alig vagy egyáltalán nem marad használható hús."
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
@@ -18058,7 +18052,7 @@ msgstr "puffanás!"
 msgid "glass shattering."
 msgstr "üvegcsörömpölés."
 
-#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicles_move.cpp
+#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
 msgid "crash!"
 msgstr "csattanás!"
 
@@ -18275,6 +18269,11 @@ msgstr "Tűzveszélyes."
 msgid "You've spotted a %1$s!"
 msgstr "Megláttál egy %1$s-t!"
 
+#: src/domains/map/map_vehicle_step.cpp
+#, c-format
+msgid "weight of %1$s"
+msgstr "súly %1$s"
+
 #. ~ %1$s: first vehicle name (without "the")
 #. ~ %2$s: first part name
 #. ~ %3$s: second vehicle display name (with "the")
@@ -18283,11 +18282,6 @@ msgstr "Megláttál egy %1$s-t!"
 #, c-format
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "A(z) %1$s %2$se összeütközik ezzel: %3$s %4$s."
-
-#: src/domains/map/map_vehicles_move.cpp
-#, c-format
-msgid "weight of %1$s"
-msgstr "súly %1$s"
 
 #: src/domains/map/mapbuffer.cpp
 #, c-format
@@ -18514,16 +18508,6 @@ msgid "You can't fit there."
 msgstr "Oda nem férsz be."
 
 #: src/domains/movement/movement_walk.cpp
-#, c-format
-msgid "Moving onto this %s is slow!"
-msgstr "Lassan lehet felmászni erre: %s!"
-
-#: src/domains/movement/movement_walk.cpp
-#, c-format
-msgid "Moving off of this %s is slow!"
-msgstr "Lassan lehet lemászni erről: %s!"
-
-#: src/domains/movement/movement_walk.cpp
 msgid "Your tentacles stick to the ground, but you pull them free."
 msgstr "A csápjaid a földhöz tapadnak, de te kiszabadítod mindet."
 
@@ -18535,6 +18519,16 @@ msgstr "Ebben rejtőzködsz: %s."
 #: src/domains/movement/movement_walk.cpp
 msgid "All the stuff you're carrying isn't making it any easier to move in here."
 msgstr "A sok cucc, amit cipelsz, nem könnyíti meg itt a mozgást."
+
+#: src/domains/movement/movement_walk_feedback.cpp
+#, c-format
+msgid "Moving onto this %s is slow!"
+msgstr "Lassan lehet felmászni erre: %s!"
+
+#: src/domains/movement/movement_walk_feedback.cpp
+#, c-format
+msgid "Moving off of this %s is slow!"
+msgstr "Lassan lehet lemászni erről: %s!"
 
 #: src/domains/npc/faction.cpp
 msgid "Archenemy"
