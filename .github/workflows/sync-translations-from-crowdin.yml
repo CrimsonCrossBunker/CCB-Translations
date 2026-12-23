@@ -94,7 +94,7 @@ jobs:
       - name: Validate PO files and refresh PROGRESS.md
         run: |
           python3 scripts/validate_translations.py \
-            --prune-invalid --write-progress PROGRESS.md
+            --slim --prune-invalid --write-progress PROGRESS.md
 
       - name: Commit and push updated translations
         shell: bash
@@ -106,7 +106,7 @@ jobs:
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add translations/ PROGRESS.md
+          git add -A translations/ PROGRESS.md
           git commit -m "chore(translations): sync from Crowdin ($(date -u +%Y-%m-%d))"
           git pull --rebase origin main
           git push origin main

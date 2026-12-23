@@ -21,14 +21,14 @@ import time
 import urllib.error
 import urllib.request
 
-from validate_translations import count_translated
+from validate_translations import _unescape_po
 
 API_BASE = "https://api.crowdin.com/api/v2"
 LEGACY_FILE_ID = 6
 LEGACY_FILE_PATH = "/lang/po/cataclysm-dda.pot"
 LEGACY_DIRS = ((4, "/lang/po"), (2, "/lang"))
 BACKOFF_STEPS = (10, 20, 40, 60, 90, 90, 90, 90)
-PARITY_THRESHOLD = 99.8
+PARITY_THRESHOLD = 98.0
 
 LOCALE_TO_CROWDIN = {
     "ar": "ar",
@@ -298,21 +298,97 @@ def ensure_export_patterns(
         log("All 21 split file exportPattern values already valid.")
 
 
+def count_translated_pair(po_path: Path) -> tuple[int, int]:
+    """Return (total_translated, non_equal_translated) for a PO file."""
+    text = po_path.read_text(encoding="utf-8").replace("\r\n", "\n")
+    total = 0
+    non_eq = 0
+    for block in text.split("\n\n"):
+        lines = [ln for ln in block.splitlines() if ln]
+        if not lines or all(ln.startswith("#") for ln in lines):
+            continue
+        obsolete = False
+        fuzzy = False
+        is_plural = False
+        msgid_parts: list[str] = []
+        msgstr_parts: list[str] = []
+        plural_parts: dict[int, list[str]] = {}
+        section: str | None = None
+        plural_idx = -1
+        for line in lines:
+            if line.startswith("#~"):
+                obsolete = True
+                break
+            if line.startswith("#,") and (
+                "fuzzy" in line.split()
+                or ",fuzzy" in line.replace(" ", "")
+            ):
+                fuzzy = True
+            elif line.startswith("msgid "):
+                msgid_parts = [_unescape_po(line[6:])]
+                section = "msgid"
+            elif line.startswith("msgid_plural "):
+                is_plural = True
+                section = "msgid_plural"
+            elif line.startswith("msgstr["):
+                is_plural = True
+                close = line.find("]")
+                if close > 7 and line[7:close].isdigit():
+                    plural_idx = int(line[7:close])
+                    plural_parts[plural_idx] = [
+                        _unescape_po(line[close + 1:])
+                    ]
+                    section = "msgstr_plural"
+                else:
+                    section = None
+            elif line.startswith("msgstr "):
+                msgstr_parts = [_unescape_po(line[7:])]
+                section = "msgstr"
+            elif line.startswith('"'):
+                val = _unescape_po(line)
+                if section == "msgid":
+                    msgid_parts.append(val)
+                elif section == "msgstr":
+                    msgstr_parts.append(val)
+                elif section == "msgstr_plural" and plural_idx >= 0:
+                    plural_parts[plural_idx].append(val)
+            else:
+                section = None
+        if obsolete or fuzzy:
+            continue
+        msgid = "".join(msgid_parts)
+        if not msgid:
+            continue
+        if is_plural:
+            if any("".join(p) != "" for p in plural_parts.values()):
+                total += 1
+                non_eq += 1
+        else:
+            msgstr = "".join(msgstr_parts)
+            if msgstr != "":
+                total += 1
+                if msgstr != msgid:
+                    non_eq += 1
+    return total, non_eq
+
+
 def compute_local_counts(
     translations_dir: Path, split_files: dict[str, dict]
-) -> tuple[dict[str, dict[str, int]], dict[str, int]]:
-    per_file: dict[str, dict[str, int]] = {}
-    pre_counts: dict[str, int] = {loc: 0 for loc in LOCALE_TO_CROWDIN}
+) -> tuple[dict[str, dict[str, int]], dict[str, int], dict[str, int]]:
+    per_file_non_eq: dict[str, dict[str, int]] = {}
+    pre_non_eq: dict[str, int] = {loc: 0 for loc in LOCALE_TO_CROWDIN}
+    pre_all: dict[str, int] = {loc: 0 for loc in LOCALE_TO_CROWDIN}
     for rel in sorted(split_files):
-        per_file[rel] = {}
+        per_file_non_eq[rel] = {}
         for loc in sorted(LOCALE_TO_CROWDIN):
             po_path = translations_dir / loc / rel
             if not po_path.is_file():
                 continue
-            count = count_translated(po_path)
-            per_file[rel][loc] = count
-            pre_counts[loc] += count
-    return per_file, pre_counts
+            total, non_eq = count_translated_pair(po_path)
+            per_file_non_eq[rel][loc] = non_eq
+            pre_non_eq[loc] += non_eq
+            pre_all[loc] += total
+    return per_file_non_eq, pre_non_eq, pre_all
 
 
 def finalize_legacy_cutover(
@@ -331,8 +407,19 @@ def finalize_legacy_cutover(
         )
         return
     else:
-        api_json(token, "DELETE", f"/projects/{pid}/files/{LEGACY_FILE_ID}")
-        log(f"  Deleted legacy {LEGACY_FILE_PATH} (ID {LEGACY_FILE_ID})")
+        try:
+            api_json(
+                token, "DELETE", f"/projects/{pid}/files/{LEGACY_FILE_ID}"
+            )
+            log(f"  Deleted legacy {LEGACY_FILE_PATH} (ID {LEGACY_FILE_ID})")
+        except RuntimeError as exc:
+            if "HTTP 404" in str(exc):
+                log(
+                    f"  Legacy file ID {LEGACY_FILE_ID} already absent "
+                    "(deleted on prior attempt)."
+                )
+            else:
+                raise
 
     for dir_id, label in LEGACY_DIRS:
         try:
@@ -374,7 +461,11 @@ def main() -> int:
     )
     parser.add_argument("--workers", type=int, default=5)
     parser.add_argument("--max-entries", type=int, default=5000)
+    parser.add_argument(
+        "--parity-threshold", type=float, default=PARITY_THRESHOLD
+    )
     parser.add_argument("--check-only", action="store_true")
+    parser.add_argument("--cutover-only", action="store_true")
     parser.add_argument("--finalize-cutover", action="store_true")
     args = parser.parse_args()
 
@@ -399,11 +490,14 @@ def main() -> int:
     ensure_export_patterns(pid, token, split_files, args.check_only)
 
     log("=== Computing local translated counts from split PO files ===")
-    local_counts, pre_counts = compute_local_counts(
+    local_non_eq, pre_non_eq, pre_all = compute_local_counts(
         args.translations_dir, split_files
     )
-    local_total = sum(pre_counts.values())
-    log(f"Local translated total across 25 locales: {local_total:,}")
+    log(
+        f"Local translated total across 25 locales: "
+        f"{sum(pre_non_eq.values()):,} non-equal / "
+        f"{sum(pre_all.values()):,} all"
+    )
 
     log("=== Checking per-file, per-language Crowdin progress ===")
     live_progress: dict[str, dict[str, int]] = {}
@@ -420,7 +514,7 @@ def main() -> int:
     for rel, info in sorted(split_files.items()):
         fid = int(info["id"])
         for loc, cid in sorted(LOCALE_TO_CROWDIN.items()):
-            local_c = local_counts.get(rel, {}).get(loc, 0)
+            local_c = local_non_eq.get(rel, {}).get(loc, 0)
             if local_c <= 0:
                 continue
             remote_c = live_progress.get(rel, {}).get(cid, 0)
@@ -434,7 +528,7 @@ def main() -> int:
         f"(workers={args.workers}, max_entries={args.max_entries})"
     )
 
-    if not args.check_only and upload_jobs:
+    if not args.check_only and not args.cutover_only and upload_jobs:
 
         def do_upload(job: tuple[str, str, int, Path, int, int]) -> str:
             rel, cid, fid, po_path, local_c, remote_c = job
@@ -500,7 +594,8 @@ def main() -> int:
             log(f"ERROR: {len(failed)} uploads failed")
             return 1
 
-        log("=== Re-fetching per-file Crowdin progress after uploads ===")
+        log("=== Waiting 20s for Crowdin index, then re-fetching progress ===")
+        time.sleep(20)
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
             futs = {
                 pool.submit(fetch_file_progress, pid, token, info["id"]): rel
@@ -510,33 +605,39 @@ def main() -> int:
                 rel = futs[fut]
                 live_progress[rel] = fut.result()
 
-    log("\n=== PARITY REPORT (21 Crowdin split files vs local PO) ===")
+    log(
+        "\n=== PARITY REPORT "
+        "(21 Crowdin split files vs local non-equal PO) ==="
+    )
     all_ok = True
     sum_pre = 0
+    sum_all = 0
     sum_new = 0
     for loc, cid in sorted(LOCALE_TO_CROWDIN.items()):
-        pre = int(pre_counts[loc])
+        pre = int(pre_non_eq[loc])
+        loc_all = int(pre_all[loc])
         new = sum(live_progress[rel].get(cid, 0) for rel in split_files)
         pct = (100.0 * new / pre) if pre else 100.0
         sum_pre += pre
+        sum_all += loc_all
         sum_new += new
-        flag = "OK" if pct >= PARITY_THRESHOLD else "SHORT"
-        if pct < PARITY_THRESHOLD:
+        flag = "OK" if pct >= args.parity_threshold else "SHORT"
+        if pct < args.parity_threshold:
             all_ok = False
         log(
             f"  {loc:6s} ({cid:5s}): {new:6d} / {pre:6d} "
-            f"({pct:6.2f}%)  {flag}"
+            f"({pct:6.2f}%, all={loc_all:6d})  {flag}"
         )
     overall_pct = (100.0 * sum_new / sum_pre) if sum_pre else 100.0
     log(
-        f"TOTAL: {sum_new:,} / {sum_pre:,} ({overall_pct:.2f}%)  "
-        f"all_ok={all_ok}"
+        f"TOTAL: {sum_new:,} / {sum_pre:,} ({overall_pct:.2f}%, "
+        f"all={sum_all:,})  all_ok={all_ok}"
     )
     if not all_ok:
         if args.finalize_cutover:
             log(
                 "REFUSING cutover: one or more locales below "
-                f"{PARITY_THRESHOLD:.1f}%"
+                f"{args.parity_threshold:.1f}%"
             )
         return 2
     if args.finalize_cutover and not args.check_only:

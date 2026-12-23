@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 from pathlib import Path
 import re
 import subprocess
@@ -109,6 +110,146 @@ def validate_po(po_path: Path) -> tuple[bool, str]:
     return True, ""
 
 
+def slim_po(po_path: Path) -> bool:
+    """Drop untranslated/fuzzy/obsolete entries. Return False if deleted."""
+    tmp = po_path.with_suffix(".po.slim.tmp")
+    res = subprocess.run(
+        [
+            "msgattrib",
+            "--translated",
+            "--no-fuzzy",
+            "--no-obsolete",
+            "--no-wrap",
+            "-o",
+            str(tmp),
+            str(po_path),
+        ],
+        capture_output=True,
+        text=True,
+    )
+    if res.returncode != 0:
+        tmp.unlink(missing_ok=True)
+        return True
+    if (
+        not tmp.is_file()
+        or tmp.stat().st_size == 0
+        or count_translated(tmp) == 0
+    ):
+        tmp.unlink(missing_ok=True)
+        po_path.unlink(missing_ok=True)
+        return False
+    os.replace(tmp, po_path)
+    return True
+
+
+def _parse_po_blocks(text: str) -> list[tuple[int, int, list[str]]]:
+    """Return 1-indexed (start_line, end_line, lines) for non-blank blocks."""
+    raw_lines = text.replace("\r\n", "\n").splitlines()
+    blocks: list[tuple[int, int, list[str]]] = []
+    cur: list[str] = []
+    start = 0
+    for idx, line in enumerate(raw_lines, 1):
+        if line.strip() == "":
+            if cur:
+                blocks.append((start, idx - 1, cur))
+                cur = []
+        else:
+            if not cur:
+                start = idx
+            cur.append(line)
+    if cur:
+        blocks.append((start, len(raw_lines), cur))
+    return blocks
+
+
+def _block_msgid(lines: list[str]) -> str:
+    msgid_parts: list[str] = []
+    in_msgid = False
+    for line in lines:
+        if line.startswith("msgid "):
+            msgid_parts = [_unescape_po(line[6:])]
+            in_msgid = True
+        elif in_msgid and line.startswith('"'):
+            msgid_parts.append(_unescape_po(line))
+        elif in_msgid:
+            break
+    return "".join(msgid_parts)
+
+
+def _is_header_block(idx: int, lines: list[str]) -> bool:
+    has_empty_msgid = 'msgid ""' in lines
+    has_empty_msgstr = 'msgstr ""' in lines
+    has_plural = any(ln.startswith("msgid_plural ") for ln in lines)
+    if has_empty_msgid and has_empty_msgstr and not has_plural:
+        if any("Content-Type:" in ln for ln in lines):
+            return True
+    return idx == 0 and _block_msgid(lines) == "" and not has_plural
+
+
+def _extract_error_lines(stderr: str, po_path: Path) -> dict[int, str]:
+    escaped = "|".join((re.escape(str(po_path)), re.escape(po_path.name)))
+    pattern = re.compile(rf"^(?:{escaped}):(\d+):\s*(?!warning:)(.+)")
+    found: dict[int, str] = {}
+    for line in stderr.splitlines():
+        match = pattern.match(line.strip())
+        if match:
+            found[int(match.group(1))] = match.group(2).strip()
+    return found
+
+
+def sanitize_po(
+    po_path: Path, max_passes: int = 10
+) -> tuple[bool, int, str]:
+    """Strip individual entries rejected by msgfmt -c, keeping valid ones."""
+    total_stripped = 0
+    last_err = ""
+    for _ in range(max_passes):
+        res = subprocess.run(
+            ["msgfmt", "-c", "-o", "/dev/null", str(po_path)],
+            capture_output=True,
+            text=True,
+        )
+        if res.returncode == 0:
+            return True, total_stripped, ""
+        stderr = res.stderr or res.stdout
+        lines_err = stderr.strip().splitlines()
+        last_err = lines_err[0] if lines_err else f"exit {res.returncode}"
+        err_map = _extract_error_lines(stderr, po_path)
+        if not err_map:
+            return False, total_stripped, last_err
+        blocks = _parse_po_blocks(po_path.read_text(encoding="utf-8"))
+        bad_indices: dict[int, str] = {}
+        for ln, reason in sorted(err_map.items()):
+            for idx, (start, end, _) in enumerate(blocks):
+                if start <= ln <= end:
+                    bad_indices.setdefault(idx, reason)
+                    break
+        if not bad_indices:
+            return False, total_stripped, last_err
+        if any(
+            _is_header_block(idx, blocks[idx][2]) for idx in bad_indices
+        ):
+            return False, total_stripped, last_err
+        for idx in sorted(bad_indices):
+            start, _, blines = blocks[idx]
+            snippet = _block_msgid(blines).replace("\n", "\\n")[:60]
+            print(
+                f"::warning file={po_path}::Stripped invalid PO entry "
+                f"(line {start}, msgid={snippet!r}): {bad_indices[idx]}",
+                file=sys.stderr,
+            )
+        kept = [
+            "\n".join(b[2])
+            for idx, b in enumerate(blocks)
+            if idx not in bad_indices
+        ]
+        if not kept:
+            return False, total_stripped, last_err
+        po_path.write_text("\n\n".join(kept) + "\n", encoding="utf-8")
+        total_stripped += len(bad_indices)
+    return False, total_stripped, last_err
+
+
 def read_previous_total(progress_path: Path) -> int:
     if not progress_path.is_file():
         return 0
@@ -140,7 +281,8 @@ def write_progress(
         "# Translation Progress / 翻译进度",
         "",
         "Auto-generated by `scripts/validate_translations.py`. ",
-        "Contribute on [Crowdin](https://crowdin.com/project/cataclysm-cleanwater-bomb).",
+        "Contribute on [Crowdin]"
+        "(https://crowdin.com/project/cataclysm-cleanwater-bomb).",
         "",
         f"- Total template strings: **{total_all:,}**",
         f"- Core (`core/*.pot`): **{total_core:,}**",
@@ -169,6 +311,8 @@ def write_progress(
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--repo-root", type=Path, default=Path("."))
+    parser.add_argument("--slim", action="store_true")
+    parser.add_argument("--sanitize-invalid", action="store_true")
     parser.add_argument("--prune-invalid", action="store_true")
     parser.add_argument("--write-progress", type=Path, default=None)
     parser.add_argument("--max-drop-pct", type=float, default=10.0)
@@ -197,6 +341,8 @@ def main() -> int:
                 total_ui = c
 
     invalid_count = 0
+    sanitized_entries = 0
+    slimmed_empty = 0
     locale_stats: list[tuple[str, int, int, int]] = []
     healthy_locales: set[str] = set()
 
@@ -206,7 +352,14 @@ def main() -> int:
         core_c = 0
         all_c = 0
         for po_file in sorted(locale_dir.rglob("*.po")):
-            ok, detail = validate_po(po_file)
+            if args.slim and not slim_po(po_file):
+                slimmed_empty += 1
+                continue
+            if args.sanitize_invalid or args.prune_invalid:
+                ok, stripped, detail = sanitize_po(po_file)
+                sanitized_entries += stripped
+            else:
+                ok, detail = validate_po(po_file)
             if not ok:
                 invalid_count += 1
                 print(
@@ -217,6 +370,10 @@ def main() -> int:
                     po_file.unlink(missing_ok=True)
                 continue
             c = count_translated(po_file)
+            if args.slim and c == 0:
+                po_file.unlink(missing_ok=True)
+                slimmed_empty += 1
+                continue
             all_c += c
             rel = po_file.relative_to(locale_dir).as_posix()
             if rel.startswith("core/"):
@@ -251,7 +408,11 @@ def main() -> int:
         current_total = sum(row[3] for row in locale_stats)
         previous_total = read_previous_total(args.write_progress)
         floor = previous_total * (1.0 - args.max_drop_pct / 100.0)
-        if previous_total > 0 and not args.allow_drop and current_total < floor:
+        if (
+            previous_total > 0
+            and not args.allow_drop
+            and current_total < floor
+        ):
             print(
                 f"::error::Refusing translation drop from {previous_total} "
                 f"to {current_total} (> {args.max_drop_pct:.1f}% drop)",
@@ -269,7 +430,8 @@ def main() -> int:
 
     print(
         f"OK: validated {len(healthy_locales)} locales "
-        f"(pruned_invalid={invalid_count})"
+        f"(sanitized_entries={sanitized_entries}, "
+        f"pruned_invalid={invalid_count}, slimmed_empty={slimmed_empty})"
     )
     return 0
 
