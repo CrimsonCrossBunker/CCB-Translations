@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+import re
 import subprocess
 import sys
 
@@ -108,6 +109,25 @@ def validate_po(po_path: Path) -> tuple[bool, str]:
     return True, ""
 
 
+def read_previous_total(progress_path: Path) -> int:
+    if not progress_path.is_file():
+        return 0
+    text = progress_path.read_text(encoding="utf-8")
+    marker = re.search(r"<!--\s*total_translated:\s*(\d+)\s*-->", text)
+    if marker:
+        return int(marker.group(1))
+    total = 0
+    for line in text.splitlines():
+        if not line.startswith("| `"):
+            continue
+        cols = [c.strip() for c in line.strip().strip("|").split("|")]
+        if len(cols) >= 4:
+            match = re.match(r"([\d,]+)/", cols[3])
+            if match:
+                total += int(match.group(1).replace(",", ""))
+    return total
+
+
 def write_progress(
     repo_root: Path,
     out_path: Path,
@@ -129,6 +149,7 @@ def write_progress(
         "| Locale | Engine & UI | Core (6 files) | All (21 files) |",
         "| --- | ---: | ---: | ---: |",
     ]
+    current_total = sum(row[3] for row in locale_stats)
     for loc, ui_c, core_c, all_c in sorted(
         locale_stats, key=lambda row: (-row[3], row[0])
     ):
@@ -140,6 +161,8 @@ def write_progress(
             f"| {core_c:,}/{total_core:,} ({core_pct:.1f}%) "
             f"| {all_c:,}/{total_all:,} ({all_pct:.1f}%) |"
         )
+    lines.append("")
+    lines.append(f"<!-- total_translated: {current_total} -->")
     out_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -148,6 +171,8 @@ def main() -> int:
     parser.add_argument("--repo-root", type=Path, default=Path("."))
     parser.add_argument("--prune-invalid", action="store_true")
     parser.add_argument("--write-progress", type=Path, default=None)
+    parser.add_argument("--max-drop-pct", type=float, default=10.0)
+    parser.add_argument("--allow-drop", action="store_true")
     args = parser.parse_args()
 
     repo_root: Path = args.repo_root
@@ -223,6 +248,16 @@ def main() -> int:
         return 1
 
     if args.write_progress is not None:
+        current_total = sum(row[3] for row in locale_stats)
+        previous_total = read_previous_total(args.write_progress)
+        floor = previous_total * (1.0 - args.max_drop_pct / 100.0)
+        if previous_total > 0 and not args.allow_drop and current_total < floor:
+            print(
+                f"::error::Refusing translation drop from {previous_total} "
+                f"to {current_total} (> {args.max_drop_pct:.1f}% drop)",
+                file=sys.stderr,
+            )
+            return 1
         write_progress(
             repo_root,
             args.write_progress,
