@@ -1,0 +1,112 @@
+name: "Sync translations from Crowdin"
+
+concurrency:
+  group: crowdin-sync
+  cancel-in-progress: false
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  download-translations:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 45
+    steps:
+      - name: Install gettext
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gettext
+
+      - name: Install Crowdin CLI
+        run: |
+          base_url="https://github.com/crowdin/crowdin-cli/releases/download/5.6.1"
+          binary="$RUNNER_TEMP/crowdin-linux-x64"
+          checksums="$RUNNER_TEMP/crowdin-cli_checksums.sha256"
+          curl --fail --location --show-error --silent \
+            --retry 3 --retry-delay 2 --retry-connrefused \
+            --connect-timeout 30 --max-time 120 \
+            --output "$checksums" \
+            "$base_url/crowdin-cli_checksums.sha256"
+          curl --fail --location --show-error --silent \
+            --retry 3 --retry-delay 2 --retry-connrefused \
+            --connect-timeout 30 --max-time 120 \
+            --output "$binary" \
+            "$base_url/crowdin-linux-x64"
+          (
+            cd "$RUNNER_TEMP"
+            grep -E '[[:space:]]\*?crowdin-linux-x64$' crowdin-cli_checksums.sha256 | sha256sum -c -
+          )
+          sudo install -m 0755 "$binary" /usr/bin/crowdin
+
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+
+      - name: Download modular translations from Crowdin
+        shell: bash
+        env:
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+          CROWDIN_PROJECT_ID: ${{ vars.CROWDIN_PROJECT_ID }}
+        run: |
+          set -euo pipefail
+          if [ -z "${CROWDIN_PERSONAL_TOKEN:-}" ] || [ -z "${CROWDIN_PROJECT_ID:-}" ]; then
+            echo "::error::Missing CROWDIN_PERSONAL_TOKEN or CROWDIN_PROJECT_ID"
+            exit 1
+          fi
+          log="$RUNNER_TEMP/crowdin-download.log"
+          for attempt in 1 2 3; do
+            : > "$log"
+            status=0
+            crowdin download translations -c crowdin.yml --all \
+              --skip-untranslated-strings \
+              --no-skip-untranslated-files \
+              --no-export-only-approved \
+              --no-colors --no-progress 2>&1 | tee "$log" || status=$?
+            ok=true
+            if [ "$status" -ne 0 ] || grep -Eq '(^|[[:space:]])■|Socket is closed|Failed to ' "$log"; then
+              ok=false
+              echo "::warning::Crowdin download attempt $attempt/3 failed (exit $status)"
+            fi
+            if [ "$ok" = true ]; then
+              for loc in zh_CN zh_TW es_ES es_AR pt pt_BR; do
+                if [ ! -s "translations/${loc}/core/01_engine_ui.po" ]; then
+                  ok=false
+                  echo "::warning::Missing/empty translations/${loc}/core/01_engine_ui.po"
+                fi
+              done
+            fi
+            if [ "$ok" = true ]; then
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              sleep $((attempt * 15))
+            fi
+          done
+          echo "::error::Crowdin translation download failed after 3 attempts"
+          exit 1
+
+      - name: Validate PO files and refresh PROGRESS.md
+        run: |
+          python3 scripts/validate_translations.py \
+            --prune-invalid --write-progress PROGRESS.md
+
+      - name: Commit and push updated translations
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain translations/ PROGRESS.md)" ]; then
+            echo "No translation changes detected; skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add translations/ PROGRESS.md
+          git commit -m "chore(translations): sync from Crowdin ($(date -u +%Y-%m-%d))"
+          git pull --rebase origin main
+          git push origin main

@@ -1,0 +1,159 @@
+name: "Sync sources to Crowdin"
+
+concurrency:
+  group: crowdin-sync
+  cancel-in-progress: false
+
+on:
+  schedule:
+    - cron: "0 4,16 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "sources/**"
+      - "crowdin.yml"
+  workflow_dispatch:
+    inputs:
+      main_ref:
+        description: "Ref/branch in Cataclysm-Cleanwater-Bomb to extract POT from"
+        required: false
+        default: "master"
+        type: string
+      force_upload:
+        description: "Upload sources to Crowdin even if sources/ did not change"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  sync-sources:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 45
+    steps:
+      - name: Checkout CCB-Translations
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+
+      - name: Install gettext and polib
+        if: ${{ github.event_name != 'push' }}
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gettext python3-polib
+
+      - name: Checkout Cataclysm-Cleanwater-Bomb
+        if: ${{ github.event_name != 'push' }}
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: CrimsonCrossBunker/Cataclysm-Cleanwater-Bomb
+          ref: ${{ inputs.main_ref || 'master' }}
+          path: main-repo
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Extract, validate, split, and commit POT sources
+        id: extract
+        if: ${{ github.event_name != 'push' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          main_sha="$(git -C main-repo rev-parse --short HEAD)"
+          (cd main-repo && ./lang/update_pot.sh)
+
+          validate_script="scripts/validate_pot.py"
+          if [ -f "main-repo/lang/validate_pot.py" ]; then
+            validate_script="main-repo/lang/validate_pot.py"
+          fi
+          split_script="scripts/split_pot.py"
+          if [ -f "main-repo/lang/split_pot.py" ]; then
+            split_script="main-repo/lang/split_pot.py"
+          fi
+
+          python3 "$validate_script" main-repo/lang/po/cataclysm-dda.pot
+          rm -rf "$RUNNER_TEMP/split-sources"
+          python3 "$split_script" split main-repo/lang/po/cataclysm-dda.pot \
+            --output-dir "$RUNNER_TEMP/split-sources" \
+            --strip-line-numbers \
+            --stats-json "$RUNNER_TEMP/split-sources/manifest.json"
+
+          rm -rf sources
+          cp -a "$RUNNER_TEMP/split-sources" sources
+          rm -rf main-repo
+
+          if [ -n "$(git status --porcelain sources/)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add sources/
+            git commit -m "chore(sources): sync POT templates from Cataclysm-Cleanwater-Bomb@${main_sha}"
+            git pull --rebase origin main
+            git push origin main
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No POT template changes from Cataclysm-Cleanwater-Bomb@${main_sha}."
+          fi
+
+      - name: Restore Crowdin CLI cache
+        if: ${{ github.event_name == 'push' || steps.extract.outputs.changed == 'true' || inputs.force_upload == true }}
+        uses: actions/cache@v4
+        with:
+          path: .crowdin-cache
+          key: crowdin-source-cache-${{ hashFiles('crowdin.yml') }}-${{ github.sha }}
+          restore-keys: |
+            crowdin-source-cache-${{ hashFiles('crowdin.yml') }}-
+
+      - name: Install Crowdin CLI
+        if: ${{ github.event_name == 'push' || steps.extract.outputs.changed == 'true' || inputs.force_upload == true }}
+        run: |
+          base_url="https://github.com/crowdin/crowdin-cli/releases/download/5.6.1"
+          binary="$RUNNER_TEMP/crowdin-linux-x64"
+          checksums="$RUNNER_TEMP/crowdin-cli_checksums.sha256"
+          curl --fail --location --show-error --silent \
+            --retry 3 --retry-delay 2 --retry-connrefused \
+            --connect-timeout 30 --max-time 120 \
+            --output "$checksums" \
+            "$base_url/crowdin-cli_checksums.sha256"
+          curl --fail --location --show-error --silent \
+            --retry 3 --retry-delay 2 --retry-connrefused \
+            --connect-timeout 30 --max-time 120 \
+            --output "$binary" \
+            "$base_url/crowdin-linux-x64"
+          (
+            cd "$RUNNER_TEMP"
+            grep -E '[[:space:]]\*?crowdin-linux-x64$' crowdin-cli_checksums.sha256 | sha256sum -c -
+          )
+          sudo install -m 0755 "$binary" /usr/bin/crowdin
+
+      - name: Upload modular POT sources to Crowdin
+        if: ${{ github.event_name == 'push' || steps.extract.outputs.changed == 'true' || inputs.force_upload == true }}
+        shell: bash
+        env:
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+          CROWDIN_PROJECT_ID: ${{ vars.CROWDIN_PROJECT_ID }}
+        run: |
+          set -euo pipefail
+          if [ -z "${CROWDIN_PERSONAL_TOKEN:-}" ] || [ -z "${CROWDIN_PROJECT_ID:-}" ]; then
+            echo "::error::Missing CROWDIN_PERSONAL_TOKEN or CROWDIN_PROJECT_ID"
+            exit 1
+          fi
+          rm -rf main-repo
+          log="$RUNNER_TEMP/crowdin-upload.log"
+          for attempt in 1 2 3; do
+            : > "$log"
+            status=0
+            crowdin upload sources -c crowdin.yml \
+              --cache --delete-obsolete \
+              --no-colors --no-progress 2>&1 | tee "$log" || status=$?
+            if [ "$status" -eq 0 ] && ! grep -Eq '(^|[[:space:]])■|Socket is closed|Failed to ' "$log"; then
+              exit 0
+            fi
+            echo "::warning::Crowdin upload attempt $attempt/3 failed (exit $status)"
+            if [ "$attempt" -lt 3 ]; then
+              sleep $((attempt * 15))
+            fi
+          done
+          echo "::error::Crowdin source upload failed after 3 attempts"
+          exit 1

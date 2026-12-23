@@ -1,0 +1,35 @@
+project_id_env: CROWDIN_PROJECT_ID
+api_token_env: CROWDIN_PERSONAL_TOKEN
+base_path: .
+preserve_hierarchy: true
+
+files:
+  - source: /sources/**/*.pot
+    translation: /translations/%locale_with_underscore%/**/%file_name%.po
+    languages_mapping:
+      locale_with_underscore:
+        ar: ar
+        cs: cs
+        da: da
+        de: de
+        el: el
+        es-AR: es_AR
+        es-ES: es_ES
+        fr: fr
+        hu: hu
+        id: id
+        is: is
+        it: it_IT
+        ja: ja
+        ko: ko
+        nb: nb
+        nl: nl
+        pl: pl
+        pt-PT: pt
+        pt-BR: pt_BR
+        ru: ru
+        sr: sr
+        tr: tr
+        uk: uk_UA
+        zh-CN: zh_CN
+        zh-TW: zh_TW
