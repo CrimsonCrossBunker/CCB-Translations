@@ -466,9 +466,13 @@ def main() -> int:
     )
     parser.add_argument("--check-only", action="store_true")
     parser.add_argument("--cutover-only", action="store_true")
+    parser.add_argument("--delta-mode", action="store_true")
     parser.add_argument("--finalize-cutover", action="store_true")
     args = parser.parse_args()
 
+    if args.delta_mode and args.finalize_cutover:
+        log("ERROR: --delta-mode cannot be combined with --finalize-cutover")
+        return 1
     if args.workers < 1 or args.workers > 10:
         log("ERROR: --workers must be between 1 and 10")
         return 1
@@ -510,6 +514,10 @@ def main() -> int:
             rel = futs[fut]
             live_progress[rel] = fut.result()
 
+    before_progress = {
+        rel: dict(counts) for rel, counts in live_progress.items()
+    }
+
     raw_jobs: list[tuple[str, str, int, Path, int, int]] = []
     for rel, info in sorted(split_files.items()):
         fid = int(info["id"])
@@ -518,7 +526,7 @@ def main() -> int:
             if local_c <= 0:
                 continue
             remote_c = live_progress.get(rel, {}).get(cid, 0)
-            if remote_c < local_c:
+            if args.delta_mode or remote_c < local_c:
                 po_path = args.translations_dir / loc / rel
                 raw_jobs.append((rel, cid, fid, po_path, local_c, remote_c))
 
@@ -594,8 +602,12 @@ def main() -> int:
             log(f"ERROR: {len(failed)} uploads failed")
             return 1
 
-        log("=== Waiting 20s for Crowdin index, then re-fetching progress ===")
-        time.sleep(20)
+        wait_secs = 25 if args.delta_mode else 20
+        log(
+            f"=== Waiting {wait_secs}s for Crowdin index, "
+            "then re-fetching progress ==="
+        )
+        time.sleep(wait_secs)
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
             futs = {
                 pool.submit(fetch_file_progress, pid, token, info["id"]): rel
@@ -604,6 +616,33 @@ def main() -> int:
             for fut in as_completed(futs):
                 rel = futs[fut]
                 live_progress[rel] = fut.result()
+
+    if args.delta_mode:
+        log("\n=== DELTA RECOVERY REPORT (21 Crowdin split files) ===")
+        sum_before = 0
+        sum_after = 0
+        sum_delta = 0
+        for loc, cid in sorted(LOCALE_TO_CROWDIN.items()):
+            before = sum(
+                before_progress[rel].get(cid, 0) for rel in split_files
+            )
+            after = sum(
+                live_progress[rel].get(cid, 0) for rel in split_files
+            )
+            delta = int(pre_non_eq[loc])
+            gained = after - before
+            sum_before += before
+            sum_after += after
+            sum_delta += delta
+            log(
+                f"  {loc:6s} ({cid:5s}): {before:6d} -> {after:6d} "
+                f"(+{gained:5d} / delta {delta:5d})"
+            )
+        log(
+            f"TOTAL: {sum_before:,} -> {sum_after:,} "
+            f"(+{sum_after - sum_before:,} / delta {sum_delta:,})"
+        )
+        return 0
 
     log(
         "\n=== PARITY REPORT "

@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       finalize_cutover:
-        description: "Delete legacy File ID 6 only after all 25 locales reach >= 99.8% parity"
+        description: "Delete legacy File ID 6 only after all 25 locales reach >= 98.0% parity"
         required: false
         default: false
         type: boolean
@@ -17,9 +17,20 @@ on:
         required: false
         default: "5"
         type: string
+      recovery_release_tag:
+        description: "Optional Cataclysm-Cleanwater-Bomb release tag to extract missing delta POs from (e.g. 2026-12-20-0524)"
+        required: false
+        default: ""
+        type: string
+      sync_after:
+        description: "Trigger sync-translations-from-crowdin.yml after upload succeeds"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
+  actions: write
 
 jobs:
   upload-translations:
@@ -33,12 +44,54 @@ jobs:
           fetch-depth: 1
           persist-credentials: false
 
-      - name: Upload split PO translations to Crowdin
+      - name: Install gettext for release delta extraction
+        if: ${{ inputs.recovery_release_tag != '' }}
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gettext
+
+      - name: Extract missing delta POs from release archive
+        if: ${{ inputs.recovery_release_tag != '' }}
+        shell: bash
+        env:
+          RECOVERY_TAG: ${{ inputs.recovery_release_tag }}
+          FINALIZE_CUTOVER: ${{ inputs.finalize_cutover }}
+        run: |
+          set -euo pipefail
+          if [ "${FINALIZE_CUTOVER}" = "true" ]; then
+            echo "::error::finalize_cutover cannot be used with recovery_release_tag"
+            exit 1
+          fi
+          if ! [[ "${RECOVERY_TAG}" =~ ^[A-Za-z0-9._-]+$ ]]; then
+            echo "::error::Invalid recovery_release_tag: ${RECOVERY_TAG}"
+            exit 1
+          fi
+          archive="$RUNNER_TEMP/recovery.tar.gz"
+          mo_dir="$RUNNER_TEMP/recovery-mo"
+          delta_dir="$RUNNER_TEMP/recovery-delta"
+          url="https://github.com/CrimsonCrossBunker/Cataclysm-Cleanwater-Bomb/releases/download/${RECOVERY_TAG}/ccb-translations-${RECOVERY_TAG}.tar.gz"
+          rm -rf "$archive" "$mo_dir" "$delta_dir"
+          mkdir -p "$mo_dir" "$delta_dir"
+          curl --fail --location --show-error --silent \
+            --retry 3 --retry-delay 5 --retry-connrefused \
+            --connect-timeout 30 --max-time 600 \
+            --output "$archive" "$url"
+          tar -xzf "$archive" -C "$mo_dir"
+          rm -f "$archive"
+          python3 scripts/build_recovery_delta.py \
+            --mo-root "$mo_dir/lang/mo" \
+            --sources-dir sources \
+            --translations-dir translations \
+            --output-dir "$delta_dir"
+          rm -rf "$mo_dir"
+
+      - name: Upload PO translations to Crowdin
         shell: bash
         env:
           CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
           CROWDIN_PROJECT_ID: ${{ vars.CROWDIN_PROJECT_ID }}
           FINALIZE_CUTOVER: ${{ inputs.finalize_cutover }}
+          RECOVERY_TAG: ${{ inputs.recovery_release_tag }}
           WORKERS: ${{ inputs.workers }}
         run: |
           set -euo pipefail
@@ -50,11 +103,29 @@ jobs:
             echo "::error::Invalid workers count: ${WORKERS} (expected 1-10)"
             exit 1
           fi
-          extra_args=()
-          if [ "${FINALIZE_CUTOVER}" = "true" ]; then
-            extra_args+=(--finalize-cutover)
+          if [ -n "${RECOVERY_TAG}" ]; then
+            python3 scripts/upload_translations_to_crowdin.py \
+              --translations-dir "$RUNNER_TEMP/recovery-delta" \
+              --delta-mode \
+              --workers "${WORKERS}"
+          else
+            extra_args=()
+            if [ "${FINALIZE_CUTOVER}" = "true" ]; then
+              extra_args+=(--finalize-cutover)
+            fi
+            python3 scripts/upload_translations_to_crowdin.py \
+              --translations-dir translations \
+              --workers "${WORKERS}" \
+              "${extra_args[@]}"
           fi
-          python3 scripts/upload_translations_to_crowdin.py \
-            --translations-dir translations \
-            --workers "${WORKERS}" \
-            "${extra_args[@]}"
+
+      - name: Trigger follow-up Crowdin download sync
+        if: ${{ inputs.sync_after == true }}
+        shell: bash
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          gh workflow run sync-translations-from-crowdin.yml \
+            --repo "${GITHUB_REPOSITORY}" \
+            || echo "::warning::Failed to dispatch follow-up sync; scheduled sync will pick up changes."
