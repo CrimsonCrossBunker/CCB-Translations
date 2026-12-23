@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-dda 0.J\n"
-"POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 04:59+0000\n"
+"POT-Creation-Date: 2026-12-23 21:09+0000\n"
+"PO-Revision-Date: 2026-12-23 21:09+0000\n"
 "Last-Translator: None\n"
 "Language-Team: None\n"
 "Language: en\n"
@@ -9966,6 +9966,7 @@ msgstr ""
 
 #, c-format
 #: src/domains/character/avatar_action.cpp
+#: src/domains/movement/grappling_grab.cpp
 #: src/legacy_frontends/menus/ranged_target_ui_cursor.cpp
 msgid "Really attack %s?"
 msgstr ""
@@ -10092,73 +10093,6 @@ msgid "You're not wielding anything."
 msgstr ""
 
 #: src/domains/character/avatar_action_items.cpp
-msgid "You can't throw that item right now."
-msgstr ""
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/legacy_frontends/input/avatar_action_ui.cpp
-msgid "You don't have any items to throw."
-msgstr ""
-
-#. ~ Key binding name
-#: src/domains/character/avatar_action_items.cpp
-#: src/legacy_frontends/input/avatar_action_ui.cpp data/raw/keybindings.json
-msgid "Throw item"
-msgstr ""
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You can't effectively throw while you're in your shell."
-msgstr ""
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/combat/melee_attack.cpp
-#: src/domains/iexamine/iexamine_workbench.cpp
-#: src/legacy_frontends/input/action_dispatch.cpp
-msgid "You lack the substance to affect anything."
-msgstr ""
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You are incapable of throwing anything!"
-msgstr ""
-
-#, c-format
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/combat/melee_reach_smash.cpp
-#: src/domains/movement/movement_vertical.cpp
-#: src/domains/movement/movement_walk.cpp
-msgid "Your %s refuses to move as its batteries have been drained."
-msgstr ""
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/domains/character/char_items_use.cpp
-#: src/domains/character/character_attire.cpp
-#: src/domains/character/consumption.cpp
-msgid "You don't have that item."
-msgstr ""
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "That is too heavy to throw."
-msgstr ""
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "That's part of your body, you can't throw that!"
-msgstr ""
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/session/multiplayer/mp_throw.cpp
-msgid "You concentrate mightily, and your body obeys!"
-msgstr ""
-
-#: src/domains/character/avatar_action_items.cpp
-#: src/session/multiplayer/mp_throw.cpp
-msgid "You can't muster up the effort to throw anything…"
-msgstr ""
-
-#: src/domains/character/avatar_action_items.cpp
-msgid "You aren't holding something you can throw."
-msgstr ""
-
-#: src/domains/character/avatar_action_items.cpp
 #: src/legacy_frontends/menus/game_inventory_activatable.cpp
 msgid "Manage gun modifications"
 msgstr ""
@@ -10235,6 +10169,74 @@ msgstr ""
 #, c-format
 #: src/domains/character/avatar_action_subtile.cpp
 msgid "There is no open door on this side of the %s."
+msgstr ""
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You can't throw that item right now."
+msgstr ""
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/legacy_frontends/input/avatar_action_ui.cpp
+msgid "You don't have any items to throw."
+msgstr ""
+
+#. ~ Key binding name
+#: src/domains/character/avatar_action_throw.cpp
+#: src/legacy_frontends/input/avatar_action_ui.cpp data/raw/keybindings.json
+msgid "Throw item"
+msgstr ""
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You can't effectively throw while you're in your shell."
+msgstr ""
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/combat/melee_attack.cpp
+#: src/domains/iexamine/iexamine_workbench.cpp
+#: src/legacy_frontends/input/action_dispatch.cpp
+msgid "You lack the substance to affect anything."
+msgstr ""
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You are incapable of throwing anything!"
+msgstr ""
+
+#, c-format
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/combat/melee_reach_smash.cpp
+#: src/domains/movement/movement_vertical.cpp
+#: src/domains/movement/movement_walk.cpp
+msgid "Your %s refuses to move as its batteries have been drained."
+msgstr ""
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/character/char_items_use.cpp
+#: src/domains/character/character_attire.cpp
+#: src/domains/character/consumption.cpp
+msgid "You don't have that item."
+msgstr ""
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "That is too heavy to throw."
+msgstr ""
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "That's part of your body, you can't throw that!"
+msgstr ""
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/domains/movement/grappling_throw.cpp
+#: src/session/multiplayer/mp_throw.cpp
+msgid "You concentrate mightily, and your body obeys!"
+msgstr ""
+
+#: src/domains/character/avatar_action_throw.cpp
+#: src/session/multiplayer/mp_throw.cpp
+msgid "You can't muster up the effort to throw anything…"
+msgstr ""
+
+#: src/domains/character/avatar_action_throw.cpp
+msgid "You aren't holding something you can throw."
 msgstr ""
 
 #. ~ Key binding name
@@ -11275,7 +11277,7 @@ msgstr ""
 
 #, c-format
 #: src/domains/character/char_items_use.cpp
-#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/character/player_session_item_use.cpp
 #: src/legacy_frontends/menus/game_inventory_activatable.cpp
 msgid "Your %s was broken and won't turn on."
 msgstr ""
@@ -11848,16 +11850,6 @@ msgstr ""
 
 #, c-format
 #: src/domains/character/char_turn_actions.cpp
-msgid "Your %s bionic comes back online."
-msgstr ""
-
-#, c-format
-#: src/domains/character/char_turn_actions.cpp
-msgid "You have learned a new style: %s!"
-msgstr ""
-
-#, c-format
-#: src/domains/character/char_turn_actions.cpp
 msgid "Your practical skill in %s has increased to %d!"
 msgstr ""
 
@@ -11971,6 +11963,16 @@ msgstr ""
 
 #: src/domains/character/char_turn_actions.cpp
 msgid "<npcname> puts pressure on the bleeding wound…"
+msgstr ""
+
+#, c-format
+#: src/domains/character/char_turn_process.cpp
+msgid "Your %s bionic comes back online."
+msgstr ""
+
+#, c-format
+#: src/domains/character/char_turn_process.cpp
+msgid "You have learned a new style: %s!"
 msgstr ""
 
 #. ~ Select components from inventory to consume. %d = number of components
@@ -12522,14 +12524,6 @@ msgid ""
 msgstr ""
 
 #: src/domains/character/character_body_stomach.cpp
-msgid "Healthy."
-msgstr ""
-
-#: src/domains/character/character_body_stomach.cpp
-msgid "You don't expect any effect from using this."
-msgstr ""
-
-#: src/domains/character/character_body_stomach.cpp
 msgid "No limb would benefit from it."
 msgstr ""
 
@@ -12552,6 +12546,14 @@ msgstr ""
 #: src/legacy_frontends/menus/worldfactory_mods_imgui.h
 #: data/raw/keybindings.json
 msgid "Cancel"
+msgstr ""
+
+#: src/domains/character/character_body_stomach.cpp
+msgid "Healthy."
+msgstr ""
+
+#: src/domains/character/character_body_stomach.cpp
+msgid "You don't expect any effect from using this."
 msgstr ""
 
 #. ~ %s is bodypart
@@ -14724,27 +14726,27 @@ msgstr ""
 msgid "%s |  %s: %s  %s: %s  %s: %s  %s: %s  %s: %s"
 msgstr ""
 
+#, c-format
+#: src/domains/character/player_session_item_use.cpp
+#: src/domains/creatures/monexamine.cpp
+#: src/session/multiplayer/mp_inv_client_items.cpp
+msgid "What to do with your %s?"
+msgstr ""
+
+#: src/domains/character/player_session_item_use.cpp
+msgid "Use scripted action"
+msgstr ""
+
+#: src/domains/character/player_session_item_use.cpp
+msgid "Use relic"
+msgstr ""
+
 #: src/domains/character/player_session_ops_core.cpp
 msgid "There's no one to take control of!"
 msgstr ""
 
 #: src/domains/character/player_session_ops_core.cpp
 msgid "Take control of follower"
-msgstr ""
-
-#, c-format
-#: src/domains/character/player_session_ops_core.cpp
-#: src/domains/creatures/monexamine.cpp
-#: src/session/multiplayer/mp_inv_client_items.cpp
-msgid "What to do with your %s?"
-msgstr ""
-
-#: src/domains/character/player_session_ops_core.cpp
-msgid "Use scripted action"
-msgstr ""
-
-#: src/domains/character/player_session_ops_core.cpp
-msgid "Use relic"
 msgstr ""
 
 #: src/domains/character/skill.cpp src/domains/map/mapdata_props.cpp
@@ -15231,6 +15233,22 @@ msgstr ""
 msgid "You feel the water runs on your skin, making you feel better."
 msgstr ""
 
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're crushed against the walls!"
+msgstr ""
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're suffocating!"
+msgstr ""
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You can't breathe with all this weight!"
+msgstr ""
+
+#: src/domains/character/suffer_crowd_crush.cpp
+msgid "You're having difficulty breathing!"
+msgstr ""
+
 #, c-format
 #: src/domains/character/suffer_mutations.cpp
 msgid "You're too malnourished to keep your %s going."
@@ -15346,22 +15364,6 @@ msgid "You're drowning!"
 msgstr ""
 
 #: src/domains/character/suffer_sun_env.cpp
-msgid "You're crushed against the walls!"
-msgstr ""
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You're suffocating!"
-msgstr ""
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You can't breathe with all this weight!"
-msgstr ""
-
-#: src/domains/character/suffer_sun_env.cpp
-msgid "You're having difficulty breathing!"
-msgstr ""
-
-#: src/domains/character/suffer_sun_env.cpp
 msgid "The sunlight distracts you."
 msgstr ""
 
@@ -15432,7 +15434,7 @@ msgid "The %1$s embeds in %2$s!"
 msgstr ""
 
 #: src/domains/combat/ballistics_impact.cpp
-#: src/domains/map/map_vehicles_move.cpp
+#: src/domains/map/map_vehicle_step.cpp
 msgid "splash!"
 msgstr ""
 
@@ -17199,7 +17201,7 @@ msgid "Select sling ammunition"
 msgstr ""
 
 #, c-format
-#: src/domains/combat/teleport.cpp src/domains/map/map_vehicles_move.cpp
+#: src/domains/combat/teleport.cpp src/domains/map/map_vehicle_step.cpp
 msgid "A towing cable snaps off of %s."
 msgstr ""
 
@@ -18253,17 +18255,6 @@ msgid ""
 "with reduced weight and volume.  It may help in transporting large game.  "
 "This action destroys skin, hide, pelt, etc., so don't use it if you want to "
 "harvest them later."
-msgstr ""
-
-#: src/domains/crafting/butchery_actions.cpp
-msgid "Dismember corpse"
-msgstr ""
-
-#: src/domains/crafting/butchery_actions.cpp
-msgid ""
-"If you're aiming to just destroy a body outright and don't care about "
-"harvesting it, dismembering it will hack it apart in a very short amount of "
-"time but yields little to no usable flesh."
 msgstr ""
 
 #: src/domains/crafting/butchery_actions.cpp
@@ -37631,7 +37622,7 @@ msgstr ""
 msgid "glass shattering."
 msgstr ""
 
-#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicles_move.cpp
+#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
 msgid "crash!"
 msgstr ""
 
@@ -37761,7 +37752,7 @@ msgid "<npcname> dives into water."
 msgstr ""
 
 #: src/domains/map/map_falling_creatures.cpp
-msgid "You attach yourself to the nearby wall."
+msgid "You cling to the nearby wall."
 msgstr ""
 
 #: src/domains/map/map_falling_creatures.cpp
@@ -38041,6 +38032,15 @@ msgstr ""
 msgid "You've spotted a %1$s!"
 msgstr ""
 
+#, c-format
+#: src/domains/map/map_vehicle_step.cpp
+msgid "weight of %1$s"
+msgstr ""
+
+#: src/domains/map/map_vehicle_step.cpp
+msgid "thump-thump!"
+msgstr ""
+
 #. ~ %1$s: first vehicle name (without "the")
 #. ~ %2$s: first part name
 #. ~ %3$s: second vehicle display name (with "the")
@@ -38048,15 +38048,6 @@ msgstr ""
 #, c-format
 #: src/domains/map/map_vehicles_collision.cpp
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
-msgstr ""
-
-#, c-format
-#: src/domains/map/map_vehicles_move.cpp
-msgid "weight of %1$s"
-msgstr ""
-
-#: src/domains/map/map_vehicles_move.cpp
-msgid "thump-thump!"
 msgstr ""
 
 #, c-format
@@ -39090,6 +39081,74 @@ msgstr ""
 msgid "The %s collides with %s."
 msgstr ""
 
+#, c-format
+#: src/domains/movement/grappling_grab.cpp
+msgid "You reach for %s, but fail to make contact!"
+msgstr ""
+
+#, c-format
+#: src/domains/movement/grappling_grab.cpp
+msgid "You grab %s."
+msgstr ""
+
+#: src/domains/movement/grappling_grab.cpp
+msgid "You can't grapple that target in your current condition."
+msgstr ""
+
+#, c-format
+#: src/domains/movement/grappling_grab.cpp
+msgid "You release %s."
+msgstr ""
+
+#, c-format
+#: src/domains/movement/grappling_state.cpp
+msgid "%s breaks free from your grab!"
+msgstr ""
+
+#, c-format
+#: src/domains/movement/grappling_state.cpp
+msgid "You strain to drag %s."
+msgstr ""
+
+#, c-format
+#: src/domains/movement/grappling_throw.cpp
+msgid "You shove %s!"
+msgstr ""
+
+#, c-format
+#: src/domains/movement/grappling_throw.cpp
+msgid "You toss %s!"
+msgstr ""
+
+#, c-format
+#: src/domains/movement/grappling_throw.cpp
+msgid "You throw %s!"
+msgstr ""
+
+#, c-format
+#: src/domains/movement/grappling_throw.cpp
+msgid "You hurl %s!"
+msgstr ""
+
+#, c-format
+#: src/domains/movement/grappling_throw.cpp
+msgid "You launch %s!"
+msgstr ""
+
+#, c-format
+#: src/domains/movement/grappling_throw.cpp
+msgid "You can't muster the strength or stamina to throw %s."
+msgstr ""
+
+#, c-format
+#: src/domains/movement/grappling_throw.cpp
+msgid "This will probably make %s angry.  Continue?"
+msgstr ""
+
+#: src/domains/movement/grappling_throw.cpp
+msgid "You can't muster the effort to throw anything…"
+msgstr ""
+
 #. ~ This should never occur - this is the message when the character switches
 #. to
 #. ~ an invalid move mode or there's not a message for failing to switch to a
@@ -39292,6 +39351,7 @@ msgstr ""
 
 #: src/domains/movement/movement_vertical.cpp
 #: src/domains/movement/vertical_movement.cpp
+#: src/legacy_frontends/input/action_dispatch.cpp
 msgid "The way is blocked off."
 msgstr ""
 
@@ -39348,16 +39408,6 @@ msgid ""
 "enter anyway."
 msgstr ""
 
-#, c-format
-#: src/domains/movement/movement_walk.cpp
-msgid "Moving onto this %s is slow!"
-msgstr ""
-
-#, c-format
-#: src/domains/movement/movement_walk.cpp
-msgid "Moving off of this %s is slow!"
-msgstr ""
-
 #: src/domains/movement/movement_walk.cpp
 msgid "That slope is too steep to cross on foot."
 msgstr ""
@@ -39386,6 +39436,16 @@ msgstr ""
 
 #: src/domains/movement/movement_walk.cpp
 msgid "You cannot board a vehicle whilst riding."
+msgstr ""
+
+#, c-format
+#: src/domains/movement/movement_walk_feedback.cpp
+msgid "Moving onto this %s is slow!"
+msgstr ""
+
+#, c-format
+#: src/domains/movement/movement_walk_feedback.cpp
+msgid "Moving off of this %s is slow!"
 msgstr ""
 
 #: src/domains/movement/vertical_movement.cpp
@@ -42263,6 +42323,11 @@ msgstr ""
 #: src/domains/systems/display.cpp
 msgctxt "activity description"
 msgid "Extreme"
+msgstr ""
+
+#: src/domains/systems/display.cpp
+msgctxt "activity description"
+msgid "Explosive"
 msgstr ""
 
 #: src/domains/systems/display_body.cpp
@@ -48166,6 +48231,10 @@ msgid ""
 msgstr ""
 
 #: src/domains/systems/trapfunc_pit_callbacks.cpp
+msgid "You are unharmed by the fall."
+msgstr ""
+
+#: src/domains/systems/trapfunc_pit_callbacks.cpp
 msgid "You land nimbly."
 msgstr ""
 
@@ -48175,12 +48244,20 @@ msgid "Your %s falls into a pit!"
 msgstr ""
 
 #: src/domains/systems/trapfunc_pit_callbacks.cpp
+msgid "You land harmlessly between the spikes."
+msgstr ""
+
+#: src/domains/systems/trapfunc_pit_callbacks.cpp
 msgid "You avoid the spikes within."
 msgstr ""
 
 #, c-format
 #: src/domains/systems/trapfunc_pit_callbacks.cpp
 msgid "The spikes impale your %s!"
+msgstr ""
+
+#: src/domains/systems/trapfunc_pit_callbacks.cpp
+msgid "You land harmlessly atop the shards."
 msgstr ""
 
 #: src/domains/systems/trapfunc_pit_callbacks.cpp
@@ -59254,6 +59331,10 @@ msgstr ""
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: data/raw/keybindings.json
 msgid "Distractions manager"
+msgstr ""
+
+#: src/legacy_frontends/menus/distraction_manager.cpp
+msgid "Toggle distraction"
 msgstr ""
 
 #: src/legacy_frontends/menus/end_screen.cpp
