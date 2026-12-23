@@ -66,7 +66,7 @@ def count_translated(po_path: Path) -> int:
                 if close > 7 and line[7:close].isdigit():
                     plural_idx = int(line[7:close])
                     plural_parts[plural_idx] = [
-                        _unescape_po(line[close + 1 :])
+                        _unescape_po(line[close + 1:])
                     ]
                     section = "msgstr_plural"
                 else:
