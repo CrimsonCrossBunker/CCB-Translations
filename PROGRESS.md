@@ -5,7 +5,7 @@ Contribute on [Crowdin](https://crowdin.com/project/cataclysm-cleanwater-bomb).
 
 - Total template strings: **115,152**
 - Core (`core/*.pot`): **84,500**
-- Engine & UI (`core/01_engine_ui.pot`): **14,950**
+- Engine & UI (`core/engine_ui.pot`): **14,950**
 
 | Locale | Engine & UI | Core (6 files) | All (21 files) |
 | --- | ---: | ---: | ---: |

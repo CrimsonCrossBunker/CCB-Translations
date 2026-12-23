@@ -64,7 +64,7 @@ class ValidateTranslationsTest(unittest.TestCase):
 
     def test_sanitize_strips_only_bad_plural_entry(self) -> None:
         with tempfile.TemporaryDirectory() as td:
-            po = Path(td) / "02_items.po"
+            po = Path(td) / "items.po"
             po.write_text(
                 TR_HEADER
                 + "\n\n"
@@ -119,13 +119,13 @@ class ValidateTranslationsTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
             for loc in vt.REQUIRED_LOCALES:
-                p = root / "translations" / loc / "core" / "01_engine_ui.po"
+                p = root / "translations" / loc / "core" / "engine_ui.po"
                 p.parent.mkdir(parents=True, exist_ok=True)
                 p.write_text(
                     TR_HEADER + '\n\nmsgid "ok"\nmsgstr "tamam"\n',
                     encoding="utf-8",
                 )
-            bad = root / "translations" / "tr" / "core" / "02_items.po"
+            bad = root / "translations" / "tr" / "core" / "items.po"
             bad.parent.mkdir(parents=True, exist_ok=True)
             bad.write_text(
                 TR_HEADER.replace(
@@ -150,7 +150,7 @@ class ValidateTranslationsTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as td:
             root = Path(td)
             for loc in vt.REQUIRED_LOCALES:
-                p = root / "translations" / loc / "core" / "01_engine_ui.po"
+                p = root / "translations" / loc / "core" / "engine_ui.po"
                 p.parent.mkdir(parents=True, exist_ok=True)
                 p.write_text(
                     TR_HEADER + '\n\nmsgid "ok"\nmsgstr "tamam"\n',

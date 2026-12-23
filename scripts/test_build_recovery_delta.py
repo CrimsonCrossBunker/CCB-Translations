@@ -48,7 +48,7 @@ class BuildRecoveryDeltaTest(unittest.TestCase):
             sources = root / "sources"
             (sources / "core").mkdir(parents=True)
             (sources / "mods").mkdir(parents=True)
-            (sources / "core" / "01_engine_ui.pot").write_text(
+            (sources / "core" / "engine_ui.pot").write_text(
                 TR_HEADER
                 + "\n\n"
                 + 'msgid "existing"\nmsgstr ""\n\n'
@@ -67,7 +67,7 @@ class BuildRecoveryDeltaTest(unittest.TestCase):
 
             translations = root / "translations"
             existing_po = (
-                translations / "tr" / "core" / "01_engine_ui.po"
+                translations / "tr" / "core" / "engine_ui.po"
             )
             existing_po.parent.mkdir(parents=True)
             existing_po.write_text(
@@ -99,7 +99,7 @@ class BuildRecoveryDeltaTest(unittest.TestCase):
             self.assertEqual((fw, ek, st), (2, 2, 0))
 
             ui_out = (
-                out_dir / "tr" / "core" / "01_engine_ui.po"
+                out_dir / "tr" / "core" / "engine_ui.po"
             ).read_text(encoding="utf-8")
             self.assertIn('msgid "missing ui"', ui_out)
             self.assertNotIn("OLD OVERWRITE", ui_out)
@@ -117,7 +117,7 @@ class BuildRecoveryDeltaTest(unittest.TestCase):
             root = Path(td)
             sources = root / "sources"
             (sources / "core").mkdir(parents=True)
-            (sources / "core" / "01_engine_ui.pot").write_text(
+            (sources / "core" / "engine_ui.pot").write_text(
                 TR_HEADER
                 + "\n\n"
                 + "#, lua-format\n"
@@ -143,7 +143,7 @@ class BuildRecoveryDeltaTest(unittest.TestCase):
                 "tr", mo_path, pot_index, root / "empty_tr", out_dir
             )
             self.assertEqual((fw, ek, st), (1, 1, 1))
-            ui_po = out_dir / "tr" / "core" / "01_engine_ui.po"
+            ui_po = out_dir / "tr" / "core" / "engine_ui.po"
             content = ui_po.read_text(encoding="utf-8")
             self.assertIn("#, lua-format", content)
             self.assertIn('msgid "good %s"', content)
@@ -156,7 +156,7 @@ class BuildRecoveryDeltaTest(unittest.TestCase):
             root = Path(td)
             sources = root / "sources"
             (sources / "core").mkdir(parents=True)
-            (sources / "core" / "02_items.pot").write_text(
+            (sources / "core" / "items.pot").write_text(
                 TR_HEADER
                 + "\n\n"
                 + 'msgctxt "jewelry"\n'
@@ -187,7 +187,7 @@ class BuildRecoveryDeltaTest(unittest.TestCase):
                 "tr", tr_mo, pot_index, root / "empty", out_dir
             )
             self.assertEqual((fw, ek, st), (1, 1, 0))
-            tr_po = out_dir / "tr" / "core" / "02_items.po"
+            tr_po = out_dir / "tr" / "core" / "items.po"
             text = tr_po.read_text(encoding="utf-8")
             self.assertIn('msgctxt "jewelry"', text)
             self.assertIn('msgstr "amber \\"yuzuk\\"\\n"', text)
@@ -231,7 +231,7 @@ class BuildRecoveryDeltaTest(unittest.TestCase):
                 "ar", ar_mo, pot_index, root / "empty", out_dir
             )
             self.assertEqual((fw_ar, ek_ar, st_ar), (1, 1, 0))
-            ar_po = out_dir / "ar" / "core" / "02_items.po"
+            ar_po = out_dir / "ar" / "core" / "items.po"
             ar_text = ar_po.read_text(encoding="utf-8")
             self.assertIn('msgstr "one ring\\n"', ar_text)
             ok_ar, msg_ar = vt.validate_po(ar_po)

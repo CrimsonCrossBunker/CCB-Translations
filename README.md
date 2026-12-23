@@ -10,12 +10,12 @@ Modular localization templates and Crowdin translations for *Cataclysm: Cleanwat
 ## 目录结构 / Layout
 
 - `sources/core/`：本体核心拆分模板（6 个文件，行号已剥离以减少无意义 diff）
-  1. `01_engine_ui.pot` — C++ 引擎界面、`data/json/ui/`、`data/core/`（**最高优先级**）
-  2. `02_items.pot` — 物品、书籍、装备与工具
-  3. `03_world_and_creatures.pot` — 地形、家具、怪物、地图与载具
-  4. `04_character_and_gameplay.pot` — 职业、变异、技能、配方与通用玩法
-  5. `05_npcs_and_dialogue.pot` — NPC 与对话
-  6. `06_snippets_and_lore.pot` — 文本片段、报纸、笔记与世界观
+  1. `engine_ui.pot` — C++ 引擎界面、`data/json/ui/`、`data/core/`（**最高优先级**）
+  2. `items.pot` — 物品、书籍、装备与工具
+  3. `world_and_creatures.pot` — 地形、家具、怪物、地图与载具
+  4. `character_and_gameplay.pot` — 职业、变异、技能、配方与通用玩法
+  5. `npcs_and_dialogue.pot` — NPC 与对话
+  6. `snippets_and_lore.pot` — 文本片段、报纸、笔记与世界观
 - `sources/mods/`：大型 / 特色内置 Mod 独立模板（14 个独立文件 + `other_mods.pot` 兜底）
 - `sources/manifest.json`：词条拆分统计元数据
 - `translations/<locale>/{core,mods}/*.po`：25 个引擎支持语种的精简译文（跳过未翻译占位条目）

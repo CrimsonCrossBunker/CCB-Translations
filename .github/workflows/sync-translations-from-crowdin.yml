@@ -75,9 +75,9 @@ jobs:
             fi
             if [ "$ok" = true ]; then
               for loc in zh_CN zh_TW es_ES es_AR pt pt_BR; do
-                if [ ! -s "translations/${loc}/core/01_engine_ui.po" ]; then
+                if [ ! -s "translations/${loc}/core/engine_ui.po" ]; then
                   ok=false
-                  echo "::warning::Missing/empty translations/${loc}/core/01_engine_ui.po"
+                  echo "::warning::Missing/empty translations/${loc}/core/engine_ui.po"
                 fi
               done
             fi

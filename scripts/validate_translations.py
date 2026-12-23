@@ -286,7 +286,7 @@ def write_progress(
         "",
         f"- Total template strings: **{total_all:,}**",
         f"- Core (`core/*.pot`): **{total_core:,}**",
-        f"- Engine & UI (`core/01_engine_ui.pot`): **{total_ui:,}**",
+        f"- Engine & UI (`core/engine_ui.pot`): **{total_ui:,}**",
         "",
         "| Locale | Engine & UI | Core (6 files) | All (21 files) |",
         "| --- | ---: | ---: | ---: |",
@@ -337,7 +337,7 @@ def main() -> int:
             c = int(item["entries"])
             if p.startswith("core/"):
                 total_core += c
-            if p == "core/01_engine_ui.pot":
+            if p == "core/engine_ui.pot":
                 total_ui = c
 
     invalid_count = 0
@@ -378,7 +378,7 @@ def main() -> int:
             rel = po_file.relative_to(locale_dir).as_posix()
             if rel.startswith("core/"):
                 core_c += c
-            if rel == "core/01_engine_ui.po":
+            if rel == "core/engine_ui.po":
                 ui_c = c
         if all_c > 0:
             healthy_locales.add(loc)
@@ -387,12 +387,12 @@ def main() -> int:
     missing = [
         loc
         for loc in REQUIRED_LOCALES
-        if not (tr_root / loc / "core" / "01_engine_ui.po").is_file()
-        or (tr_root / loc / "core" / "01_engine_ui.po").stat().st_size == 0
+        if not (tr_root / loc / "core" / "engine_ui.po").is_file()
+        or (tr_root / loc / "core" / "engine_ui.po").stat().st_size == 0
     ]
     if missing:
         print(
-            f"ERROR: missing/empty core/01_engine_ui.po for: "
+            f"ERROR: missing/empty core/engine_ui.po for: "
             f"{', '.join(missing)}",
             file=sys.stderr,
         )
