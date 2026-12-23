@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:32\n"
+"PO-Revision-Date: 2026-12-23 16:25\n"
 "Last-Translator: None\n"
 "Language-Team: French\n"
 "Language: fr\n"
@@ -58,6 +58,11 @@ msgstr "%1$s essaie de mordre votre %2$s, mais vous esquivez!"
 #, lua-format
 msgid "You smash %s with your tail!"
 msgstr "Vous fracassez %s avec votre queue!"
+
+#: data/mods/Limb_WIP/limb_changing.lua
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Your legs are too tired to perform a jump."
+msgstr "Vos jambes sont trop épuisées pour bondir."
 
 #: data/mods/MMA/mutations.data.lua
 #: data/mods/Xedra_Evolved/mutations/mutations.data.lua
@@ -398,10 +403,24 @@ msgstr "alambic sur pied"
 msgid "A thick wall of tangled brambles grows here.  Vicious thorns protrude from the stems."
 msgstr "Un mur épais de ronces enchevêtrées pousse à cet endroit, des épines vicieuses rendant toute traversée lente et périlleuse."
 
+#: data/mods/Magiclysm/inline_special_vision.lua
+#: data/mods/MindOverMatter/inline_special_vision.lua
+#: data/mods/Xedra_Evolved/effect_enchantments.lua
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+#: data/mods/Xedra_Evolved/location_enchantments.lua
+#: data/mods/aftershock_exoplanet/enchantment_variables.lua
+msgid "You sense something moving here."
+msgstr "Vous ressentez quelque chose en mouvement ici."
+
 #: data/mods/Magiclysm/logic/shapeshift_and_species.lua
 #: data/mods/Xedra_Evolved/goblin_fruit_consumables.lua
 msgid "Your body shrinks and warps as your size decreases!"
 msgstr "Votre corps rétrécit et se déforme, votre taille revenue à la normale."
+
+#: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
+#: data/mods/Xedra_Evolved/items/ethereal_items.data.lua
+msgid "magic light"
+msgstr "lumière magique"
 
 #: data/mods/Magiclysm/migration_and_obsoletion/spells.data.lua
 #: data/mods/Xedra_Evolved/mutations/paraclesians/sylph_mutations.data.lua
@@ -594,8 +613,23 @@ msgstr "Vous avez déjà activé cette %s, essayez plutôt de la lancer."
 
 #: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "OA jumpsuit"
+msgstr "combinaison OA"
+
+#: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "υ jumpsuit"
+msgstr "combinaison υ"
+
+#: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A black jumpsuit with white symbol \"υ\" on the back."
 msgstr "Une combinaison noire avec un symbole \"υ\" imprimé en blanc sur le dos."
+
+#: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "ϴ jumpsuit"
+msgstr "combinaison ϴ"
 
 #: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
@@ -604,8 +638,18 @@ msgstr "Une combinaison noire avec un symbole \"ϴ\" imprimé en blanc sur le do
 
 #: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "ν jumpsuit"
+msgstr "combinaison v"
+
+#: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A black jumpsuit with white symbol \"ν\" on the back."
 msgstr "Une combinaison noire avec un symbole \"ν\" imprimé en blanc sur le dos."
+
+#: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "τ jumpsuit"
+msgstr "combinaison τ"
 
 #: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
@@ -791,6 +835,11 @@ msgstr[1] "temps collecté"
 msgid "throwing knives"
 msgstr "couteaux de lancer"
 
+#: data/mods/Xedra_Evolved/ammunition_types.lua
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "bio-warhead"
+msgstr "ogive biologique"
+
 #: data/mods/Xedra_Evolved/anathema_progression.lua
 msgid "Suddenly you feel your blood boiling and you realize a new ability."
 msgstr "Soudainement vous ressentez votre sang bouillir et obtenez un nouveau pouvoir."
@@ -872,6 +921,10 @@ msgstr "Vos veines brûlent et vous font mal. Qu'est-ce qui vous a pris d'essaye
 #: data/mods/Xedra_Evolved/blood_treatments.lua
 msgid "You take a blood treatment."
 msgstr "Vous faites une prise de sang."
+
+#: data/mods/Xedra_Evolved/blotted_sun.lua
+msgid "Blotted Sun"
+msgstr "Ciel Aveuglé"
 
 #: data/mods/Xedra_Evolved/body_parts.lua
 msgid "upper right karma arm"
@@ -1206,6 +1259,10 @@ msgstr[0] "Ennemi du Monde"
 msgstr[1] "copies de Ennemi du Monde"
 
 #: data/mods/Xedra_Evolved/book_of_lies.lua
+msgid "Your sight darkens as the visions overtake you!"
+msgstr "Votre vision s'obscurci, et des visions inondent votre esprit!"
+
+#: data/mods/Xedra_Evolved/book_of_lies.lua
 #: data/mods/Xedra_Evolved/inherited_items/items/book_lore.lua
 msgid "Read the book."
 msgstr "Lire le livre."
@@ -1278,6 +1335,34 @@ msgstr "Sorcellerie Hivernale"
 #: data/mods/Xedra_Evolved/changeling_dream_choices.lua
 msgid "Magicks of Winter, affecting darkness, silence, sleep, ice, snow, cold, wind, and death."
 msgstr "Les sorcelleries de l'Hiver, affectant l'obscurité, le silence, le sommeil, la glace, la neige, le froid, le vent et la mort."
+
+#: data/mods/Xedra_Evolved/changeling_glamours.lua
+msgid "Effects are being removed"
+msgstr "Des effets sont en train d'être retirés."
+
+#: data/mods/Xedra_Evolved/changeling_glamours.lua
+msgid "You cast a spell and effects are being removed"
+msgstr "Vous lancez un sort et des effets sont retirés."
+
+#: data/mods/Xedra_Evolved/changeling_glamours.lua
+msgid "Your weapon kindles into white-gold flame."
+msgstr "Votre arme est engouffrée de flammes d'or blanc."
+
+#: data/mods/Xedra_Evolved/changeling_glamours.lua
+msgid "Fires of Bealtaine requires a weapon to affect in order to take hold."
+msgstr "Les Feus de Beltaine requiert une arme sur laquelle appliqué son effet."
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "daydreaming"
+msgstr "en train de rêvasser"
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "Somehow, you researched a glamour without having enough dreamdross for it.  Please report this bug."
+msgstr "D'une manière ou d'une autre, vous avez découvert un charme sans avoir assez d'écume de rêve pour le débloquer.  Veuillez signalez ce bug."
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "Which branch of glamour will you research?"
+msgstr "Quel type de charme voulez-vous découvrir?"
 
 #: data/mods/Xedra_Evolved/construction_groups.lua
 msgid "Place a treesung wooden chair"
@@ -1490,6 +1575,10 @@ msgstr "Chronomancie"
 #: data/mods/Xedra_Evolved/dialogue/chronomancer_insight_menu.data.lua
 msgid "Main Menu."
 msgstr "Menu Principal."
+
+#: data/mods/Xedra_Evolved/dialogue/xedra_generic.lua
+msgid "A loud alarm sounds!"
+msgstr "Une alarme sonore retentit!"
 
 #: data/mods/Xedra_Evolved/dream_magic_artifacts.lua
 msgid "magician's hat"
@@ -1793,10 +1882,28 @@ msgstr "Peu importe…"
 
 #: data/mods/Xedra_Evolved/dreamforged_recipes.lua
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "dreamforged full helmet"
+msgstr "heaume fermé onirique"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "dreamforged helmet"
+msgstr "casque onirique"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "dreamforged plate armor"
 msgid_plural "dreamforged plate armors"
 msgstr[0] "armure de plaques onirique"
 msgstr[1] "armures de plaques oniriques"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+msgid "dreamforged arm guards"
+msgstr "protège-bras oniriques"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+msgid "dreamforged boots"
+msgstr "bottes oniriques"
 
 #: data/mods/Xedra_Evolved/dreamforged_recipes.lua
 #: data/mods/Xedra_Evolved/inherited_items/items/melee.lua
@@ -1834,6 +1941,10 @@ msgstr[0] "hallebarde onirique"
 msgstr[1] "hallebardes oniriques"
 
 #: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+msgid "dreamforged glaive"
+msgstr "glaive onirique"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
 #: data/mods/Xedra_Evolved/items/melee.data.lua
 msgid "dreamforged naginata"
 msgid_plural "dreamforged naginata"
@@ -1869,6 +1980,10 @@ msgstr[0] "épée d'armes onirique"
 msgstr[1] "épées d'armes oniriques"
 
 #: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+msgid "dreamforged broadsword"
+msgstr "broadsword onirique"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
 #: data/mods/Xedra_Evolved/inherited_items/items/melee.lua
 msgid "dreamforged battle axe"
 msgid_plural "dreamforged battle axes"
@@ -1881,6 +1996,10 @@ msgid "dreamforged katana"
 msgid_plural "dreamforged katana"
 msgstr[0] "katana onirique"
 msgstr[1] "katanas oniriques"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+msgid "dreamforged combat knife"
+msgstr "couteau de combat onirique"
 
 #: data/mods/Xedra_Evolved/dreamforged_recipes.lua
 #: data/mods/Xedra_Evolved/inherited_items/items/melee.lua
@@ -3957,11 +4076,19 @@ msgid "Accelerated artistry"
 msgstr "Artisanat accéléré"
 
 #: data/mods/Xedra_Evolved/enchantments.lua
+msgid "Charm of Spring"
+msgstr "Charme du Printemps"
+
+#: data/mods/Xedra_Evolved/enchantments.lua
 #: data/mods/Xedra_Evolved/mapgen/start_locations.data.lua
 #: data/mods/Xedra_Evolved/mutation_categories.lua
 #: data/mods/Xedra_Evolved/mutations/mutation_thresh.data.lua
 msgid "Salamander"
 msgstr "Salamandres"
+
+#: data/mods/Xedra_Evolved/enchantments.lua
+msgid "Salamonstrous"
+msgstr "Salamonstrueux"
 
 #: data/mods/Xedra_Evolved/enchantments.lua
 #: data/mods/Xedra_Evolved/items/armor/integrated.data.lua
@@ -3976,6 +4103,10 @@ msgid "storm skin"
 msgid_plural "storm skin"
 msgstr[0] "peau de tonnerre"
 msgstr[1] "peau de tonnerre"
+
+#: data/mods/Xedra_Evolved/enchantments_character_state.lua
+msgid "Passionate"
+msgstr "Passionné·e"
 
 #: data/mods/Xedra_Evolved/field_type.data.lua
 msgid "rainbow glimmer"
@@ -4965,6 +5096,14 @@ msgstr "Vous ressentez vos os démangeant pendant un moment, mais rien d'autre n
 msgid "Not even the power of this fruit could grant you access to dream magic."
 msgstr "Même le pouvoir de ce fruit est incapable de vous faire accéder à la magie des rêves."
 
+#: data/mods/Xedra_Evolved/heartvine_communion.lua
+msgid "communing with nature"
+msgstr "communion avec mère nature"
+
+#: data/mods/Xedra_Evolved/heartvine_communion.lua
+msgid "heartvine communion"
+msgstr "communion avec la ronce cardiaque"
+
 #: data/mods/Xedra_Evolved/hedge_magic_squares.lua
 msgid "Summon meat"
 msgstr "Invoquer de la viande"
@@ -5693,6 +5832,107 @@ msgstr[1] "pièges temporels oniriques"
 msgid "You set the time trap on the ground."
 msgstr "Vous placez le piège temporels sur le sol."
 
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+#: data/mods/Xedra_Evolved/item_enchantments.lua
+msgid "You sense fae here."
+msgstr "Vous percevez une fée ici."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You detect a vampire here."
+msgstr "Vous détectez un vampire à cet endroit."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense a sorcerer here."
+msgstr "Vous percevez un⋅e sorcier⋅ère ici."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense one of the vampires' servants here."
+msgstr "Vous ressentez la présence d'un servant de vampires ici."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense a vampire here."
+msgstr "Vous ressentez la présence d'un vampire ici."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You can smell something bleeding here."
+msgstr "Vous sentez quelque chose en train de saigner ici."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense a human here."
+msgstr "Vous percevez un être humain ici."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "Intruder!"
+msgstr "Intrus!"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You smell the scent of a human."
+msgstr "Vous sentez l'odeur d'un humain."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You smell something long-dead."
+msgstr "Vous sentez quelque chose mort depuis longtemps."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You smell a wild animal."
+msgstr "Vous sentez un animal sauvage."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You smell the dull smell of a mutated bug."
+msgstr "Vous sentez l'odeur étrange d'un arthropode mutant."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You smell something strange."
+msgstr "Vous sentez quelque chose d'étrange."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense a creature of Faerie."
+msgstr "Vous percevez une créature féerique."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense an alien being."
+msgstr "Vous percevez une créature étrange."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense an otherworldly horror."
+msgstr "Vous percevez une horreur d'outre-monde."
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense one of the blood-drinkers or their minions."
+msgstr "Vous percevez l'un des buveurs de sang ou leurs servants."
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "novice research"
+msgstr "recherche de novice"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "intermediate research"
+msgstr "recherche intermédiaire"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "difficult research"
+msgstr "recherche difficile"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "bionic research"
+msgstr "recherche bionique"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "novice energy research"
+msgstr "recherche énergétique de novice"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "intermediate energy research"
+msgstr "recherche énergétique intermédiaire"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "difficult energy research"
+msgstr "recherche énergétique difficile"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "dimensionalism research"
+msgstr "recherche en dimensionalisme"
+
 #: data/mods/Xedra_Evolved/items/alchemy.data.lua
 msgid "You feel better almost instantly."
 msgstr "Vous vous sentez mieux presque instantanément."
@@ -5816,6 +6056,14 @@ msgstr[0] "Imprégnation Parcheminée"
 msgstr[1] "Imprégnation Parcheminée"
 
 #: data/mods/Xedra_Evolved/items/ammo.data.lua
+msgid "moon tears fastener"
+msgstr "bouton-pression en pleurs de lune"
+
+#: data/mods/Xedra_Evolved/items/ammo.data.lua
+msgid "moon tear chain link"
+msgstr "maillons de chaîne de pleurs de lune"
+
+#: data/mods/Xedra_Evolved/items/ammo.data.lua
 msgid "Small metal rings, suitable for constructing chainmail, made from moon tears."
 msgstr "Des petits anneaux en pleurs de lune appropriés pour être assemblés en pièces de maille."
 
@@ -5824,6 +6072,14 @@ msgid "9x21mm Gyurza SP-10 (7N29)"
 msgid_plural "9x21mm Gyurza SP-10 (7N29)"
 msgstr[0] "cartouche calibre 9x21mm Gyurza SP-10 (7N29)"
 msgstr[1] "cartouches calibre 9x21mm Gyurza SP-10 (7N29)"
+
+#: data/mods/Xedra_Evolved/items/ammo.data.lua
+msgid "elastic sinew"
+msgstr "tendon élastique"
+
+#: data/mods/Xedra_Evolved/items/ammo.data.lua
+msgid "underdeveloped sinew"
+msgstr "tendon sous-développé"
 
 #: data/mods/Xedra_Evolved/items/ammo.data.lua
 msgid "glamour charge"
@@ -5852,10 +6108,42 @@ msgid "A hefty pair of fae fur-lined pants."
 msgstr "Un gros pantalon doublé avec de la fourrure féerique."
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "glimmer fur cloak"
+msgstr "cape en fourrure chatoyante"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "glimmer fur coat"
+msgstr "manteau en fourrure chatoyante"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "glimmer fur trenchcoat"
+msgstr "trench-coat en fourrure chatoyante"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "sleeveless glimmer fur trenchcoat"
+msgstr "trench-coat en fourrure chatoyante sans manches"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "glimmer fur duster"
+msgstr "cache-poussière en fourrure chatoyante"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "sleeveless glimmer fur duster"
+msgstr "cache-poussière en fourrure chatoyante sans manches"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "gossamer gambeson"
+msgstr "gambison en tulle"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "gossamer arming pants"
 msgid_plural "gossamer arming pants"
 msgstr[0] "pantalon matelassé en tulle"
 msgstr[1] "pantalons matelassés en tulle"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "gossamer gambeson coif"
+msgstr "coiffe de gambison en tulle"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "moon tears chainmail sleeves (pair)"
@@ -5896,6 +6184,10 @@ msgid "Moon tears chainmail gloves that fully enclose the hand."
 msgstr "Une paire de gants en maille de pleurs de lune couvrant l'entièreté des mains."
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "moon tears chainmail coif"
+msgstr "coiffe en maille de pleurs de lune"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A fine moon tears chainmail hood.  Can be worn comfortably under helmets."
 msgstr "Une cagoule en maille de pleurs de lune pouvant être portée de manière confortable sous un casque."
 
@@ -5918,16 +6210,32 @@ msgid "Moon tears chainmail leggings for the smallest of pooka.  Their straps ke
 msgstr "Un legging en maille de pleurs de lune pour les plus petits pookas.  Ses sangles maintiennent tout en place, et l'absence d'orteils et de talons lui permet de fonctionner parfaitement avec des chaussures."
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "moon tears chainmail hauberk"
+msgstr "haubert en maille de pleurs de lune"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A fully customized high steel chainmail outfit, leaving the head uncovered.  Combine with a gambeson or other padded layer for optimal protection."
 msgstr "Une combinaison customisée en maille d'acier de haute qualité couvrant votre torse, vos jambes et vos bras, mais laissant votre tête à découvert.  Combinez-la avec un gambison ou un autre vêtement capable de rendre la maille plus comfortable pour une protection optimale."
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "moon tears chainmail armor"
+msgstr "armure en maille de pleurs de lune"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A fully customized moon tears chainmail suit.  Combine with a gambeson or other padded layer for optimal protection."
 msgstr "Une combinaison en maille de pleurs de lune personnalisée couvrant le torse et les jambes, mais pas les bras.  Combinez-la avec un gambison ou un autre vêtement capable de rendre la maille plus comfortable pour une protection optimale."
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "moon tears chainmail vest"
+msgstr "veste en maille de pleurs de lune"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A customized moon tears chainmail vest.  It's a sleeveless piece of chainmail with small straps designed to better distribute the weight."
 msgstr "Un gilet sans manches en maille de pleurs de lune personnalisé ayant des petites sangles aidant à mieux répartir le poids."
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "troll armor"
+msgstr "armure de troll"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "troll gauntlets (pair)"
@@ -5940,10 +6248,22 @@ msgid "A pair of gigantic gauntlets with mail links of moon's tears protecting t
 msgstr "Une paire de gantelets gigantesques ayant de la maille sur les doigts et la paume et des plaques sur le revers et le poignet, les deux forgés à partir de pleurs de lune.  Vous pourriez probablement confortablement porter un enfant à l'intérieur."
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "troll helm"
+msgstr "heaume de troll"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "troll greaves (pair)"
 msgid_plural "troll greaves (pair)"
 msgstr[0] "grèves de troll (paire)"
 msgstr[1] "grèves de troll (paires)"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "dreamforged ballistic plate"
+msgstr "plaque pare-balles onirique"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "small dreamforged ballistic plate"
+msgstr "petite plaque pare-balles onirique"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "pair of dreamforged boots"
@@ -6009,6 +6329,14 @@ msgid_plural "pairs of verdant boots"
 msgstr[0] "bottes verdoyantes (paire)"
 msgstr[1] "bottes verdoyantes (paires)"
 
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "trenchcoat, aramid"
+msgstr "trench-coat en aramide"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "blazer, aramid"
+msgstr "blazer en aramide"
+
 #: data/mods/Xedra_Evolved/items/armor/changeling.data.lua
 msgid "banner of the dark forest"
 msgid_plural "banners of the dark forest"
@@ -6020,6 +6348,10 @@ msgid "aegis gown"
 msgid_plural "aegis gowns"
 msgstr[0] "robe égide"
 msgstr[1] "robes égides"
+
+#: data/mods/Xedra_Evolved/items/armor/headgear.data.lua
+msgid "phrygian cap"
+msgstr "bonnet phrygien"
 
 #: data/mods/Xedra_Evolved/items/armor/headgear.data.lua
 msgid "blood red cap"
@@ -6068,6 +6400,10 @@ msgid "stone fists"
 msgid_plural "stone fists"
 msgstr[0] "poings de pierre"
 msgstr[1] "poings de pierre"
+
+#: data/mods/Xedra_Evolved/items/armor/integrated.data.lua
+msgid "vegetal cuticle"
+msgstr "cuticule végétale"
 
 #: data/mods/Xedra_Evolved/items/armor/integrated.data.lua
 msgid "A pliable but hefty layer of living plant matter impregnated with various waxy polymers."
@@ -6312,6 +6648,38 @@ msgid "Tasty meat that has been heavily smoked for preservation.  It could be fu
 msgstr "Viande savoureuse qui a été fortement fumée pour être conservée. Elle peut être encore fumée pour la déshydrater complètement."
 
 #: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "omnivore stomach"
+msgstr "estomac d'omnivore"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "ruminant stomach"
+msgstr "estomac de ruminant"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "herbivore stomach"
+msgstr "estomac de carnivore"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "carnivore stomach"
+msgstr "estomac de carnivore"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "small carnivore stomach"
+msgstr "petit estomac de carnivore"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "small omnivore stomach"
+msgstr "petit estomac d'omnivore"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "small herbivore stomach"
+msgstr "petit estomac d'herbivore"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "ant stomach"
+msgstr "estomac de fourmi"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
 msgid "vampire blood"
 msgid_plural "vampire blood"
 msgstr[0] "sang de vampire"
@@ -6324,12 +6692,40 @@ msgstr[0] "MBC - Signal Chiroptère"
 msgstr[1] "MBCs - Signal Chiroptère"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "go t-shirt"
+msgstr "t-shirt de go"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "Tachli t-shirt"
+msgstr "t-shirt de tachli"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "sunnyvale t-shirt"
+msgstr "t-shirt sunnyvale"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "CSA t-shirt"
+msgstr "t-shirt CSA"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer tunic"
+msgstr "tunique en tulle"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A simple garment made of gossamer.  It's very light, and the fabric shimmers in a rainbow of colors in the sunlight."
 msgstr "Une tunique simple tissée à partir de tulle féerique très légère scintillant d'une ribambelle de couleurs sous le soleil."
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "sleeveless gossamer tunic"
+msgstr "tunique sans manches en tulle"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A simple, sleeveless garment made of gossamer.  It's very light, and the fabric shimmers in a rainbow of colors in the sunlight."
 msgstr "Une tunique sans manches simple tissée à partir de tulle féerique très légère scintillant d'une ribambelle de couleurs sous le soleil."
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer doublet"
+msgstr "pourpoint en tulle"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A thick overshirt of gossamer, shimmering in a rainbow of colors.  This would have made you the king of the Renn Faire."
@@ -6346,16 +6742,32 @@ msgid "A gossamer dress, shimmering in a mix of rainbow colors."
 msgstr "Une robe en tulle féerique, miroitant avec un multitude de couleurs."
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer evening gown"
+msgstr "robe de soirée en tulle"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A full-length gossamer gown, like a waterfall of coruscating light."
 msgstr "Une robe trainante en tulle féerique ayant l'air d'une cascade de lumière scintillante."
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer cloak"
+msgstr "cape en tulle"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A gossamer cloak meant to be thrown over your body.  It looks like ripples of multicolored light when worn."
 msgstr "Une cape en tulle féerique conçue pour être drapée autour de vos épaules et recouvrant votre dos de vagues scintillantes lorsque vous passer sous la lumière du soleil."
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer jacket"
+msgstr "veste en tulle"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A thin gossamer jacket.  Despite its lack of heft, its surprisingly warm."
 msgstr "Une veste fine en tulle féerique.  Malgré sa légèreté, celle-ci est étonnamment douillette."
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer robe"
+msgstr "toge en tulle"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A flowing gossamer robe, like a waterfall of light.  There are a surprising amount of pockets cunningly hidden in the iridescent folds."
@@ -6370,6 +6782,10 @@ msgstr[1] "gants en tulle féerique (paires)"
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A pair of gossamer gloves."
 msgstr "Une paire de gants en tulle féerique."
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer breechcloth"
+msgstr "pagne en tulle"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A gossamer covering for your loins, for when you want to feel like you're wearing moonbeams."
@@ -6397,6 +6813,10 @@ msgid "gossamer skirt"
 msgid_plural "gossamer skirt"
 msgstr[0] "jupe en tulle"
 msgstr[1] "jupes en tulle"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "long gossamer skirt"
+msgstr "longue jupe en tulle"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "pair of gossamer socks"
@@ -6430,6 +6850,10 @@ msgid "verdant cloak"
 msgid_plural "verdant cloaks"
 msgstr[0] "cape verdoyante"
 msgstr[1] "capes verdoyantes"
+
+#: data/mods/Xedra_Evolved/items/cold_iron.data.lua
+msgid "cold iron ingot"
+msgstr "lingot de fer froid"
 
 #: data/mods/Xedra_Evolved/items/cold_iron.data.lua
 msgid "A five-liter ingot of solid cold iron."
@@ -6498,6 +6922,10 @@ msgstr[1] "fruits gobelins mentholés"
 #: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
 msgid "This dark purple goblin fruit has an overpowering minty smell.  The smell even escapes sealed containers."
 msgstr "Ce fruit gobelin violet sombre possède une odeur mentholée entêtante capable de s'échapper même dans un contenant scellé."
+
+#: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
+msgid "cubic goblin fruit"
+msgstr "fruit gobelin cubique"
 
 #: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
 msgid "smoky goblin fruit"
@@ -6584,6 +7012,10 @@ msgstr[0] "fruit gobelin imperceptible"
 msgstr[1] "fruits gobelins imperceptibles"
 
 #: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
+msgid "heavy goblin fruit"
+msgstr "fruit gobelin lourd"
+
+#: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
 msgid "soothing goblin fruit"
 msgid_plural "soothing goblin fruits"
 msgstr[0] "fruit gobelin apaisant"
@@ -6662,6 +7094,14 @@ msgid "pupating goblin fruit"
 msgid_plural "pupating goblin fruits"
 msgstr[0] "fruit gobelin chrysalide"
 msgstr[1] "fruits gobelins chrysalide"
+
+#: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
+msgid "patchwork goblin fruit"
+msgstr "fruit gobelin mosaïque"
+
+#: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
+msgid "pristine goblin fruit"
+msgstr "fruit gobelin immaculé"
 
 #: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
 msgid "numbing goblin fruit"
@@ -6852,6 +7292,22 @@ msgid_plural "hawthorn berries"
 msgstr[0] "baies d'aubépine"
 msgstr[1] "baies d'aubépine"
 
+#: data/mods/Xedra_Evolved/items/comestibles/raw_fruit.data.lua
+msgid "fig"
+msgstr "figue"
+
+#: data/mods/Xedra_Evolved/items/components.data.lua
+msgid "dreamforged nail"
+msgstr "clou onirique"
+
+#: data/mods/Xedra_Evolved/items/containers.data.lua
+msgid "blood bank"
+msgstr "réservoir de sang"
+
+#: data/mods/Xedra_Evolved/items/containers.data.lua
+msgid "blood camel"
+msgstr "chameau à sang"
+
 #: data/mods/Xedra_Evolved/items/drugs.data.lua
 msgid "You rub the glittering dust into your gums."
 msgstr "Vous appliquez la poussière scintillante sur vos gencives."
@@ -6984,12 +7440,28 @@ msgstr[0] "peau d'acier invulnérable"
 msgstr[1] "peau d'acier invulnérable"
 
 #: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
+msgid "SR-1 Vektor 18-round magazine"
+msgstr "chargeur 18 cartouches de SR-1 Vektor"
+
+#: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
 msgid "An 18-round box magazine for use with the SR-1 Vektor 9x21mm pistol."
 msgstr "Un chargeur transversal de 18 cartouches conçu pour le pistolet SR-1 Vektor."
 
 #: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
+msgid "AA-12 8-round box magazine"
+msgstr "chargeur transversal 8 cartouches d'AA-12"
+
+#: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
 msgid "A removable plastic 8-round box magazine, for use with the AA-12 shotgun."
 msgstr "Un chargeur en plastique amovible de 8 cartouches conçu pour approvisionner le fusil à pompe AA-12."
+
+#: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
+msgid "AA-12 32-round drum magazine"
+msgstr "chargeur à tambour 32 cartouches d'AA-12"
+
+#: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
+msgid "AA-12 vehicle drum magazine"
+msgstr "chargeur à tambour de véhicule d'AA-12"
 
 #: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
 msgid "A removable plastic 64-round drum magazine, for use with the AA-12 shotgun."
@@ -7000,6 +7472,10 @@ msgid "FN integral suppressor"
 msgid_plural "FN integral suppressors"
 msgstr[0] "suppresseur intégré de FN Five-seveN"
 msgstr[1] "suppresseurs intégrés de FN Five-seveN"
+
+#: data/mods/Xedra_Evolved/items/guns.data.lua
+msgid "FN Five-seveN suppressed"
+msgstr "FN Five-seveNs suppressé"
 
 #: data/mods/Xedra_Evolved/items/guns.data.lua
 msgid "SR-1 Vektor Gyurza"
@@ -7016,6 +7492,10 @@ msgid "Faesight Charm"
 msgid_plural "Faesight Charms"
 msgstr[0] "Charme de Vision Féerique"
 msgstr[1] "Charmes de Vision Féerique"
+
+#: data/mods/Xedra_Evolved/items/hedge_magic_items.data.lua
+msgid "Curative tea"
+msgstr "thé curatif"
 
 #: data/mods/Xedra_Evolved/items/hedge_magic_items.data.lua
 msgid "Kamea of Protection"
@@ -7108,6 +7588,18 @@ msgstr[0] "bombe IEM allumée"
 msgstr[1] "bombes IEM allumées"
 
 #: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "battery-powered laser pistol"
+msgstr "pistolet laser alimenté par batterie"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "ray gun"
+msgstr "pistolet à rayon"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "the hyperboloid"
+msgstr "l'hyperboloïde"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
 msgid "Pretty bulky, this laser rifle has double the amount of lenses and emitters, which makes it really devastating after some modding."
 msgstr "Assez encombrant, ce fusil laser possède deux fois la quantité de lentilles et émetteurs normale, le rendant dévastateur avec un peu de bricolage."
 
@@ -7132,6 +7624,18 @@ msgid "bio detonator"
 msgid_plural "bio detonators"
 msgstr[0] "bio-détonateur"
 msgstr[1] "bio-détonateurs"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "shredder shotgun"
+msgstr "fusil à pompe déchiqueteur"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "acceleratron"
+msgstr "accélératron"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "inventor's grenade launcher"
+msgstr "lance-grenades d'inventeur"
 
 #: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
 msgid "energy transformer"
@@ -7165,6 +7669,14 @@ msgstr[1] "transformateurs d'énergie focalisée"
 #: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
 msgid "A bunch of powerful lenses and reflectors that transform the energy output into a powerful directed laser beam."
 msgstr "Un ensemble de lentilles et réflecteurs puissant capable de transformer un influx d'énergie en un faisceau laser dirigé."
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "sonic gun"
+msgstr "pistolet sonique"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "blocky pistol"
+msgstr "pistolet cubique"
 
 #: data/mods/Xedra_Evolved/items/inventor/gunmods.data.lua
 msgid "projectile accelerator"
@@ -7425,16 +7937,41 @@ msgstr[0] "crackers de pureté"
 msgstr[1] "crackers de pureté"
 
 #: data/mods/Xedra_Evolved/items/range.data.lua
+msgid "dreamforged arrow"
+msgstr "flèche onirique"
+
+#: data/mods/Xedra_Evolved/items/range.data.lua
 msgid "A dreamforged arrow with a razor-sharp tip."
 msgstr "Une flèche onirique possédant une pointe acérée."
+
+#: data/mods/Xedra_Evolved/items/range.data.lua
+msgid "dreamforged crossbow"
+msgstr "arbalète onirique"
+
+#: data/mods/Xedra_Evolved/items/range.data.lua
+msgid "dreamforged bolt"
+msgstr "carreau onirique"
+
+#: data/mods/Xedra_Evolved/items/range_treesung.data.lua
+msgid "treesung bow"
+msgstr "arc en bois charmé"
 
 #: data/mods/Xedra_Evolved/items/range_treesung.data.lua
 msgid "A wooden shortbow with a thin vine for a string, all formed from a single piece of wood, with twists and curves like it grew in place rather than being made."
 msgstr "Un arc court possédant une liane en tant que corde, formé à partir d'une pièce de bois unique avec des nœuds et marques suggérant que celui-ci poussa de cette façon au lieu d'être taillé."
 
 #: data/mods/Xedra_Evolved/items/range_treesung.data.lua
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung greatbow"
+msgstr "grand arc en bois charmé"
+
+#: data/mods/Xedra_Evolved/items/range_treesung.data.lua
 msgid "A truly enormous wooden bow with a thin vine for a string, all formed from a single piece of wood, with twists and curves like it grew in place rather than being made."
 msgstr "Un arc énorme possédant une liane en tant que corde, formé à partir d'une pièce de bois unique avec des nœuds et marques suggérant que celui-ci poussa de cette façon au lieu d'être taillé."
+
+#: data/mods/Xedra_Evolved/items/range_treesung.data.lua
+msgid "treesung arrow"
+msgstr "flèche en bois charmé"
 
 #: data/mods/Xedra_Evolved/items/range_treesung.data.lua
 msgid "An arrow all formed from a single piece of wood, with twists and curves like it grew in place rather than being made.  It even has leaves for fletching."
@@ -7489,6 +8026,110 @@ msgid "revenant's effigy"
 msgid_plural "revenant's effigy"
 msgstr[0] "effigie de revenant"
 msgstr[1] "effigies de revenant"
+
+#: data/mods/Xedra_Evolved/items/vegetables.data.lua
+msgid "triffid heart chunk"
+msgstr "morceau de cœur de triffide"
+
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "longbow"
+msgstr "arc long"
+
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "blackwood greatbow"
+msgstr "grand arc en bois d'ébène"
+
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "short bow"
+msgstr "arc court"
+
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "survival bow"
+msgstr "arc de survie"
+
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "wooden greatbow"
+msgstr "grand arc en bois"
+
+#: data/mods/Xedra_Evolved/items/xedra_gear.data.lua
+msgid "zebra badge"
+msgstr "badge zebra"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You don't have enough ruach to dedicate any to increasing your powers!"
+msgstr "Vous ne possédez pas assez de ruach pour en consommer pour étendre vos pouvoirs!"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Your spirit is still fragile after your brush with death.  You have no ruach to spare."
+msgstr "Votre moral est encore fragile après avoir frôlé la mort. Vous n'avez pas un gramme d'énergie à revendre."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You rend the illusions around yourself to tatters."
+msgstr "Vous déchirez en lambeaux les illusions vous recouvrant."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You are already so beautiful no illusion could enhance your appearance."
+msgstr "Vous êtes déjà tellement statuesque qu'une illusion ne serait pas capable d'améliorer votre apparence."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You spin a beguiling web of illusion around yourself."
+msgstr "Vous tissez une toile d'illusion autour de vous."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You don't have enough ruach to enhance your appearance."
+msgstr "Vous ne possédez pas assez de ruach pour améliorer votre apparence."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You feel a chill on your skin as you maintain your web of pleasing illusions."
+msgstr "Vous ressentez un frisson parcourir votre peau à cause de votre toile d'illusions agréables."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Your physical abilities return to normal."
+msgstr "Vos capacités physiques retournent à la normale."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You draw on your ruach to enhance your physical abilities."
+msgstr "Vous puisez du ruach pour augmenter vos capacités physiques."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You don't have enough ruach to enhance your physical abilities."
+msgstr "Vous ne possédez pas assez de ruach pour améliorer vos capacités physiques."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You feel a chill on your skin as you maintain your enhanced physical abilities."
+msgstr "Vous ressentez un frisson parcourir votre peau à cause de votre augmentation de vos capacités physiques."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Your eyes grow wide as feathers sprout from your arms and you take to the air on silent wings."
+msgstr "Vos yeux s'élargissent, des plumes apparaissent sur vos bras et vous vous envolez avec une paire d'ailes silencieuses."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You don't have enough ruach to transform into an owl."
+msgstr "Vous n'avez pas assez de ruach pour vous transformer en une chouette."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Your accelerated healing slows to a stop."
+msgstr "Votre guérison accélérée s'achève."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You don't have enough ruach to heal your wounds."
+msgstr "Vous ne possédez pas assez de ruach pour guérir vos blessures."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You don't have enough ruach accelerate your healing."
+msgstr "Vous ne possédez pas assez de ruach pour accélérer votre guérison."
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Lilit"
+msgstr "Lilith"
+
+#: data/mods/Xedra_Evolved/logic/changeling_courts_autumn_winter.lua
+msgid "Select target."
+msgstr "Sélectionner cible."
+
+#: data/mods/Xedra_Evolved/logic/chronomancer.lua
+msgid "Your time loop ends!"
+msgstr "Votre boucle temporelle s'achève!"
 
 #: data/mods/Xedra_Evolved/lunar_gifts.lua
 msgid "Gifts of the Moon: Level One"
@@ -7999,8 +8640,16 @@ msgid "You lack the vampiric potency to use this."
 msgstr "Vous ne possédez pas le potentiel vampirique pour utiliser ceci."
 
 #: data/mods/Xedra_Evolved/mod_interactions/skyisland/vampire_amplifiers.lua
+msgid "Vampiric Amplificator"
+msgstr "Amplificateur Vampirique"
+
+#: data/mods/Xedra_Evolved/mod_interactions/skyisland/vampire_amplifiers.lua
 msgid "Empower your vampirism."
 msgstr "Intensifiez votre vampirisme."
+
+#: data/mods/Xedra_Evolved/mod_interactions/skyisland/vampire_amplifiers.lua
+msgid "Key of Vampiric Knowledge"
+msgstr "Clé de Savoir Vampirique"
 
 #: data/mods/Xedra_Evolved/monster_special_attacks/monster_special_attacks.data.lua
 msgid "%1$s bites and injects poison into your %2$s!"
@@ -8506,6 +9155,10 @@ msgid "%1$s emits a pulse of brilliant light!"
 msgstr "%1$s émets une vague de lumière radieuse!"
 
 #: data/mods/Xedra_Evolved/monsters/monsterattacks.data.lua
+msgid "thrown knife"
+msgstr "couteau lancé"
+
+#: data/mods/Xedra_Evolved/monsters/monsterattacks.data.lua
 msgid "a loud whisper"
 msgstr "un chuchotement sonore."
 
@@ -8696,6 +9349,18 @@ msgstr "Fée Roturière, Selkie"
 #: data/mods/Xedra_Evolved/mutation_categories.lua
 msgid "Fair Folk Commoner, Trow"
 msgstr "Fée Roturière, Trow"
+
+#: data/mods/Xedra_Evolved/mutation_enchantments.lua
+msgid "%1$s's vines whip out at their attacker."
+msgstr "Les ronces de %1$s fouette son agresseur·euse."
+
+#: data/mods/Xedra_Evolved/mutation_enchantments.lua
+msgid "Your vines whip out at your attacker."
+msgstr "Vos ronces fouettent votre agresseur·euse."
+
+#: data/mods/Xedra_Evolved/mutation_enchantments.lua
+msgid "You're not supposed to see this.  Open a bug report on GitHub about having the Mentor's Peace trait."
+msgstr "Vous n'êtes pas censé·e voir ceci.  Si vous n'avez pas utilisé le mode de débugage pour l'appliquer, veuillez ouvrir un rapport de bug sur GitHub pour signaler que vous avez le trait Pacifisme de Mentor."
 
 #: data/mods/Xedra_Evolved/mutations/bloodthorne_druid_traits.data.lua
 msgid "Thornwitchery"
@@ -11403,6 +12068,10 @@ msgstr "armes en pleurs de lune"
 msgid "Recipes related to turning moon's tears into weaponry."
 msgstr "Recettes liées à la transformation des larmes de la lune en armes."
 
+#: data/mods/Xedra_Evolved/nether_sorcery_study.lua
+msgid "studying the text"
+msgstr "en train d'étudier le texte"
+
 #: data/mods/Xedra_Evolved/npc/boann.data.lua
 msgid "Lady Boann"
 msgstr "Dame Boann"
@@ -11942,6 +12611,34 @@ msgstr "Vous voulez quoi?"
 msgid "Eye gleam"
 msgstr "Lueur d'œil"
 
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Leap two stories up"
+msgstr "Bondir deux étages"
+
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Leap straight up two stories."
+msgstr "Bondissez deux étages en l'air."
+
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Leap four stories up"
+msgstr "Bondir quatre étages"
+
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Leap straight up four stories."
+msgstr "Bondissez quatre étages en l'air."
+
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Leap six stories up"
+msgstr "Bondir six étages"
+
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Leap straight up six stories."
+msgstr "Bondissez six étages en l'air."
+
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Do nothing."
+msgstr "Ne rien faire."
+
 #: data/mods/Xedra_Evolved/paraclesian_training.lua
 msgid "You drink the Arvore destiny draught."
 msgstr "Vous buvez l'élixir de destinée d'arvore."
@@ -12209,6 +12906,10 @@ msgstr "Forgeronnerie Onirique d'Armures"
 #: data/mods/Xedra_Evolved/player/proficiencies.data.lua
 msgid "Your knowledge has grown, and you know how to shape dreamdross into an indestructible armor."
 msgstr "Vos connaissance se sont étendues, et vous êtes maintenant capable de façonner de l'écume de rêve en une armure indestructible."
+
+#: data/mods/Xedra_Evolved/pooka_shapeshifting.lua
+msgid "Quadruped"
+msgstr "Quadrupède"
 
 #: data/mods/Xedra_Evolved/proficiencies.data.lua
 msgid "Principles of Alien Biology"
@@ -13166,6 +13867,10 @@ msgstr "Bond de Stryge"
 msgid "Transforms your dhampir horse to a blood-hungry monster."
 msgstr "Transforme votre cheval dhampir en un monstre assoiffé de sang."
 
+#: data/mods/Xedra_Evolved/storm_triggers.lua
+msgid "stormwrought blood"
+msgstr "sang battu par les tempêtes"
+
 #: data/mods/Xedra_Evolved/sub_body_parts.lua
 msgid "karma hand"
 msgstr "main karmique"
@@ -13269,6 +13974,86 @@ msgstr "agent intelligent"
 #: data/mods/Xedra_Evolved/tool_qualities.lua
 msgid "sacrificial altar"
 msgstr "autel sacrificiel"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a wooden chair all made of a single solid piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "Les échos de votre chant s'évanouissent et vous posez vos yeux sur une chaise composée d'un morceau unique de bois, comme si celle-ci avait juste poussé comme cela au milieu de la forêt."
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung wooden wardrobe"
+msgstr "armoire en bois charmé"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a wardrobe all made of a single solid piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "Les échos de votre chant s'évanouissent et vous posez vos yeux sur une armoire composée d'un morceau unique de bois, comme si celle-ci avait juste poussé comme cela au milieu de la forêt."
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a table all made of a single solid piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "Les échos de votre chant s'évanouissent et vous posez vos yeux sur une table composée d'un morceau unique de bois, comme si celle-ci avait juste poussé comme cela au milieu de la forêt."
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung wooden bed frame"
+msgstr "cadre de lit en bois charmé"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a bed frame all made of a single solid piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "Les échos de votre chant s'évanouissent et vous posez vos yeux sur un cadre de lit composé d'un morceau unique de bois, comme si celui-ci avait juste poussé comme cela au milieu de la forêt."
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "verdant helm"
+msgstr "heaume verdoyant"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a helmet all made of a single solid piece of wood, with a cushioning of moss and green leaves underneath it, as though it had grown that way in the depths of the forest."
+msgstr "Les échos de votre chant s'évanouissent et vous posez vos yeux sur un casque composé d'un morceau unique de bois à l'intérieur rembourré avec de la mousse et des feuilles vertes, comme si celui-ci avait juste poussé comme cela au milieu de la forêt."
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a cuirass all made of a single solid piece of wood, with a cushioning of moss and green leaves underneath it, as though it had grown that way in the depths of the forest."
+msgstr "Les échos de votre chant s'évanouissent et vous posez vos yeux sur une cuirasse composée d'un morceau unique de bois à l'intérieur rembourré avec de la mousse et des feuilles vertes, comme si celle-ci avait juste poussé comme cela au milieu de la forêt."
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "verdant gauntlets"
+msgstr "gantelets verdoyants"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a set of gauntlets all made of a single solid piece of wood, with a cushioning of moss and green leaves underneath it, as though it had grown that way in the depths of the forest."
+msgstr "Les échos de votre chant s'évanouissent et vous posez vos yeux sur une paire de gantelets composés d'un morceau unique de bois à l'intérieur rembourré avec de la mousse et des feuilles vertes, comme si ceux-ci avait juste poussé comme cela au milieu de la forêt."
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "verdant leg guards"
+msgstr "jambières verdoyantes"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "verdant boots"
+msgstr "bottes verdoyantes"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a set of boots all made of a single solid piece of wood, with a cushioning of moss and green leaves underneath it, as though it had grown that way in the depths of the forest."
+msgstr "Les échos de votre chant s'évanouissent et vous posez vos yeux sur une paire de bottes composées d'un morceau unique de bois à l'intérieur rembourré avec de la mousse et des feuilles vertes, comme si celles-ci avait juste poussé comme cela au milieu de la forêt."
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a cloak all made of a living leaves woven together with thin branches, as though it had grown that way in the depths of the forest."
+msgstr "Les échos de votre chant s'évanouissent et vous posez vos yeux sur une cape composée de feuilles vivantes et verdoyantes tissée de branches fines et souples, comme si celle-ci avait juste poussé comme cela au milieu de la forêt."
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung shortbow"
+msgstr "petit arc en bois charmé"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung arrows"
+msgstr "flèches en bois charmé"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung spear"
+msgstr "lance en bois charmé"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung long spear"
+msgstr "longue lance en bois charmé"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung sword-spear"
+msgstr "épée-lance en bois charmé"
 
 #: data/mods/Xedra_Evolved/ui/mana_widgets.data.lua
 msgid "Xedra Current/Max Mana"
@@ -13429,6 +14214,10 @@ msgstr "Vous ne pouvez pas progresser plus loin sans l'aide et les conseils d'un
 #: data/mods/Xedra_Evolved/vampire_infection.lua
 msgid "You need to consume human blood to stay alive."
 msgstr "Vous avez besoin de consommer du sang humain pour survivre."
+
+#: data/mods/Xedra_Evolved/vampire_torpor.lua
+msgid "slumbering"
+msgstr "Assoupi·e"
 
 #: data/mods/Xedra_Evolved/vampire_weakness_messages.lua
 msgid "Your thirst for blood intensifies."
@@ -13607,6 +14396,10 @@ msgstr "un endroit d'où un membre s'articule"
 #: data/mods/Xedra_Evolved/weakpoints/wp_alien_being.data.lua
 msgid "a particularly strong part of the body"
 msgstr "un partie particulièrement coriace du corps"
+
+#: data/mods/Xedra_Evolved/weather_types.lua
+msgid "Dense Fog"
+msgstr "Brouillard Épais"
 
 #: data/mods/Xedra_Evolved/werewolf_research.lua
 msgid "Not Now"

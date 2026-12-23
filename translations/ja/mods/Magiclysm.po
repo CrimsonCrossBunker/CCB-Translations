@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:32\n"
+"PO-Revision-Date: 2026-12-23 16:25\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -3429,6 +3429,11 @@ msgstr[0] "竜の血"
 msgid "mana infused blood"
 msgid_plural "mana infused blood"
 msgstr[0] "マナ血液"
+
+#: data/mods/Magiclysm/ammunition_types.lua
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "orichalcum arrow"
+msgstr "オリハルコンの矢"
 
 #: data/mods/Magiclysm/ammunition_types.lua
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
@@ -8449,6 +8454,75 @@ msgstr "母が子を抱きしめるような、温かい抱擁に包まれまし
 msgid "Your communion with Mother Nature fades."
 msgstr "母なる自然との繋がりが薄れました。"
 
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Force blade"
+msgstr "理力の剣"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "The damage done and light emitted by this sword increase with intelligence and spell level."
+msgstr "剣の攻撃の威力と光の強さは、知性と呪文レベルに応じて上昇します。"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Magic armor"
+msgstr "魔法の鎧"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "This magical armor improves with your intelligence and the spell's level."
+msgstr "魔法の鎧は知性と呪文レベルに応じて強化されます。"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Storm hammer"
+msgstr "嵐の戦鎚"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "A magical hammer whose damage increases with the spell."
+msgstr "呪文を詠唱するほど与ダメージが増加する魔法のハンマーです。"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Icy talons to freeze your enemies."
+msgstr "敵を凍らせる氷の鉤爪です。"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Feral Aura"
+msgstr "オーラ(野生)"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Unleashing the rage within."
+msgstr "内なる怒りを解き放ちます。"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Enhanced Feral Aura"
+msgstr "オーラ(強化野生)"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Enhanced Vision"
+msgstr "魔法の遠目"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Looking through your enchanted lens allows you to see farther than ever."
+msgstr "魔法のレンズを通して眺めることで、これまで以上に遠くまで見渡せます。"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Stormglove"
+msgstr "嵐の腕"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "A coating of lighting on your hand and lower arm."
+msgstr "手から前腕にかけて電撃をまといます。"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Luck Bone"
+msgstr "幸運の骨"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "The spirits within are giving you their blessing."
+msgstr "精霊が祝福を与えてくれます。"
+
+#: data/mods/Magiclysm/enchantments.lua
+#: data/mods/Magiclysm/inline_special_vision.lua
+msgid "You see the ley lines of a wielder of magic."
+msgstr "魔法を習得している者のレイラインが見えます。"
+
 #: data/mods/Magiclysm/factions.lua
 msgid "The Ancient Ones"
 msgstr "エンシェント・ワン"
@@ -11713,8 +11787,16 @@ msgid "This weapon measures about 3 feet in length and is fletched like an arrow
 msgstr "投擲精度を高める矢羽がついた、長さ約90cmの武器です。先端には邪悪な見た目の棘が複数付いており、命中すれば酷い出血を引き起こします。"
 
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
+msgid "copper infusion bracelet"
+msgstr "マナブレスレット(銅)"
+
+#: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "This bracelet has runes engraved on it.  You sense a faint air of mysticism when you look at it.  It would be useful for imbuing mana into material."
 msgstr "神秘的な雰囲気を漂わせる、ルーン文字が刻まれたブレスレットです。マナを素材に注入する際に役立ちます。"
+
+#: data/mods/Magiclysm/items/alchemy_items.data.lua
+msgid "silver infusion bracelet"
+msgstr "マナブレスレット(銀)"
 
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "potion starter"
@@ -11733,6 +11815,10 @@ msgstr[0] "上級ポーション(基礎)"
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "Pure ethanol saturated with magical energy.  The sheer power concentrated within causes the surface of the potion to ripple continuously."
 msgstr "魔法のエネルギーが満ちた純粋なエタノールです。内部に集まった力によって、液体の表面が常に波立っています。"
+
+#: data/mods/Magiclysm/items/alchemy_items.data.lua
+msgid "large adrenal gland"
+msgstr "大きな副腎"
 
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "An organ located above the kidneys responsible for secretion of adrenaline, cortisol, and aldosterone.  This one is huge, whether by nature or mutation."
@@ -11769,32 +11855,64 @@ msgid "An arrow composed of a sliver of orichalcum.  The arrow has a mysterious 
 msgstr "オリハルコンの小片で作られた矢です。矢尻は神秘的な輝きを放っています。放った矢がほぼ確実に地面に残りますが、イチイバルという名の弓でしか放てません。"
 
 #: data/mods/Magiclysm/items/archery.data.lua
+msgid "tangler arrow"
+msgstr "矢(捩木)"
+
+#: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a druid rune in the arrowhead.  It unleashes a storm of entangling vegetation when it strikes."
 msgstr "矢尻にドルイドのルーンの断片が入っている矢です。命中すると蔦が急成長し標的に絡まります。"
+
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "thunderclap arrow"
+msgstr "矢(雷鳴)"
 
 #: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a stormshaper rune in the arrowhead.  It trails lightning and explodes with a crash of thunder."
 msgstr "矢尻にストームシェイパーのルーンの断片が入っている矢です。稲妻の軌跡を描いて飛び、命中すると雷鳴と共に爆発します。"
 
 #: data/mods/Magiclysm/items/archery.data.lua
+msgid "avalanche arrow"
+msgstr "矢(雪崩)"
+
+#: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a earthshaper rune in the arrowhead.  It hits the target with the force of an avalanche."
 msgstr "矢尻にアースシェイパーのルーンの断片が入っている矢です。命中すると雪崩の勢いで標的を圧倒します。"
+
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "fireball arrow"
+msgstr "矢(火球)"
 
 #: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a kelvinist rune in the arrowhead.  It explodes into a firestorm."
 msgstr "矢尻にケルビニストのルーンの断片が入っている矢です。命中すると爆発して火炎の嵐を引き起こします。"
 
 #: data/mods/Magiclysm/items/archery.data.lua
+msgid "visceral arrow"
+msgstr "矢(腐食)"
+
+#: data/mods/Magiclysm/items/archery.data.lua
 msgid "A disturbing bone arrow with a fragment of a biomancer rune in the arrowhead.  It showers its target in acid."
 msgstr "矢尻にバイオマンサーのルーンの断片が入っている、不穏な骨の矢です。命中すると酸が飛び散ります。"
+
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "sparking arrow"
+msgstr "矢(閃光)"
 
 #: data/mods/Magiclysm/items/archery.data.lua
 msgid "A metallic arrow with a fragment of a technomancer rune in the arrowhead.  It destroys electronic targets."
 msgstr "矢尻にテクノマンサーのルーンの断片が入っている金属製の矢です。命中すると電気で駆動する標的を破壊します。"
 
 #: data/mods/Magiclysm/items/archery.data.lua
+msgid "gravity arrow"
+msgstr "矢(重力)"
+
+#: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a magus rune in the arrowhead.  It reverses flight briefly after striking its target and then hits another one."
 msgstr "矢尻にメイガスのルーンの断片が入っている矢です。標的に命中した後、向きを変えて更に別の標的に命中します。"
+
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "enervating arrow"
+msgstr "矢(衰弱)"
 
 #: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of an animist rune in the arrowhead.  It unleashes a cloud of enervating gas."
@@ -11833,12 +11951,28 @@ msgid_plural "pairs of demon chitin arm guards"
 msgstr[0] "デーモンキチンアームガード"
 
 #: data/mods/Magiclysm/items/armor.data.lua
+msgid "demonous chitin scale mail suit"
+msgstr "デーモンキチンスケイルスーツ"
+
+#: data/mods/Magiclysm/items/armor.data.lua
 msgid "A full body suit of chitin sections overlapping with each other, secured to a leather backing.  The odd irregular shapes make full coverage impossible, but at least it's made with a strong chitin.  Seems to be made more out of desperation than anything, and would benefit greatly from some underlying armor."
 msgstr "革の裏地にキチン片が重なり合った状態で貼り付けられているボディスーツです。形状が不規則なため身体を完全には覆えていませんが、少なくとも素材自体は丈夫です。絶望的な状況でなんとか作り出した防具のようですが、下地となる鎧があれば性能は大幅に改善されるでしょう。"
 
 #: data/mods/Magiclysm/items/armor.data.lua
+msgid "demon chitin armor"
+msgstr "デーモンキチンアーマー"
+
+#: data/mods/Magiclysm/items/armor.data.lua
+msgid "demonous chitin scale mail hood"
+msgstr "デーモンキチンスケイルフード"
+
+#: data/mods/Magiclysm/items/armor.data.lua
 msgid "Chitin sections overlapping with each other secured to a leather backing in the shape of a hood.  The odd irregular shapes make full coverage impossible, but at least it's made with a strong chitin.  Seems to be made more out of desperation than anything, and would benefit greatly from some underlying armor."
 msgstr "フード形の形をした革の裏地にキチン片が重なり合った状態で貼り付けられています。形状が不規則なため身体を完全には覆えていませんが、少なくとも素材自体は丈夫です。絶望的な状況でなんとか作り出した防具のようですが、下地となる鎧があれば性能は大幅に改善されるでしょう。"
+
+#: data/mods/Magiclysm/items/armor.data.lua
+msgid "demon chitin helmet"
+msgstr "デーモンキチンヘルメット"
 
 #: data/mods/Magiclysm/items/armor.data.lua
 msgid "demonous chitin scale mail gauntlets (pair)"
@@ -11973,12 +12107,24 @@ msgid "A helmet made from incredibly durable black dragonscale, held together wi
 msgstr "非常に丈夫な竜の鱗と皮で作られた、黒い兜です。バイザーは上がっています。"
 
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
+msgid "black dragonhide helmet"
+msgstr "黒竜皮ヘルメット"
+
+#: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A helmet made from very durable black dragonhide.  It protects your head well, but doesn't cover your face."
 msgstr "非常に丈夫な竜の皮で作られた、黒い兜です。頭をしっかり保護しますが、顔面は覆われていません。"
 
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
+msgid "black dragonscale armor"
+msgstr "黒竜鱗アーマー"
+
+#: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A full suit of incredibly durable black dragon scale mail.  It comes with all the accoutrements that cover your torso, legs, and arms, with the benefit of being very light and flexible."
 msgstr "非常に丈夫な竜の鱗で作られた、一揃いの黒い鎧です。腹部、脚部、腕部を覆う副装具がセットになっており、非常に軽量で柔軟性にも優れています。"
+
+#: data/mods/Magiclysm/items/black_dragon_items.data.lua
+msgid "black dragonhide armor"
+msgstr "黒竜皮アーマー"
 
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A full suit of very durable black dragonhide armor.  It comes with all the accoutrements that cover your torso, legs, and arms, with the benefit of being very light and flexible."
@@ -12037,6 +12183,10 @@ msgstr "非常に丈夫な竜の鱗で作られた、一揃いの大きな黒い
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A massive full suit of very durable black dragonhide armor.  It comes with all the accoutrements that cover your torso, legs, and arms; sized to fit even the strangest of bodies."
 msgstr "非常に丈夫な竜の皮で作られた、一揃いの大きな黒い鎧です。腹部、脚部、腕部を覆う副装具がセットになっています。変異した体形にもフィットするサイズです。"
+
+#: data/mods/Magiclysm/items/black_dragon_items.data.lua
+msgid "dragonhide backpack"
+msgstr "黒竜皮バックパック"
 
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A custom-built backpack.  Made of very durable dragon leather and carefully crafted to hold as much stuff as possible."
@@ -12407,16 +12557,32 @@ msgid "You feel a surge of power as the syringe deposits the sludge inside your 
 msgstr "注射器から体内に粘液が注入されると、力が漲ってきました。"
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "owlbear egg"
+msgstr "卵(オウルベア)"
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "This egg laid by an owlbear seems almost indistinguishable from a large rock until you touch it and can feel the warm glow of potential life energy from within.  It's hard to believe that an owlbear could grow so quickly from something so small.  Perhaps you could carefully crack it open to get at the liquid golden goodness inside."
 msgstr "触れてみないとほとんど大岩と見分けがつかないような姿の、オウルベアが持っていた卵です。潜在的な生命エネルギーが放つ暖かい輝きを、内部から感じ取れます。この程度の大きさのタマゴから生まれるオウルベアが、あれほど急速に成長するとは信じられません。慎重に割り開けば、中に入っている黄金色の素晴らしい滋味にありつけるかもしれません。"
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "aenorhi egg"
+msgstr "卵(アエノール)"
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "A large egg laid by an aenor.  You could feed a lot of people with this."
 msgstr "アエノールが産んだ大きな卵です。一つだけで何人分もの食料になりそうです。"
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "owlbear egg yolk"
+msgstr "オウルベアの卵黄"
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "The liquid innards of an owlbear egg.  Good eating."
 msgstr "オウルベアの卵の中に入っていた液状の卵黄です。素晴らしい食材です。"
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "hairball"
+msgstr "毛玉"
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "A big, ugly ball of animal spit and licked-off hairs.  Don't swallow it."
@@ -12430,6 +12596,10 @@ msgstr[0] "竜の肉"
 #: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "The meat from a slain dragon.  It does not seem to respond to cooking the same way as other meat, making it obvious that it still retains some magical properties."
 msgstr "ドラゴンを倒して得た肉です。他の肉のようには調理できず、明らかに何か魔法の力を秘めているようです。"
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "scream mushroom"
+msgstr "サケビタケ"
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "The mushrooms harvested from a dead shrieker.  Could be used in potions."
@@ -12895,6 +13065,10 @@ msgid "A well-made pair of old-fashioned pants, made of silvery iridescent mater
 msgstr "銀色の光沢をもつ生地を使った、出来のいい昔ながらのズボンです。履き心地は絶妙ですが、ポケットはありません。パラボラウールを使っているため、周囲の景色や存在しないはずのものが時折表面にぼんやりと映ります。まるで本物の海賊のような、華やかで魅惑的な衣装です。"
 
 #: data/mods/Magiclysm/items/enchanted_clothes.data.lua
+msgid "parabolan wool blouse"
+msgstr "パラボラブラウス"
+
+#: data/mods/Magiclysm/items/enchanted_clothes.data.lua
 msgid "A loose silvery iridescent blouse in a style most often associated with pirates and renfaires.  It shimmers as you look at it.  Made of parabolan wool, it sometimes dimly shows reflections of things here and not."
 msgstr "海賊や中世風のコスプレでよく見かけるスタイルの、銀色の光沢がキラキラと輝いているようにも見える、ゆったりとしたブラウスです。パラボラウールを使っているため、周囲の景色や存在しないはずのものが時折表面にぼんやりと映ります。"
 
@@ -12908,12 +13082,24 @@ msgid "A well-made pair of old-fashioned pants, made of silvery iridescent mater
 msgstr "銀色の光沢をもつ生地を使った、出来のいい昔ながらのズボンです。履き心地は絶妙ですが、ポケットはありません。見れば見るほどキラキラと輝きを放つデザインです。パラボラウールを使っているため、周囲の景色や存在しないはずのものが時折表面にぼんやりと映ります。"
 
 #: data/mods/Magiclysm/items/enchanted_clothes.data.lua
+msgid "parabolan wool gambeson"
+msgstr "パラボラギャンベソン"
+
+#: data/mods/Magiclysm/items/enchanted_clothes.data.lua
 msgid "A padded greatcoat assembled by quilting rarely available iridescent wool that was intended as standalone armor, this is half the thickness of a historical gambeson due to the quality of its material.  Famed for its resistance to arrows in olden times, one might wonder how effective it might be against modern projectiles."
 msgstr "滅多に入手できない玉虫色に輝く羊毛をキルト加工して作った、中綿入りのグレートコートです。他の防具と重ねずに用いることが想定されていますが、素材の品質が高いため、伝統的なギャンベソンの半分ほどの厚さしかありません。矢に対する耐性で古来より有名でしたが、現代の遠距離武器に対してどれだけ効果があるのか怪しいものです。"
 
 #: data/mods/Magiclysm/items/enchanted_clothes.data.lua
+msgid "thin-sleeved parabolan wool gambeson"
+msgstr "薄袖パラボラギャンベソン"
+
+#: data/mods/Magiclysm/items/enchanted_clothes.data.lua
 msgid "A thick iridescent wool greatcoat famed for its resistance to arrows in olden times.  Compared to conventional wool, this is much lighter and less warm.  The sleeves are a lot thinner for flexibility and it drapes below your legs, providing additional protection there."
 msgstr "古来より矢に強いことで有名だった、玉虫色に輝く厚いウール製のグレートコートです。一般的なウールに比べて保温性では劣りますが、非常に軽いです。防具の柔軟性向上のために袖の部分が非常に薄くなっており、裾を長く垂らすことで脚の防御力を高めています。"
+
+#: data/mods/Magiclysm/items/enchanted_clothes.data.lua
+msgid "sleeveless parabolan wool gambeson"
+msgstr "袖無しパラボラギャンベソン"
 
 #: data/mods/Magiclysm/items/enchanted_clothes.data.lua
 msgid "A thick iridescent wool surcoat famed for its resistance to arrows in the olden times.  Compared to conventional wool, this is much lighter and less warm.  It drapes below your legs, providing additional protection there, and it lacks sleeves entirely."
@@ -13072,6 +13258,10 @@ msgid "This is a small glass box that contains a spider that diligently works da
 msgstr "内部でクモが昼夜を問わず熱心に糸を紡いでいる、小さなガラス製の箱です。作られた糸は取り出して利用できます。"
 
 #: data/mods/Magiclysm/items/enchanted_misc.data.lua
+msgid "91/30 Boreal clip"
+msgstr "クリップ(.308口径/ﾓｼﾝ･ﾅｶﾞﾝM1891-30ﾎﾞﾚｱﾙ)"
+
+#: data/mods/Magiclysm/items/enchanted_misc.data.lua
 msgid "A tiny piece of grooved metal designed to allow a shooter to quickly load a bolt-action rifle."
 msgstr "ボルトアクションライフルの弾薬を素早く装填できるように設計された、溝形の小さな金属部品です。"
 
@@ -13094,6 +13284,10 @@ msgid "These beautifully-made enchanted flintlock pistols were specially made fo
 msgstr "フランスの海兵隊に所属する若い御曹子のために特別に作られた、魔法の力が込められた美しいフリントロックピストルです。魔法によって現在もかつてと同じ威力を維持している、非常に希少な家宝です。"
 
 #: data/mods/Magiclysm/items/enchanted_ranged.data.lua
+msgid "gunblade"
+msgstr "ショットガン(12ga/ｶﾞﾝﾌﾞﾚｰﾄﾞ)"
+
+#: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 msgid "Constructed similarly to a falcata, this forward-sloping blade has a short-barrel pump shotgun attached to the blade's spine for finishing blows or a first strike."
 msgstr "ファルカタのような形状の湾曲したブレードの背には、とどめの一撃もしくは先制攻撃に用いる銃身の短いポンプアクション式ショットガンが取り付けられています。"
 
@@ -13105,6 +13299,10 @@ msgstr[0] "ライフル(.308口径/ﾓｼﾝ･ﾅｶﾞﾝM1891-30ﾎﾞﾚｱ�
 #: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 msgid "A modernized version of the Mosin-Nagant 1891/30 by Cannith Industries, chambered in 7.62x51 NATO.  The barrel is enchanted to give bullets a minor freezing property."
 msgstr "カニス・インダストリーズが製作した、7.62x51mmNATO弾を装填するモシン・ナガン1891/30の近代化モデルです。銃身には弾丸に若干の凍結特性を与える魔法が込められています。"
+
+#: data/mods/Magiclysm/items/enchanted_ranged.data.lua
+msgid "sharpened bone"
+msgstr "尖った骨"
 
 #: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 msgid "A sharp bone, you wonder why someone had the trouble to make this."
@@ -13448,6 +13646,10 @@ msgid "A golden ring that greatly reduces your need to eat, drink, or sleep whil
 msgstr "着用していると生命維持に必要な飲食や睡眠の量が大幅に軽減される金の指輪です。効果を得るには丸一日着用している必要があり、空腹感は全く軽減されません。"
 
 #: data/mods/Magiclysm/items/enchanted_unarmed.data.lua
+msgid "flaming fist"
+msgstr "炎の拳"
+
+#: data/mods/Magiclysm/items/enchanted_unarmed.data.lua
 msgid "A heavy metal guard that covers the fist and increases striking power, with stout padding underneath to protect the wearers hand.  It has been enchanted to emit dark magical flames that only harm enemies."
 msgstr "拳を覆って打撃力を高める、鋼鉄製の武具です。着用者の手を保護するために、裏面には頑丈なパッドが入っています。敵のみにダメージを与える暗黒の炎を放つ魔法がかかっています。"
 
@@ -13551,8 +13753,16 @@ msgid "This is a wicked spear/halberd hybrid entirely created of bone."
 msgstr "槍やハルバードに似た、骨から作られた邪悪な武器です。"
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "Woodbow"
+msgstr "森の弓"
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A magically conjured ornate recurve bow of solid flexible wood.  A matching conjured wooden arrow appears when you draw the string back for firing."
 msgstr "頑丈で柔軟な木に凝った装飾が施された、魔法の力を秘めた弓です。弓を引き絞ると対応する木の矢が生成されます。"
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "Woodquiver"
+msgstr "森の矢筒"
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A magically conjured quiver, marvelously light and easy to wear despite the arrows it holds."
@@ -13563,8 +13773,16 @@ msgid "A magically conjured quiver, marvelously light and easy to wear despite t
 msgstr "魔法の力で生み出された矢筒です。矢が入っているにもかかわらず、驚くほど軽く邪魔になりません。呪文に習熟したことで強化されています。"
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "nature's arrow"
+msgstr "森の矢"
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A magically conjured arrow made of twisted wood."
 msgstr "捻じれた木でできた魔法の矢です。"
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "twisted wooden arrow"
+msgstr "捻じれた矢"
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A arrow that looks more like it was grown than carved.  Despite that, it flies straight and true.  It explodes into a mass of entangling vegetation when it hits its target."
@@ -13668,6 +13886,10 @@ msgstr[0] "極光の甲殻"
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A sturdy shell that wraps your body, granting a sturdy defense."
 msgstr "全身を頑丈な甲殻で包み込み、防御力を向上させます。"
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "ethereal pocket"
+msgstr "霊体ポケット"
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A small ethereal pocket located under your left arm.  You can store your potions here, but it seems it has no real limitations."
@@ -13790,6 +14012,10 @@ msgid "Parabolan wool yarn; could be used to knit iridescent wool clothing."
 msgstr "パラボラウールの織糸です。玉虫色に輝く羊毛製の衣類を編むのに使えます。"
 
 #: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
+msgid "philosopher's flower"
+msgstr "賢者の花"
+
+#: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
 msgid "A fractal corolla winds inward in mathematical harmony, reflecting beauty in its ideal form."
 msgstr "リング状に連なった花は、数学的な調和を保った理想的な美しいフラクタル形状を作っています。"
 
@@ -13830,12 +14056,24 @@ msgid "Stalks cut from a golden reed.  They have a strong, spiced aroma."
 msgstr "黄金の葦から切り出した茎です。スパイシーな強い香りがします。"
 
 #: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
+msgid "wood barnacle"
+msgstr "バーナクルウィードの莢"
+
+#: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
 msgid "Heavy wooden shells surrounding a diminutive white fruit."
 msgstr "硬い木質の莢の中には、小さな白い実が入っています。"
 
 #: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
+msgid "dragonail"
+msgstr "ドラゴンネイルの棘"
+
+#: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
 msgid "Knife sharp thorns from a dragonail bush.  Eating them raw would be a dangerous challenge."
 msgstr "ドラゴンネイルの茂みから採取した、ナイフのように鋭い棘です。生で食べるのは止めた方がよさそうです。"
+
+#: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
+msgid "moly tuber"
+msgstr "モーリュの根茎"
 
 #: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
 msgid "The black root of a moly plant, extracted from the ground through great effort.  Rumored to grant protection to those who consume it."
@@ -13916,6 +14154,10 @@ msgstr "黒く薄い竜の鱗です。チタンのように頑丈で、小口径
 #: data/mods/Magiclysm/items/mana_crystals.data.lua
 msgid "Some crystallized mana.  This can be reloaded into rechargeable mana crystals, but can never be unloaded."
 msgstr "結晶化したマナです。マナクリスタルに充填できますが、一度充填すると元に戻せません。"
+
+#: data/mods/Magiclysm/items/mana_crystals.data.lua
+msgid "small mana crystal"
+msgstr "マナクリスタル"
 
 #: data/mods/Magiclysm/items/mana_crystals.data.lua
 msgid "This is a small mana crystal specifically designed to be attached to wand tips."
@@ -14150,6 +14392,226 @@ msgstr "マナが注入された、星のように輝くマイヅルソウの実
 msgid "bulette plating"
 msgstr "装甲板(ブレイ)"
 
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "As you intone the final words of the spell, you wait for the change, but nothing happens.  You must need more practice."
+msgstr "呪文の最後の言葉を発して変化を待ちましたが、何も起こりません。もっと練習する必要があります。"
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "You intone the final words of the spell, but without the proper conditions being fulfilled it has no effect."
+msgstr "呪文の最後の言葉を発しましたが、適切な条件が満たされていないため何も起きませんでした。"
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "You do not have enough mana to fuel your searing footsteps!"
+msgstr "マナが不足しており、燃え盛る足跡を残すことができません！"
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Grab Item"
+msgstr "アイテムを掴む"
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Pick up an item and pull it to you"
+msgstr "アイテムを掴んで引き寄せる"
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Pull Creature"
+msgstr "モンスターを引き寄せる"
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Target a creature and pull it toward you"
+msgstr "標的のモンスターを掴んで引き寄せる"
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "As you make the gestures and recite the incantation, a brief glow fills your surroundings."
+msgstr "身振りと共に呪文を唱えると、周囲が一瞬だけ輝きました。"
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "You shout out the word of recall and suddenly you are somewhere else."
+msgstr "呪文を唱えると、一瞬で別の場所に来ていました。"
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Your ley lines flare up!"
+msgstr "内なるレイラインが燃え上がりました！"
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "The air around you suddenly shimmers with a lambent glow."
+msgstr "周囲の空気が突然明るく輝きました。"
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "As you complete the incantation, your mana-leech shackle becomes loose and inert.  It won't stop you from casting spells anymore."
+msgstr "巻物を使うと、マナ消耗の枷が緩んで不活性化しました。これで自由に呪文を詠唱できます。"
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "You are not wearing a mana-leech shackle, so this spell wouldn't do anything for you."
+msgstr "マナ消耗の枷の影響を受けていないため、この魔法を使用しても何の意味もありません。"
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Your whole body pulses in time with the raging storm."
+msgstr "荒れ狂う嵐と同期するように全身が脈打ちました。"
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "The beetles come swiftly, bearing some mushrooms."
+msgstr "キノコを抱えたクワガタが勢いよく飛んできました。"
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "You feel an insane pain, as your soul is pulled off, out of your body.  Second later, your mind were pulled somewhere else, in the place you visit before."
+msgstr "魂が肉体から引き剥がされるような、気が狂いそうな苦痛を感じました。数秒後、以前訪れたことがある場所に心を引きずり込まれました。"
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Your bond with the stag beetle fades.  Another can answer the call now."
+msgstr "前回のクワガタの召喚からしばらく時間が経ちました。今なら他のクワガタを召喚できます。"
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "The stag beetle arrives, it is massive and powerful.  It can be used to carry you and your belongings so long as you have a wildwood rune and the skill to ride it."
+msgstr "頑強で巨大なクワガタがやってきました。原始の森のルーンと騎乗の技術があれば、クワガタを移動や荷物の運搬に活用できます。"
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "The wildwood beetle makes its call.  You feel something large coming, and it is coming fast."
+msgstr "原始の森のクワガタ球が音を立てました。何か大きなものが、高速でこちらへ向かってくるのを感じます。"
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "The wildwood beetle makes its call, but only some small beetles respond.  They'll bring you a small gift."
+msgstr "原始の森のクワガタ球が音を立てると、小さなクワガタが返事をしました。ささやかな贈り物を持ってきてくれるようです。"
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Call stag beetle for riding"
+msgstr "騎乗用クワガタ召喚"
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Call a stag beetle for riding.  Will respond if you haven't called for one in awhile."
+msgstr "騎乗用のクワガタを召喚します。前回の召喚からしばらく経っていれば成功します。"
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Call beetles for foraging"
+msgstr "採集用クワガタ召喚"
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Call local beetles to forage hidden areas around you."
+msgstr "クワガタを呼び出して、食料を採集させます。"
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "Without a direct connection to the living earth, the spell fails."
+msgstr "大地から離れた場所では呪文が効果を発揮しません。"
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "As you break your connection to the living earth, your magical senses fade away."
+msgstr "大地との繋がりが断ち切られ、超常的な感覚も消えました。"
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You must be on the living earth to use Earth Gate."
+msgstr "地中に身を沈めるには、むき出しの大地にいる必要があります。"
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "Select nearby earth to gate to."
+msgstr "転移のための隣接するむき出しの大地を選択してください。"
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You sink into the earth and re-emerge nearby."
+msgstr "地中に沈み込み、別の場所から現れました。"
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You must select a patch of earth to transport to."
+msgstr "むき出しの大地がある転移先を指定する必要があります。"
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "Select diggable ground."
+msgstr "穴掘可能な地形を選択してください。"
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "The magic simply does not take hold.  The item cannot be repaired, even with sorcery."
+msgstr "魔法が素材にまったく定着しません。このアイテムは魔法を使っても修復できません。"
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "As you complete the spell, the earth parts beneath you and you sink down into the stone."
+msgstr "呪文を詠唱すると足下の大地が裂け、肉体が地中に沈みました。"
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "As you nearly complete the spell, you stop in your tracks.  There's something odd about the ground below you, and sinking into it would be too dangerous."
+msgstr "呪文を唱え終える直前で中断しました。この位置の地下に何か異物があり、そのまま沈み込むのは非常に危険です。"
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You must be standing on the living earth to sink into the stone!"
+msgstr "地中に身を沈めるには、むき出しの大地にいる必要があります。"
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "As you recite the words of release, you feel yourself rising until you stand in the clear air once again."
+msgstr "解放の呪文を唱えると、肉体が地中から湧き上がり、再び澄んだ空気の中に戻ってきました。"
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "Part of your body and soul were divorced."
+msgstr "魂と肉体を分割しました。"
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "With an internal twist, you're suddenly back on the island."
+msgstr "内なる理の乱れによって、突然島に戻ってしまいました。"
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "You briefly see the familiar sights of the floating island before you feel a wrenching sensation and you're suddenly back on the surface.  Whatever powers have put you in this situation must not be happy with you trying to circumvent the rules."
+msgstr "よく知る浮島の光景が一瞬見えたかと思うと、身を引き裂かれるような感覚に襲われ、突然地表に戻ってしまいました。今の状況の元凶と思しき存在は、ルールの逸脱を快く思っていないようです。"
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "As you come out of the darkness and the cold and see the surface, you feel a sudden wrenching sensation.  Pain washes over your entire body as your vision goes red, and the air burns as you take in a ragged breath.  The powers behind your situation are not happy at your attempt to circumvent their rules."
+msgstr "暗闇と冷気を抜けて地上が一瞬見えたかと思うと、身を引き裂かれるような感覚に襲われました。全身に激痛が走り、視界は赤く染まり、焼け付くように熱い空気を吸い込もうとすると息が乱れます。今の状況の元凶と思しき存在は、ルールの逸脱を快く思っていないようです。"
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "You gain a sudden burst of speed!"
+msgstr "速度が急激に上昇しました！"
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "Burning your soul before it healed only resulted in some damage to your body."
+msgstr "魂が癒される前に再び燃焼させても、肉体にダメージを受けるだけです。"
+
+#: data/mods/Magiclysm/logic/forge_and_item_auras.lua
+msgid "MANUALLY FINDING THE FORGE AS A FALLBACK (PRESS SPACE)."
+msgstr "代替措置として驚異の炉を手動で検索しています。(スペースキーを押してください)"
+
+#: data/mods/Magiclysm/logic/forge_and_item_auras.lua
+msgid "As you recite the incantation the scroll burns away in your hands.  And in the blink of an eye you are suddenly somewhere else."
+msgstr "呪文を唱えると瞬く間に別の場所に転移し、持っていた巻物が燃え尽きました。"
+
+#: data/mods/Magiclysm/logic/forge_and_item_auras.lua
+msgid "You need to be able to see, read, and speak to recite the incantation."
+msgstr "呪文を詠唱するには視覚、識字能力、発声能力が必要です。"
+
+#: data/mods/Magiclysm/logic/forge_and_item_auras.lua
+msgid "As you recite the incantation the runes on the scroll begin to shift.  And in the blink of an eye you are suddenly somewhere else."
+msgstr "呪文を唱えると巻物に書かれたルーン文字が動き始め、そしていつの間にか、別の場所に転移していました。"
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "Your wings carry you upward."
+msgstr "翼を羽ばたかせて上昇しました。"
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "You cannot fly up with a ceiling above you!"
+msgstr "天井が邪魔で上昇できません！"
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "As you approach civilization, your spell fades."
+msgstr "文明に近付くと魔法の効果が消えました。"
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "As you leave the water, your spell fades."
+msgstr "水の地形から出ると魔法の効果が消えました。"
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "You must be standing on water to cast Water Strider's Walk"
+msgstr "ウォーター・ストライダーズ・ウォークを詠唱するには水上にいる必要があります。"
+
+#: data/mods/Magiclysm/logic/shapeshift_and_species.lua
+msgid "Your body fills with demonic power!"
+msgstr "肉体が悪魔の力で満たされました！"
+
+#: data/mods/Magiclysm/logic/shapeshift_and_species.lua
+msgid "You are already enormous--the spell cannot make you any larger!"
+msgstr "肉体は既に巨大です。呪文でこれ以上大きくすることはできません。"
+
+#: data/mods/Magiclysm/logic/shapeshift_and_species.lua
+msgid "It wasn't easy being green."
+msgstr "緑でいるのは簡単ではありません。"
+
+#: data/mods/Magiclysm/logic/shapeshift_and_species.lua
+msgid "Your ravenfolk traits have been updated."
+msgstr "レイヴンフォークの特質が更新されました。"
+
 #: data/mods/Magiclysm/materials.lua
 msgid "Arcane Skin"
 msgstr "魔法の皮"
@@ -14264,8 +14726,16 @@ msgid "You are unseen in between of the sand that cover you."
 msgstr "全身を砂塵で覆われており、視認されない状態です。"
 
 #: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
+msgid "acid resistance aura"
+msgstr "オーラ(耐酸)"
+
+#: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
 msgid "An all-encompassing, invisible layer of protection against acid."
 msgstr "酸に対する耐性を付与する透明な保護膜です。"
+
+#: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
+msgid "greater acid resistance aura"
+msgstr "オーラ(強耐酸)"
 
 #: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
 msgid "aura of repelling arc"
@@ -14275,6 +14745,10 @@ msgstr[0] "オーラ(電撃)"
 #: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
 msgid "An invisible aura that strikes melee attackers with arcs of electricity."
 msgstr "近接攻撃してきた敵を電撃で攻撃する、目に見えないオーラです。"
+
+#: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
+msgid "impact sling"
+msgstr "インパクトスリング"
 
 #: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
 msgid "A leather sling, quivering with energy when in your palm to the point of almost tearing.  A pebble appears when you begin spinning it."
@@ -16683,6 +17157,30 @@ msgstr "マナタッチ"
 #: data/mods/Magiclysm/mutation_categories.lua
 msgid "Your ley lines surge with mana and power."
 msgstr "内なるレイラインからマナと力があふれ出しています。"
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "%1$s's thorny brambles bite into their attacker."
+msgstr "%1$sの棘だらけの茨が反撃を繰り出しました。"
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "Thorns tear at your opponent as they strike you."
+msgstr "攻撃を受け、棘によって反撃しました！"
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "%1$s's body arcs electricity from the wound."
+msgstr "%1$sの傷口から電撃が迸りました。"
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "Electricity arcs out from where you've been hit."
+msgstr "攻撃を受けた部分から電撃が迸りました。"
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "%1$s's body is enveloped in a bright glare."
+msgstr "%1$sの肉体から眩い光が放射されました。"
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "A brilliant light radiates from where you've been hit."
+msgstr "攻撃を受けた部分から眩い光が放射されました！"
 
 #: data/mods/Magiclysm/mutations/magic_classes/attunements.data.lua
 msgid "Artificer"
@@ -19609,6 +20107,38 @@ msgstr "ﾃｸﾉﾛｼﾞｽﾄ"
 msgid "healer"
 msgstr "ﾋｰﾗｰ"
 
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "shapeshifting (forest king)"
+msgstr "肉体変化の鍛錬(森林の王者)"
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "Practice the druidic art of shapeshifting into a bear.  Once you've mastered that, "
+msgstr "ドルイドが使うクマへの変身術を鍛錬します。完璧にこなせるようになったら、仕上げとして関連する儀式を実行しましょう。"
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "shapeshifting (stalking hunter)"
+msgstr "肉体変化の鍛錬(忍び寄る捕食者)"
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "Practice the druidic art of shapeshifting into a cougar."
+msgstr "ドルイドが使うピューマへの変身術を鍛錬します。完璧にこなせるようになったら、仕上げとして関連する儀式を実行しましょう。"
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "shapeshifting (swift runner)"
+msgstr "肉体変化の鍛錬(軽やかな走り手)"
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "Practice the druidic art of shapeshifting into a deer."
+msgstr "ドルイドが使うシカへの変身術を鍛錬します。完璧にこなせるようになったら、仕上げとして関連する儀式を実行しましょう。"
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "shapeshifting (soaring wings)"
+msgstr "肉体変化の鍛錬(舞い上がる双翼)"
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "Practice the druidic art of shapeshifting into a raven."
+msgstr "ドルイドが使うワタリガラスへの変身術を鍛錬します。完璧にこなせるようになったら、仕上げとして関連する儀式を実行しましょう。"
+
 #: data/mods/Magiclysm/professions.data.lua
 msgctxt "profession_female"
 msgid "Would-be Wizard"
@@ -20748,6 +21278,54 @@ msgctxt "start_name"
 msgid "Exiled"
 msgstr "亡命先国"
 
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "ritual of the forest king"
+msgstr "肉体変化の儀式(森林の王者)"
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "With your new mastery of transformation, finalize the attunement of the form of the forest king."
+msgstr "森林の王者に姿を変える術を習得します。"
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "You've successfully mastered the art of transforming into a bear."
+msgstr "クマに変身する術を習得しました。"
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "ritual of the stalking hunter"
+msgstr "肉体変化の儀式(忍び寄る捕食者)"
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "With your new mastery of transformation, finalize the attunement of the form of the stalking hunter."
+msgstr "忍び寄る捕食者に姿を変える術を習得します。"
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "You've successfully mastered the art of transforming into a cougar."
+msgstr "ピューマに変身する術を習得しました。"
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "ritual of the swift runner"
+msgstr "肉体変化の儀式(軽やかな走り手)"
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "With your new mastery of transformation, finalize the attunement of the form of the swift runner."
+msgstr "軽やかな走り手に姿を変える術を習得します。"
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "You've successfully mastered the art of transforming into a deer."
+msgstr "シカに変身する術を習得しました。"
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "ritual of the soaring wings"
+msgstr "肉体変化の儀式(舞い上がる双翼)"
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "With your new mastery of transformation, finalize the attunement of the form of the soaring wings."
+msgstr "舞い上がる双翼に姿を変える術を習得します。"
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "You've successfully mastered the art of transforming into a raven."
+msgstr "ワタリガラスに変身する術を習得しました。"
+
 #: data/mods/Magiclysm/skills.lua
 msgid "Your skill in the arcane.  Represents magic theory and all that entails.  A higher skill increases how quickly you can learn spells, and decreases their spell failure chance.  You learn this skill by studying books or spells."
 msgstr "魔法の理論とそれに伴うあらゆる技術に関連した、神秘的な呪文のスキルです。レベルが高いほど呪文の拾得速度が上昇し、呪文失敗の確率が減少します。魔法に関する本を読み、呪文を研究することでレベルが上昇します。"
@@ -21236,6 +21814,18 @@ msgstr "湖畔の隠れ家"
 #: data/mods/Magiclysm/start_locations.data.lua
 msgid "Last Mage on Earth Shelter"
 msgstr "魔法使いの隠れ家"
+
+#: data/mods/Magiclysm/stepped_recipes.lua
+msgid "Calcinate the mana"
+msgstr "マナを熱分解する"
+
+#: data/mods/Magiclysm/stepped_recipes.lua
+msgid "Alchemical purification"
+msgstr "錬金術による精製"
+
+#: data/mods/Magiclysm/stepped_recipes.lua
+msgid "Focus the mana"
+msgstr "マナを集中させる"
 
 #: data/mods/Magiclysm/techniques.data.lua
 msgid "The Great Divide"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:32\n"
+"PO-Revision-Date: 2026-12-23 16:25\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -588,6 +588,40 @@ msgstr "心の奥底、無意識の縁に、刃の束でできているかのよ
 msgid "You fell forever into the dark chasm…"
 msgstr "暗黒の深淵へと永久に落ちていきました..."
 
+#: data/mods/Isolation-Protocol/conditional_enchantments.lua
+msgid "The Backup"
+msgstr "バックアップ"
+
+#: data/mods/Isolation-Protocol/conditional_enchantments.lua
+msgid "We have a situation here."
+msgstr "緊急事態に直面しています。"
+
+#: data/mods/Isolation-Protocol/conditional_enchantments.lua
+msgid "OH you aren't getting away with that."
+msgstr "ええと、後できっと助けに来るから。"
+
+#: data/mods/Isolation-Protocol/conditional_enchantments.lua
+msgid "Ancient vow"
+msgstr "古代の誓い"
+
+#: data/mods/Isolation-Protocol/conditional_enchantments.lua
+msgid ""
+"Lightless monster!  I give you oblivion!\n"
+"\n"
+" Deal 15% more damage and regen 100% more stamina per turn when fighting high danger enemies."
+msgstr ""
+"光なき怪物よ！忘却の彼方へ消え去れ！\n"
+"\n"
+"危険な敵と戦闘する際、1ターンあたりの与ダメージが15%増加し、スタミナ回復量が100%追加されます。"
+
+#: data/mods/Isolation-Protocol/damage_types.lua
+msgid "ballistic"
+msgstr "銃弾"
+
+#: data/mods/Isolation-Protocol/dialogue/balthazar.lua
+msgid "You instantly collapse in pain as the machine worms its way into your mind, thankfully you lose consciousness before the agony becomes unbearable."
+msgstr "機械が脳内に侵入するや否や激痛に襲われ、その場に倒れ込みました。幸い、耐えがたい苦痛にのたうち回るよりも早く意識を失いました。"
+
 #: data/mods/Isolation-Protocol/effect_types.lua
 msgid "Rapid Healing"
 msgstr "高速治癒"
@@ -650,6 +684,34 @@ msgstr "最後の敵が倒れ、空間内の重苦しい気配が消え去りま
 msgid "Something dangerous stirs beyond the elevator doors."
 msgstr "エレベーターのドアの向こうで、何か危険なものが動き回っています。"
 
+#: data/mods/Isolation-Protocol/enchantment_variables.lua
+msgid "Always on the clock."
+msgstr "いつだって仕事中です。"
+
+#: data/mods/Isolation-Protocol/enchantment_variables.lua
+msgid "Active Combat Interface"
+msgstr "戦闘インターフェース起動"
+
+#: data/mods/Isolation-Protocol/enchantment_variables.lua
+msgid "You have asked Balthazar to directly control you in combat."
+msgstr "バルタザールに対し、戦闘中に直接肉体を操るよう要請しました。"
+
+#: data/mods/Isolation-Protocol/enchantments.lua
+msgid "Scion of the Dreaming City"
+msgstr "夢想都市の末裔"
+
+#: data/mods/Isolation-Protocol/enchantments.lua
+msgid "Your people may be gone, but you survive."
+msgstr "同胞は滅びたようですが、ただ一人生き延びました。"
+
+#: data/mods/Isolation-Protocol/enchantments_character_state.lua
+msgid "Assassin's Drive"
+msgstr "殺戮駆動"
+
+#: data/mods/Isolation-Protocol/enchantments_character_state.lua
+msgid "Hey man, it's just business."
+msgstr "仕方がない、これも仕事だ。"
+
 #: data/mods/Isolation-Protocol/furniture.data.lua
 msgid "This is the control face for an elevator.  You could press the appropriate button to take you to your choice of floor."
 msgstr "エレベーターの操作パネルです。ボタンを押すと対応した階層に移動できます。"
@@ -699,6 +761,10 @@ msgid "Pan magazine pouches."
 msgstr "皿形弾倉用のポーチです。"
 
 #: data/mods/Isolation-Protocol/items/unique_items.data.lua
+msgid "remediator kinetic mantle"
+msgstr "レメディエーター機動外套"
+
+#: data/mods/Isolation-Protocol/items/unique_items.data.lua
 msgid "Lewis gun Mk.III XE"
 msgid_plural "Lewis gun Mk.III XEs"
 msgstr[0] "ライフル(.30-06口径/ﾙｲｽ軽機関銃Mk.III XE)"
@@ -724,6 +790,10 @@ msgstr "通常"
 #: data/mods/aftershock_exoplanet/items/gun/voltaic.data.lua
 msgid "grip"
 msgstr "銃把"
+
+#: data/mods/Isolation-Protocol/items/unique_items.data.lua
+msgid "Lewis gun 47-round magazine"
+msgstr "弾倉(.30-06口径/ﾙｲｽ軽機関銃/47発)"
 
 #: data/mods/Isolation-Protocol/items/unique_items.data.lua
 msgid "The top mounted pan magazine of a Lewis machine gun.  It's a bit of a hassle to reload, but it's a lot of firepower in a relatively portable package."
@@ -753,8 +823,16 @@ msgid "A complex sling designed to carry a repeating crossbow while keeping it r
 msgstr "リピーティングクロスボウをいつでも使える状態で持ち運ぶための、複雑な構造のスリングです。胴に掛ける作りになっており、収納したクロスボウを素早く取り出して照準を合わせることができます。"
 
 #: data/mods/Isolation-Protocol/items/unique_items.data.lua
+msgid "blackwood bolt"
+msgstr "ボルト(黒檀/ﾎﾞﾄﾞｷﾝ)"
+
+#: data/mods/Isolation-Protocol/items/unique_items.data.lua
 msgid "A bodkin bolt expertly carved from blessed blackwood.  Traces of its former power still linger."
 msgstr "祝福された黒檀を丁寧に削って作った、先端が針状に尖ったボルトです。かつての力の痕跡が今も残っています。"
+
+#: data/mods/Isolation-Protocol/items/unique_items.data.lua
+msgid "tattered cloak"
+msgstr "ぼろぼろのクローク"
 
 #: data/mods/Isolation-Protocol/items/unique_items.data.lua
 msgid "The cloak of an imperial envoy, depicting a star chart in gold thread.  It's terribly worn and frayed."
@@ -774,8 +852,24 @@ msgid "A suit of armor worn down by an endless journey.  Only its sturdiest part
 msgstr "終わりのない旅の過程で磨り減った鎧です。特に頑丈なパーツだけが現在も残っています。"
 
 #: data/mods/Isolation-Protocol/items/unique_items.data.lua
+msgid "robe of the gloaming tower"
+msgstr "薄暮の塔のローブ"
+
+#: data/mods/Isolation-Protocol/items/unique_items.data.lua
 msgid "A black robe fading into dark blue at the hem, indicating your status as one of the Arch-wizards of the Dreaming City."
 msgstr "裾の周りに濃い青色のグラデーションが掛かっている黒色のローブです。夢想都市の高位魔術師を象徴する装いです。"
+
+#: data/mods/Isolation-Protocol/logic/balthazar.lua
+msgid "You convulse violently as Balthazar tears you from the jaws of death."
+msgstr "バルタザールに死の淵から連れ戻され、激しく痙攣しました。"
+
+#: data/mods/Isolation-Protocol/logic/isolation_core.lua
+msgid "You cannot flee from the abomination."
+msgstr "忌まわしい怪物から逃げることはできません。"
+
+#: data/mods/Isolation-Protocol/logic/isolation_core.lua
+msgid "Oh ho!  Then come as close as you like."
+msgstr "ほう！向かって行くのですね。"
 
 #: data/mods/Isolation-Protocol/mod.lua
 msgid "Isolation Protocol"

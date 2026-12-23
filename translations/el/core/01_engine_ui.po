@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:31\n"
+"PO-Revision-Date: 2026-12-23 16:24\n"
 "Last-Translator: None\n"
 "Language-Team: Greek\n"
 "Language: el\n"
@@ -220,11 +220,38 @@ msgstr "Τελευταίες Λέξεις: Ας τσιγκλήσουμε αυτ�
 msgid "A full stomach will not solve your starvation.  Give it time and eat regularly."
 msgstr "Ένα γεμάτο στομάχι δεν θα σε σώσει από τη λιμοκτονία. Δώσε χρόνο στον εαυτό σου και τρώγε τακτικά."
 
+#: src/activities/p2_social_leisure_wait.cpp
+#, c-format
+msgid "You finish training %s to level %d."
+msgstr "Ολοκληρώνετε την προπόνηση %s μέχρι το επίπεδο %d."
+
+#: src/activities/remote_vehicle_activity.cpp
+#: src/domains/iexamine/iexamine_appliances.cpp
+#: src/domains/iexamine/iexamine_ferment_keg.cpp
+#: src/domains/iexamine/iexamine_trees_traps.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Select an action"
+msgstr "Επιλέξτε μια ενέργεια"
+
 #: src/activities/repair_activity.cpp
 msgid "battery"
 msgid_plural "battery"
 msgstr[0] "μπαταρία"
 msgstr[1] "μπαταρίες"
+
+#: src/domains/character/bionic_activation.cpp
+#: src/domains/systems/bionics_activation.cpp
+msgid "Start a fire where?"
+msgstr "Πού να ανάψω φωτιά?"
+
+#: src/domains/character/char_activities_sleep.cpp
+msgid "You use your pile of clothes for warmth."
+msgstr "Χρησιμοποιείς το σωρό των ρούχων σου για ζεστασιά."
+
+#: src/domains/character/char_identity_cosmetics.cpp
+#: src/domains/creatures/monster.cpp
+msgid "armor"
+msgstr "πανοπλία"
 
 #: src/domains/character/char_social_desc.cpp
 #: src/domains/iuse/iuse_actor_repair.cpp
@@ -238,6 +265,11 @@ msgstr "Τίποτα"
 #: src/legacy_frontends/player_display.cpp
 msgid "Pain"
 msgstr "Πόνος"
+
+#: src/domains/character/character_attire_queries.cpp
+#, c-format
+msgid "<npcname> cannot swap the side on which their %s is worn."
+msgstr "<npcname> δεν μπορούν να ανταλλάξουν την πλευρά στην οποία βρίσκονται %s είναι φθαρμένο."
 
 #. ~ Key binding name
 #: src/domains/character/character_body_stomach.cpp
@@ -259,6 +291,10 @@ msgstr "Πόνος"
 #: data/raw/keybindings.json
 msgid "Cancel"
 msgstr "Άκυρο"
+
+#: src/domains/character/character_escape.cpp
+msgid "<npcname> stands up."
+msgstr "<npcname> σηκώνεται όρθιος."
 
 #: src/domains/character/effect_modifiers.cpp src/domains/combat/bonuses.cpp
 #: src/domains/combat/melee_defense_effects.cpp
@@ -303,9 +339,37 @@ msgstr "Ναι"
 msgid "No"
 msgstr "Όχι"
 
+#: src/domains/crafting/construction_complete.cpp
+msgid "You gather some sand."
+msgstr "Μάζεψες λίγη άμμο."
+
+#. ~ 1$s is monster name, 2$s bodypart in accusative
+#: src/domains/creatures/monattack_plants_fungus.cpp
+#, c-format
+msgid "The %1$s sinks several needlelike barbs into your %2$s!"
+msgstr "Ο %1$s βυθίζει πολλές κάτι σαν βελόνες μέσα στο %2$s!"
+
 #: src/domains/creatures/mtype.cpp
 msgid "Huge"
 msgstr "Τεράστιος"
+
+#: src/domains/dialogue/dialogue_tags_npc.cpp
+msgctxt "npc"
+msgid "He"
+msgstr "Αυτός"
+
+#: src/domains/dialogue/dialogue_tags_npc.cpp
+msgctxt "npc"
+msgid "She"
+msgstr "Αυτή"
+
+#: src/domains/game/do_turn.cpp src/legacy_frontends/menus/main_menu_tabs.cpp
+msgid "Delete world"
+msgstr "Διαγραφή κόσμου"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Cities"
+msgstr "Πόλεις"
 
 #. ~ Key binding name
 #: src/domains/iexamine/iexamine_appliances.cpp
@@ -315,6 +379,14 @@ msgstr "Τεράστιος"
 msgid "Get items"
 msgstr "Λήψη αντικειμένων"
 
+#: src/domains/iexamine/iexamine_trees_traps.cpp
+msgid "You fail to disarm the trap."
+msgstr "Αποτυγχάνετε να αφοπλίσετε την παγίδα."
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Dispersion modifier: "
+msgstr "Τροποποιητής διασποράς:"
+
 #. ~ Key binding name
 #: src/domains/items/pickup.cpp src/domains/systems/options_reg_general.cpp
 #: src/domains/systems/options_reg_interface.cpp
@@ -323,15 +395,242 @@ msgstr "Λήψη αντικειμένων"
 msgid "Always"
 msgstr "Πάντα"
 
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "Your wound still aches."
+msgstr "Η πληγή σου εξακολουθεί να πονάει."
+
+#: src/domains/iuse/iuse_camera.cpp src/domains/systems/memorial_logger.cpp
+msgid "He"
+msgstr "Αυτός"
+
+#: src/domains/iuse/iuse_camera.cpp src/domains/systems/memorial_logger.cpp
+msgid "She"
+msgstr "Αυτή"
+
+#: src/domains/iuse/iuse_efile.cpp src/domains/systems/options_data.cpp
+msgid "General"
+msgstr "Γενικές"
+
+#: src/domains/iuse/iuse_helpers.cpp
+msgid "bad"
+msgstr "κακό"
+
+#: src/domains/iuse/iuse_sensors_power.cpp
+msgid "Turn continuous scan on"
+msgstr "Ενεργοποιήστε τη συνεχή σάρωση"
+
+#: src/domains/map/clzones_options.cpp src/domains/systems/options_data.cpp
+#: src/domains/systems/options_reg_interface.cpp
+#: src/legacy_frontends/menus/auto_note.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup.cpp
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "False"
+msgstr "Ψευδής"
+
+#: src/domains/map/clzones_options.cpp src/domains/systems/options_data.cpp
+#: src/legacy_frontends/menus/auto_note.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup.cpp
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "True"
+msgstr "Αληθής"
+
+#: src/domains/map/gates.cpp
+#, c-format
+msgid "The %s is in the way!"
+msgstr "Το %sείναι στο δρόμο!"
+
+#: src/domains/map/map_field_contact.cpp
+msgid "The incendiary burns you!"
+msgstr "Το εμπρηστικό σε καίει!"
+
+#: src/domains/movement/movement_actors.cpp
+#, c-format
+msgid "%1$s tries to climb the %2$s but slips."
+msgstr "%1$s προσπαθεί να σκαρφαλώσει στο %2$s αλλά γλιστρά."
+
+#: src/domains/npc/npc.cpp
+msgid "Sleeping"
+msgstr "Κοιμισμένος"
+
+#: src/domains/systems/bionics_activation.cpp
+#, c-format
+msgid "You don't have the power to activate your %s."
+msgstr "Δεν έχετε τη δύναμη να ενεργοποιήσετε το δικό σας %s."
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Spring"
+msgstr "Άνοιξη"
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Summer"
+msgstr "Καλοκαίρι"
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Autumn"
+msgstr "Φθινόπωρο"
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Winter"
+msgstr "Χειμώνας"
+
+#: src/domains/systems/calendar_formatting.cpp
+msgid "Cataclysm"
+msgstr "Κατακλυσμός"
+
+#: src/domains/systems/magic_data.cpp
+msgctxt "Valid spell target"
+msgid "none"
+msgstr "κανένα"
+
+#: src/domains/systems/memorial_logger.cpp
+msgid "an unemployed male"
+msgstr "ένας άνεργος άντρας"
+
+#: src/domains/systems/memorial_logger.cpp
+msgid "an unemployed female"
+msgstr "μια άνεργη γυναίκα"
+
+#: src/domains/systems/memorial_logger.cpp
+#, c-format
+msgid "In memory of: %s"
+msgstr "Στη μνήμη του: %s"
+
+#: src/domains/systems/memorial_logger.cpp
+#, c-format
+msgid " Head: %d/%d"
+msgstr "Κεφάλι: %d/%d"
+
+#: src/domains/systems/messages.cpp
+msgctxt "message type"
+msgid "bad"
+msgstr "κακό"
+
+#: src/domains/systems/options_data.cpp
+msgid "Interface"
+msgstr "Διεπαφή"
+
+#: src/domains/systems/options_data.cpp
+msgid "Graphics"
+msgstr "Γραφικά"
+
+#: src/domains/systems/options_data.cpp
+msgid "World Defaults"
+msgstr "Ρυθμίσεις Κόσμου"
+
+#: src/domains/systems/options_data.cpp
+#, c-format
+msgid "Default: %d - Min: %d, Max: %d"
+msgstr "Προκαθορισμένο: %d - Ελάχιστο %d, Μέγιστο: %d"
+
+#: src/domains/systems/options_data.cpp
+#, c-format
+msgid "Default: %.2f - Min: %.2f, Max: %.2f"
+msgstr "Προκαθορισμένο: %.2f - Ελάχιστο %.2f, Μέγιστο: %.2f"
+
+#: src/domains/systems/options_reg_core.cpp
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Use tiles"
+msgstr "Χρήση τίτλων"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Auto pickup enabled"
+msgstr "Ενεργοποίηση αυτόματου μαζέματος"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Auto pickup adjacent"
+msgstr "Αυτόματο μάζεμα τριγύρω"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Auto pickup safe mode"
+msgstr "Αυτόματο μάζεμα ασφαλούς λειτουργίας"
+
 #. ~ Key binding name
 #: src/domains/systems/options_reg_general.cpp data/raw/keybindings.json
 msgid "Butcher"
 msgstr "Χασάπης"
 
+#: src/domains/systems/options_reg_general.cpp
+msgid "Autosave"
+msgstr "Αυτόματη αποθήκευση"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Game turns between autosaves"
+msgstr "Γύροι παιχνιδιού μεταξύ αυτόματων αποθηκεύσεων"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Real minutes between autosaves"
+msgstr "Πραγματικά λεπτά μεταξύ αυτόματων αποθηκεύσεων"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Circular distances"
+msgstr "Κυκλικές αποστάσεις"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Default character name"
+msgstr "Προκαθορισμένο όνομα χαρακτήρα"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Set a default character name that will be used instead of a random name on character creation."
+msgstr "Ορίστε ένα προκαθορισμένο όνομα χαρακτήρα που θα χρησιμοποιείται αντί για ένα τυχαίο όνομα στην δημιουργία χαρακτήρα."
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Realtime turn progression"
+msgstr "Προχώρηση γύρου σε πραγματικό χρόνο"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Cup"
+msgstr "Φλιτζάνι"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Vertical"
+msgstr "Κάθετο"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Horizontal"
+msgstr "Οριζόντιο"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Centered"
+msgstr "Κεντραρισμένο"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Show"
+msgstr "Εμφάνιση"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Hide"
+msgstr "Απόκρυψη"
+
 #: src/domains/systems/options_reg_world.cpp
 #: src/legacy_frontends/newcharacter.cpp
 msgid "Survivor"
 msgstr "Επιζόντας"
+
+#: src/domains/systems/player_hardcoded_effects.cpp
+#: src/domains/systems/player_hardcoded_effects_systemic.cpp
+msgid "A monster appears nearby!"
+msgstr "Ένα τέρας εμφανίστηκε κάπου κοντά!"
+
+#: src/domains/systems/player_hardcoded_effects.cpp
+msgid "Your muscles feel like they're knotted and tired."
+msgstr "Οι μύες σας αισθάνονται σαν να είναι δεμένοι και κουρασμένοι."
+
+#: src/domains/systems/timed_event.cpp
+msgid "The entire cavern shakes!"
+msgstr "Ολόκληρο το σπήλαιο σείεται!"
+
+#: src/domains/vehicles/vehicle_move.cpp
+#, c-format
+msgid "The %s is stuck."
+msgstr "Το %s είναι κολλημένο."
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "charges"
+msgstr "φορτίσεις"
 
 #: src/legacy_frontends/imgui/adaptive_imgui_dialog.cpp
 #: src/legacy_frontends/imgui/cata_imgui.cpp
@@ -345,13 +644,52 @@ msgstr "ΟΚ"
 msgid "No."
 msgstr "Όχι."
 
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid "Clear"
+msgstr "Καθαρός"
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid "Difficulty"
+msgstr "Δυσκολία"
+
+#: src/legacy_frontends/menus/game_inventory_item_menu.cpp
+#, c-format
+msgid "'%s' removed from character pickup rules."
+msgstr "'%s' αφαιρέθηκε από τους κανόνες περισυλλογής του χαρακτήρα."
+
 #: src/legacy_frontends/menus/gunmod_ui.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
 msgid "Weight"
 msgstr "Βάρος"
 
+#: src/legacy_frontends/menus/iuse_software_minesweeper.cpp
+msgid "<f>lag"
+msgstr "<f>καθυστέρηση"
+
 #. ~ Key binding name
 #: src/legacy_frontends/menus/messages_ui.cpp data/raw/keybindings.json
 msgid "Scroll down"
 msgstr "Κυλίστε προς τα κάτω"
+
+#: src/legacy_frontends/menus/options_android.cpp
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Fullscreen"
+msgstr "ΠΛήρης οθόνη"
+
+#: src/legacy_frontends/menus/options_android.cpp
+msgid "Turns to remove unused gameplay shortcuts"
+msgstr "Γυρίζει για να αφαιρέσει τις αχρησιμοποίητες συντομεύσεις παιχνιδιού"
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Software rendering"
+msgstr "Απεικόνιση μέσω λογισμικού"
+
+#: src/legacy_frontends/menus/options_show.cpp
+msgid "Current world"
+msgstr "Παρόν κόσμος"
+
+#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+msgid "Search term:"
+msgstr "Όρος αναζήτησης:"

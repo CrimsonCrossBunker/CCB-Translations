@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:29\n"
+"PO-Revision-Date: 2026-12-23 16:24\n"
 "Last-Translator: None\n"
 "Language-Team: Russian\n"
 "Language: ru\n"
@@ -2012,6 +2012,10 @@ msgstr "Металлическая тарелка на ножках для бе�
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A metal bucket with holes, in which you can safely start a fire.  It's too small to fit any fuel item larger than some splintered wood."
 msgstr "Металлическое ведро с дырочками, в котором можно безопасно разжечь огонь.  Оно слишком мало, чтобы вместить какое-либо топливо размером больше, чем щепки."
+
+#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
+msgid "hobo stove"
+msgstr "печь бродяги"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A small improvised wood stove, made from a metal can.  It's too small to fit any fuel much larger than splintered wood."
@@ -5205,6 +5209,14 @@ msgstr "заросли"
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "A wall of tangled roots blocks the path here, you'd have destroy it to get past."
 msgstr "Стена из запутанных корней преграждает путь сюда, вам придется разрушить её, чтобы пройти."
+
+#: data/json/furniture_and_terrain/furniture-triffid.data.lua
+#: data/json/furniture_and_terrain/terrain-fungal.data.lua
+#: data/mods/Magiclysm/furniture_and_terrain/furniture.data.lua
+#: data/mods/XedraWood/furniture_and_terrain/furniture_plants.data.lua
+#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture-plants.data.lua
+msgid "smash"
+msgstr "разбито"
 
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "composting midden"
@@ -15654,6 +15666,11 @@ msgid "%1$s hits <npcname>'s %2$s with a shiv!"
 msgstr "%1$s бьёт <npcname> в %2$s заточкой!"
 
 #: data/json/monster_special_attacks/monster_ammo.data.lua
+#: data/mods/dda/ammunition_types.lua
+msgid "bone dart"
+msgstr "костяной дротик"
+
+#: data/json/monster_special_attacks/monster_ammo.data.lua
 msgid "A naturally fletched projectile made of bone and cartilage.  It feels denser than you'd expect."
 msgstr "Естественно вырезанный снаряд из кости и хряща.  Ощущается более плотным, чем вы ожидали."
 
@@ -23960,6 +23977,14 @@ msgstr[3] "ласки"
 #: data/json/monsters/mammal.data.lua
 msgid "The long-tailed weasel, a small but ubiquitous predator whose range extends across the continent.  It forms its den in small burrows, preferring to occupy the nesting holes of its prey."
 msgstr "Длиннохвостая ласка, небольшой хищник, охотящийся по всему континенту.  Живёт в небольших норах, предпочитая занимать логово своей добычи."
+
+#: data/json/monsters/mammal.data.lua
+msgid "wolf"
+msgid_plural "wolves"
+msgstr[0] "волк"
+msgstr[1] "волка"
+msgstr[2] "волков"
+msgstr[3] "волки"
 
 #: data/json/monsters/mammal.data.lua
 msgid "A cunning pack predator, once extinct in the New England area, the wolf was successfully reintroduced and their numbers reached record highs in the decade before the Cataclysm.  Lucky you."
@@ -35714,13 +35739,25 @@ msgstr "барабан бетономешалки"
 msgid "A plastic 100-liter drum of a portable concrete mixer."
 msgstr "Пластиковый 100-литровый барабан портативной бетономешалки."
 
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/science_items.lua
+msgid "mobile weather station"
+msgstr "мобильная метеостанция"
+
 #: data/json/vehicleparts/utilities.data.lua
 msgid "A mobile weather station.  Its instruments are deployed on its tall telescoping stand."
 msgstr "Мобильная метеостанция.  Её приборы выдвинуты на высокой телескопической стойке."
 
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/nre_recorder.lua
+msgid "mobile hazardous environment weather station"
+msgstr "мобильная метеостанция HEW"
+
 #: data/json/vehicleparts/utilities.data.lua
 msgid "A mobile hazardous environment weather station.  Its instruments are deployed on its tall telescoping stand."
 msgstr "Мобильная метеостанция для опасной среды.  Её приборы выдвинуты на высокой телескопической стойке."
+
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/nre_recorder.lua
+msgid "mobile HEW-NRE station"
+msgstr "мобильная метеостанция HEW-NRE"
 
 #: data/json/vehicleparts/vehicle_parts.data.lua
 msgid "cart handle"
@@ -36228,6 +36265,10 @@ msgstr "электрический гидроцикл"
 #: data/json/vehicles/boats.data.lua
 msgid "raft"
 msgstr "плот"
+
+#: data/json/vehicles/boats.data.lua
+msgid "inflatable boat"
+msgstr "надувная лодка"
 
 #: data/json/vehicles/boats.data.lua
 msgid "motor boat"

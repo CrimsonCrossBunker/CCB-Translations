@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:29\n"
+"PO-Revision-Date: 2026-12-23 16:23\n"
 "Last-Translator: None\n"
 "Language-Team: Norwegian Bokmal\n"
 "Language: nb_NO\n"
@@ -502,6 +502,26 @@ msgstr "Plasser"
 msgid "Battery"
 msgstr "Batteri"
 
+#: src/activities/chopping_activity.cpp src/domains/iuse/iuse_actor_salvage.cpp
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgid "Cut up what?"
+msgstr "Kutte opp hva?"
+
+#: src/activities/p1_gates_tiles_safe.cpp
+#: src/legacy_frontends/input/action_mp.cpp
+msgid "Open where?"
+msgstr "Åpne hvor?"
+
+#: src/activities/p1_vehicle_doors.cpp
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+msgid "stuff"
+msgstr "ting"
+
+#: src/activities/p1_workout.cpp
+msgctxt "training intensity"
+msgid "High"
+msgstr "Høy"
+
 #: src/activities/p2_social_leisure_wait.cpp
 msgid "field"
 msgstr "felt"
@@ -544,6 +564,30 @@ msgstr[1] "batteri"
 msgid "Never mind."
 msgstr "Glem det."
 
+#: src/domains/camp/faction_camp_farming.cpp
+#: src/domains/camp/faction_camp_missions.cpp
+msgid "You don't have enough food stored to feed your companion."
+msgstr "Du har ikke nok mat lagret til å mate din kamerat."
+
+#: src/domains/camp/faction_camp_menus.cpp
+msgid "Recover Ally, "
+msgstr "Helbrede Alliert,"
+
+#: src/domains/camp/faction_camp_menus.cpp
+msgid " Expansion"
+msgstr "Utvidelse"
+
+#: src/domains/camp/faction_camp_missions.cpp
+msgid "You don't have the materials for the upgrade."
+msgstr "Du har ikke nok materialer for oppgraderingen."
+
+#: src/domains/camp/faction_camp_overmap_missions.cpp
+#, c-format
+msgid ""
+"Trip Estimate:\n"
+"%s"
+msgstr "Tur estimering\\: %s"
+
 #: src/domains/character/bionics.cpp
 #: src/domains/systems/options_reg_general.cpp
 #: src/domains/systems/options_reg_interface.cpp
@@ -552,6 +596,44 @@ msgstr "Glem det."
 #: src/legacy_frontends/safemode_ui.cpp
 msgid "Disabled"
 msgstr "Handikapet"
+
+#: src/domains/character/char_health_regen_pain.cpp
+#, c-format
+msgid "Disinfected wounds on your %s healed."
+msgstr "Desinfiserte sår på %s helbredet."
+
+#: src/domains/character/char_health_regen_pain.cpp
+#, c-format
+msgid "You got some filth on your disinfected %s!"
+msgstr "Du har noe skitt på det desinfiserte %s!"
+
+#: src/domains/character/char_health_regen_pain.cpp
+#, c-format
+msgid "Your %s is no longer disinfected!"
+msgstr "%s er ikke lenger desinfisert!"
+
+#: src/domains/character/char_health_regen_pain.cpp
+msgid "Your body is wracked with excruciating pain!"
+msgstr "Din kropp er forstyrret med uutholdelige smerter!"
+
+#: src/domains/character/char_health_regen_pain.cpp
+msgid "Your body is wracked with terrible pain!"
+msgstr "Kroppen din er full av forferdelige smerter!"
+
+#: src/domains/character/char_health_regen_pain.cpp
+msgid "Your body is wracked with pain!"
+msgstr "Kroppen din er full av smerte!"
+
+#: src/domains/character/char_items_use.cpp src/domains/combat/bonuses.cpp
+#: src/domains/items/item_info.cpp
+#: src/legacy_frontends/menus/crafting_gui_info.cpp
+#: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+msgid "intelligence"
+msgstr "Intelligens"
+
+#: src/domains/character/char_lifecycle.cpp
+msgid "Your pain distracts you!"
+msgstr "Din smerte distraherer deg!"
 
 #: src/domains/character/char_social_desc.cpp
 #: src/domains/iuse/iuse_actor_repair.cpp
@@ -563,11 +645,30 @@ msgstr "Ingenting"
 msgid "Underweight"
 msgstr "Undervektig"
 
+#: src/domains/character/character_body_stomach.cpp
+#, c-format
+msgid "Bleeding: %s"
+msgstr "Blør: %s"
+
+#: src/domains/character/character_body_stomach.cpp
+#, c-format
+msgid "Disinfected: %s"
+msgstr "Desinfisert: %s"
+
+#: src/domains/character/character_inventory.cpp
+msgid "Store in inventory"
+msgstr "Lagre i inventar"
+
 #. ~ Key binding name
 #: src/domains/character/character_inventory.cpp
 #: src/legacy_frontends/game_inventory.cpp data/raw/keybindings.json
 msgid "Wear item"
 msgstr "Ta på ting"
+
+#. ~ photo quality adjective
+#: src/domains/character/effect_modifiers.cpp src/domains/iuse/iuse_helpers.cpp
+msgid "awful"
+msgstr "fryktelig"
 
 #: src/domains/character/effect_modifiers.cpp src/domains/combat/bonuses.cpp
 #: src/domains/combat/melee_defense_effects.cpp
@@ -580,10 +681,24 @@ msgid_plural "none"
 msgstr[0] "ingen"
 msgstr[1] "ingen"
 
+#: src/domains/character/effect_query.cpp
+#: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+msgid "pain"
+msgstr "smerte"
+
+#. ~This is a rating category when creating a new custom character.
+#: src/domains/character/player_difficulty.cpp
+msgid "Defense"
+msgstr "Forsvar"
+
 #: src/domains/character/skill.cpp src/domains/map/mapdata_props.cpp
 #: src/domains/npc/npc.cpp
 msgid "nothing"
 msgstr "ingenting"
+
+#: src/domains/character/suffer.cpp
+msgid "You suddenly feel sharp pain for no reason."
+msgstr "Du føler plutselig en skarp smerte for ingen grunn."
 
 #: src/domains/combat/bonuses.cpp
 msgid "archery"
@@ -593,13 +708,68 @@ msgstr "bueskyting"
 msgid "driving"
 msgstr "kjører"
 
+#: src/domains/combat/melee_defense_effects.cpp
+#: src/domains/combat/melee_reach_smash.cpp
+#, c-format
+msgid "Your %s shatters!"
+msgstr "Din %s knuser!"
+
+#: src/domains/combat/melee_reach_smash.cpp
+#, c-format
+msgid "You don't seem to be damaging the %s."
+msgstr "Du ser ikke ut til å ta skade %s."
+
+#: src/domains/combat/melee_reach_smash.cpp
+msgid "There's nothing there to smash!"
+msgstr "Det er ingenting der å knuse!"
+
+#: src/domains/computer/computer_session_archives.cpp
+msgid "Nuclear missile disarmed!"
+msgstr "Atommissil avvæpnet!"
+
+#: src/domains/computer/computer_session_archives.cpp
+msgid "Nuclear missile remains active."
+msgstr "Atommissil forholder seg aktiv."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "Bleeding involves severing the carotid arteries and jugular veins, or the blood vessels from which they arise.  You need skill and an appropriately sharp and precise knife to do a good job."
+msgstr "Blødning innebærer å kutte halspulsårene og halsvenene, eller blodårene de kommer fra. Du trenger dyktighet og en passende skarp og presis kniv for å gjøre en god jobb."
+
 #: src/domains/crafting/craft_npc.cpp
 msgid "Work on craft"
 msgstr "Arbeid med laging"
 
+#: src/domains/creatures/monster.cpp
+msgctxt "Dig as an action"
+msgid "dig"
+msgstr "ok"
+
+#: src/domains/dialogue/dialogue_chatbin.h
+#, c-format
+msgid "My %s wound is infected…"
+msgstr "Mitt %s sår er infisert..."
+
+#: src/domains/dialogue/dialogue_chatbin.h
+#, c-format
+msgid "My %s is bleeding!"
+msgstr "%s blør!"
+
+#: src/domains/dialogue/dialogue_chatbin.h
+#, c-format
+msgid "My %s is bleeding badly!"
+msgstr "%s blør veldig mye!"
+
 #: src/domains/dialogue/dialogue_chatbin.h
 msgid "No thanks, I'm good."
 msgstr "Ellers takk."
+
+#: src/domains/game/game_io.cpp
+msgid "Loading files"
+msgstr "Laster filer"
+
+#: src/domains/game/game_io_save.cpp src/domains/game/init_finalize.cpp
+msgid "Finalizing"
+msgstr "Fullfører"
 
 #: src/domains/game/gamemode.cpp
 msgid "Tutorial"
@@ -613,6 +783,14 @@ msgstr "Møbler"
 msgid "Constructions"
 msgstr "Konstruksjoner"
 
+#: src/domains/game/init_finalize.cpp
+msgid "Scenarios"
+msgstr "Scenarioer"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Verifying"
+msgstr "Verifiserer"
+
 #: src/domains/iexamine/iexamine.cpp
 msgid "Clear rubble"
 msgstr "Fjern steinsprut"
@@ -621,6 +799,14 @@ msgstr "Fjern steinsprut"
 #: src/domains/iexamine/iexamine_furniture.cpp
 msgid "Reload"
 msgstr "Lad om"
+
+#: src/domains/iexamine/iexamine_autodoc.cpp src/domains/iuse/iuse_medical.cpp
+msgid "The muscle spasms start to go away."
+msgstr "Muskelkrampen begynner å forsvinne."
+
+#: src/domains/iexamine/iexamine_autodoc.cpp src/domains/iuse/iuse_medical.cpp
+msgid "The medication does nothing to help the spasms."
+msgstr "Medisinen gjør ingenting for å hjelpe krampene."
 
 #: src/domains/iexamine/iexamine_gas.cpp
 msgid "gasoline"
@@ -638,10 +824,271 @@ msgstr[1] "diesel"
 msgid "Change skin color"
 msgstr "Endre på hudfarge"
 
+#: src/domains/items/handle_liquid.cpp
+#, c-format
+msgid "Clearing out the %s would take forever."
+msgstr "Å fjerne %s ville ta evig tid."
+
+#: src/domains/items/item_core_display_price.cpp
+msgid "left"
+msgstr "venstre "
+
+#: src/domains/items/item_core_display_price.cpp
+msgid "right"
+msgstr "høyre"
+
+#: src/domains/items/item_core_process_world.cpp
+msgid "Oh dear god, a robot you're carrying has started moving!"
+msgstr "Åh gud, en robot du bærer, har begynt å bevege seg!"
+
+#: src/domains/items/item_core_process_world.cpp
+msgid "Oh dear god, a corpse you're carrying has started moving!"
+msgstr "Å, kjære gud, et lik du bærer, har begynt å røre på seg!"
+
+#: src/domains/items/item_degrade_repair_and_burn.cpp
+msgctxt "damage adjective"
+msgid "reinforced "
+msgstr "herdet"
+
+#: src/domains/items/item_degrade_repair_and_burn.cpp
+msgctxt "damage adjective"
+msgid "bruised "
+msgstr "forslått"
+
+#: src/domains/items/item_degrade_repair_and_burn.cpp
+msgctxt "damage adjective"
+msgid "damaged "
+msgstr "skadet"
+
+#: src/domains/items/item_degrade_repair_and_burn.cpp
+msgctxt "damage adjective"
+msgid "mangled "
+msgstr "lemlestet"
+
+#: src/domains/items/item_degrade_repair_and_burn.cpp
+msgctxt "damage adjective"
+msgid "pulped "
+msgstr "most"
+
 #: src/domains/items/item_gun_ammo_firing_reqs.cpp
 msgctxt "gun_type_type"
 msgid "pistol"
 msgstr "pisto"
+
+#: src/domains/items/item_gun_ammo_firing_reqs.cpp
+msgid "isn't a weapon"
+msgstr "er ikke et våpen"
+
+#: src/domains/items/item_gun_ammo_firing_reqs.cpp
+msgid "is a gunmod and cannot be modded"
+msgstr "er en våpenmod og kan ikke modifiseres"
+
+#: src/domains/items/item_gun_ammo_firing_reqs.cpp
+#, c-format
+msgid "already has a %s"
+msgstr "har allerede en %s"
+
+#: src/domains/items/item_gun_ammo_firing_reqs.cpp
+msgid "doesn't have a slot for this mod"
+msgstr "har ikke en plass for denne modifikasjonen"
+
+#: src/domains/items/item_gun_ammo_firing_reqs.cpp
+msgid "isn't big enough to use that mod"
+msgstr "er ikke stor nok for å bruke den modifikasjonen"
+
+#: src/domains/items/item_gun_ammo_firing_reqs.cpp
+msgid "can only accept small mods on that slot"
+msgstr "kan bare godta små modifikasjoner på den plassen"
+
+#: src/domains/items/item_gun_ammo_firing_reqs.cpp
+msgid "is already waterproof"
+msgstr "er allerede vanntett"
+
+#: src/domains/items/item_gun_ammo_firing_reqs.cpp
+msgid "must be unloaded before installing this mod"
+msgstr "må være avladet før installeringen av denne modifikasjonen"
+
+#: src/domains/items/item_info.cpp
+msgid "burn: "
+msgstr "brenn:"
+
+#: src/domains/items/item_info.cpp
+msgid "last temp: "
+msgstr "siste temp:"
+
+#: src/domains/items/item_info_armor_fit.cpp
+msgid "* This item can be worn on <info>either side</info> of the body."
+msgstr "* Denne gjenstanden kan brukes <info>på hver side</info> av kroppen."
+
+#: src/domains/items/item_info_combat_traits.cpp
+msgid "* This item is <bad>not repairable</bad>."
+msgstr "* Denne gjenstanden <bad>kan ikke repareres</bad>."
+
+#: src/domains/items/item_info_combat_traits.cpp
+msgid "* This item can be used to make <stat>long reach attacks</stat>."
+msgstr "* Denne gjenstanden kan bli brukt til å <stat>angripe på lang avstand</stat>."
+
+#: src/domains/items/item_info_combat_traits.cpp
+msgid "* This item can be used to make <stat>reach attacks</stat>."
+msgstr "* Denne gjenstanden kan bli brukt til å <stat>angripe på avstand</stat>."
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Quench: "
+msgstr "Tørste:"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Enjoyability: "
+msgstr "nytbarhet:"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Portions: "
+msgstr "Porsjoner:"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "* Consuming this item is <bad>addicting</bad>."
+msgstr "* Å konsumere denne tingen er <bad>vanedannende</bad>"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "<bold>Calories (kcal)</bold>: "
+msgstr "<bold>Kalorier (kcal)</bold>\\:"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Smells like: "
+msgstr "Lukter som:"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Vitamins (RDA): "
+msgstr "Vitaminer (GDA):"
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid "* This item has been modified to listen to <info>radio signals</info>.  It can still be activated manually."
+msgstr "* Denne gjenstanden har blitt modifisert til å høre etter <info>radio sginaler</info>. Den kan bli aktivert manuelt. "
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid "* This item can only be activated by a <info>radio signal</info>."
+msgstr "* Denne gjenstanden kan kun bli aktivert av et <info>radiosignal</info>."
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid "* Activating this item with a <info>radio signal</info> will <neutral>detonate</neutral> it immediately."
+msgstr "* Ved å aktivere denne gjenstanden med et <info>radiosignal</info> vil den <neutral>detoneres</neutral> umiddelbart. "
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid "* This item <good>does not conduct</good> electricity."
+msgstr "* Denne gjenstanden <good>leder ikke</good> strøm. "
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid "* This item effectively <bad>conducts</bad> electricity, as it has no guard."
+msgstr "* Denne gjenstanden effektivt <bad>leder</bad> strøm, ettersom den ikke har noen beskyttelse."
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid "* This item <bad>conducts</bad> electricity."
+msgstr "* Denne gjenstanden <bad>leder</bad> strøm."
+
+#: src/domains/items/item_info_contents_props.cpp
+#, c-format
+msgid "* This item can be used as a <info>die</info>, and has <info>%d</info> sides."
+msgstr "* Denne gjenstanden kan bli brukt som en <info>terning</info>, og har <info>%d</info> sider."
+
+#: src/domains/items/item_info_final.cpp
+msgid "* The casing of this item has <neutral>cracked</neutral>, revealing an <info>ominous green glow</info>."
+msgstr "* Beskyttelsen på denne gjenstanden er <neutral>sprukket</neutral>. Den har en <info>dyster grønn glød i seg</info>."
+
+#: src/domains/items/item_location_storage.cpp
+msgid "inventory"
+msgstr "inventar"
+
+#: src/domains/items/item_tname.cpp
+msgid " (poor fit)"
+msgstr "(passer dårlig)"
+
+#: src/domains/items/item_tname.cpp
+msgid " (filthy)"
+msgstr "(skitten)"
+
+#: src/domains/items/item_tname.cpp
+msgid " (radio:"
+msgstr "(radio:"
+
+#: src/domains/items/item_tname.cpp
+msgid " (lit)"
+msgstr "(tent)"
+
+#: src/domains/items/item_tname.cpp
+msgid " (used)"
+msgstr "(brukt)"
+
+#: src/domains/items/item_tname.cpp
+msgid " (UPS)"
+msgstr "(UPS)"
+
+#: src/domains/items/item_tname.cpp
+msgid " (wet)"
+msgstr "(våt)"
+
+#: src/domains/items/item_tname.cpp
+#: src/legacy_frontends/menus/ranged_target_ui_run.cpp
+msgid " (active)"
+msgstr "(aktiv)"
+
+#: src/domains/items/item_tname.cpp
+msgid "sawn-off "
+msgstr "avkuttet"
+
+#: src/domains/items/item_tname_segments.cpp
+msgctxt "burnt adjective"
+msgid "badly burnt "
+msgstr "svært brent"
+
+#: src/domains/items/item_tname_segments.cpp
+msgctxt "burnt adjective"
+msgid "burnt "
+msgstr "brent"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (poisonous)"
+msgstr "(giftig)"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (hallucinogenic)"
+msgstr "(Hallusinogenisk)"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (dirty)"
+msgstr "(skitten)"
+
+#: src/domains/items/item_tname_segments.cpp
+#: src/legacy_frontends/menus/veh_interact_overview.cpp
+msgid " (rotten)"
+msgstr "(råtten)"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (mushy)"
+msgstr "(bløt)"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (old)"
+msgstr "(gammel)"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (fresh)"
+msgstr "(fersk)"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (hot)"
+msgstr "(varm)"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (cold)"
+msgstr "(kald)"
+
+#: src/domains/items/item_tname_segments.cpp
+#: src/legacy_frontends/menus/veh_interact_overview.cpp
+msgid " (frozen)"
+msgstr "(frossen)"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (melted)"
+msgstr "(smeltet)"
 
 #: src/domains/items/item_unload.cpp
 #: src/domains/systems/options_reg_general.cpp
@@ -666,9 +1113,57 @@ msgstr "Aktiver"
 msgid "Cast spell"
 msgstr "Kast trolldom"
 
+#: src/domains/iuse/iuse_actor_equipment.cpp
+msgid "Holster item"
+msgstr "Hylster ting."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "The bleeding is stopped."
+msgstr "Blødningen stoppet."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "You stop the bleeding."
+msgstr "Du stopper blødningen."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "You reduce the bleeding, but it's not stopped yet."
+msgstr "Du reduserer blødningen, men den har ikke stoppet enda."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "The bleeding is reduced, but not stopped."
+msgstr "Blødningen er redusert, men ikke stoppet."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "The wound still bleeds."
+msgstr "Sårene blør fortsatt."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "The wound is disinfected."
+msgstr "Såret er infisert."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "Head: "
+msgstr "Hode:"
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "Effect on bleeding: "
+msgstr "Effekt på blødning:"
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "Actual effect on bleeding: "
+msgstr "Faktisk effekt på blødning:"
+
 #: src/domains/iuse/iuse_actor_link_up.cpp
 msgid "Cable Charger System"
 msgstr "Kabelladersystem"
+
+#: src/domains/iuse/iuse_actor_misc.cpp
+msgid "Play music"
+msgstr "Spill musikk"
+
+#: src/domains/iuse/iuse_actor_misc.cpp
+msgid "Turn off music"
+msgstr "Skru av musikk"
 
 #: src/domains/iuse/iuse_actor_repair.cpp
 msgid "Repairing"
@@ -680,9 +1175,218 @@ msgstr "Reparering"
 msgid "Encumbrance"
 msgstr "Last"
 
+#: src/domains/iuse/iuse_drugs.cpp
+msgid "You don't have anything to light it with!"
+msgstr "Du har ikke noe å tenne det med!"
+
+#: src/domains/iuse/iuse_drugs.cpp
+msgid "You take a puff from your electronic cigarette."
+msgstr "Du tar ett drag fra din esigarett."
+
+#: src/domains/iuse/iuse_drugs.cpp
+msgid "You inhale some vapor from your advanced electronic cigarette."
+msgstr "Du inhalerer litt damp fra din avanserte esigarett."
+
+#: src/domains/iuse/iuse_drugs.cpp
+msgid "You don't have any nicotine liquid!"
+msgstr "Du har ingen nikotinvæske."
+
+#: src/domains/iuse/iuse_drugs.cpp
+msgid "You snort a bump of coke."
+msgstr "Du snorter en bunke kokain."
+
+#: src/domains/iuse/iuse_drugs.cpp
+msgid "You smoke your meth."
+msgstr "Du røyker metamfetaminen din."
+
+#: src/domains/iuse/iuse_drugs.cpp
+msgid "The world seems to sharpen."
+msgstr "Verden ser ut til å spisse seg."
+
+#: src/domains/iuse/iuse_drugs.cpp
+msgid "You snort some crystal meth."
+msgstr "Du snorter noe krystall-metamfetamin."
+
+#: src/domains/iuse/iuse_drugs.cpp
+msgid "You feel completely exhausted."
+msgstr "Du føler deg helt utslitt"
+
+#: src/domains/iuse/iuse_drugs.cpp
+msgid "You feel a bit wobbly."
+msgstr "Du føler deg noe ustødig."
+
+#: src/domains/iuse/iuse_drugs.cpp
+msgid "You suddenly feel hollow inside."
+msgstr "Du føler deg plutselig hul på innsiden."
+
+#: src/domains/iuse/iuse_efile.cpp src/domains/systems/options_data.cpp
+msgid "General"
+msgstr "Generelt"
+
+#: src/domains/iuse/iuse_helpers.cpp
+msgid "fine"
+msgstr "fint"
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "You take some antibiotics."
+msgstr "Du tar noe antibiotika."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "You wash the slime from your eyes."
+msgstr "Duvasker slimet fra dine øyne."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "You use your fungicide."
+msgstr "Du bruker din soppdreper."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "Your skin grows warm for a moment."
+msgstr "Din hud blir varm et øyeblikk."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "You take some antiparasitic medication."
+msgstr "Du tar noen antiparasitt medisiner."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "The itching sensation under your skin fades away."
+msgstr "Den kløende følelsen under huden din forsvinner."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "Your bowels clench as something inside them dies."
+msgstr "Dine tarmmer knytter som noe inni dem dør."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "Your bowels spasm painfully as something inside them dies."
+msgstr "Din tarmer kramper smertefullt som noe inni dem dør."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "Your skin prickles and your veins itch for a few moments."
+msgstr "Din hud prikker og blodårene dine kløer i noen øyeblikk."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "The pressure inside your head feels better already."
+msgstr "Trykket inni hodet ditt føles bedre allerede."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "Your head pounds like a sore tooth as something inside of it dies."
+msgstr "Hodet ditt slår som en sår tann som noe i det dør."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "The stiffness in your joints goes away."
+msgstr "Stivheten i leddene dine går vekk."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "The pain in your joints goes away."
+msgstr "Smerten i leddene dine går bort."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "You stop shaking."
+msgstr "Du slutter å riste"
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "You inject the vaccine."
+msgstr "Du injiserer vaksinen."
+
 #: src/domains/iuse/iuse_radio_remote.cpp
 msgid "Turn on"
 msgstr "Slå på"
+
+#: src/domains/iuse/iuse_robots_capture.cpp src/domains/movement/grab.cpp
+#: src/domains/vehicles/vehicle_racks_merge.cpp
+#, c-format
+msgid "You release the %s."
+msgstr "Du slipper %s."
+
+#: src/domains/iuse/iuse_tools_craft.cpp
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
+msgid "You don't have any guns to modify."
+msgstr "Du har ingen våpen å modifisere."
+
+#: src/domains/iuse/iuse_tools_craft.cpp
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
+msgid "Select gun to modify"
+msgstr "Velg hvilke våpen å modifisere"
+
+#: src/domains/map/clzones_options.cpp src/domains/systems/options_data.cpp
+#: src/domains/systems/options_reg_interface.cpp
+#: src/legacy_frontends/menus/auto_note.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup.cpp
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "False"
+msgstr "Nei"
+
+#: src/domains/map/clzones_options.cpp src/domains/systems/options_data.cpp
+#: src/legacy_frontends/menus/auto_note.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup.cpp
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "True"
+msgstr "Ja"
+
+#: src/domains/map/gates.cpp
+msgid "The door is locked!"
+msgstr "Døren er lukket!"
+
+#: src/domains/map/gates.cpp
+msgid "No door there."
+msgstr "Ingen dør der"
+
+#: src/domains/map/gates.cpp
+msgid "There's some buffoon in the way!"
+msgstr "Det er en tosk i veien!"
+
+#: src/domains/missions/mission_helpers.cpp
+msgid "Hunting large animals.\n"
+msgstr "Jakt på store dyr.\n"
+
+#: src/domains/missions/mission_helpers.cpp
+msgid "Searching for recruits.\n"
+msgstr "Søker etter rekrutter.\n"
+
+#: src/domains/missions/mission_helpers.cpp
+msgid "Scouting the region.\n"
+msgstr "Spionerer på regionen.\n"
+
+#: src/domains/missions/mission_helpers.cpp
+msgid "Patrolling the region.\n"
+msgstr "Patruljerer regionen.\n"
+
+#: src/domains/movement/grab.cpp
+msgid "There's nothing to grab there!"
+msgstr "Det er ingenting å gripe der!"
+
+#: src/domains/movement/grab.cpp
+msgid "You get a hold of yourself."
+msgstr "Du får tak i deg selv."
+
+#: src/domains/movement/grab.cpp
+#, c-format
+msgid "You grab the %s."
+msgstr "Du griper %s."
+
+#: src/domains/movement/grab.cpp
+#, c-format
+msgid "You grab the %s. It feels really heavy."
+msgstr "Du griper %s. Det føler virkelig tungt."
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Spring"
+msgstr "Vår"
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Summer"
+msgstr "Sommer"
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Autumn"
+msgstr "Høst"
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Winter"
+msgstr "Vinter"
 
 #: src/domains/systems/display.cpp
 msgid "Warm"
@@ -696,6 +1400,101 @@ msgstr "Kjølig"
 msgid "Overweight"
 msgstr "Overvektig"
 
+#: src/domains/systems/display_body.cpp
+msgid "You've definitely put on a lot of extra weight.  Although helpful in times of famine, this is too much and is impacting your health."
+msgstr "Du har definitivt lagt på deg mye ekstra vekt. Selv om det er nyttig i tider med sult, er dette for mye og påvirker helsen din."
+
+#: src/domains/systems/display_body.cpp
+msgid "You are very unhealthily underweight, nearing starvation."
+msgstr "Du er svært undervektig, nær sult."
+
+#: src/domains/systems/display_body.cpp
+msgid "Severe pain"
+msgstr "Alvorlig smerte"
+
+#: src/domains/systems/display_body.cpp
+msgid "Intense pain"
+msgstr "Intens smerte"
+
+#: src/domains/systems/display_body.cpp
+msgid "Unmanageable pain"
+msgstr "Uutholdelig smerte"
+
+#: src/domains/systems/display_body.cpp
+msgid "Distressing pain"
+msgstr "Foruroligende smerte"
+
+#: src/domains/systems/display_body.cpp
+msgid "Distracting pain"
+msgstr "Distraherende smerte"
+
+#: src/domains/systems/display_body.cpp
+msgid "Moderate pain"
+msgstr "Moderat smerte"
+
+#: src/domains/systems/display_body.cpp
+msgid "Mild pain"
+msgstr "Mild smerte"
+
+#: src/domains/systems/display_body.cpp
+msgid "Minimal pain"
+msgstr "Minimal smerte"
+
+#: src/domains/systems/display_body.cpp
+msgid "No pain"
+msgstr "Ingen smerte"
+
+#: src/domains/systems/display_body.cpp
+msgid "Pain "
+msgstr "Smerte"
+
+#: src/domains/systems/magic_data.cpp
+msgctxt "Valid spell target"
+msgid "none"
+msgstr "ingen"
+
+#: src/domains/systems/magic_data.cpp
+msgctxt "Valid spell target"
+msgid "field"
+msgstr "felt"
+
+#: src/domains/systems/memorial_logger.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Inventory:"
+msgstr "Inventar:"
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+msgctxt "memorial_male"
+msgid "Disarmed a nuclear missile."
+msgstr "Avvæpnet en atommissil."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+msgctxt "memorial_female"
+msgid "Disarmed a nuclear missile."
+msgstr "Avvæpnet en atommissil."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+msgctxt "memorial_male"
+msgid "Ate a sewage sample."
+msgstr "Spiste en kloakkprøve"
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+msgctxt "memorial_female"
+msgid "Ate a sewage sample."
+msgstr "Spiste en kloakkprøve"
+
+#: src/domains/systems/options_data.cpp
+msgid "Interface"
+msgstr "Grensesnitt"
+
+#: src/domains/systems/options_data.cpp
+msgid "Graphics"
+msgstr "Grafikk"
+
+#: src/domains/systems/options_data.cpp
+msgid "World Defaults"
+msgstr "Verdensstandard"
+
 #: src/domains/systems/options_data.cpp
 #: src/legacy_frontends/menus/overmap_ui_sidebar.cpp
 #: src/legacy_frontends/menus/surroundings_menu_actions.cpp
@@ -703,20 +1502,252 @@ msgid "Debug"
 msgstr "Debug"
 
 #: src/domains/systems/options_reg_general.cpp
+msgid "Auto pickup enabled"
+msgstr "Autoplukking aktivert"
+
+#: src/domains/systems/options_reg_general.cpp
+#: src/domains/systems/options_reg_interface.cpp
+msgctxt "options"
+msgid "Disabled"
+msgstr "Handikapet"
+
+#: src/domains/systems/options_reg_general.cpp
 msgid "Ask"
 msgstr "Spørre"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Default character name"
+msgstr "Standard karakternavn"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Set a default character name that will be used instead of a random name on character creation."
+msgstr "Sett ett hovedkarakternavn som vill bli brukt istedenfor av ett tilfeldig navn under karakterkreasjon."
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Temperature units"
+msgstr "Temperaturenheter"
 
 #: src/domains/systems/output_bars_sct.cpp
 msgid "bright"
 msgstr "lyst"
 
+#: src/domains/systems/output_text.cpp
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "rotten"
+msgstr "råtten"
+
+#: src/domains/systems/player_hardcoded_effects_systemic.cpp
+msgid "Your vision is filled with bright lights…"
+msgstr "Synet ditt er fylt med skarpe lys..."
+
+#: src/domains/systems/player_hardcoded_effects_systemic.cpp
+msgid "You bleed to death!"
+msgstr "Du blør i hjel!"
+
+#: src/domains/systems/player_hardcoded_effects_systemic.cpp
+msgid "<npcname> bleeds to death!"
+msgstr "<npcname> blør i hjel!"
+
+#: src/domains/systems/player_hardcoded_effects_systemic.cpp
+msgid "It's too bright to sleep."
+msgstr "Det er for lyst til å sove."
+
+#: src/domains/vehicles/radio_car_control.cpp
+msgid "No radio car connected."
+msgstr "Ingen bilradio tilkoblet."
+
+#: src/domains/vehicles/radio_car_control.cpp
+msgid "sound of a collision with an obstacle."
+msgstr "lyd av en kolisjon med et hinder."
+
 #: src/domains/vehicles/vehicle_appliance_prompts.cpp
 msgid "Turn off"
 msgstr "Slå av"
 
+#: src/domains/vehicles/vehicle_control.cpp
+msgid "You pull a handbrake."
+msgstr "Du drar ett håndbrekk."
+
+#: src/domains/vehicles/vehicle_control.cpp
+#, c-format
+msgid "You lose control of %s."
+msgstr "Du mister kontroll av %s."
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "arcade"
+msgstr "arkade"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "South-West"
+msgstr "Sør-Vest"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "North-West"
+msgstr "Nord-Vest"
+
+#: src/domains/worldgen/worldfactory_ops.cpp
+msgid "world data"
+msgstr "verdensdata"
+
+#: src/domains/worldgen/worldfactory_ops.cpp
+msgid "last world info"
+msgstr "siste verdens info"
+
+#: src/domains/worldgen/worldfactory_ops.cpp
+#, c-format
+msgid "A world named %s already exists!"
+msgstr "En verden med navnet %s eksisterer allerede!"
+
+#: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/game_inventory.cpp
+#: src/legacy_frontends/menus/inventory_ui_input.cpp
+#: src/legacy_frontends/menus/surroundings_menu_actions.cpp
+msgid "Inventory"
+msgstr "Inventar"
+
+#: src/legacy_frontends/crafting_gui.cpp
+msgctxt "crafting gui"
+msgid "Filter"
+msgstr "Filtrer"
+
+#: src/legacy_frontends/editmap.cpp src/legacy_frontends/menus/auto_note.cpp
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+msgid "no"
+msgstr "nei"
+
+#: src/legacy_frontends/game_inventory.cpp
+#: src/legacy_frontends/menus/game_inventory_dialogue_items.cpp
+msgid "You don't have the necessary item at hand."
+msgstr "Du har ikke den nødvendige tingen tiljengelig."
+
+#: src/legacy_frontends/game_inventory.cpp
+#, c-format
+msgid "Item hotkeys assigned: <color_light_gray>%d</color>/<color_light_gray>%d</color>"
+msgstr "Gjenstandshurtigtaster tildelt: <color_light_gray>%d</color>/<color_light_gray>%d</color>"
+
+#: src/legacy_frontends/game_inventory.cpp
+#: src/legacy_frontends/menus/game_inventory_compare.cpp
+#: src/legacy_frontends/menus/inventory_ui_pickup.cpp
+#: src/legacy_frontends/menus/pet_transfer_ui.cpp
+msgid "Your inventory is empty."
+msgstr "Ditt inventar er tomt."
+
+#: src/legacy_frontends/game_inventory.cpp
+msgid "WARMTH"
+msgstr "VARME"
+
+#: src/legacy_frontends/game_inventory.cpp
+#: src/legacy_frontends/menus/game_inventory_compare.cpp
+#: src/legacy_frontends/menus/player_display_input.cpp
+msgid "You have nothing to wear."
+msgstr "Du har ingenting å ha på."
+
+#: src/legacy_frontends/game_inventory.cpp
+msgid "Take off item"
+msgstr "Ta av ting"
+
+#: src/legacy_frontends/imgui/adaptive_character_creator.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Height:"
+msgstr "Høyde:"
+
+#: src/legacy_frontends/imgui/character_creator_ui.h
+#: src/legacy_frontends/imgui/npctalk_rules.cpp
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+#: src/legacy_frontends/menus/proficiency_ui.cpp
+msgid "ALL"
+msgstr "ALLE"
+
 #: src/legacy_frontends/input/action_menus.cpp
 msgid "Drink"
 msgstr "Drikke"
+
+#: src/legacy_frontends/input/action_mp.cpp
+#: src/legacy_frontends/input/action_world.cpp
+msgid "Close where?"
+msgstr "Lukke hvor?"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Wait 300 heartbeats"
+msgstr "Vent 300 hjerteslag"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Wait 1800 heartbeats"
+msgstr "Vent 1800 hjerteslag"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Wait till noon"
+msgstr "Vent til middag"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Wait till midnight"
+msgstr "Vent til midnatt"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Wait till weather changes"
+msgstr "Vent på værforandring"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Wait for how long?"
+msgstr "Vente hvor lenge?"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Yes, and save game before sleeping."
+msgstr "Ja, og lagre spillet før søvn."
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Are you sure you want to sleep?"
+msgstr "Er du sikker på at du vil sove?"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "No, don't set an alarm."
+msgstr "Nei, ikke sett op en alarm."
+
+#: src/legacy_frontends/input/action_rest.cpp
+#, c-format
+msgid "Set alarm to wake up in %i hours."
+msgstr "Still in alarmen til å vekke om %i timer."
+
+#: src/legacy_frontends/input/action_world.cpp
+msgid "Grab where?"
+msgstr "gGripe hvor?"
+
+#: src/legacy_frontends/input/action_world.cpp
+msgid "Smash where?"
+msgstr "Knuse hvor?"
+
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid "Clear"
+msgstr "Klar"
+
+#: src/legacy_frontends/main_menu.cpp
+msgid "Bugs?  Suggestions?  Use links in MOTD to report them."
+msgstr "Feil? Forslag? Bruk lenker i MOTD for å rapportere dem."
+
+#: src/legacy_frontends/main_menu.cpp
+#, c-format
+msgid "Tip of the day: %s"
+msgstr "Dagens tips: %s"
+
+#: src/legacy_frontends/main_menu.cpp
+#, c-format
+msgid "Version: %s"
+msgstr "Versjon: %s"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "Encumbrance:"
+msgstr "Last:"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "Encumbrance and Warmth"
+msgstr "Last og Varme"
+
+#: src/legacy_frontends/menus/construction_ui_menu.cpp
+#, c-format
+msgid "Press [<color_red>%s</color>] to clear filter."
+msgstr "Trykk [<color_red>%s</color>] for å rense filter"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
@@ -726,13 +1757,40 @@ msgstr "Drikke"
 msgid "Filter"
 msgstr "Filtrer"
 
+#: src/legacy_frontends/menus/crafting_gui_helpers.cpp
+#, c-format
+msgid "Primary skill: %s\n"
+msgstr "Primær ferdighet: %s\n"
+
+#: src/legacy_frontends/menus/crafting_gui_helpers_recipes.cpp
+msgid "<color_cyan>primary skill</color> used to craft"
+msgstr "<color_cyan>primær ferdighet</color> som brukes til å lage med"
+
 #: src/legacy_frontends/menus/crafting_gui_helpers_recipes.cpp
 msgid "Blacksmithing"
 msgstr "Smed"
 
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+msgid "COMPONENTS"
+msgstr "KOMPONENTER"
+
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+#: src/legacy_frontends/menus/game_inventory_compare.cpp
+msgid "There are no items to compare."
+msgstr "Det er ingen ting å sammenligne."
+
+#: src/legacy_frontends/menus/debug_menu_actions.cpp
+#, c-format
+msgid "%s's head implodes!"
+msgstr "Hodet til %s imploderer!"
+
 #: src/legacy_frontends/menus/debug_menu_missions.cpp
 msgid "Set"
 msgstr "Plassere"
+
+#: src/legacy_frontends/menus/debug_menu_uilists.cpp
+msgid "Quit to main menu"
+msgstr "Avslutt til hovedmenyen"
 
 #: src/legacy_frontends/menus/distraction_manager.cpp
 msgid "Asthma"
@@ -741,6 +1799,18 @@ msgstr "Astma"
 #: src/legacy_frontends/menus/distraction_manager.cpp
 msgid "Mutation"
 msgstr "Mutering "
+
+#: src/legacy_frontends/menus/game_inventory_actions.cpp
+msgid "You do not have an item that can perform this action."
+msgstr "Du har ikke en ting som kan gjøre denne handligen."
+
+#: src/legacy_frontends/menus/game_inventory_actions.cpp
+msgid "Execute which action?"
+msgstr "Utføre hvilken handling?"
+
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
+msgid "ACTION"
+msgstr "AKSJON"
 
 #: src/legacy_frontends/menus/game_inventory_activatable.cpp
 msgid "…"
@@ -752,16 +1822,213 @@ msgstr "..."
 msgid "Use item"
 msgstr "Bruk ting"
 
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
+msgid "You don't have any items you can use."
+msgstr "Du har ingen ting du kan bruke."
+
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
+msgid "always"
+msgstr "alltid"
+
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgid "SUCCESS CHANCE"
+msgstr "SUKSESS-SJANSE"
+
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
+msgid "DAMAGE RISK"
+msgstr "SKADE RISK"
+
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
+#, c-format
+msgid "requires at least %s"
+msgstr "trenger minst %s"
+
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
+msgid "is too difficult for you to modify"
+msgstr "Det er for vanskelig for deg å modifisere"
+
 #: src/legacy_frontends/menus/game_inventory_autopickup_imgui.cpp
 #: src/legacy_frontends/safemode_ui.cpp
 msgid "Move"
 msgstr "Gå"
+
+#: src/legacy_frontends/menus/game_inventory_compare.cpp
+msgid "Select two items to compare them."
+msgstr "Velg to ting for å sammenligne dem"
+
+#: src/legacy_frontends/menus/game_inventory_compare.cpp
+msgid "Swap Inventory Letters"
+msgstr "Bytt inventar Bokstaver"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "YIELD"
+msgstr "UTBYTTE"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgid "TIME"
+msgstr "TID"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "Disassemble item"
+msgstr "Demontere ting"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "You don't have any items you could disassemble."
+msgstr "Du har ingen tiljengelige ting som du kan demontere."
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "CALORIES"
+msgstr "KALORIER"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "QUENCH"
+msgstr "VANNMETNING"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "HEALTH"
+msgstr "HELSE"
+
+#. ~ Used for permafood shelf life in the Eat menu
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "indefinite"
+msgstr "ubestemt"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "SHELF LIFE"
+msgstr "HOLDBARHET"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "FRESHNESS"
+msgstr "FERSKHET"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "SPOILS IN"
+msgstr "RÅTNER OM"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "soon!"
+msgstr "snart!"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "fresh"
+msgstr "fersk"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "quite fresh"
+msgstr "ganske fersk"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "near midlife"
+msgstr "nær halveis"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "past midlife"
+msgstr "forbi halveis"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "getting older"
+msgstr "blir eldre"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "old"
+msgstr "gammel"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Weight:"
+msgstr "Vekt:"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "You have nothing to consume."
+msgstr "Du har ingenting å forbruke."
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "Consume item"
+msgstr "forbruke ting"
+
+#: src/legacy_frontends/menus/game_inventory_ereader.cpp
+msgid "<color_dark_gray>?</color>"
+msgstr "<color_dark_gray>?</color> "
+
+#: src/legacy_frontends/menus/game_inventory_ereader.cpp
+msgid "martial arts"
+msgstr "kampsporter"
+
+#: src/legacy_frontends/menus/game_inventory_ereader.cpp
+msgid "RECIPES"
+msgstr "OPPSKRIFTER"
+
+#: src/legacy_frontends/menus/game_inventory_ereader.cpp
+msgid "FUN"
+msgstr "GØY"
+
+#: src/legacy_frontends/menus/game_inventory_ereader.cpp
+msgid "CHAPTER IN"
+msgstr "KAPITTEL OM"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/game_inventory_ereader.cpp
 #: data/raw/keybindings.json
 msgid "Read"
 msgstr "Lese"
+
+#: src/legacy_frontends/menus/game_inventory_ereader.cpp
+#, c-format
+msgid "Steal from %s"
+msgstr "Stjeler fra %s"
+
+#: src/legacy_frontends/menus/game_inventory_ereader.cpp
+#, c-format
+msgid "%s's inventory is empty."
+msgstr "'%s' av inventaret er tomt"
+
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgctxt "Shot as damage"
+msgid "SHOT"
+msgstr "SKYT"
+
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgid "Wield item"
+msgstr "Hold ting"
+
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgid "You have nothing to wield."
+msgstr "Du har ingenting å holde."
+
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgid "You have nothing to cut up."
+msgstr "Du har ingenting å kutte opp."
+
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgid "Saw barrel"
+msgstr "Sage løp"
+
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgid "You don't have any guns."
+msgstr "Du har ingen skytevåpen."
+
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+#, c-format
+msgid "Choose a weapon to use your %s on"
+msgstr "Velg ett våpen å bruke ditt %s på"
+
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgid "To drop x items, type a number before selecting."
+msgstr "For å droppe x ting, tast inn ett nummer før du velger ting."
+
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgid "You have nothing to drop."
+msgstr "Du har ingenting å droppe."
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "Bright light."
+msgstr "Skarpt lys."
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "Lighting: "
+msgstr "Belysning:"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/inventory_ui_input.cpp
@@ -797,7 +2064,121 @@ msgstr "Rull opp"
 msgid "Scroll down"
 msgstr "Rull ned"
 
+#: src/legacy_frontends/menus/mod_manager_ui.cpp
+msgid "Mod version"
+msgstr "Mod versjon"
+
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "Stats:"
+msgstr "Verdier:"
+
+#: src/legacy_frontends/menus/newcharacter_martial_arts.cpp
+msgid "OTHER"
+msgstr "ANDRE"
+
+#: src/legacy_frontends/menus/newcharacter_preview.cpp
+#, c-format
+msgid "Press <color_light_green>%s</color> to view and alter keybindings."
+msgstr "Trykk <color_light_green>%s</color> for å vise og endre tastebinding. "
+
+#: src/legacy_frontends/menus/newcharacter_uilist.cpp
+msgid "PROFESSION"
+msgstr "YRKE"
+
+#: src/legacy_frontends/menus/newcharacter_uilist.cpp
+#: src/legacy_frontends/menus/player_display_internal.h
+msgid "STATS"
+msgstr "VERDIER"
+
 #: src/legacy_frontends/menus/newcharacter_uilist.cpp
 #: src/legacy_frontends/menus/player_display_internal.h
 msgid "SKILLS"
 msgstr "FERDIGHETER"
+
+#: src/legacy_frontends/menus/options_show.cpp
+msgid "Current world"
+msgstr "Nåværende verden"
+
+#: src/legacy_frontends/menus/player_display_internal.h
+msgid "BIONICS"
+msgstr "BIONIKK"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Strength:"
+msgstr "Styrke:"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Dexterity:"
+msgstr "Smidighet:"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Intelligence:"
+msgstr "Intelligens:"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Perception:"
+msgstr "Persepsjon:"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Strength affects your melee damage, the amount of weight you can carry, your total HP, your resistance to many diseases, and the effectiveness of actions which require brute force."
+msgstr "Styrke påvirker nærkampskaden din, mengden vekt du kan bære, din totale HP, motstanden mot mange sykdommer og effektiviteten til handlinger som krever grov kraft."
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Dexterity affects your chance to hit in melee combat, helps you steady your gun for ranged combat, and enhances many actions that require finesse."
+msgstr "Smidighet påvirker sjansen din for å treffe i nærkamp, hjelper deg med å stabilisere våpenet ditt for rangkamp, og forbedrer mange handlinger som krever finesse."
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Intelligence is less important in most situations, but it is vital for more complex tasks like electronics crafting.  It also affects how much skill you can pick up from reading a book."
+msgstr "Intelligens er mindre viktig i de fleste situasjoner, men det er viktig for mer komplekse oppgaver som håndverk av elektronikk. Det påvirker også hvor mye dyktighet du kan hente ved å lese en bok."
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Perception is the most important stat for ranged combat.  It's also used for detecting traps and other things of interest."
+msgstr "Persepsjon er den viktigste stat for rangkamp. Den brukes også til å oppdage feller og andre ting av interesse."
+
+#: src/legacy_frontends/menus/veh_interact_overview.cpp
+msgid "Reactors"
+msgstr "Reaktorer"
+
+#: src/legacy_frontends/menus/veh_interact_overview.cpp
+#, c-format
+msgid "Reactors: Up to %s%+4d W</color>"
+msgstr "Reaktorer: Opp til %s%+4d W</color>"
+
+#: src/legacy_frontends/menus/veh_interact_overview.cpp
+#, c-format
+msgid "Reactors: Up to %s%+4.1f kW</color>"
+msgstr "Reaktorer: Opp til %s%+4.1f kW</color> "
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+msgid "Are you SURE you're finished?  World name will be randomly generated."
+msgstr "Er du SIKKER på at du er ferdig? Verdensnavnet vil bli tilfeldig generert."
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "Do you want to abort World Generation?"
+msgstr "Vil du avslutte verdensgenerering?"
+
+#: src/legacy_frontends/worldfactory.cpp
+msgid "Pick a world to enter game"
+msgstr "Velg en verden for å delta i spillet"
+
+#: src/legacy_frontends/worldfactory.cpp
+msgid "World Mods"
+msgstr "Verden-Mods"
+
+#: src/legacy_frontends/worldfactory.cpp
+msgid "World Options"
+msgstr "Verden-Innstillinger "
+
+#: src/legacy_frontends/zone_manager_ui.cpp
+msgid "There is no compatible zone nearby."
+msgstr "Det er ingen kompatible soner i nærheten."
+
+#: src/legacy_frontends/zone_manager_ui.cpp
+#, c-format
+msgid "Compatible zones are %s and %s"
+msgstr "Kompatible soner er %s og %s"
+
+#: src/legacy_frontends/zone_manager_ui.cpp
+msgid "Pick action:"
+msgstr "Velg handling:"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-21 13:24+0800\n"
-"PO-Revision-Date: 2026-12-23 13:33\n"
+"PO-Revision-Date: 2026-12-23 16:25\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -540,14 +540,60 @@ msgid "A collection of four reinforced quantum solar panels, ready to provide st
 msgstr "一组由四块强化超能太阳能板组成的阵列，在能够为固定电网供电的同时，也能更好地防护冲击伤害。"
 
 #: data/mods/FuturismCataclysmLegacy/items/ammo.data.lua
+#: data/mods/FuturismCataclysmLegacy/lua/ammunition_types.lua
+msgid "fusion pellet"
+msgstr "聚变靶丸"
+
+#: data/mods/FuturismCataclysmLegacy/items/ammo.data.lua
+msgid "A millimeter-scale fusion target pellet.  The core contains compressed, frozen fusion material, encased in a stabilizing shell of energetic nanocompound.  When subjected to high-voltage discharge, the nanocompound lattice implodes, producing an effect analogous to intense electromagnetic compression and laser ignition, it undergoes micro-inertial confinement fusion."
+msgstr "毫米级聚变靶丸。其核心包含压缩的冷聚变材料，并被包裹在高能纳米化合物的稳定外壳中。当受到高压放电时，纳米化合物晶格发生内爆，产生类似于强电磁压缩和激光点火的效果，从而发生微型惯性约束聚变。"
+
+#: data/mods/FuturismCataclysmLegacy/items/ammo.data.lua
+msgid "fusion pack"
+msgstr "聚变弹匣"
+
+#: data/mods/FuturismCataclysmLegacy/items/ammo.data.lua
+msgid "A specialized, high-density magazine designed to hold and align micro-fusion target pellets.  It contains the necessary capacitive contacts and magnetic shielding to safely transfer the rifle's high-voltage discharge to the pellets without premature detonation."
+msgstr "一种专门设计的高密度弹匣，用于容纳和校准微型聚变靶丸。它包含必要的电容触点和磁屏蔽，可以安全地将步枪的高压放电传递到弹丸，而不会过早引爆。"
+
+#: data/mods/FuturismCataclysmLegacy/items/ammo.data.lua
+msgid "fusion 10-round extended magazine"
+msgstr "微聚变枪械 10发扩容弹匣"
+
+#: data/mods/FuturismCataclysmLegacy/items/ammo.data.lua
+msgid "A modified high-density magazine designed to hold and align micro-fusion target pellets.  Its original capacitive contacts and magnetic shielding have been weakened and expanded using nanomaterials, making it unstable and unsafe for use in propellant-reaction microfusion firearms.  However, it's perfect for energy laser-type microfusion firearms."
+msgstr "一个经过改造的高密度弹匣，为容纳和校准微型聚变靶弹而设计。它的原装电容触点和磁屏蔽层被削弱并采用一些纳米材料进行了拓展，使其用在工质反应型微聚变枪械上变得不稳定且不安全。但对能量镭射型微聚变枪械来说刚刚好。"
+
+#: data/mods/FuturismCataclysmLegacy/items/ammo.data.lua
+msgid "fusion 20-round extended magazine"
+msgstr "微聚变枪械 20发扩容弹匣"
+
+#: data/mods/FuturismCataclysmLegacy/items/ammo.data.lua
+#: data/mods/FuturismCataclysmLegacy/lua/ammunition_types.lua
+#: data/mods/aftershock_exoplanet/ammunition_types.lua
+#: data/mods/aftershock_exoplanet/items/ammo/ammo.data.lua
+msgid "acidic bore"
+msgstr "酸液炮弹"
+
+#: data/mods/FuturismCataclysmLegacy/items/ammo.data.lua
 #: data/mods/aftershock_exoplanet/items/ammo/ammo.data.lua
 msgid "This wriggling nodule of resin and flesh appears to be secreting a pungent fluid.  You'd probably best feed it into the bioblaster."
 msgstr "这个正在蠕动的结节完全由树脂和血肉融合而成，似乎正在分泌出一种腐蚀性液体。你最好把它装填进生化热熔炮里。"
 
 #: data/mods/FuturismCataclysmLegacy/items/ammo/5x50.data.lua
 #: data/mods/aftershock_exoplanet/items/ammo/5x50.data.lua
+msgid "RA110 5x50mm flechette"
+msgstr "5x50mm RA110 镖形弹"
+
+#: data/mods/FuturismCataclysmLegacy/items/ammo/5x50.data.lua
+#: data/mods/aftershock_exoplanet/items/ammo/5x50.data.lua
 msgid "Designed to defeat modern body armor, the Rivtech 5x50mm flechette round features a biodegradable sabot and a single, fin-stabilized penetrator."
 msgstr "Rivtech 5x50mm 镖形弹被设计用于对抗现代防弹衣，最大的特点是拥有可生物降解环保弹壳和一根尾翼稳定穿甲杆。"
+
+#: data/mods/FuturismCataclysmLegacy/items/ammo/5x50.data.lua
+#: data/mods/aftershock_exoplanet/items/ammo/5x50.data.lua
+msgid "RA119 5x50mm penetrator"
+msgstr "5x50mm RA119 穿甲弹"
 
 #: data/mods/FuturismCataclysmLegacy/items/ammo/5x50.data.lua
 #: data/mods/aftershock_exoplanet/items/ammo/5x50.data.lua
@@ -567,8 +613,18 @@ msgstr "Rivtech 5x50mm 镖形弹被设计用于对抗现代防弹衣，最大的
 
 #: data/mods/FuturismCataclysmLegacy/items/ammo/metal_rail.data.lua
 #: data/mods/aftershock_exoplanet/items/ammo/metal_rail.data.lua
+msgid "rebar rail"
+msgstr "钢筋磁轨弹"
+
+#: data/mods/FuturismCataclysmLegacy/items/ammo/metal_rail.data.lua
+#: data/mods/aftershock_exoplanet/items/ammo/metal_rail.data.lua
 msgid "A short piece of ferromagnetic rebar which has been straightened and sharpened on one end.  Could be used as a projectile by a sufficiently powerful electromagnetic weapon."
 msgstr "一小段已被拉直的铁磁钢筋，一端被削尖。可以作为威力十足的电磁武器的弹头。"
+
+#: data/mods/FuturismCataclysmLegacy/items/ammo/metal_rail.data.lua
+#: data/mods/aftershock_exoplanet/items/ammo/metal_rail.data.lua
+msgid "steel rail"
+msgstr "钢制磁轨弹"
 
 #: data/mods/FuturismCataclysmLegacy/items/ammo/metal_rail.data.lua
 #: data/mods/aftershock_exoplanet/items/ammo/metal_rail.data.lua
@@ -601,6 +657,15 @@ msgstr[0] "中型钚燃料电池（一次性）"
 #: data/mods/FuturismCataclysmLegacy/items/battery.data.lua
 msgid "A battery that uses a thin plutonium-244 rod to stabilize an exotic nanocompound.  It is universally compatible with all kinds of appliances and power tools.  Although it stores a huge amount of power, it cannot be recharged."
 msgstr "这种电池使用一根钚-244棒来稳定一种奇特的纳米复合材料。适用于各种电器和电动工具。虽然它储存了大量的能量，但它不能被再次充电。"
+
+#: data/mods/FuturismCataclysmLegacy/items/cbms.data.lua
+msgid "Kinetic Shock Absorbers CBM"
+msgid_plural "Kinetic Shock Absorbers CBMs"
+msgstr[0] "动能减震器CBM"
+
+#: data/mods/FuturismCataclysmLegacy/items/cbms.data.lua
+msgid "A set of hydraulic springs and foldable padding equipped with microgravity offset sensors can be implanted into the flesh of the limbs and upper torso.  While active, these absorbers will negate damage from severe impacts such as falling, at the cost of reducing the user's ability to move effectively."
+msgstr "一组配备微重力偏移传感器的液压弹簧和可折叠衬垫，可以植入四肢和上身的肌肉中。当这些吸收器处于活动状态时，它们将抵消坠落等严重撞击造成的伤害，但代价是降低使用者的有效移动能力。"
 
 #: data/mods/FuturismCataclysmLegacy/items/cbms.data.lua
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
@@ -882,6 +947,11 @@ msgid_plural "inactive tripods"
 msgstr[0] "三足机器人（关）"
 
 #: data/mods/FuturismCataclysmLegacy/items/corpses/inactive_bots.data.lua
+#: data/mods/aftershock_exoplanet/items/inactiverobot.data.lua
+msgid "This is an inactive Honda Crop King.  Using this item involves placing it on the ground, loading the unit with napalm in your inventory and turning it on.  If reprogrammed and rewired successfully the tribot will then identify you as an ally, roam around or follow you, and impale hostiles with its spiked cable weapons."
+msgstr "一台未激活的三足机器人。使用该物品以将它放置在地上启动。它的火焰喷射器的燃料来源成谜。若成功编程放置，三足机器人会将你识别为友方，自主行动或跟随你，并用其带刺的电缆武器刺穿敌人。"
+
+#: data/mods/FuturismCataclysmLegacy/items/corpses/inactive_bots.data.lua
 #: data/mods/No_Hope/items.data.lua
 #: data/mods/aftershock_exoplanet/items/inactiverobot.data.lua
 msgid "The tribot rises to its feet and scans the area for contaminants."
@@ -935,8 +1005,17 @@ msgid "A compact Helixwirl control core that projects the energy field used to k
 msgstr "一个紧凑的涡流生科控制核心，能够投射使水培作物保持成熟状态的特殊能量场。你完全无法理解其中的原理。它的技术肯定借鉴了其他技术领域一些未公开的研究成果，但如果你能拿到蓝图并遵循教程，它可能并没有你想象的那么难制造。"
 
 #: data/mods/FuturismCataclysmLegacy/items/gun/40x46mm.data.lua
+msgid "RM802 grenade launcher"
+msgstr "RM802 榴弹发射器"
+
+#: data/mods/FuturismCataclysmLegacy/items/gun/40x46mm.data.lua
 msgid "The Rivtech RM802 pump-action 40mm grenade launcher was designed to be a step ahead of single-shot grenade launchers by allowing sustained heavy firepower.  However, its capacity is fairly limited so it must be used with careful planning."
 msgstr "Rivtech RM802泵动式40mm榴弹发射器要比常规的单发榴弹发射器先进许多，它可以制造出持续的强火力。但是它的弹匣有限，需要有计划的使用。"
+
+#: data/mods/FuturismCataclysmLegacy/items/gun/5x50.data.lua
+#: data/mods/aftershock_exoplanet/items/gun/5x50.data.lua
+msgid "RM216 SPIW"
+msgstr "RM216 SPIW 卡宾枪"
 
 #: data/mods/FuturismCataclysmLegacy/items/gun/5x50.data.lua
 #: data/mods/aftershock_exoplanet/items/gun/5x50.data.lua
@@ -945,12 +1024,26 @@ msgstr "RM216卡宾枪使用5x50mm穿甲镖形弹，作为特殊用途个人武�
 
 #: data/mods/FuturismCataclysmLegacy/items/gun/5x50.data.lua
 #: data/mods/aftershock_exoplanet/items/gun/5x50.data.lua
+msgid "RM232 IDW"
+msgstr "RM232 IDW 手枪"
+
+#: data/mods/FuturismCataclysmLegacy/items/gun/5x50.data.lua
+#: data/mods/aftershock_exoplanet/items/gun/5x50.data.lua
 msgid "This lightweight machine pistol fires 5x50mm armor-piercing flechette cartridges.  Classified as an individual defense weapon, this advanced firearm was developed by Rivtech for the US military shortly before the end of the world.  Designed to be fired in bursts, it excels in close combat."
 msgstr "这个轻量的冲锋枪发射5x50mm穿甲镖形弹。作为个人防卫武器，这把先进枪械是由Rivtech公司为大灾变前的美国军方设计的。设计中默认使用连发点射模式，近距离优势不言而喻。（IDW是步兵防卫武器的意思）"
 
 #: data/mods/FuturismCataclysmLegacy/items/gun/8x40mm.data.lua
+msgid "RM298 HMG"
+msgstr "RM298 重机枪"
+
+#: data/mods/FuturismCataclysmLegacy/items/gun/8x40mm.data.lua
 msgid "Utilizing a powerful and unusual caliber, the Rivtech RM298 heavy machine gun was designed for durability and extreme volume of sustained fire under the worst possible circumstances.  Accepts RMXB500 box and RMGD250 drum magazines."
 msgstr "采用了威力巨大的特殊口径，Rivtech RM298重机枪设计设计来在极端情况提供长时间的持续火力，并且具有良好耐久。这玩意后坐力强的一B，最好架起来使用。能使用RMXB500盒式弹匣以及RMGD250弹鼓。"
+
+#: data/mods/FuturismCataclysmLegacy/items/gun/bio.data.lua
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "deployed grenade launcher"
+msgstr "榴弹发射器（展开）"
 
 #: data/mods/FuturismCataclysmLegacy/items/gun/bio.data.lua
 #: data/mods/aftershock_exoplanet/items/weapons.data.lua
@@ -959,8 +1052,18 @@ msgstr "一个枪榴弹发射器被安装在你的右手手腕上。它不如普
 
 #: data/mods/FuturismCataclysmLegacy/items/gun/bio.data.lua
 #: data/mods/aftershock_exoplanet/items/bioparts.data.lua
+msgid "vibrating bioblaster"
+msgstr "生化热熔炮（颤动）"
+
+#: data/mods/FuturismCataclysmLegacy/items/gun/bio.data.lua
+#: data/mods/aftershock_exoplanet/items/bioparts.data.lua
 msgid "You ripped this from a mi-go abomination.  You think you should wear gloves to reload it."
 msgstr "这玩意是你从一台米·戈怪物上撕下来了的。你觉得自己在给它重新装填弹药时得戴上手套。"
+
+#: data/mods/FuturismCataclysmLegacy/items/gun/metal_rail.data.lua
+#: data/mods/aftershock_exoplanet/items/gun/projectile.data.lua
+msgid "makeshift rail rifle"
+msgstr "自制轨道步枪"
 
 #: data/mods/FuturismCataclysmLegacy/items/gun/metal_rail.data.lua
 #: data/mods/aftershock_exoplanet/items/gun/projectile.data.lua
@@ -968,8 +1071,23 @@ msgid "A single-shot, break-action, electrically propelled, steel rail launcher 
 msgstr "一把电力驱动的单发开膛式钢制轨道发射器，采用废金属自制而成。它通过电磁感应所产生的洛仑兹力发射超高速金属棒，同时加热棒体至接近自燃的温度，该武器采用标准UPS供电。"
 
 #: data/mods/FuturismCataclysmLegacy/items/gun/metal_rail.data.lua
+msgid "heavy rail rifle"
+msgstr "重型磁轨步枪"
+
+#: data/mods/FuturismCataclysmLegacy/items/gun/metal_rail.data.lua
 msgid "This overpowered and overengineered variant of the ferromagnetic rail rifle was designed to deliver electromagnetically-driven obliteration right through whatever obstacles that lies in front of it, be it buildings, vehicles or hordes of walking dead.  However, the hefty bulk and weight of this weapon compared to most contemporary rifles makes it somewhat cumbersome to wield; not to mention that it consumes UPS charges at a tremendous rate, making it impractical for use in prolonged engagements."
 msgstr "这款铁磁轨道步枪的变体型号采用了过度强化的性能与极其复杂的构造，旨在利用电磁驱动的强大威力，彻底摧毁前方的一切障碍，无论是建筑物、载具还是成群的僵尸。然而，与当今大多数步枪相比，该武器体型庞大且分量十足，导致操作起来颇为笨重；更不用说它消耗UPS电量的速度极快，在长时间交战中并不实用。"
+
+#: data/mods/FuturismCataclysmLegacy/items/gun/ups.data.lua
+#: data/mods/FuturismCataclysmLegacy/mod_interactions/mindovermatter/laser_overrides.data.lua
+#: data/mods/MindOverMatter/items/laser_overrides.data.lua
+msgid "mounted laser"
+msgstr "车载激光"
+
+#: data/mods/FuturismCataclysmLegacy/items/magazine/5x50.data.lua
+#: data/mods/aftershock_exoplanet/items/magazine/5x50.data.lua
+msgid "5x50mm 100-round magazine"
+msgstr "5x50mm 100发弹匣"
 
 #: data/mods/FuturismCataclysmLegacy/items/magazine/5x50.data.lua
 #: data/mods/aftershock_exoplanet/items/magazine/5x50.data.lua
@@ -978,8 +1096,37 @@ msgstr "一个100发弹匣，可用于使用5x50mm镖形弹的武器。其官方
 
 #: data/mods/FuturismCataclysmLegacy/items/magazine/5x50.data.lua
 #: data/mods/aftershock_exoplanet/items/magazine/5x50.data.lua
+msgid "5x50mm 50-round magazine"
+msgstr "5x50mm 50发弹匣"
+
+#: data/mods/FuturismCataclysmLegacy/items/magazine/5x50.data.lua
+#: data/mods/aftershock_exoplanet/items/magazine/5x50.data.lua
 msgid "A 50-round box magazine for use with 5x50mm flechette firearms.  Designated as RMFB50."
 msgstr "一个50发弹匣，可用于使用5x50mm镖形弹的武器。其官方命名为RMFB50。"
+
+#: data/mods/FuturismCataclysmLegacy/items/ranged/energy.data.lua
+msgid "FTK-93 magnetized target fusion rifle"
+msgstr "FTK-93 磁化靶聚变步枪"
+
+#: data/mods/FuturismCataclysmLegacy/items/ranged/energy.data.lua
+msgid "An experimental rifle utilizing Magnetized Liner Inertial Fusion.  It requires two components to fire: a micro-fusion pellet for ignition, and a solid hydrogen canister as reaction mass.  The fusion energy instantly vaporizes and magnetically accelerates the hydrogen into a devastating plasma jet.  Heavy, complex, but unmatched in anti-armor capability."
+msgstr "一种采用磁化内衬惯性聚变技术的实验型步枪。它需要两个组件才能发射：用于点火的微型聚变靶丸和作为反应质量的固态氢罐。聚变能量瞬间汽化氢气，并通过磁力加速将其转化为威力巨大的等离子射流。该枪重量大、结构复杂，但其反装甲能力无与伦比。"
+
+#: data/mods/FuturismCataclysmLegacy/items/ranged/energy.data.lua
+msgid "FTK-29 microfusion laser pistol"
+msgstr "FTK-29 微聚变镭射手枪"
+
+#: data/mods/FuturismCataclysmLegacy/items/ranged/energy.data.lua
+msgid "An experimental energy laser-type microfusion firearm.  Its design incorporates some ideas from the V29 and the MagLIF technology used in the prototype, but abandons the highly destructive and unstable propellant reaction jet route, instead miniaturizing it to create a composite energy weapon that fires a small amount of plasma along with a laser beam.  Because it converts fusion energy release into its primary attack energy source, this model has reduced the number of internal energy interfaces and cannot natively support UPS, but it features a simple battery compartment compatible with medium batteries."
+msgstr "一把实验性的微聚变型能量激光枪械。其设计采用了V29的一部分思路，以及原型机所采用的MagLIF技术，但放弃了高破坏性和不稳定性的工质反应喷射路线，转而将其极限小型化，形成一种将少量等离子与激光一并射出作为的复合型能量武器。因为将聚变放能转化为主要攻击用能源，该型号削减了内置的能量接口，无法原生支持UPS，但带有可兼容中型电池的简单电池仓。"
+
+#: data/mods/FuturismCataclysmLegacy/items/ranged/energy.data.lua
+msgid "FTK-07 microfusion laser rifle"
+msgstr "FTK-07 微聚变镭射步枪"
+
+#: data/mods/FuturismCataclysmLegacy/items/ranged/energy.data.lua
+msgid "An experimental energy laser-type microfusion firearm.  Its design incorporates some ideas from the A7 and the MagLIF technology used in the prototype, but abandons the highly destructive and unstable propellant reaction jet route, instead miniaturizing it to create a composite energy weapon that fires a small amount of plasma along with a laser beam.  Because it converts fusion energy release into its primary attack energy source, this model has reduced the number of internal energy interfaces and cannot natively support UPS, but it features a simple battery compartment compatible with tool batteries."
+msgstr "一把实验性的微聚变能量激光枪械。其设计采用了A7的一部分思路，以及原型机所采用的MagLIF技术，但放弃了高破坏性和不稳定性的工质反应喷射路线，转而将其极限小型化，形成一种将少量等离子与激光一并射出作为的复合型能量武器。因为将聚变放能转化为主要攻击用能源，该型号削减了内置的能量接口，无法原生支持UPS，但带有可兼容工具电池的简单电池仓。"
 
 #: data/mods/FuturismCataclysmLegacy/items/tool/cooking.data.lua
 msgid "atomic coffeemaker"
@@ -1042,6 +1189,10 @@ msgid_plural "atomic headlamps"
 msgstr[0] "原子头灯"
 
 #: data/mods/FuturismCataclysmLegacy/items/tool_armor.data.lua
+msgid "A custom-made, reinforced headlamp powered by the magic of nuclear decay, focused for more usable brightness.  The adjustable strap allows it to be comfortably worn on your head or attached to your helmet.  Use it to close the cover and hide the light."
+msgstr "一种由核衰变驱动的定制加固前照灯，加装的反光罩使其有更高的可用亮度。可调节的带子可以舒适地戴在头上或附在头盔上。使用它来关闭盖子并隐藏灯光。"
+
+#: data/mods/FuturismCataclysmLegacy/items/tool_armor.data.lua
 #: data/mods/aftershock_exoplanet/items/tools.data.lua
 msgid "You close the headlamp's cover."
 msgstr "你关上了头灯的灯罩。"
@@ -1053,9 +1204,18 @@ msgid_plural "atomic headlamps (covered)"
 msgstr[0] "原子头灯（关）"
 
 #: data/mods/FuturismCataclysmLegacy/items/tool_armor.data.lua
+msgid "A custom-made, reinforced headlamp powered by the magic of nuclear decay, focused for more usable brightness.  The adjustable strap allows it to be comfortably worn on your head or attached to your helmet.  Use it to open the cover and show the light."
+msgstr "一种由核衰变驱动的定制加固前照灯，加装的反光罩使其有更高的可用亮度。可调节的带子可以舒适地戴在头上或附在头盔上。使用它来关闭盖子并隐藏灯光。"
+
+#: data/mods/FuturismCataclysmLegacy/items/tool_armor.data.lua
 #: data/mods/aftershock_exoplanet/items/tools.data.lua
 msgid "You open the headlamp's cover."
 msgstr "你打开了头灯的灯罩。"
+
+#: data/mods/FuturismCataclysmLegacy/items/vehicle/hover.data.lua
+msgid "geomagnetic-sensing hover wheel"
+msgid_plural "geomagnetic-sensing hover wheels"
+msgstr[0] "地磁感应悬停轮"
 
 #: data/mods/FuturismCataclysmLegacy/items/vehicle/hover.data.lua
 #: data/mods/FuturismCataclysmLegacy/vehicleparts/hover.data.lua
@@ -1092,6 +1252,14 @@ msgstr "未检测到仿生能量。无法进行超电磁炮CBM的安装。"
 #: data/mods/FuturismCataclysmLegacy/lua/bionic_effects/fcl_bio_railgun_install.lua
 msgid "Installing the Railgun CBM requires at least 200 kJ of current bionic energy."
 msgstr "安裝超电磁炮 CBM 需要至少存储 200 kJ 的仿生能量。"
+
+#: data/mods/FuturismCataclysmLegacy/lua/bionics.lua
+msgid "Kinetic Shock Absorbers"
+msgstr "动能减震器"
+
+#: data/mods/FuturismCataclysmLegacy/lua/bionics.lua
+msgid "The flesh in your arms, legs, and upper torso has been implanted with industrial-strength springs and protective padding  equipped with microgravity offset sensors.  Clenching your fist allows you to fold and unfold this padding; while active, the hydraulic absorbers will prevent damage to your body from severe impacts, at the cost of impaired movement."
+msgstr "手臂、腿部和上半身的肌肉已经植入了工业级强度的弹簧和配备微重力偏移传感器的保护垫。握紧拳头可以折叠和展开这个衬垫；当液压减震器处于活动状态时，它将防止严重撞击对身体造成伤害，但代价是运动受损。"
 
 #: data/mods/FuturismCataclysmLegacy/lua/bionics.lua
 #: data/mods/aftershock_exoplanet/bionics.lua
@@ -1210,6 +1378,20 @@ msgstr "动作优化(3)"
 msgid "Movement Optimization (4)"
 msgstr "动作优化(4)"
 
+#: data/mods/FuturismCataclysmLegacy/lua/enchantments.lua
+#: data/mods/aftershock_exoplanet/enchantments.lua
+msgid "%1$s's reacts with robotic precision."
+msgstr "%1$s的动作有着机器人般的精准。"
+
+#: data/mods/FuturismCataclysmLegacy/lua/enchantments.lua
+#: data/mods/aftershock_exoplanet/enchantments.lua
+msgid "You react with machine-like precision."
+msgstr "你的动作有如机器一般精准。"
+
+#: data/mods/FuturismCataclysmLegacy/lua/flags.lua
+msgid "Its throwing multipliers apply only to throws powered by an active Railgun CBM."
+msgstr "其投掷倍数仅适用于已激活的 轨道炮CBM 来驱动的投掷行为。"
+
 #: data/mods/FuturismCataclysmLegacy/lua/nested_recipes.lua
 msgid "atomic batteries"
 msgstr "原子电池"
@@ -1279,6 +1461,16 @@ msgid "EDITORIAL: BIONICS REDUCE YOUR HUMANITY"
 msgstr "《社评：生化插件损害了你的人性》"
 
 #: data/mods/FuturismCataclysmLegacy/lua/snippets.lua
+msgid "EDITORIAL: EYEBOTS ARE GOOD FOR US.  The controversy around increasing eyebot use by police forces has everyone worried, and I was on board for a long time.  Facial recognition databases under government control are something we should be worried about!  Then, my daughter was accosted on her way home from dance class.  Long before any police officer could have arrived, an eyebot had snagged video of her attackers and reported them to Central.  That, alone, probably saved her life: just knowing they'd been tagged sent the criminals packing before any real damage was done, and the information allowed us to press charges on a crime that would have gone unreported before.  All safety must come at a cost, and I'll gladly pay my privacy if it's the cost to keep my family safe."
+msgstr ""
+"《社评：眼球无人机对我们有好处》\n"
+"关于警察部队越来越多地使用眼球无人机的争议让每个人都很担心，我在船上呆了很长时间。政府控制下的面部识别数据库是我们应该担心的事情！然后，我女儿在上完舞蹈课回家的路上被搭讪了。早在任何警察到达之前，一个眼机器人就捕捉到了袭击者的视频，并将其报告给了管理中心。仅凭这一点，就可能挽救了她的生命：仅仅知道他们被贴上了标签，罪犯就在造成任何真正的损害之前收拾行李，这些信息使我们能够对一项以前不会报告的罪行提出指控。所有的安全都必须付出代价，如果这是保护家人安全的代价，我很乐意为我的隐私买单。"
+
+#: data/mods/FuturismCataclysmLegacy/lua/snippets.lua
+msgid "EDITORIAL: EYEBOTS ARE GOOD FOR US"
+msgstr "《社评：眼球无人机所代表的可怕趋势》"
+
+#: data/mods/FuturismCataclysmLegacy/lua/snippets.lua
 msgid "EDITORIAL: EYEBOTS REPRESENT A CONCERNING TREND.  There it is, as it always is: the endless buzz of eyebots cruising the streets, hunting for wrongdoing.  I've written many an article on these things, and read many more.  I've spoken to experts.  When we get to the bottom of it, there's a key disturbing truth to these ubiquitous robots… No one knows how they work.  The artificial intelligence used in the little drones is more than just facial recognition, it's also threat processing and decision making, and at its very heart is a new-wave deep learning AI that is, essentially, a wild card.  Without knowing how these things learn and make decisions, I don't think we can trust them in public, let alone handling our safety.  That's not even considering the dangers of letting them have access to our faces and criminal records."
 msgstr "《社评：眼球无人机所代表的可怕趋势》就在这里，就和往常一样：无止境的眼球无人机蜂鸣着在街上巡游，寻找不法行为。我写了很多关于这些事情的文章，并且读了更多。我和专家谈过了。当我们深入挖掘之后，有一个关于这些这些无所不在的机器人的令人不安的真相……没人知道它们是怎么工作的。在这些小型无人机上所使用的人工智能不仅仅是人脸识别，它还包括威胁处理和决策，它的核心是新一代深度学习人工智能，本质上来说，一个万事通。没人知道这些东西是如何学习和做出决定的，我甚至不认为我们可以在公共场合信任它们，更不用说处理我们的安全问题了。这甚至没有考虑到让他们接触我们的人脸数据和犯罪记录的危险。"
 
@@ -1337,6 +1529,26 @@ msgstr "其实，我已经装了一个流亡族的 CBM 接口了。"
 #: data/mods/FuturismCataclysmLegacy/lua/snippets.lua
 msgid "Cybernetics?  What exactly have you developed?"
 msgstr "生化插件？你们这次到底开发了什么？"
+
+#: data/mods/FuturismCataclysmLegacy/lua/speech.lua
+msgid "\"Criminal activity detected!\""
+msgstr "“发现犯罪活动！”"
+
+#: data/mods/FuturismCataclysmLegacy/lua/speech.lua
+msgid "\"Criminal activity registered!\""
+msgstr "“犯罪活动已登记！”"
+
+#: data/mods/FuturismCataclysmLegacy/lua/speech.lua
+msgid "\"Violation of law detected!\""
+msgstr "“发现违法行为！”"
+
+#: data/mods/FuturismCataclysmLegacy/lua/speech.lua
+msgid "\"You have right to remain silent!\""
+msgstr "“你有权保持沉默！”"
+
+#: data/mods/FuturismCataclysmLegacy/lua/speech.lua
+msgid "\"Requesting human officer!\""
+msgstr "“请求人类军官！”"
 
 #: data/mods/FuturismCataclysmLegacy/lua/speech.lua
 #: data/mods/aftershock_exoplanet/speech.lua
@@ -1421,9 +1633,17 @@ msgid ""
 msgstr "[翻译:] \""
 
 #: data/mods/FuturismCataclysmLegacy/mod_interactions/translate_dialogue/exodii_merchant_talk.data.lua
+msgid "Right, let's see what we can do for you.  Well, well, well.  Looks like you got your interface swapped out.  I won't hear any excuses.  We've had some tech and some workers go missing, and we've heard from a few trade partners that a certain bunker is stealing our technology and integrating the pilfered cybernetics into its own indigenous systems.  You've got two minutes to get out of here.  Got it?\""
+msgstr "好的，让我们看看我们能为你做些什么。好，好，好。看起来你的界面被换掉了。我不会听到任何借口。我们有一些技术和一些工人失踪了，我们从一些贸易伙伴那里听说，某个地堡正在窃取我们的技术，并将窃取的控制论整合到自己的本土系统中。你有两分钟的时间离开这里。知道了？\""
+
+#: data/mods/FuturismCataclysmLegacy/mod_interactions/translate_dialogue/exodii_merchant_talk.data.lua
 #: data/mods/FuturismCataclysmLegacy/npcs/exodii/exodii_merchant_talk.data.lua
 msgid "Shinies an' stompers missin', an' escoltin' a bunker offerin' stolen steelies.  Thine steelies.  Ne.  Ye ain't tassed such steelies from around here.  The steelie tech here oughta been different.  Ye've two minutes to traipse out o'here.  Ken it."
 msgstr "闪件儿跟踏工丢了，还听说有个地堡在倒腾偷来的钢件儿。就你身上那些玩意儿。不是。你本地搞不来这样的。这儿本来应该不同的钢件技术儿。两分钟。滚出这儿。记下。"
+
+#: data/mods/FuturismCataclysmLegacy/mod_interactions/translate_dialogue/exodii_merchant_talk.data.lua
+msgid "We've had some tech and some workers go missing, and we've heard from a few trade partners that a certain bunker is offering stolen cybernetics.  Your bionics.  You didn't get such bionics from around here.  The bionics technology here should have been different.  You've got two minutes to get out of here.  You are not welcome here.  Got it?"
+msgstr "我们有一些技术人员和一些工人失踪了，我们从一些贸易伙伴那里听说，某个掩体正在提供被盗的控制论。你的仿生学。你在这里没有得到这样的仿生学。这里的仿生技术应该有所不同。你有两分钟的时间离开这里。这里不欢迎你。知道了？"
 
 #: data/mods/FuturismCataclysmLegacy/monster_special_attacks/monster_attacks.data.lua
 #: data/mods/aftershock_exoplanet/monster_attacks/monster_attacks.data.lua
@@ -1504,6 +1724,10 @@ msgstr "在文明毁灭前的各类型号的装甲执法机器人之一。如同
 msgid "miner bot"
 msgid_plural "miner bots"
 msgstr[0] "采矿机器人"
+
+#: data/mods/FuturismCataclysmLegacy/monsters/utility_bot.data.lua
+msgid "A snake-like, segmented robot built to tunnel into the ground and detonate landmines."
+msgstr "一个蛇形的分段机器人，用于在地下挖掘隧道并引爆地雷。"
 
 #: data/mods/FuturismCataclysmLegacy/monsters/utility_bot.data.lua
 #: data/mods/aftershock_exoplanet/monsters/robots.data.lua
@@ -1589,8 +1813,18 @@ msgstr "一台行为失常、极度危险的劳模型机器人，它会发疯似
 #: data/mods/FuturismCataclysmLegacy/monsters/zed_soldiers.data.lua
 #: data/mods/No_Hope/monster_definitions.lua
 #: data/mods/Sky_Island/monster_definitions.lua
+msgid "zombie bio-operator"
+msgstr "生化改造丧尸"
+
+#: data/mods/FuturismCataclysmLegacy/monsters/zed_soldiers.data.lua
+#: data/mods/No_Hope/monster_definitions.lua
+#: data/mods/Sky_Island/monster_definitions.lua
 msgid "This armored soldier zombie appears to have been some sort of special forces agent.  Its malfunctioning equipment sends out occasional showers of sparks."
 msgstr "这个浑身装甲的士兵丧尸曾经似乎是某个特种部队的特战队员。它的故障设备偶尔会释放出一连串火花。"
+
+#: data/mods/FuturismCataclysmLegacy/monsters/zed_soldiers.data.lua
+msgid "elite zombie bio-operator"
+msgstr "精英生化战士丧尸"
 
 #: data/mods/FuturismCataclysmLegacy/monsters/zed_soldiers.data.lua
 msgid "Once a highly trained soldier, various bionics cover this zombie's broken body.  Strangely, it maintains a vague martial arts stance.  Perhaps the residual malfunction of the bionics happened to hijack the twisted nerves of the corpse."
@@ -1646,8 +1880,16 @@ msgid "Augclinic"
 msgstr "人体强化诊所"
 
 #: data/mods/FuturismCataclysmLegacy/vehicleparts/lights.data.lua
+msgid "A bright light, self-powered by an atomic decay reaction that never stops.  When turned on, it illuminates several squares inside the vehicle."
+msgstr "一个明亮的光源，由几乎永不停止的原子衰变反应来自供电。打开后，它会照亮车内的几个方块。"
+
+#: data/mods/FuturismCataclysmLegacy/vehicleparts/lights.data.lua
 msgid "atomic nightlight"
 msgstr "原子小夜灯"
+
+#: data/mods/FuturismCataclysmLegacy/vehicleparts/lights.data.lua
+msgid "A very dim light, self-powered by an atomic decay reaction that never stops.  When turned on, it illuminates a single square inside the vehicle that isn't suitable for crafting."
+msgstr "一略显昏暗的光源，由几乎永不停止的原子衰变反应来自供电。打开后，它会照亮车内一个不适合制作的正方形。"
 
 #: data/mods/FuturismCataclysmLegacy/vehicleparts/superalloy_vehicle_part.data.lua
 msgid "superalloy stow board"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:31\n"
+"PO-Revision-Date: 2026-12-23 16:25\n"
 "Last-Translator: None\n"
 "Language-Team: Italian\n"
 "Language: it\n"
@@ -107,8 +107,28 @@ msgstr[0] "fondina da cowboy"
 msgstr[1] "fondine da cowboy"
 
 #: data/mods/Generic_Guns/firearms/black_powder.data.lua
+msgid "antique revolver"
+msgstr "revolver antico"
+
+#: data/mods/Generic_Guns/firearms/black_powder.data.lua
 msgid "This is an old revolver designed during the period of westward expansion.  Black powder paper cartridges must be loaded for each shot, which is a fairly lengthy process.  Despite its age, this type of weapon would perform adequately against most two-legged threats."
 msgstr "Questo è un antico revolver fabbricato durante la corsa al Far West. Ogni colpo richiede una cartuccia di carta riempita di polvere nera, che allunga abbastanza i tempi di ricarica. Nonostante l'età, quest'arma è in grado di eliminare tutt'ora la maggior parte delle minacce a due gambe."
+
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "automatic grenade launcher"
+msgstr "lanciagranate automatico"
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "assault rifle"
+msgstr "fucile d'assalto"
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "sniper rifle"
+msgstr "fucile da cecchino"
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "railgun rifle"
+msgstr "fucile a rotaia"
 
 #: data/mods/MMA/mutations.data.lua
 msgid "Who needs weapons?  You deal more melee damage while your hands are empty.  This damage improves as your unarmed skill increases."
@@ -406,6 +426,10 @@ msgstr "Rimuove tutti i mostri del gioco, salvo quelli della natura selvaggia."
 msgid "A stubby tree belonging to the 'Gevuina' genus, also known as the Chilean Hazelnut Tree.  If you look closely, you can see some unharvested hazelnuts."
 msgstr "Un tozzo albero appartenente al genere 'Gevuina', noto anche come nocciolo cileno.  Se guardi da vicino, puoi vedere alcune nocciole non raccolte."
 
+#: data/mods/classic_zombies/items/guns.data.lua
+msgid "C7 assault rifle"
+msgstr "fucile d'assalto C7"
+
 #: data/mods/dda_tutorial/overmap_terrain.data.lua
 msgid "tutorial room"
 msgstr "stanza del tutorial"
@@ -667,6 +691,150 @@ msgstr ""
 "Puoi mettere la <color_light_cyan>lancia</color> nella <color_light_cyan>cinghia per lance</color> per liberarti le mani.  Premi <keybind:apply> per aprire il menù <color_light_cyan>Usa oggetto</color>, seleziona la cinghia per lance, seleziona poi la lancia e infine premi <keybind:CONFIRM> per confermare.\n"
 "\n"
 "Per continuare il tutorial, metti la <color_light_cyan>lancia d'acciaio</color> nella <color_light_cyan>cinghia per lance</color> e prosegui lungo il corridoio."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid "You can also use the mouse to see things around you.  The <color_light_cyan>Mouse view</color> window will appear on the sidebar, and you'll be able to get information on the terrain, monsters, and items in the world around you.  Alternatively, you can press <keybind:look> to open the <color_light_cyan>Look Around</color> window."
+msgstr "Puoi usare il mouse per esaminare l'ambiente circostante.  La finestra di <color_light_cyan>visuale del Mouse</color> apparirà a lato, e avrai informazioni sul terreno, i mostri e gli oggetti presenti.  In alternativa, puoi premere <keybind:look> per aprire la finestra di <color_light_cyan>Scrutamento</color>."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Most of the time your character will be walking when you move.  But sometimes it's useful to change your movement mode to something else.\n"
+"\n"
+"There are four movement modes:\n"
+"<color_light_cyan>Walking</color>: default mode, average movement speed, stamina draining speed, and noise\n"
+"<color_light_cyan>Running</color>: <color_light_green>move much faster</color>, but will <color_light_red>drain your stamina quickly</color>\n"
+"<color_light_cyan>Crouching</color>: will make your character <color_light_green>less visible to monsters</color> by allowing you to hide behind some obstacles, <color_light_red>decreased movement speed</color> and <color_light_green>noise</color>\n"
+"<color_light_cyan>Prone</color>: <color_light_green>even less visibility</color> to monsters, <color_light_red>even less movement speed</color> and <color_light_green>noise</color>\n"
+"\n"
+"Pressing <keybind:open_movement> will open the <color_light_cyan>Movement Mode</color> menu, which allows you to switch the mode at any time.  There are extra keybindings that can be set to switch to each mode individually for convenience.\n"
+"\n"
+"To continue the tutorial, please move to the end of the corridor."
+msgstr ""
+"Per la maggior parte del tempo il tuo personaggio si muoverà in modalità camminata.  Ma qualche volta è utile cambiarla.\n"
+"\n"
+"Ci sono quattro modalità di movimento in gioco:\n"
+"<color_light_cyan>Camminata</color>: è la modalità predefinita; la velocità di movimento, il consumo di stamina ed il rumore sono moderati\n"
+"<color_light_cyan>Corsa</color>: il tuo personaggio si <color_light_green>muoverà molto più velocemente</color>, ma la tua <color_light_red>stamina si consumerà rapidamente</color>\n"
+"<color_light_cyan>Accovacciato</color>: il tuo personaggio sarà <color_light_green>meno visibile ai mostri</color> consentendoti di nasconderti dietro gli ostacoli, <color_light_red>diminuendo la velocità di movimento</color> ed il <color_light_green>rumore</color>\n"
+"<color_light_cyan>Prono</color>: <color_light_green>sei ancora meno visibile</color> ai mostri, la <color_light_red>velocità di movimento è ridotta ulteriormente</color>, così come il <color_light_green>rumore</color>.\n"
+"\n"
+"Premendo <keybind:open_movement> aprirai il menù della <color_light_cyan>Modalità di Movimento</color>, il quale ti permetterà di cambiare la tua andatura in qualsiasi momento.  Per praticità, è possibile assegnare dei tasti aggiuntivi per passare a modalità di movimento specifiche.\n"
+"\n"
+"Per continuare il tutorial, percorri il corridoio."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"There is another <color_light_cyan>dummy</color> standing behind the counters.  Most melee weapons require standing directly adjacent to your target in order to hit it.\n"
+"\n"
+"Fortunately, some long weapons such as spears are able to perform reach attack with a range of 2 or 3, so if you have one, you don't need to climb onto the counters to stand next to the dummy.  The <color_light_cyan>steel spear</color> has a range of 2, so you can hit the dummy right over the counters.  To use the reach attack, press the <keybind:fire> key.  Once you select your target, press <keybind:CONFIRM> to confirm.\n"
+"\n"
+"After you've dealt with the dummy, please move to the corridor to the south."
+msgstr ""
+"Dietro gli scaffali si trova un altro <color_light_cyan>manichino</color>.  La maggior parte delle armi da mischia richiedono che tu stia adiacente al bersaglio per colpirlo.\n"
+"\n"
+"Fortunatamente, alcune armi lunghe come le lance sono in grado di compiere attacchi con portata ad una distanza di 2 o 3 quadrati, se quindi ne hai una, non è necessario che ti arrampichi sugli scaffali per essere vicino al manichino.  La <color_light_cyan>lancia d'acciaio</color> ha una portata di 2, puoi quindi colpire il manichino dietro gli scaffali.  Per usare l'attacco con portata, premi il tasto <keybind:fire>.  Una volta scelto il bersaglio, premi <keybind:CONFIRM> per confermare.\n"
+"\n"
+"Una volta sistemato il manichino, vai nel corridoio a sud."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Always wielding a <color_light_cyan>steel spear</color> in your hands might be inconvenient.  Fortunately, there is a <color_light_cyan>spear strap</color> lying on the rack nearby.  You can wear it by pressing <keybind:wear>.\n"
+"To take off any worn item, you can press <keybind:take_off>.\n"
+"\n"
+"To continue the tutorial, please wear the spear strap."
+msgstr ""
+"Tenere sempre la <color_light_cyan>lancia</color> in mano può essere scomodo.  Per fortuna c'è una <color_light_cyan>cinghia per lance</color> poggiata sullo scaffale.  Puoi indossarla premendo <keybind:wear>.\n"
+"Per toglierti qualsiasi oggetto indossato, premi <keybind:take_off>.\n"
+"\n"
+"Per continuare il tutorial, indossa la cinghia per lance."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"In the next room you'll find a row of racks with a gun, a magazine for it, and ammo for it.  To be able to fire a gun, you'll need to insert a magazine with ammo in it.  Press <keybind:reload_item> to open the <color_light_cyan>Reload item</color> menu and put ammo in the magazine, and then press <keybind:reload_item> once again to insert a magazine into a gun.\n"
+"\n"
+"If you wish to unload your gun, possibly to change ammunition types, press <keybind:unload>."
+msgstr ""
+"Nella prossima stanza troverai una fila di scaffali con una pistola, un caricatore per l'arma, e munizioni per il caricatore.  Per poter sparare con una pistola, dovrai inserire un caricatore carico di colpi.  Premi <keybind:reload_item> per aprire il menù di <color_light_cyan>Ricarica Oggetto</color> e inserisci le munizioni nel caricatore, poi premi <keybind:reload_item> un'altra volta per mettere il caricatore nell'arma.\n"
+"\n"
+"Se desideri scaricare la tua pistola, magari per cambiare il tipo di munizioni, premi <keybind:unload>."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Cataclysm uses a container-based inventory.  Putting something into your inventory requires wearing some clothing or container with pockets that are big enough to hold it.  The <color_light_cyan>spear strap</color> is one example of such containers.  Pockets have finite dimensions, so you can't put an item that has more volume or is longer than a pocket.\n"
+"\n"
+"To view your inventory, press <keybind:inventory>.  You'll see that you have only your worn clothes, of which only your jeans have 4 small pockets.  Select your jeans and press <keybind:CONFIRM> to see their description and amount of pockets.  To scroll through the description, press <keybind:PAGE_UP> and <keybind:PAGE_DOWN>.\n"
+"\n"
+"To continue the tutorial, move to the western rack and wear (<keybind:wear>) the <color_light_cyan>backpack</color> to increase the available capacity of your inventory."
+msgstr ""
+"Cataclysm usa un sistema per l'inventario basato sui contenitori.  Per mettere qualcosa nel tuo inventario, devi prima indossare un indumento o contenitore con tasche che forniranno spazio per gli oggetti.  La <color_light_cyan>cinghia per lance</color> ne è un esempio.  Le tasche hanno dimensioni limitate, perciò non vi puoi inserire un oggetto che abbia più volume o sia più lungo della tasca.\n"
+"\n"
+"Per visualizzare l'inventario, premi <keybind:inventory>.  Vedrai che hai solamente abiti, tra i quali solo i jeans hanno 4 tasche piccole.  Seleziona i tuoi jeans premendo <keybind:CONFIRM> per vedere la loro descrizione e la quantità di tasche.  Per far scorrere la descrizione, premi <keybind:PAGE_UP> e <keybind:PAGE_DOWN>.\n"
+"\n"
+"Per continuare il tutorial, avvicinati allo scaffale ad ovest e indossa (<keybind:wear>) lo <color_light_cyan>zaino</color> per aumentare la capacità disponibile del tuo inventario."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid "There is a <color_light_cyan>water dispenser</color> around the corner.  Pick up the <color_light_cyan>plastic bottle</color> from the rack and proceed to the dispenser."
+msgstr "Dietro l'angolo c'è un <color_light_cyan>distributore d'acqua</color>.  Raccogli la <color_light_cyan>bottiglia di plastica</color> dallo scaffale e vai al distributore."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"A <color_light_cyan>flashlight</color> is a good thing to have, but it drains its battery quickly, so it won't last very long.  A much better solution for long-lasting lighting is a <color_light_cyan>gasoline lantern</color>.  Reload the lantern with <color_light_cyan>gasoline</color> (<keybind:reload_item>) and then activate it (<keybind:apply>) while standing nearby.  A <color_light_cyan>lighter</color> will help you to fire the lantern.\n"
+"\n"
+"Some tools (such as lamps, dehydrators, bathroom scales etc) don't need to be picked up before activating and allow remote use.\n"
+"\n"
+"After you light the lantern, you can safely turn off your flashlight to conserve its energy; the lit lantern will give you enough light for any actions and will last much longer.\n"
+"\n"
+"To continue the tutorial, please light the lantern and then move to the corridor to the east."
+msgstr ""
+"Una <color_light_cyan>torcia elettrica</color> è indubbiamente utile, ma consuma rapidamente la sua batteria, perciò non durerà a lungo.  Una soluzione decisamente migliore per avere un'illuminazione duratura è una <color_light_cyan>lanterna a petrolio</color>.  Riempi la lanterna con della <color_light_cyan>benzina</color> (<keybind:reload_item>) e attivala (<keybind:apply>) mentre ti trovi vicino.  Un <color_light_cyan>accendino</color> ti sarà utile per accenderla.\n"
+"\n"
+"Alcuni strumenti (come lampade, essiccatori, bilance da bagno, ecc.) non necessitano di essere raccolti per essere attivati e consentono un utilizzo remoto.\n"
+"\n"
+"Dopo aver acceso la lanterna puoi spegnere la tua torcia elettrica per risparmiarne l'energia, la lanterna accesa ti fornirà abbastanza luce per compiere qualsiasi azione e durerà molto a lungo.\n"
+"\n"
+"Per continuare il tutorial, accendi la lanterna e vai verso il corridoio ad est."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Looks like you're hungry!  The hunger status is indicated on the sidebar.  Let's make a <color_light_cyan>peanut butter sandwich</color> from <color_light_cyan>peanut butter</color> and <color_light_cyan>crackers</color> on the counter next to the wall.\n"
+"\n"
+"To make food, you need to use the <color_light_cyan>Crafting</color> menu.  Press <keybind:craft> to open the menu.  Press <keybind:NEXT_TAB> and <keybind:PREV_TAB> to toggle crafting categories and select the <color_light_cyan>FOOD</color> category.  From there, select peanut butter sandwich and press <keybind:CONFIRM> to start crafting.\n"
+"\n"
+"Note that you don't need to stand directly near the counter to be able to craft.  The <color_light_cyan>crafting radius</color> is 6 tiles, so while you're standing no farther than 6 tiles from any crafting components and tools, your character is able to still get them in order to use them.\n"
+"\n"
+"To continue the tutorial, please craft the peanut butter sandwich and then eat it by pressing <keybind:eat>."
+msgstr ""
+"Sembra che tu sia affamato!  Lo status della fame è indicato nella barra a lato.  Prepara un <color_light_cyan>sandwich al burro di arachidi</color> usando il <color_light_cyan>burro di arachidi</color> e i <color_light_cyan>cracker</color> sul bancone vicino al muro.\n"
+"\n"
+"Per prepare del cibo devi usare il menù di <color_light_cyan>Fabbricazione</color>.  Premi <keybind:craft> ('e' commerciale) per aprire il menù.  Premi <keybind:NEXT_TAB> e <keybind:PREV_TAB> per scorrere le categorie di fabbricazione e seleziona la catecoria <color_light_cyan>CIBO</color>.  Da lì seleziona sandwich di burro di arachidi e premi <keybind:CONFIRM> per iniziarne la creazione.\n"
+"\n"
+"Ricorda che non è necessario che tu sia adiacente al bancone per poter fabbricare.  Il <color_light_cyan>raggio di fabbricazione</color> è di 6 quadrati, se quindi non ti trovi a più di 6 tasselli di distanza dai componenti e dagli strumenti, il tuo personaggio è in grado di prenderli da solo.\n"
+"\n"
+"Per continuare il tutorial, preparati il sandwich al burro di arachidi e mangialo premendo <keybind:eat>."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"In the next room, you can find a <color_light_cyan>paint brush</color> and several cans of <color_light_cyan>paint</color>.  You can use them to paint the wall in your preferred color.  To do this, open the <color_light_cyan>Construction</color> menu by pressing <keybind:construct> and toggling the categories with <keybind:LEFT> and <keybind:RIGHT>.  Find the <color_light_cyan>Decorative</color> category and select one of the options to paint the wall.\n"
+"\n"
+"To continue the tutorial, please paint some walls and move further south."
+msgstr ""
+"Nella prossima stanza troverai un <color_light_cyan>pennello</color> e qualche barattolo di <color_light_cyan>vernice</color>.  Puoi usarli per dipingere i muri del colore che preferisci.  Per fare questo, apri il menù di <color_light_cyan>Costruzione</color> premendo <keybind:construct> (asterisco) e scorri le categorie usando <keybind:LEFT> e <keybind:RIGHT>.  Trova la categoria <color_light_cyan>Decorazioni</color> e seleziona una delle opzioni per pitturare la parete.\n"
+"\n"
+"Per continuare il tutorial, dipingi qualche muro e poi muoviti verso sud."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"There are 10 <color_light_cyan>baseballs</color> lying on the floor.  You might not need all 10, or you might not have enough space in your pockets.  To pick up a specific amount of items, press <keybind:pickup>, select the stack of items, and type a number on the keyboard (Multiple numbers can be used for large stacks).  Finish the selection with <keybind:INVENTORY:TOGGLE_ENTRY>.  The cursor should change to a <color_light_cyan>#</color> symbol.\n"
+"\n"
+"You can throw a baseball at the <color_light_cyan>dummy</color> in the end of the corridor by pressing <keybind:throw>.\n"
+"\n"
+"To complete the tutorial, throw some baseballs at the dummy and then move to the end of the corridor to the north."
+msgstr ""
+"Sul pavimento ci sono 10 <color_light_cyan>palle da baseball</color>.  Potresti non avere bisogno di tutte e 10, o potresti non avere abbastanza spazio nel tuo inventario.  Per raccogliere una quantità specifica di oggetti, premi <keybind:pickup>, seleziona il mucchio di oggetti sul pavimento, e premi un numero sulla tastiera (Per mucchi più grandi è possibile digitare più cifre).  Termina infine la selezione con <keybind:INVENTORY:TOGGLE_ENTRY>.  Il cursore dovrebbe diventare il simbolo <color_light_cyan>#</color>.\n"
+"\n"
+"Puoi lanciare una palla da baseball al <color_light_cyan>manichino</color> in fondo al corridoio premendo <keybind:throw>.\n"
+"\n"
+"Per completare il tutorial, lancia qualche palla da baseball al manichino e poi vai in fondo al corridoio a nord."
 
 #: data/mods/default/mod.lua
 msgid "contains all the mods recommended by the developers"

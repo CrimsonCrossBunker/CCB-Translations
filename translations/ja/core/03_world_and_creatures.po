@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:32\n"
+"PO-Revision-Date: 2026-12-23 16:25\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -2009,6 +2009,10 @@ msgstr "安全に焚物を燃やすための、脚が付いた金属製の皿で
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A metal bucket with holes, in which you can safely start a fire.  It's too small to fit any fuel item larger than some splintered wood."
 msgstr "安全に火を焚ける、穴を開けた金属製のバケツです。裂けた木材より大きい焚き木は入りそうにありません。"
+
+#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
+msgid "hobo stove"
+msgstr "ホーボーストーブ"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A small improvised wood stove, made from a metal can.  It's too small to fit any fuel much larger than splintered wood."
@@ -5199,6 +5203,14 @@ msgstr "絡み合った植物"
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "A wall of tangled roots blocks the path here, you'd have destroy it to get past."
 msgstr "絡み合った根の壁が道を塞いでいます。破壊しなければ通り抜けられません。"
+
+#: data/json/furniture_and_terrain/furniture-triffid.data.lua
+#: data/json/furniture_and_terrain/terrain-fungal.data.lua
+#: data/mods/Magiclysm/furniture_and_terrain/furniture.data.lua
+#: data/mods/XedraWood/furniture_and_terrain/furniture_plants.data.lua
+#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture-plants.data.lua
+msgid "smash"
+msgstr " 叩いて破壊した"
 
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "composting midden"
@@ -15614,6 +15626,11 @@ msgid "%1$s hits <npcname>'s %2$s with a shiv!"
 msgstr "%1$sは細い刃で<npcname>の%2$sを攻撃しました！"
 
 #: data/json/monster_special_attacks/monster_ammo.data.lua
+#: data/mods/dda/ammunition_types.lua
+msgid "bone dart"
+msgstr "骨の矢"
+
+#: data/json/monster_special_attacks/monster_ammo.data.lua
 msgid "A naturally fletched projectile made of bone and cartilage.  It feels denser than you'd expect."
 msgstr "骨と軟骨でできた矢柄の端から矢羽が生えている、思った以上に重厚な天然の矢です。"
 
@@ -22390,6 +22407,11 @@ msgstr[0] "イタチ"
 #: data/json/monsters/mammal.data.lua
 msgid "The long-tailed weasel, a small but ubiquitous predator whose range extends across the continent.  It forms its den in small burrows, preferring to occupy the nesting holes of its prey."
 msgstr "オナガオコジョとも呼ばれる、大陸全土に広く生息しているイタチ科の小型肉食動物です。小さな穴の中で暮らしており、獲物の巣穴を奪って自らの巣にすることを好みます。"
+
+#: data/json/monsters/mammal.data.lua
+msgid "wolf"
+msgid_plural "wolves"
+msgstr[0] "オオカミ"
 
 #: data/json/monsters/mammal.data.lua
 msgid "A cunning pack predator, once extinct in the New England area, the wolf was successfully reintroduced and their numbers reached record highs in the decade before the Cataclysm.  Lucky you."
@@ -32863,13 +32885,25 @@ msgstr "コンクリートミキサードラム"
 msgid "A plastic 100-liter drum of a portable concrete mixer."
 msgstr "小型コンクリートミキサー用の、容量100Lのプラスチック製ドラムです。"
 
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/science_items.lua
+msgid "mobile weather station"
+msgstr "気象観測ステーション"
+
 #: data/json/vehicleparts/utilities.data.lua
 msgid "A mobile weather station.  Its instruments are deployed on its tall telescoping stand."
 msgstr "気象観測ステーションです。伸縮式の長いスタンドに観測機器が設置されています。"
 
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/nre_recorder.lua
+msgid "mobile hazardous environment weather station"
+msgstr "特殊気象観測ステーション"
+
 #: data/json/vehicleparts/utilities.data.lua
 msgid "A mobile hazardous environment weather station.  Its instruments are deployed on its tall telescoping stand."
 msgstr "特殊気象観測ステーションです。伸縮式の長いスタンドに観測機器が設置されています。"
+
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/nre_recorder.lua
+msgid "mobile HEW-NRE station"
+msgstr "特殊気象-NRE観測ステーション"
 
 #: data/json/vehicleparts/vehicle_parts.data.lua
 msgid "cart handle"
@@ -33377,6 +33411,10 @@ msgstr "電動ジェットスキー"
 #: data/json/vehicles/boats.data.lua
 msgid "raft"
 msgstr "いかだ"
+
+#: data/json/vehicles/boats.data.lua
+msgid "inflatable boat"
+msgstr "ゴムボート"
 
 #: data/json/vehicles/boats.data.lua
 msgid "motor boat"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:33\n"
+"PO-Revision-Date: 2026-12-23 16:25\n"
 "Last-Translator: None\n"
 "Language-Team: Dutch\n"
 "Language: nl\n"
@@ -641,19 +641,122 @@ msgstr "Batterij"
 msgid "Sky"
 msgstr "Lucht"
 
+#: src/activities/p1_autodrive_bash_hack.cpp
+msgid "Auto drive canceled."
+msgstr "Automatisch rijden geannuleerd."
+
+#: src/activities/p1_autodrive_bash_hack.cpp src/activities/travel_activity.cpp
+msgid "You have reached your destination."
+msgstr "Je hebt je bestemming bereikt."
+
+#: src/activities/p1_autodrive_bash_hack.cpp
+#: src/domains/iuse/iuse_books_binders.cpp
+msgid "It's too dark to write!"
+msgstr "Het is te donker om te schrijven!"
+
+#: src/activities/p1_bionics_glide_pull.cpp
+msgid "The operation is a success."
+msgstr "De operatie is een succes."
+
+#: src/activities/p1_ebook_atm.cpp
+msgid "book"
+msgid_plural "books"
+msgstr[0] "boek"
+msgstr[1] "boeken"
+
+#: src/activities/p1_efile.cpp
+msgid "read"
+msgstr "lees"
+
+#: src/activities/p1_fish_target.cpp
+msgid "You cannot see the target!"
+msgstr "Je kan het doelwit niet zien!"
+
+#: src/activities/p1_fish_target.cpp
+msgid "You cannot practice shooting if target is this close."
+msgstr "Je kan je schietkunsten niet oefenen als het doelwit zo dichtbij is."
+
+#: src/activities/p1_fish_target.cpp
+msgid "Failed to reload."
+msgstr "Herladen gefaald."
+
+#: src/activities/p1_fish_target.cpp
+msgid "Your weapon is gone!"
+msgstr "Je wapen is weg!"
+
+#: src/activities/p1_locks_cutting.cpp src/domains/systems/trapfunc.cpp
+msgid "Snap!"
+msgstr "Knap!"
+
+#: src/activities/p1_locks_cutting.cpp src/activities/p1_vehicle_hack.cpp
+#: src/activities/p2_tools_breach.cpp src/domains/computer/computer_session.cpp
+#: src/domains/computer/computer_session_facility.cpp
+msgid "an alarm sound!"
+msgstr "een alarmgeluid!"
+
+#: src/activities/p1_read_study.cpp
+#: src/domains/character/character_knowledge.cpp
+#: src/domains/npc/npc_equipment.cpp
+msgid "It's too dark to read!"
+msgstr "Het is te donker om te lezen!"
+
+#: src/activities/p1_read_study.cpp
+msgid "You train the moves according to the book, but can't get a grasp of the style, so you start from the beginning."
+msgstr "Je oefent de bewegingen volgens het boek, maar kan de stijl maar niet te pakken krijgen, dus je start terug vanaf het begin."
+
 #: src/activities/p1_spells.cpp src/domains/iuse/iuse_actor.cpp
 #: src/domains/iuse/iuse_actor_deploy.cpp
 msgid "It's too dark to read."
 msgstr "Het is te donker om te lezen."
+
+#: src/activities/p1_spells.cpp
+msgid "You lose your concentration!"
+msgstr "Je verliest je concentratie!"
+
+#: src/activities/p1_vehicle_doors.cpp
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+msgid "stuff"
+msgstr "spul"
+
+#: src/activities/p1_vehicle_hack.cpp
+msgid "You cause a short circuit!"
+msgstr "Je zorgt voor kortsluiting!"
 
 #: src/activities/p1_vehicle_hack.cpp src/domains/combat/explosion_effects.cpp
 #: src/domains/map/gates.cpp
 msgid "Nothing happens."
 msgstr "Er gebeurt niks."
 
+#: src/activities/p1_vehicle_hack.cpp
+msgid "The door on the safe swings open."
+msgstr "De deur van de kluis zwaait open."
+
+#: src/activities/p1_vehicle_hack.cpp
+msgid "You cannot hack this."
+msgstr "Je kan dit niet hacken."
+
+#: src/activities/p1_workout.cpp
+msgctxt "training intensity"
+msgid "Light"
+msgstr "Licht"
+
+#: src/activities/p2_butcher_pulp.cpp
+msgctxt "npc"
+msgid "he"
+msgstr "hij"
+
+#: src/activities/p2_butcher_pulp.cpp
+msgctxt "npc"
+msgid "she"
+msgstr "zij"
+
 #: src/activities/p2_social_leisure_wait.cpp
 msgid "field"
 msgstr "veld"
+
+#: src/activities/p2_tools_breach.cpp
+msgid "hissssssssss!"
+msgstr "sissssssssss!"
 
 #: src/activities/player_activity.cpp
 msgid "Maybe later."
@@ -697,6 +800,59 @@ msgstr[1] "batterij"
 msgid "Never mind."
 msgstr "Laat maar."
 
+#: src/domains/character/avatar_action_subtile.cpp
+#: src/domains/movement/movement_avatar.cpp
+msgid "That door is locked!"
+msgstr "Dat deur zit op slot!"
+
+#: src/domains/character/char_actions.cpp
+msgid " (deaf)"
+msgstr "(doof)"
+
+#: src/domains/character/char_actions.cpp
+msgid " (uninterested)"
+msgstr "(ongeïnteresseerd)"
+
+#: src/domains/character/char_actions.cpp
+#, c-format
+msgid "Reading %s"
+msgstr "Leest %s"
+
+#: src/domains/character/char_actions.cpp
+msgid "Read once"
+msgstr "Lees één keer"
+
+#: src/domains/character/char_actions.cpp
+#, c-format
+msgid " | current level: %d"
+msgstr "| huidig niveau: %d"
+
+#: src/domains/character/char_identity_cosmetics.cpp
+#: src/domains/crafting/recipe_dictionary_subset.cpp
+#: src/domains/game/game_vision_fov.cpp src/domains/iuse/iuse_efile.cpp
+#: src/legacy_frontends/menus/choice_spec_ui_presenters.cpp
+#: src/legacy_frontends/menus/crafting_gui_helpers.cpp
+#: src/legacy_frontends/menus/crafting_gui_info.cpp
+#: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#: src/legacy_frontends/menus/dialogue_win.cpp
+#: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
+#: src/legacy_frontends/menus/mp_hud_ui.cpp
+#: src/legacy_frontends/menus/trade_ui.cpp
+msgid "You"
+msgstr "Jij"
+
+#: src/domains/character/char_identity_cosmetics.cpp
+#: src/domains/creatures/monster.cpp
+msgid "armor"
+msgstr "pantser"
+
+#. ~ how old the character is in years. try to limit number of characters to
+#. fit on the screen
+#: src/domains/character/char_identity_cosmetics.cpp
+#, c-format
+msgid "%d years"
+msgstr "%d jaren"
+
 #: src/domains/character/char_movement.cpp
 msgid "Roots"
 msgstr "Wortels"
@@ -731,6 +887,14 @@ msgstr "Pijn"
 msgid "Thirst"
 msgstr "Dorst"
 
+#: src/domains/character/char_turn_actions.cpp
+msgid "yourself scream loudly!"
+msgstr "jezelf luid gillen!"
+
+#: src/domains/character/char_turn_actions.cpp
+msgid "yourself shout loudly!"
+msgstr "jezelf luid schreeuwen!"
+
 #: src/domains/character/character_attire.cpp
 msgid "horns"
 msgid_plural "horns"
@@ -758,11 +922,85 @@ msgstr[1] "hoorns"
 msgid "Cancel"
 msgstr "Annuleer"
 
+#: src/domains/character/character_escape.cpp
+msgid "You stand up."
+msgstr "Je staat op."
+
+#: src/domains/character/character_health.cpp
+msgid "Ouch, something hurts!"
+msgstr "Auw, iets doet zeer!"
+
 #. ~ Key binding name
 #: src/domains/character/character_inventory.cpp
 #: src/legacy_frontends/game_inventory.cpp data/raw/keybindings.json
 msgid "Wear item"
 msgstr "Draag voorwerp"
+
+#: src/domains/character/character_knowledge.cpp
+#, c-format
+msgid "It's too dark for %s to read!"
+msgstr "Het is te donker voor %s om te lezen!"
+
+#: src/domains/character/character_martial_arts.cpp
+msgid "No Style"
+msgstr "Geen Stijl"
+
+#: src/domains/character/consumption_eat.cpp
+msgid "Ugh, you can't drink that!"
+msgstr "Gadver, dat kan jij niet drinken!"
+
+#: src/domains/character/consumption_eat.cpp
+msgid "That doesn't look edible."
+msgstr "Dat ziet er niet eetbaar uit."
+
+#: src/domains/character/consumption_eat.cpp
+#: src/domains/creatures/creature_vision.cpp
+#: src/domains/iuse/iuse_actor_equipment.cpp
+#: src/domains/iuse/iuse_actor_firestarter.cpp
+msgid "You can't do that while underwater."
+msgstr "Dat kan jij niet doen als jij onder water bent."
+
+#: src/domains/character/consumption_eat.cpp
+msgid "We can't eat that.  It's not right for us."
+msgstr "Dat kunnen wij niet eten, het is niet goed voor ons."
+
+#: src/domains/character/consumption_eat.cpp
+#, c-format
+msgid "Eat your %s anyway?"
+msgstr "Wil je toch jouw %s opeten?"
+
+#: src/domains/character/consumption_eat.cpp
+#, c-format
+msgid "Drink your %s anyway?"
+msgstr "Wil je toch jouw %s opdrinken?"
+
+#: src/domains/character/consumption_eat.cpp
+#, c-format
+msgid "Consume your %s anyway?"
+msgstr "Wil je toch jouw %s consumeren?"
+
+#: src/domains/character/consumption_eat.cpp
+msgid "Your stomach won't be happy (allergy)."
+msgstr "Jouw maag zal er niet blij mee zijn (allergie)."
+
+#: src/domains/character/consumption_eat.cpp
+#, c-format
+msgid "You drink your %s."
+msgstr "Je drinkt jouw %s."
+
+#: src/domains/character/consumption_eat.cpp
+#, c-format
+msgid "You eat your %s."
+msgstr "Je eet jouw %s."
+
+#: src/domains/character/effect_modifiers.cpp src/domains/iuse/iuse_helpers.cpp
+msgid "good"
+msgstr "goed"
+
+#. ~ photo quality adjective
+#: src/domains/character/effect_modifiers.cpp src/domains/iuse/iuse_helpers.cpp
+msgid "awful"
+msgstr "verschrikkelijk"
 
 #: src/domains/character/effect_modifiers.cpp src/domains/combat/bonuses.cpp
 #: src/domains/combat/melee_defense_effects.cpp
@@ -775,10 +1013,108 @@ msgid_plural "none"
 msgstr[0] "geen"
 msgstr[1] "geen"
 
+#: src/domains/character/effect_modifiers.cpp
+msgid "small"
+msgstr "klein"
+
+#: src/domains/character/effect_query.cpp
+#: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+msgid "pain"
+msgstr "pijn"
+
+#: src/domains/character/effect_query.cpp src/domains/combat/bonuses.cpp
+msgid "damage"
+msgstr "schade"
+
+#: src/domains/character/effect_query.cpp
+msgid "thirst"
+msgstr "dorst"
+
+#: src/domains/character/effect_query.cpp
+msgid "hunger"
+msgstr "honger"
+
+#: src/domains/character/effect_query.cpp
+msgid "rest"
+msgstr "rust"
+
+#: src/domains/character/effect_query.cpp
+msgid "coughing"
+msgstr "hoesten"
+
+#: src/domains/character/effect_query.cpp
+msgid "vomiting"
+msgstr "overgeven"
+
+#: src/domains/character/effect_query.cpp
+msgid "blackouts"
+msgstr "black-outs"
+
+#: src/domains/character/effect_query.cpp
+msgid "Const: "
+msgstr "Constn:"
+
+#: src/domains/character/effect_query.cpp
+msgid "Freq: "
+msgstr "Freqnt:"
+
+#: src/domains/character/effect_query.cpp
+msgid "Unfreq: "
+msgstr "Onfreq:"
+
+#: src/domains/character/effect_query.cpp
+msgid "Rare: "
+msgstr "Zeldza:"
+
+#: src/domains/character/martialarts_styles.cpp
+msgid "activate"
+msgstr "activeer"
+
+#: src/domains/character/mutation_activation.cpp
+msgid "You can only do that in a wooded area."
+msgstr "Je kan dat enkel doen in een bebost gebied."
+
+#: src/domains/character/mutation_removal.cpp
+#: src/domains/character/mutation_towards.cpp
+#, c-format
+msgid "You lose your %s mutation."
+msgstr "Je verliest je %s mutatie."
+
+#: src/domains/character/mutation_removal.cpp
+#: src/domains/character/mutation_towards.cpp
+#, c-format
+msgid "<npcname> loses their %s mutation."
+msgstr "<npcname> verliest hun %s mutatie."
+
+#: src/domains/character/mutation_removal.cpp
+#: src/domains/character/mutation_towards.cpp
+msgid "You mutate!"
+msgstr "Je muteert!"
+
+#: src/domains/character/mutation_removal.cpp
+msgid "Choose a new eye color"
+msgstr "Kies een nieuwe oogkleur"
+
+#: src/domains/character/mutation_removal.cpp src/domains/npc/npctalk_funcs.cpp
+msgid "Choose a new hairstyle"
+msgstr "Kies een nieuwe haarstijl"
+
+#: src/domains/character/mutation_removal.cpp
+msgid "Choose a new skin color"
+msgstr "Kies een nieuwe huidskleur"
+
 #: src/domains/character/skill.cpp src/domains/map/mapdata_props.cpp
 #: src/domains/npc/npc.cpp
 msgid "nothing"
 msgstr "niks"
+
+#: src/domains/character/suffer.cpp
+msgid "You suddenly feel very cold."
+msgstr "Je voelt je plots heel erg koud."
+
+#: src/domains/character/suffer_sun_env.cpp
+msgid "You're drowning!"
+msgstr "Je bent aan het verdrinken!"
 
 #: src/domains/combat/ballistics_impact.cpp
 #: src/domains/map/map_vehicles_move.cpp
@@ -796,6 +1132,10 @@ msgstr "Blokkeer"
 #: src/domains/combat/bonuses.cpp
 msgid "dodging"
 msgstr "ontwijken"
+
+#: src/domains/combat/bonuses.cpp
+msgid "swimming"
+msgstr "zwemmen"
 
 #: src/domains/combat/bonuses.cpp
 msgid "rifles"
@@ -817,9 +1157,29 @@ msgstr "lanceerders"
 msgid "driving"
 msgstr "rijden"
 
+#: src/domains/combat/explosion_effects.cpp
+msgid "a huge boom!"
+msgstr "een enorme knal!"
+
+#: src/domains/combat/explosion_effects.cpp
+msgid "The card reader is rendered non-functional."
+msgstr "De kaartlezer is buiten werking gesteld."
+
+#: src/domains/combat/explosion_effects.cpp
+msgid "The nearby doors slide open!"
+msgstr "De nabije deuren glijden open!"
+
 #: src/domains/combat/explosion_queue.cpp
 msgid "a huge explosion!"
 msgstr "een gigantische explosie!"
+
+#: src/domains/combat/explosion_queue.cpp
+msgid "an explosion!"
+msgstr "een explosie!"
+
+#: src/domains/combat/explosion_queue.cpp
+msgid "a loud pop!"
+msgstr "een luide knal!"
 
 #. ~ translation should not exceed 3 console cells
 #. ~ Key binding name
@@ -848,6 +1208,45 @@ msgstr "Ja"
 msgid "No"
 msgstr "Nee"
 
+#: src/domains/combat/melee_attack.cpp
+msgid "You miss."
+msgstr "Je mist."
+
+#: src/domains/combat/melee_attack.cpp
+#, c-format
+msgid "%s misses."
+msgstr "%s mist."
+
+#: src/domains/combat/melee_attack.cpp
+msgid "You hit something."
+msgstr "Je raakte iets."
+
+#. ~ Adjective in "You block <adjective> of the damage with your <weapon>.
+#: src/domains/combat/melee_defense_effects.cpp
+msgid "all"
+msgstr "alle"
+
+#: src/domains/combat/melee_defense_effects.cpp
+msgid "nearly all"
+msgstr "bijna alle"
+
+#: src/domains/combat/melee_defense_effects.cpp
+msgid "most"
+msgstr "de meeste"
+
+#: src/domains/combat/melee_defense_effects.cpp
+msgid "a lot"
+msgstr "vele"
+
+#: src/domains/combat/melee_defense_effects.cpp
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "some"
+msgstr "wat"
+
+#: src/domains/combat/melee_defense_effects.cpp
+msgid "a little"
+msgstr "een aantal"
+
 #: src/domains/combat/melee_reach_smash.cpp
 msgid "thing"
 msgid_plural "things"
@@ -862,6 +1261,417 @@ msgstr "Knal!"
 #: src/domains/combat/ranged_ballistics.cpp
 msgid "blam!"
 msgstr "blam!"
+
+#: src/domains/combat/turret.cpp
+#, c-format
+msgctxt "vehicle turret"
+msgid "The %s"
+msgstr "De %s"
+
+#: src/domains/computer/computer_session_archives.cpp
+msgid "No data found."
+msgstr "Geen data gevonden."
+
+#: src/domains/computer/computer_session_archives.cpp
+#: src/legacy_frontends/wish.cpp
+msgid "Cancels:"
+msgstr "Annuleert:"
+
+#: src/domains/computer/computer_session_archives.cpp
+msgid ""
+"GREETINGS CITIZEN.  A BIOLOGICAL ATTACK HAS TAKEN PLACE AND A STATE OF\n"
+"EMERGENCY HAS BEEN DECLARED.  EMERGENCY PERSONNEL WILL BE AIDING YOU\n"
+"SHORTLY.  TO ENSURE YOUR SAFETY PLEASE FOLLOW THE STEPS BELOW.\n"
+"\n"
+"1. DO NOT PANIC.\n"
+"2. REMAIN INSIDE THE BUILDING.\n"
+"3. SEEK SHELTER IN THE BASEMENT.\n"
+"4. USE PROVIDED GAS MASKS.\n"
+"5. AWAIT FURTHER INSTRUCTIONS.\n"
+"\n"
+"  \n"
+msgstr ""
+"GEGROET BURGER. EEN BIOLOGISCHE AANVAL HEEFT PLAATSGEVONDEN EN DE \n"
+"NOODTOESTAND IS UITGEROEPEN. NOODPERSONEEL HELPT JE IN EEN \n"
+"OGENBLIK. VOLG ONDERSTAANDE STAPPEN OM JE VEILIGHEID TE GARANDEREN.\n"
+"\n"
+"1. PANIEKEER NIET.\n"
+"2. BLIJF IN HET GEBOUW.\n"
+"3. ZOEK ONDERDAK IN DE KELDER.\n"
+"4. GEBRUIK DE VOORZIENE GASMASKERS.\n"
+"5. WACHT OP VERDERE INSTRUCTIES.\n"
+"\n"
+"\n"
+
+#: src/domains/computer/computer_session_facility.cpp
+msgid "Evacuate Immediately"
+msgstr "Evacueer onmiddellijk"
+
+#: src/domains/computer/computer_session_facility.cpp
+msgid "Evacuate Immediately!"
+msgstr "Evacueer onmiddellijk!"
+
+#: src/domains/computer/computer_session_facility.cpp
+msgid ""
+"Access code required!\n"
+"\n"
+msgstr ""
+"Toegangscode vereist!\n"
+"\n"
+
+#: src/domains/crafting/construction_checks.cpp
+msgid "You cannot build there!"
+msgstr "Daar kan jij niet bouwen!"
+
+#: src/domains/crafting/construction_complete.cpp
+#: src/domains/crafting/construction_selection.cpp
+#: src/legacy_frontends/menus/veh_interact_service.cpp
+msgid "Enter new vehicle name:"
+msgstr "Voer een nieuwe naam in voor deze voertuig:"
+
+#: src/domains/crafting/construction_complete.cpp
+msgid "Car"
+msgstr "Auto"
+
+#: src/domains/crafting/construction_complete.cpp
+msgid "You gather some clay."
+msgstr "Je verzamelt wat klei."
+
+#: src/domains/crafting/construction_complete.cpp
+msgid "You gather some sand."
+msgstr "Je verzamelt wat zand."
+
+#: src/domains/crafting/craft_command.cpp
+#: src/domains/crafting/craft_select_tools.cpp
+msgid " (nearby)"
+msgstr "(vlakbij)"
+
+#: src/domains/crafting/craft_command.cpp
+msgid " (person & nearby)"
+msgstr "(persoon & vlakbij)"
+
+#: src/domains/crafting/craft_command.cpp
+msgid "Item(s): "
+msgstr "Voorwerp(en):"
+
+#: src/domains/crafting/craft_command.cpp
+msgid "Tool(s): "
+msgstr "Gereedschap:"
+
+#: src/domains/crafting/requirements_data.cpp
+msgid "and "
+msgstr "en"
+
+#: src/domains/crafting/requirements_data.cpp src/domains/systems/output_text.h
+#: src/legacy_frontends/input/input_context.cpp
+#: src/legacy_frontends/input/input_context_coords.cpp
+#: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+msgid " or "
+msgstr "of"
+
+#: src/domains/crafting/requirements_data.cpp
+#: src/legacy_frontends/veh_interact.cpp
+msgid "NONE"
+msgstr "GEEN"
+
+#: src/domains/creatures/creature_combat_ranged.cpp
+msgid "You miss!"
+msgstr "Je mist!"
+
+#: src/domains/creatures/creature_vision.cpp src/domains/npc/faction.cpp
+msgid "Neutral"
+msgstr "Neutraal"
+
+#: src/domains/creatures/creature_vision.cpp
+#: src/legacy_frontends/menus/wish_effects_monsters.cpp
+msgid "Friendly"
+msgstr "Vriendelijk"
+
+#: src/domains/creatures/mattack_actors_gun_and_poly.cpp
+#: src/domains/iuse/iuse_camera.cpp src/domains/iuse/iuse_radio_remote.cpp
+msgid "Click."
+msgstr "Klik."
+
+#: src/domains/creatures/mattack_actors_gun_and_poly.cpp
+msgid "The "
+msgstr "De"
+
+#: src/domains/creatures/mon_combat.cpp
+#, c-format
+msgid "You dodge %s."
+msgstr "Je ontwijkt %s."
+
+#: src/domains/creatures/mon_combat.cpp
+#, c-format
+msgid "Something hits your %s."
+msgstr "Iets raakt jouw %s."
+
+#: src/domains/creatures/mon_effects.cpp
+#, c-format
+msgid "The spores transform %1$s into a %2$s!"
+msgstr "De sporen transformeren %1$s tot een %2$s!"
+
+#: src/domains/creatures/mon_turns_death.cpp
+msgid "BOOOOOOOM!!!"
+msgstr "BOOOOEEEEEM!!!"
+
+#: src/domains/creatures/monattack.cpp
+#: src/domains/creatures/monattack_bots_medical_ops.cpp
+#: src/domains/creatures/monattack_plants_fungus.cpp
+#: src/domains/creatures/monattack_special_misc.cpp
+msgid "You dodge it!"
+msgstr "Je ontwijkt het!"
+
+#: src/domains/creatures/monattack_elemental_melee.cpp
+msgid "But nothing seems to happen."
+msgstr "Maar niets lijkt te gebeuren."
+
+#: src/domains/creatures/monexamine.cpp
+msgid "Rename"
+msgstr "Hernoem"
+
+#: src/domains/creatures/monexamine.cpp
+msgid "Tie"
+msgstr "Bind"
+
+#: src/domains/creatures/monexamine.cpp
+#, c-format
+msgid "Push %s"
+msgstr "Duw %s"
+
+#: src/domains/creatures/monexamine.cpp src/domains/dialogue/dialogue_chat.cpp
+#, c-format
+msgid "Talk to %s"
+msgstr "Praat met %s"
+
+#: src/domains/creatures/monexamine_care.cpp
+#: src/domains/vehicles/vehicle_harness.cpp
+#, c-format
+msgid "You untie your %s."
+msgstr "Je maakt je %s los."
+
+#: src/domains/creatures/monexamine_care.cpp
+#, c-format
+msgid "You milk the %s."
+msgstr "Je melkt de %s."
+
+#: src/domains/creatures/monmove_combat.cpp
+msgid "emerges"
+msgstr "komt tevoorschijn"
+
+#: src/domains/creatures/monmove_combat.cpp
+msgid "leaps"
+msgstr "springt"
+
+#: src/domains/creatures/monmove_combat.cpp
+msgid "dives"
+msgstr "duikt"
+
+#: src/domains/creatures/monmove_combat.cpp
+msgid "sinks"
+msgstr "zinkt"
+
+#: src/domains/creatures/monster.cpp
+#: src/legacy_frontends/menus/game_ui_tile_info_mapdraw.cpp
+msgctxt "size adj"
+msgid "tiny"
+msgstr "heel klein"
+
+#: src/domains/creatures/monster.cpp
+#: src/legacy_frontends/menus/game_ui_tile_info_mapdraw.cpp
+msgctxt "size adj"
+msgid "small"
+msgstr "klein"
+
+#: src/domains/creatures/monster.cpp
+#: src/legacy_frontends/menus/game_ui_tile_info_mapdraw.cpp
+msgctxt "size adj"
+msgid "large"
+msgstr "groot"
+
+#: src/domains/creatures/monster.cpp
+#: src/legacy_frontends/menus/game_ui_tile_info_mapdraw.cpp
+msgctxt "size adj"
+msgid "huge"
+msgstr "gigantisch"
+
+#: src/domains/creatures/monster.cpp
+msgid "Friendly."
+msgstr "Vriendelijk."
+
+#: src/domains/creatures/monster.cpp
+msgid "Passive."
+msgstr "Passief."
+
+#: src/domains/creatures/monster.cpp
+msgid "Fleeing!"
+msgstr "Vluchtend!"
+
+#: src/domains/creatures/monster.cpp
+msgid "Tracking."
+msgstr "Zoekend."
+
+#: src/domains/creatures/monster.cpp
+msgid "Ignoring."
+msgstr "Negerend."
+
+#: src/domains/creatures/monster.cpp
+msgid "Hostile!"
+msgstr "Vijandig!"
+
+#: src/domains/creatures/monster.cpp
+msgid "carapace"
+msgstr "carapax"
+
+#: src/domains/creatures/monster.cpp
+msgid "thick bark"
+msgstr "dikke schors"
+
+#: src/domains/creatures/monster.cpp
+msgid "exoskeleton"
+msgstr "exoskelet"
+
+#: src/domains/creatures/monster.cpp
+msgid "thick hide"
+msgstr "dikke huid"
+
+#: src/domains/creatures/monster.cpp
+msgid "armor plating"
+msgstr "pantserplaten"
+
+#: src/domains/creatures/monster.cpp
+msgid "dense jelly mass"
+msgstr "dichte geleimassa"
+
+#: src/domains/creatures/monster.cpp
+#, c-format
+msgid "The %s"
+msgstr "De %s"
+
+#: src/domains/creatures/monster.cpp
+msgid "It is uninjured."
+msgstr "Het is ongewond."
+
+#: src/domains/creatures/monster.cpp
+msgid "It is lightly injured."
+msgstr "Het is licht gewond."
+
+#: src/domains/creatures/monster.cpp
+msgid "It is heavily injured."
+msgstr "Het is zwaar gewond."
+
+#: src/domains/creatures/monster.cpp
+msgid "It is severely injured."
+msgstr "Het is heel zwaar gewond."
+
+#: src/domains/creatures/monster.cpp
+msgid "It is nearly dead!"
+msgstr "Het is bijna dood!"
+
+#: src/domains/creatures/monster.cpp
+#: src/legacy_frontends/menus/game_ui_tile_info_mapdraw.cpp
+msgid "Difficulty "
+msgstr "Moeilijkheidsgraad"
+
+#: src/domains/creatures/monster.cpp
+#: src/legacy_frontends/menus/game_ui_tile_info_mapdraw.cpp
+msgid "Can see to your current location"
+msgstr "Kan tot je huidige locatie zien"
+
+#: src/domains/creatures/monster.cpp
+#: src/legacy_frontends/menus/game_ui_tile_info_mapdraw.cpp
+msgid "Can't see to your current location"
+msgstr "Kan niet tot je huidige locatie zien"
+
+#: src/domains/creatures/monster.cpp
+msgid "an animal"
+msgstr "een dier"
+
+#: src/domains/creatures/monster.cpp
+#, c-format
+msgid "It is %s."
+msgstr "Het is %s."
+
+#: src/domains/creatures/monster.cpp
+#, c-format
+msgid "It has the following senses: %s."
+msgstr "Het heeft de volgende zintuigen: %s."
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Hearing as sense"
+msgid "hearing"
+msgstr "gehoor"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Sight as sense"
+msgid "sight"
+msgstr "zicht"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Smell as sense"
+msgid "smell"
+msgstr "geur"
+
+#: src/domains/creatures/monster.cpp
+msgid "It doesn't have senses."
+msgstr "Het heeft geen zintuigen."
+
+#: src/domains/creatures/monster.cpp
+#, c-format
+msgid "It can %s."
+msgstr "Het kan %s."
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Swim as an action"
+msgid "swim"
+msgstr "zwemmen"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Fly as an action"
+msgid "fly"
+msgstr "vliegen"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Dig as an action"
+msgid "dig"
+msgstr "graaf"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Climb as an action"
+msgid "climb"
+msgstr "klimmen"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Grab as an action"
+msgid "grab"
+msgstr "grijp"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Poison as an action"
+msgid "poison"
+msgstr "vergiftigen"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Paralyze as an action"
+msgid "paralyze"
+msgstr "verlammen"
+
+#: src/domains/creatures/monster.cpp
+msgid "It has a head."
+msgstr "Het heeft een kop."
+
+#: src/domains/creatures/monster.cpp
+#, c-format
+msgid "Anger: %1$d"
+msgstr "Woede: %1$d"
+
+#: src/domains/creatures/monstergenerator.cpp src/domains/creatures/mtype.cpp
+msgid "footsteps."
+msgstr "voetstappen "
+
+#: src/domains/creatures/mtype.cpp
+msgid "Small"
+msgstr "Klein"
 
 #: src/domains/creatures/mtype.cpp
 msgid "Large"
@@ -878,9 +1688,18 @@ msgid "Yell"
 msgstr "Screeuw"
 
 #: src/domains/dialogue/dialogue_chatbin.h
+#, c-format
+msgid "My %s is bleeding!"
+msgstr "Mijn %s bloedt!"
+
+#: src/domains/dialogue/dialogue_chatbin.h
 #: src/domains/dialogue/talker_defaults.h src/domains/game/game_menus_info.cpp
 msgid "Nope."
 msgstr "Nope."
+
+#: src/domains/dialogue/dialogue_responses.cpp
+msgid "&You are deaf and can't talk."
+msgstr "&Jij bent doof en kunt niet praten."
 
 #: src/domains/dialogue/dialogue_responses.cpp
 msgid "Oh, okay."
@@ -898,17 +1717,245 @@ msgstr "Oké, bedankt."
 msgid "Bye."
 msgstr "Tot ziens."
 
+#: src/domains/dialogue/dialogue_session.cpp
+#, c-format
+msgid "%s talked to you."
+msgstr "%s sprak tegen jou."
+
+#: src/domains/dialogue/dialogue_tags_npc.cpp
+msgctxt "npc"
+msgid "She"
+msgstr "Ze"
+
+#: src/domains/dialogue/dialogue_trials.cpp
+msgid "INTIMIDATE"
+msgstr "INTIMIDEER"
+
+#: src/domains/dialogue/dialogue_trials.cpp
+msgid "LIE"
+msgstr "LIEG"
+
+#: src/domains/dialogue/dialogue_trials.cpp
+msgid "PERSUADE"
+msgstr "OVERTUIG"
+
+#: src/domains/dialogue/npctalk_funcs_missions.cpp
+msgid "Reward"
+msgstr "Beloning"
+
+#: src/domains/dialogue/talker_npc.cpp
+#, c-format
+msgid "%s is fleeing from you!"
+msgstr "%s vlucht van jou!"
+
 #: src/domains/dialogue/talker_npc.cpp src/domains/systems/display_body.cpp
 msgid "Tired"
 msgstr "Moe"
+
+#: src/domains/dialogue/talker_npc_trade.cpp
+msgid "How?"
+msgstr "Hoe?"
+
+#: src/domains/game/action.cpp
+#: src/legacy_frontends/input/input_context_coords.cpp
+msgid "Press "
+msgstr "Druk"
+
+#: src/domains/game/action.cpp
+#: src/legacy_frontends/input/input_context_coords.cpp
+msgid "Try"
+msgstr "Probeer"
+
+#: src/domains/game/do_turn.cpp src/legacy_frontends/menus/main_menu_tabs.cpp
+msgid "Delete world"
+msgstr "Verwijder wereld"
+
+#: src/domains/game/game_contextual_action.cpp
+#: src/domains/game/game_monsters_info.cpp
+msgid "Safe mode ON!"
+msgstr "Safe mode AAN!"
+
+#: src/domains/game/game_contextual_action.cpp
+msgid "Safe mode OFF!"
+msgstr "Safe mode UIT!"
+
+#: src/domains/game/game_events_effects.cpp
+#: src/domains/map/map_falling_creatures.cpp
+msgid "You dive into water."
+msgstr "Je duikt het water in."
+
+#: src/domains/game/game_events_effects.cpp
+msgid "You fall into water."
+msgstr "Je valt in het water."
+
+#: src/domains/game/game_events_effects.cpp
+#: src/domains/movement/movement_vertical.cpp
+#: src/domains/movement/vertical_movement.cpp
+#: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
+msgid "Climb where?"
+msgstr "Klim waar?"
+
+#: src/domains/game/game_io.cpp
+msgid "Loading files"
+msgstr "Bestanden aan het laden"
+
+#: src/domains/game/game_io_save.cpp
+msgid "Diary"
+msgstr "Dagboek"
+
+#: src/domains/game/game_io_save.cpp
+msgid "player data"
+msgstr "spelerdata"
+
+#: src/domains/game/game_map_shift.cpp
+msgid "AUTO: goes down"
+msgstr "AUTO: Trap omlaag"
+
+#: src/domains/game/game_map_shift.cpp
+msgid "AUTO: goes up"
+msgstr "AUTO: Trap omhoog"
+
+#: src/domains/game/game_monsters_info.cpp
+#, c-format
+msgid "%s spotted!"
+msgstr "%s gezien!"
+
+#: src/domains/game/game_monsters_info.cpp
+msgid "Hostile survivor spotted!"
+msgstr "Vijandige overlever gezien!"
+
+#: src/domains/game/game_monsters_info.cpp
+msgid "Monsters spotted!"
+msgstr "Monsters gezien!"
+
+#: src/domains/game/game_movement_grab_phase.cpp
+msgid "There's stuff in the way."
+msgstr "Er zit iets in de weg."
+
+#: src/domains/game/game_movement_hazards.cpp
+#, c-format
+msgid "%1$s %2$s dissolved in the water!"
+msgstr "%1$s %2$s lostte op in het water! "
+
+#: src/domains/game/game_movement_hazards.cpp
+#, c-format
+msgid "The water destroyed %1$s %2$s!"
+msgstr "Het water vernielde %1$s %2$s!"
+
+#: src/domains/game/game_movement_place.cpp
+#, c-format
+msgid "The sign says: %s"
+msgstr "Het bord zegt: %s"
+
+#: src/domains/game/game_movement_place.cpp
+#, c-format
+msgid "Written here: %s"
+msgstr "Hier staat geschreven: %s"
+
+#: src/domains/game/game_movement_place.cpp
+#, c-format
+msgid "You see here %s."
+msgstr "Je ziet hier %s."
+
+#: src/domains/game/game_movement_place.cpp
+#, c-format
+msgid "You see here %s and %s."
+msgstr "Je ziet hier %s en %s."
+
+#: src/domains/game/game_movement_place.cpp
+#, c-format
+msgid "You see here %s, %s, and %s."
+msgstr "Je ziet hier %s, %s en %s."
+
+#: src/domains/game/game_movement_place.cpp
+#, c-format
+msgid "You see here %s and many more items."
+msgstr "Je ziet hier %s en vele andere voorwerpen."
+
+#: src/domains/game/game_movement_place.cpp
+#, c-format
+msgid "%s to drive."
+msgstr "Druk op %s om te rijden."
+
+#: src/domains/game/game_npcs_followers.cpp
+msgid "Faction Camp"
+msgstr "Factie Kamp"
+
+#: src/domains/game/game_wait_sleep_zones.cpp
+msgid "There is a LOT of heat coming out of there, even the stairs have melted away.  Jump down?  You won't be able to get back up."
+msgstr "Er komt HEEL veel hitte uit dit gat, zelfs de trappen zijn weggesmolten. Wil je echt naar beneden springen? Als je dat doet, kun je niet meer terug naar boven komen."
+
+#. ~ default name for the tutorial
+#: src/domains/game/gamemode_tutorial.cpp
+msgid "John Smith"
+msgstr "Jan Smid"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Terrain"
+msgstr "Terrein"
 
 #: src/domains/game/init_finalize.cpp
 msgid "Furniture"
 msgstr "Meubilair"
 
 #: src/domains/game/init_finalize.cpp
+msgid "Cities"
+msgstr "Steden"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Monster types"
+msgstr "Monstertypes"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Monster groups"
+msgstr "Monstergroepen"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Monster factions"
+msgstr "Monsterfacties"
+
+#: src/domains/game/init_finalize.cpp
 msgid "Constructions"
 msgstr "Constructies"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Scenarios"
+msgstr "Scenario's"
+
+#: src/domains/game/init_finalize.cpp src/legacy_frontends/menus/faction_ui.cpp
+msgid "Species"
+msgstr "Soort"
+
+#: src/domains/game/init_finalize.cpp
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid "Mutations"
+msgstr "Mutaties"
+
+#: src/domains/game/init_finalize.cpp
+#: src/legacy_frontends/imgui/android_hud.cpp
+msgid "Body parts"
+msgstr "Lichaamsdelen"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Emissions"
+msgstr "Uitstoot"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Materials"
+msgstr "Materialen"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Vitamins"
+msgstr "Vitamines"
+
+#: src/domains/iexamine/iexamine.cpp
+#, c-format
+msgid "That is a %s."
+msgstr "Dat is een %s."
+
+#: src/domains/iexamine/iexamine_furniture.cpp
+msgid "Write what?"
+msgstr "Schrijf wat?"
 
 #: src/domains/iexamine/iexamine_gas.cpp
 msgid "diesel"
@@ -916,14 +1963,223 @@ msgid_plural "diesel"
 msgstr[0] "diesel"
 msgstr[1] "diesel"
 
+#: src/domains/iexamine/iexamine_gas.cpp
+msgid "Your discount: "
+msgstr "Jouw korting:"
+
+#: src/domains/iexamine/iexamine_nanofab_translocator.cpp
+msgid "Out of order."
+msgstr "Buiten dienst."
+
+#: src/domains/iexamine/iexamine_security_doors.cpp
+#, c-format
+msgid "Slip through the %s?"
+msgstr "Glip door de %s?"
+
+#: src/domains/iexamine/iexamine_terrain_traps.cpp
+msgid "Open door."
+msgstr "Open deur."
+
+#: src/domains/iexamine/iexamine_terrain_traps.cpp
+msgid "You open the door."
+msgstr "Je open de deur."
+
+#: src/domains/items/advanced_inv_area.cpp
+msgid " DANGER"
+msgstr "GEVAAR"
+
+#: src/domains/items/advanced_inv_area.cpp
+msgid " WATER"
+msgstr "WATER"
+
+#: src/domains/items/item_contents_state_info.cpp
+#: src/domains/items/item_info.cpp src/domains/items/item_pocket_info.cpp
+msgid "Volume: "
+msgstr "Volume:"
+
+#: src/domains/items/item_core_display_price.cpp
+msgid "left"
+msgstr "links"
+
+#: src/domains/items/item_core_display_price.cpp
+msgid "right"
+msgstr "rechts"
+
+#: src/domains/items/item_degrade_repair_and_burn.cpp
+msgctxt "damage adjective"
+msgid "mangled "
+msgstr "verminkt"
+
 #: src/domains/items/item_gun_ammo_firing_reqs.cpp
 msgctxt "gun_type_type"
 msgid "pistol"
 msgstr "pistool"
 
+#: src/domains/items/item_gun_ammo_firing_reqs.cpp
+msgid "isn't a weapon"
+msgstr "is geen wapen"
+
+#: src/domains/items/item_gun_ammo_firing_reqs.cpp
+msgid "is already waterproof"
+msgstr "is al waterbestendig"
+
+#: src/domains/items/item_info.cpp
+#, c-format
+msgid "Material: %s"
+msgstr "Materiaal: %s"
+
+#: src/domains/items/item_info.cpp src/domains/items/item_pocket_info.cpp
+msgid "Weight: "
+msgstr "Gewicht:"
+
+#: src/domains/items/item_info.cpp
+msgid "Category: "
+msgstr "Categorie:"
+
+#: src/domains/items/item_info.cpp
+#, c-format
+msgid "Contains: %s"
+msgstr "Bevat: %s"
+
+#. ~ Regular/Default coverage
+#: src/domains/items/item_info_armor_protection.cpp
+#: src/domains/systems/mod_manager_lua_io.cpp
+#: src/legacy_frontends/imgui/npctalk_rules.cpp
+#: src/legacy_frontends/menus/game_inventory_compare.cpp
+msgid "Default"
+msgstr "Standaard"
+
+#: src/domains/items/item_info_armor_protection.cpp
+#: src/legacy_frontends/menus/armor_layers.cpp
+#: src/legacy_frontends/menus/bodygraph.cpp
+msgid "Protection"
+msgstr "Bescherming"
+
+#: src/domains/items/item_info_combat_traits.cpp
+msgid "To-hit bonus: "
+msgstr "Accuratie-bonus"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Portions: "
+msgstr "Porties"
+
 #: src/domains/items/item_info_consumables.cpp
 msgid "-"
 msgstr "-"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Smells like: "
+msgstr "Ruikt als:"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/domains/items/item_info_ranged.cpp
+msgid "Capacity: "
+msgstr "Capaciteit:"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/domains/items/item_info_ranged.cpp
+msgid "Reload time: "
+msgstr "Herladingstijd:"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/legacy_frontends/menus/gunmod_ui.cpp
+msgid "Length"
+msgstr "Lengte"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Dispersion"
+msgstr "Dispersie"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+msgid "Total"
+msgstr "Totaal"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/domains/systems/magic_book_migration.cpp
+#: src/legacy_frontends/menus/mutation_ui.cpp
+#: src/legacy_frontends/menus/veh_interact_display.cpp
+msgid "Damage"
+msgstr "Schade"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "<bold>Ammunition</bold>: "
+msgstr "<bold>Munitie</bold>:"
+
+#: src/domains/items/item_info_final.cpp
+msgid "Price: "
+msgstr "Prijs:"
+
+#: src/domains/items/item_info_final.cpp
+msgid "Barter value: "
+msgstr "Ruilwaarde:"
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Ammunition: "
+msgstr "Ammunitie:"
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Damage: "
+msgstr "Schade:"
+
+#: src/domains/items/item_info_tools_books.cpp
+msgid "Just for fun."
+msgstr "Gewoon voor de lol."
+
+#: src/domains/items/item_location_storage.cpp
+msgid "inventory"
+msgstr "inventaris"
+
+#: src/domains/items/item_pocket_info.cpp
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "Coverage:"
+msgstr "Dekking:"
+
+#: src/domains/items/item_tname.cpp
+msgid " (filthy)"
+msgstr "(vuil)"
+
+#: src/domains/items/item_tname.cpp
+msgid " (lit)"
+msgstr "(aangestoken)"
+
+#: src/domains/items/item_tname.cpp
+msgid " (used)"
+msgstr "(gebruikt)"
+
+#: src/domains/items/item_tname.cpp
+msgid " (wet)"
+msgstr "(nat)"
+
+#: src/domains/items/item_tname.cpp
+#: src/legacy_frontends/menus/ranged_target_ui_run.cpp
+msgid " (active)"
+msgstr "(actief)"
+
+#: src/domains/items/item_tname.cpp
+msgid "sawn-off "
+msgstr "afgezagen"
+
+#: src/domains/items/item_tname_segments.cpp
+#: src/legacy_frontends/menus/veh_interact_overview.cpp
+msgid " (rotten)"
+msgstr "(verrot)"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (old)"
+msgstr "(oud)"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (fresh)"
+msgstr "(vers)"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (hot)"
+msgstr "(heet)"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (cold)"
+msgstr "(koel)"
 
 #: src/domains/items/item_unload.cpp
 #: src/domains/systems/options_reg_general.cpp
@@ -955,23 +2211,138 @@ msgstr "Altijd"
 msgid "Never"
 msgstr "Nooit"
 
+#: src/domains/iuse/iuse.cpp src/domains/iuse/iuse_explosives.cpp
+msgid "Spray where?"
+msgstr "Waar sproeien?"
+
+#: src/domains/iuse/iuse_actor.cpp
+msgid "An item"
+msgstr "Een voorwerp"
+
+#: src/domains/iuse/iuse_actor.cpp
+msgid "This can teach you a spell."
+msgstr "Dit kan je een spreuk leren."
+
+#: src/domains/iuse/iuse_actor.cpp
+msgid "This can teach you a number of spells."
+msgstr "Dit kan je meerdere spreuken leren."
+
+#: src/domains/iuse/iuse_actor.cpp
+msgid "Spells Contained:"
+msgstr "Bevat Volgende Spreuken:"
+
+#: src/domains/iuse/iuse_actor.cpp
+msgid "You can't read."
+msgstr "Je kan niet lezen."
+
 #: src/domains/iuse/iuse_actor_equipment.cpp
 #: src/legacy_frontends/menus/bionics_ui.cpp
 msgid "Activate"
 msgstr "Activeer"
 
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "Head: "
+msgstr "Hoofd:"
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "  Torso: "
+msgstr "Bovenlijf:"
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "  Limbs: "
+msgstr "Ledematen:"
+
 #: src/domains/iuse/iuse_actor_repair.cpp
 msgid "Repairing"
 msgstr "Repareren"
+
+#: src/domains/iuse/iuse_actor_transform.cpp
+msgid "Countdown: "
+msgstr "Aftelling:"
+
+#: src/domains/iuse/iuse_animals_fishing.cpp
+msgid "You want to feed it the dog food, but it bites your fingers!"
+msgstr "Je wil het hondenvoer eraan voeren, maar het bijt in je vingers!"
+
+#: src/domains/iuse/iuse_animals_fishing.cpp
+msgid "Apparently, it's more interested in your flesh than the dog food in your hand!"
+msgstr "Blijkbaar is het meer geïnteresseerd in jouw vlees dan in het hondenvoer in je hand!"
+
+#: src/domains/iuse/iuse_animals_fishing.cpp
+msgid "You blow your dog whistle."
+msgstr "Je blaast op je hondenfluitje."
+
+#: src/domains/iuse/iuse_efile.cpp src/domains/systems/options_data.cpp
+msgid "General"
+msgstr "Algemeen"
+
+#: src/domains/iuse/iuse_efile.cpp
+msgid "Your collection of monsters:"
+msgstr "Je verzameling monsters:"
+
+#: src/domains/iuse/iuse_explosives.cpp
+msgid "Umm.  No."
+msgstr "Uhh... nee."
+
+#: src/domains/iuse/iuse_helpers.cpp
+msgid "bad"
+msgstr "slecht"
+
+#: src/domains/iuse/iuse_helpers.cpp
+msgid "exceptional"
+msgstr "exceptioneel"
+
+#: src/domains/iuse/iuse_helpers.cpp
+msgid "fine"
+msgstr "redelijk"
 
 #: src/domains/iuse/iuse_helpers.cpp
 msgid "not bad"
 msgstr "niet slecht"
 
 #: src/domains/iuse/iuse_leisure.cpp
+#, c-format
+msgid "You play on your %s for a while."
+msgstr "Je speelt wat op jouw %s."
+
+#: src/domains/iuse/iuse_leisure.cpp
 #: src/legacy_frontends/menus/iuse_software_minesweeper.cpp
 msgid "Minesweeper"
 msgstr "Minesweeper"
+
+#: src/domains/iuse/iuse_leisure.cpp
+msgid "What do you want to play?"
+msgstr "Wat wil je spelen?"
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "The pain in your joints goes away."
+msgstr "De pijn in je gewrichten verdwijnt."
+
+#: src/domains/iuse/iuse_radio_devices.cpp
+msgid "\"Red\""
+msgstr "\"Rood\""
+
+#: src/domains/iuse/iuse_radio_devices.cpp
+msgid "\"Blue\""
+msgstr "\"Blauw\""
+
+#: src/domains/iuse/iuse_radio_devices.cpp
+msgid "\"Green\""
+msgstr "\"Groen\""
+
+#: src/domains/iuse/iuse_tools_dig.cpp
+#: src/legacy_frontends/menus/construction_ui.cpp
+msgid "Construct where?"
+msgstr "Bouw waar?"
+
+#: src/domains/map/gates.cpp
+msgid "There's some buffoon in the way!"
+msgstr "Er staat een of andere mafkees in de weg!"
+
+#. ~ abbreviated direction names and long direction names
+#: src/domains/map/line_directions.cpp
+msgid "N    "
+msgstr "N"
 
 #: src/domains/map/line_directions.cpp
 #: src/domains/worldgen/overmap_directions.cpp
@@ -979,8 +2350,16 @@ msgid "north"
 msgstr "noord"
 
 #: src/domains/map/line_directions.cpp
+msgid "NE   "
+msgstr "NO"
+
+#: src/domains/map/line_directions.cpp
 msgid "northeast"
 msgstr "noordoost"
+
+#: src/domains/map/line_directions.cpp
+msgid "E    "
+msgstr "O"
 
 #: src/domains/map/line_directions.cpp
 #: src/domains/worldgen/overmap_directions.cpp
@@ -988,8 +2367,16 @@ msgid "east"
 msgstr "oost"
 
 #: src/domains/map/line_directions.cpp
+msgid "SE   "
+msgstr "ZO"
+
+#: src/domains/map/line_directions.cpp
 msgid "southeast"
 msgstr "zuidoost"
+
+#: src/domains/map/line_directions.cpp
+msgid "S    "
+msgstr "Z"
 
 #: src/domains/map/line_directions.cpp
 #: src/domains/worldgen/overmap_directions.cpp
@@ -997,8 +2384,16 @@ msgid "south"
 msgstr "zuid"
 
 #: src/domains/map/line_directions.cpp
+msgid "SW   "
+msgstr "ZW"
+
+#: src/domains/map/line_directions.cpp
 msgid "southwest"
 msgstr "zuidwest"
+
+#: src/domains/map/line_directions.cpp
+msgid "W    "
+msgstr "W"
 
 #: src/domains/map/line_directions.cpp
 #: src/domains/worldgen/overmap_directions.cpp
@@ -1006,8 +2401,28 @@ msgid "west"
 msgstr "west"
 
 #: src/domains/map/line_directions.cpp
+msgid "NW   "
+msgstr "NW"
+
+#: src/domains/map/line_directions.cpp
 msgid "northwest"
 msgstr "noordwest"
+
+#: src/domains/map/line_directions.cpp
+msgid "above"
+msgstr "boven"
+
+#: src/domains/map/line_directions.cpp
+msgid "center"
+msgstr "midden"
+
+#: src/domains/map/line_directions.cpp
+msgid "below"
+msgstr "onder"
+
+#: src/domains/map/map_bash_execute.cpp src/domains/map/map_destroy_combat.cpp
+msgid "an alarm go off!"
+msgstr "een alarm afgaan!"
 
 #: src/domains/map/map_entity_stack.cpp
 #: src/legacy_frontends/menus/game_inventory_compare.cpp
@@ -1016,9 +2431,211 @@ msgstr "noordwest"
 msgid "Unknown"
 msgstr "Onbekend"
 
+#: src/domains/missions/mission_comp_combat.cpp
+msgid "The monsters are destroyed!"
+msgstr "De monsters zijn vernietigd!"
+
+#: src/domains/movement/movement_avatar.cpp
+msgid "You start swimming."
+msgstr "Je begint met zwemmen."
+
+#: src/domains/movement/movement_vertical.cpp
+msgid "You swim down."
+msgstr "Je zwemt omlaag."
+
+#: src/domains/movement/movement_vertical.cpp
+msgid "You are already underwater and there is no more water beneath you to swim down!"
+msgstr "Je bent al onderwater en er is geen water onder jou om naartoe te zwemmen!"
+
+#: src/domains/movement/movement_vertical.cpp
+msgid "You dive underwater!"
+msgstr "Je duikt onderwater!"
+
+#: src/domains/movement/movement_vertical.cpp
+msgid "You surface."
+msgstr "Je komt naar de oppervlakte."
+
+#: src/domains/movement/movement_vertical.cpp
+msgid "You try to surface but can't!"
+msgstr "Je wil naar de oppervlakte komen maar kan het niet!"
+
+#: src/domains/movement/movement_vertical.cpp
+msgid "You swim up."
+msgstr "Je zwemt omhoog."
+
+#: src/domains/movement/movement_vertical.cpp
+msgid "You are already underwater and there is no water above you to swim up!"
+msgstr "Je bent al onderwater en er is geen water boven jou om naartoe te zwemmen!"
+
 #: src/domains/npc/faction.cpp
 msgid "Hero"
 msgstr "Held"
+
+#: src/domains/npc/faction.cpp
+msgid "Liked"
+msgstr "Geliefd"
+
+#: src/domains/npc/faction.cpp
+msgctxt "Faction respect"
+msgid "Neutral"
+msgstr "Neutraal"
+
+#: src/domains/npc/npc.cpp
+msgid "Sleeping"
+msgstr "Slapend"
+
+#: src/domains/npc/npc.cpp src/domains/npc/npc_factions_status.cpp
+msgid "Following"
+msgstr "Volgend"
+
+#: src/domains/npc/npc.cpp src/domains/npc/npc_factions_status.cpp
+msgid "Leading"
+msgstr "Leidend"
+
+#: src/domains/npc/npc_equipment.cpp
+msgid "I'm not smart enough to read this book."
+msgstr "Ik ben niet slim genoeg om dit boek te lezen."
+
+#: src/domains/npc/npc_equipment.cpp
+msgid "I won't learn anything from this book."
+msgstr "Ik kan niks leren van dit boek."
+
+#: src/domains/npc/npc_equipment.cpp
+msgid "I can't read!"
+msgstr "Ik kan niet lezen!"
+
+#: src/domains/npc/npc_equipment.cpp
+msgid "I can't read without my glasses."
+msgstr "Ik kan niet lezen zonder mijn bril."
+
+#: src/domains/npc/npc_equipment.cpp
+#, c-format
+msgid "%s starts reading."
+msgstr "%s begint met lezen."
+
+#: src/domains/npc/npc_factions_status.cpp
+msgid "Ignoring"
+msgstr "Negerend"
+
+#: src/domains/npc/npc_factions_status.cpp
+msgid "Wants to talk"
+msgstr "Wilt jou spreken"
+
+#: src/domains/npc/npc_factions_status.cpp
+msgid "Waiting for you"
+msgstr "Wacht op jou"
+
+#: src/domains/npc/npc_factions_status.cpp
+msgid "Healing you"
+msgstr "Geneest jou"
+
+#: src/domains/npc/npc_factions_status.cpp
+msgid "<npcname> gets angry!"
+msgstr "<npcname> wordt boos!"
+
+#: src/domains/npc/npc_factions_status.cpp
+msgid "<npcname> gets scared!"
+msgstr "<npcname> wordt bang!"
+
+#: src/domains/npc/npc_factions_status.cpp
+msgid "<npcname> calms down."
+msgstr "<npcname> raakt afgekoeld."
+
+#: src/domains/npc/npc_factions_status.cpp
+msgid "<npcname> is no longer afraid."
+msgstr "<npcname> is niet meer bang."
+
+#: src/domains/npc/npc_lifecycle.cpp
+#, c-format
+msgid "%s dies!"
+msgstr "%s sterft!"
+
+#: src/domains/npc/npcmove_combat_prep.cpp
+#, c-format
+msgid "%1$s reloads their %2$s."
+msgstr "%1$s herlaadt hun %2$s."
+
+#: src/domains/systems/achievement.cpp
+msgid "time of cataclysm"
+msgstr "tijd van het cataclysme"
+
+#: src/domains/systems/achievement.cpp
+msgid "start of game"
+msgstr "start van het spel"
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Spring"
+msgstr "Lente"
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Summer"
+msgstr "Zomer"
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Autumn"
+msgstr "Herfst"
+
+#: src/domains/systems/calendar_formatting.cpp
+msgid "forever"
+msgstr "voor eeuwig"
+
+#. ~ %s - time (e.g. 2 hours).
+#: src/domains/systems/calendar_formatting.cpp
+#, c-format
+msgid "more than %s"
+msgstr "meer dan %s"
+
+#. ~ %s - time (e.g. 2 hours).
+#: src/domains/systems/calendar_formatting.cpp
+#, c-format
+msgid "less than %s"
+msgstr "minder dan %s"
+
+#. ~ %s - time (e.g. 2 hours).
+#: src/domains/systems/calendar_formatting.cpp
+#, c-format
+msgid "about %s"
+msgstr "ongeveer %s"
+
+#: src/domains/systems/color.cpp
+msgid "brown"
+msgstr "bruin"
+
+#: src/domains/systems/color.cpp
+msgid "dark gray"
+msgstr "donkergrijs"
+
+#: src/domains/systems/color.cpp src/domains/systems/output_bars_sct.cpp
+msgid "red"
+msgstr "rood"
+
+#: src/domains/systems/color.cpp src/domains/systems/output_bars_sct.cpp
+msgid "green"
+msgstr "groen"
+
+#: src/domains/systems/color.cpp src/domains/systems/output_bars_sct.cpp
+msgid "blue"
+msgstr "blauw"
+
+#: src/domains/systems/color.cpp
+msgid "white"
+msgstr "wit"
+
+#: src/domains/systems/color.cpp
+msgid "cyan"
+msgstr "cyaan"
+
+#: src/domains/systems/color.cpp
+msgid "pink"
+msgstr "roze"
+
+#: src/domains/systems/display.cpp
+msgctxt "weariness description"
+msgid "Light"
+msgstr "Licht"
 
 #: src/domains/systems/display.cpp
 msgctxt "activity description"
@@ -1046,26 +2663,696 @@ msgstr "Vol"
 msgid "Famished"
 msgstr "Uitgehongerd"
 
+#: src/domains/systems/display_body.cpp
+#: src/domains/systems/options_reg_interface.cpp
+#: src/legacy_frontends/menus/bionics_ui.cpp
+#: src/legacy_frontends/menus/inventory_ui_stats.cpp
+#: src/legacy_frontends/menus/mutation_ui.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "None"
+msgstr "Geen"
+
+#: src/domains/systems/display_overmap.cpp
+msgid "Underground"
+msgstr "Ondergronds"
+
+#: src/domains/systems/magic_data.cpp
+msgctxt "Valid spell target"
+msgid "none"
+msgstr "geen"
+
+#: src/domains/systems/magic_data.cpp
+msgctxt "Valid spell target"
+msgid "field"
+msgstr "veld"
+
+#: src/domains/systems/memorial_logger.cpp
+#, c-format
+msgid " Head: %d/%d"
+msgstr "Hoofd: %d/%d"
+
+#: src/domains/systems/memorial_logger.cpp
+#, c-format
+msgid "L Leg: %d/%d"
+msgstr "LBeen: %d/%d"
+
+#: src/domains/systems/memorial_logger.cpp
+#, c-format
+msgid "R Leg: %d/%d"
+msgstr "RBeen: %d/%d"
+
+#: src/domains/systems/memorial_logger.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "Skills:"
+msgstr "Vaardigheden:"
+
+#: src/domains/systems/memorial_logger.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "Traits:"
+msgstr "Eigenschappen:"
+
+#: src/domains/systems/memorial_logger.cpp
+msgid "(None)"
+msgstr "(Geen)"
+
+#: src/domains/systems/memorial_logger.cpp
+msgid "Equipment:"
+msgstr "Uitrusting:"
+
+#: src/domains/systems/memorial_logger.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Inventory:"
+msgstr "Inventaris:"
+
+#: src/domains/systems/memorial_logger_events.cpp
+#, c-format
+msgctxt "memorial_male"
+msgid "Lost the mutation '%s'."
+msgstr "Verloor de mutatie '%s'."
+
+#: src/domains/systems/memorial_logger_events.cpp
+#, c-format
+msgctxt "memorial_female"
+msgid "Lost the mutation '%s'."
+msgstr "Verloor de mutatie '%s'."
+
+#: src/domains/systems/memorial_logger_events.cpp
+msgctxt "memorial_male"
+msgid "Threw up."
+msgstr "Gaf over."
+
+#: src/domains/systems/memorial_logger_events.cpp
+msgctxt "memorial_female"
+msgid "Threw up."
+msgstr "Gaf over."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+msgctxt "memorial_male"
+msgid "Spontaneous teleport."
+msgstr "Spontane teleportatie."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+msgctxt "memorial_female"
+msgid "Spontaneous teleport."
+msgstr "Spontane teleportatie."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_male"
+msgid "Forgot the spell %s."
+msgstr "Vergat de spreuk %s."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_female"
+msgid "Forgot the spell %s."
+msgstr "Vergat de spreuk %s."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_male"
+msgid "Learned the spell %s."
+msgstr "Leerde de spreuk %s."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_female"
+msgid "Learned the spell %s."
+msgstr "Leerde de spreuk %s."
+
+#. ~ %s is martial art
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_male"
+msgid "Learned %s."
+msgstr "Leerde %s."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_female"
+msgid "Learned %s."
+msgstr "Leerde %s."
+
+#. ~ %s is addiction name
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_male"
+msgid "Overcame addiction to %s."
+msgstr "Overkwam de verslaving aan %s."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_female"
+msgid "Overcame addiction to %s."
+msgstr "Overkwam de verslaving aan %s."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+msgctxt "memorial_male"
+msgid "Opened a portal."
+msgstr "Opende een portaal."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+msgctxt "memorial_female"
+msgid "Opened a portal."
+msgstr "Opende een portaal."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+msgctxt "memorial_male"
+msgid "Opened a strange temple."
+msgstr "Opende een vreemde tempel."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+msgctxt "memorial_female"
+msgid "Opened a strange temple."
+msgstr "Opende een vreemde tempel."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+msgctxt "memorial_male"
+msgid "Set off an alarm."
+msgstr "Liet een alarm afgaan."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+msgctxt "memorial_female"
+msgid "Set off an alarm."
+msgstr "Liet een alarm afgaan."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_male"
+msgid "%s committed suicide."
+msgstr "%s pleegde zelfmoord."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_female"
+msgid "%s committed suicide."
+msgstr "%s pleegde zelfmoord."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_male"
+msgid "%s was killed."
+msgstr "%s werd gedood."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_female"
+msgid "%s was killed."
+msgstr "%s werd gedood."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_male"
+msgid "Last words: %s"
+msgstr "Laatste woorden: %s"
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_female"
+msgid "Last words: %s"
+msgstr "Laatste woorden: %s"
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_male"
+msgid "%s became hostile."
+msgstr "%s werd vijandig."
+
+#: src/domains/systems/memorial_logger_world_events.cpp
+#, c-format
+msgctxt "memorial_female"
+msgid "%s became hostile."
+msgstr "%s werd vijandig."
+
+#: src/domains/systems/messages.cpp
+msgctxt "message type"
+msgid "good"
+msgstr "goed"
+
+#: src/domains/systems/messages.cpp
+msgctxt "message type"
+msgid "bad"
+msgstr "slecht"
+
+#: src/domains/systems/mod_manager_lua_io.cpp
+msgid "NO CATEGORY"
+msgstr "GEEN CATEGORIE"
+
+#: src/domains/systems/mod_manager_lua_io.cpp
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "Blacklist"
+msgstr "Zwarte lijst"
+
+#: src/domains/systems/mod_manager_lua_io.cpp
+msgid "Balance"
+msgstr "Balans"
+
+#: src/domains/systems/options_data.cpp
+#, c-format
+msgid "Default: %s - Values: %s"
+msgstr "Standaard: %s - Waardes: %s"
+
+#: src/domains/systems/options_data.cpp
+#: src/legacy_frontends/menus/auto_note.cpp
+#, c-format
+msgid "Default: %s"
+msgstr "Standaard: %s"
+
+#: src/domains/systems/options_data.cpp
+#, c-format
+msgid "Default: %d: %s"
+msgstr "Standaard: %d: %s"
+
+#: src/domains/systems/options_data.cpp
+msgid "System language"
+msgstr "Systeemtaal"
+
+#: src/domains/systems/options_persistence.cpp
+msgid "options"
+msgstr "opties"
+
+#: src/domains/systems/options_reg_core.cpp
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Choose tileset"
+msgstr "Kies tileset"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Auto pickup enabled"
+msgstr "Automatisch oppakken ingeschakeld"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Auto pickup adjacent"
+msgstr "Automatisch oppakken aangrenzed"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Auto pickup safe mode"
+msgstr "Automatisch oppakken in veilige modus"
+
 #: src/domains/systems/options_reg_general.cpp
 msgid "Ask"
 msgstr "Vraag"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Autosave"
+msgstr "Automatisch opslaan"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Auto notes"
+msgstr "Automatische notities"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Circular distances"
+msgstr "Ronde afstanden"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Watertight"
+msgstr "Waterdicht"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Default character name"
+msgstr "Standaard karakter naam"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Set a default character name that will be used instead of a random name on character creation."
+msgstr "Stel een standaard karakter naam in die gebruikt zal worden in plaats van een willekeurige naam tijdens karakter creatie."
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Celsius"
+msgstr "Celcius"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Speed units"
+msgstr "Snelheidseenheden"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Mass units"
+msgstr "Massa-eenheden"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Cup"
+msgstr "Beker"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Imperial"
+msgstr "Imperialistisch"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Military"
+msgstr "Militair"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Special monster movement"
+msgstr "Speciale monsterbeweging"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Monster attempts to free itself"
+msgstr "Monster probeert zichzelf te bevrijden"
+
+#: src/domains/systems/options_reg_interface.cpp
+#: src/legacy_frontends/menus/auto_note.cpp
+msgid "Symbol"
+msgstr "Symbool"
+
+#: src/domains/systems/options_reg_interface.cpp
+#: src/legacy_frontends/menus/options_android.cpp
+msgid "Left"
+msgstr "Links"
+
+#: src/domains/systems/options_reg_interface.cpp
+#: src/legacy_frontends/menus/options_android.cpp
+msgid "Right"
+msgstr "Rechts"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Bottom"
+msgstr "Bodem"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Numbers"
+msgstr "Nummers"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Bars"
+msgstr "Balken"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Vertical"
+msgstr "Verticaal"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Horizontal"
+msgstr "Horizontaal"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Centered"
+msgstr "Gecentreerd"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "To edge"
+msgstr "Naar rand"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Show"
+msgstr "Toon"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Hide"
+msgstr "Verberg"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Language"
+msgstr "Taal"
 
 #: src/domains/systems/options_reg_world.cpp
 #: src/legacy_frontends/newcharacter.cpp
 msgid "Survivor"
 msgstr "Overlevende"
 
+#: src/domains/systems/options_reg_world.cpp
+msgid "Query"
+msgstr "Vraag"
+
+#: src/domains/systems/output_bars_sct.cpp
+msgid "yellow"
+msgstr "geel"
+
+#: src/domains/systems/output_bars_sct.cpp
+msgid "orange"
+msgstr "sinaasappel"
+
+#: src/domains/systems/output_bars_sct.cpp
+msgid "black"
+msgstr "zwart"
+
+#: src/domains/systems/output_text.h
+msgid " and "
+msgstr "en"
+
+#: src/domains/systems/player_hardcoded_effects.cpp
+#: src/domains/systems/player_hardcoded_effects_systemic.cpp
+msgid "A monster appears nearby!"
+msgstr "Een monster verschijnt dichtbij!"
+
+#: src/domains/systems/player_hardcoded_effects.cpp
+#: src/domains/systems/player_hardcoded_effects_systemic.cpp
+msgid "A portal opens nearby, and a monster crawls through!"
+msgstr "Een portaal opent dichtbij, en een monster kruipt er uit!"
+
+#: src/domains/systems/scenario_checks_and_queries.cpp
+msgid "Almost all"
+msgstr "Bijna alle"
+
+#: src/domains/systems/sounds_gameplay.cpp
+#, c-format
+msgid "Heard %s!"
+msgstr "Hoorde %s!"
+
+#: src/domains/systems/sounds_gameplay.cpp
+#, c-format
+msgid "From the %1$s you hear %2$s"
+msgstr "Uit het %1$s hoor je %2$s"
+
+#: src/domains/systems/sounds_gameplay.cpp
+msgid "Something is making noise."
+msgstr "Iets maakt geluid."
+
+#: src/domains/systems/sounds_gameplay.cpp
+msgid "a sound"
+msgstr "een geluid"
+
+#: src/domains/systems/translations.cpp
+msgid "Select your language"
+msgstr "Selecteer jouw taal"
+
 #: src/domains/systems/trapfunc.cpp
 msgid "SNAP!"
 msgstr "KNAP!"
+
+#: src/domains/systems/trapfunc.cpp
+msgid "Kerblam!"
+msgstr "Kablam!"
+
+#: src/domains/systems/trapfunc_hazards.cpp
+msgid "You fall in a pit!"
+msgstr "Je valt in een gat!"
+
+#: src/domains/systems/trapfunc_hazards.cpp
+msgid "The spears break!"
+msgstr "De speren gaan kapot!"
+
+#. ~ a humming sound
+#: src/domains/systems/trapfunc_hazards.cpp
+msgid "hrmmm"
+msgstr "hmmmm"
+
+#. ~ a loud humming sound
+#: src/domains/systems/trapfunc_hazards.cpp
+msgid "HRMMM"
+msgstr "HMMMM"
+
+#: src/domains/systems/units_utility.cpp
+msgid "cup"
+msgstr "beker"
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "You turn the autoclave on and it starts its cycle."
+msgstr "Je zet de autoclaaf aan en het start zijn cyclus."
+
+#: src/domains/vehicles/vehicle_control.cpp
+msgid "You pull a handbrake."
+msgstr "Je trekt aan een handrem."
+
+#: src/domains/vehicles/vehicle_control.cpp
+#, c-format
+msgid "You lose control of %s."
+msgstr "Je verliest controle van %s"
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Stop driving"
+msgstr "Stop met rijden"
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Turn off the engine"
+msgstr "Zet de motor uit"
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Turn on the engine"
+msgstr "Zet de motor aan"
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+msgid "Follow…"
+msgstr "Volg..."
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+msgid "Stop…"
+msgstr "Stop..."
+
+#: src/domains/vehicles/vehicle_control_execute.cpp
+msgid "The alarm keeps going."
+msgstr "Het alarm blijft doorgaan."
+
+#: src/domains/vehicles/vehicle_control_execute.cpp
+msgid "The alarm stops."
+msgstr "Het alarm stopt."
+
+#: src/domains/vehicles/vehicle_control_execute.cpp
+msgid "You turn the engine off."
+msgstr "Je zet de motor uit."
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "headlights"
+msgstr "koplampen"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "fridge"
+msgstr "koelkast"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "freezer"
+msgstr "vriezer"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "arcade"
+msgstr "speelhal"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "cooler"
+msgstr "koeler"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgid "Open all curtains"
+msgstr "Open alle gordijnen"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgid "Open all curtains and doors"
+msgstr "Open alle gordijnen en deuren"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgid "Close all doors"
+msgstr "Sluit alle deuren"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgid "Close all curtains and doors"
+msgstr "Sluit alle gordijnen en deuren"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgid "Lock"
+msgstr "Vergrendel"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgid "Unlock"
+msgstr "Ontgrendel"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgid "Close"
+msgstr "Sluit"
 
 #: src/domains/vehicles/vehicle_electronics.cpp
 msgid "Open"
 msgstr "Open"
 
+#: src/domains/vehicles/vehicle_electronics.cpp
+#, c-format
+msgid "Turn on %s"
+msgstr "Schakel %s aan"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+#, c-format
+msgid "Turn off %s"
+msgstr "Schakel %s uit"
+
+#: src/domains/vehicles/vehicle_harness.cpp
+msgid "No creature there."
+msgstr "Geen wezen daar."
+
+#: src/domains/vehicles/vehicle_idle_motion.cpp
+msgid "vroom!"
+msgstr "vroem!"
+
+#: src/domains/vehicles/vehicle_move.cpp
+#, c-format
+msgid "The %s's engine isn't on!"
+msgstr "De motor van de %s staat niet aan!"
+
+#: src/domains/vehicles/vehicle_move.cpp
+#, c-format
+msgid "The %s is stuck."
+msgstr "De %s zit vast."
+
+#: src/domains/vehicles/vehicle_move_wheel_impact.cpp
+#, c-format
+msgid "You lose control of the %s."
+msgstr "Je verliest controle van de %s."
+
+#: src/domains/vehicles/vehicle_move_wheel_impact.cpp
+#, c-format
+msgid "<npcname> loses control of the %s."
+msgstr "<npcname> verliest controle van de %s."
+
+#: src/domains/vehicles/vehicle_part.cpp
+msgid " (leaking)"
+msgstr "(lekkend)"
+
+#: src/domains/vehicles/vehicle_toolstation.cpp
+#, c-format
+msgid "Detach a tool from %s"
+msgstr "Maak een gereedschap los van %s"
+
+#: src/domains/vehicles/vehicle_toolstation.cpp
+#, c-format
+msgid "You detach %s from %s."
+msgstr "Je maakt %s los van %s."
+
+#: src/domains/vehicles/vehicle_use.cpp
+msgid "BEEEP!"
+msgstr "BIEEP!"
+
 #: src/domains/vehicles/vehicle_use.cpp
 msgid "honk."
 msgstr "toet."
+
+#: src/domains/vehicles/vehicle_use_doors_and_appliances.cpp
+msgid "Bike rack is empty"
+msgstr "Fietsenrek is leeg"
+
+#: src/domains/vehicles/vehicle_use_farming.cpp
+msgid "Clanggggg!"
+msgstr "Klanggggg!"
+
+#: src/domains/vehicles/vehicle_use_farming.cpp
+msgid "Clink"
+msgstr "Kling"
+
+#: src/domains/vehicles/vehicle_use_farming.cpp
+msgid "BLEEEEEEP"
+msgstr "BLIIIEEEEEP"
+
+#: src/domains/vehicles/vehicle_use_farming.cpp
+msgid "WHOOP WHOOP"
+msgstr "WOEP WOEP"
+
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+#, c-format
+msgid "Fold %s"
+msgstr "Vouw %s"
+
+#: src/domains/vehicles/vehicle_use_locks_hoods.cpp
+#, c-format
+msgid "Unlock %s"
+msgstr "Ontgrendel %s"
+
+#: src/domains/vehicles/vehicle_use_locks_hoods.cpp
+#, c-format
+msgid "Lock %s"
+msgstr "Vergrendel %s"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 msgid "Monday"
@@ -1094,6 +3381,20 @@ msgstr "Donderdag"
 #: src/domains/worldgen/weather_display_wind.cpp
 msgid "Saturday"
 msgstr "Zaterdag"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Tonight"
+msgstr "Vannacht"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Today"
+msgstr "Vandaag"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+#, c-format
+msgctxt "Mon Night"
+msgid "%s Night"
+msgstr "%s Nacht"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
@@ -1132,6 +3433,205 @@ msgstr "ZW"
 msgid "NW"
 msgstr "NW"
 
+#: src/domains/worldgen/weather_display_wind.cpp
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "North"
+msgstr "Noord"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "North-East"
+msgstr "Noordoosten"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "East"
+msgstr "Oost"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "South-East"
+msgstr "Zuidoosten"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "South"
+msgstr "Zuid"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "South-West"
+msgstr "Zuidwesten"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "North-West"
+msgstr "Noordwesten"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Calm"
+msgstr "Kalm"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Hurricane"
+msgstr "Orkaan"
+
+#: src/domains/worldgen/worldfactory_ops.cpp
+msgid "world data"
+msgstr "werelddata"
+
+#: src/domains/worldgen/worldfactory_ops.cpp
+msgid "World name cannot be empty!"
+msgstr "Wereldnaam kan niet leeg zijn!"
+
+#: src/domains/worldgen/worldfactory_ops.cpp
+#, c-format
+msgid "A world named %s already exists!"
+msgstr "Een wereld met de naam %s bestaat al!"
+
+#: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/game_inventory.cpp
+#: src/legacy_frontends/menus/inventory_ui_input.cpp
+#: src/legacy_frontends/menus/surroundings_menu_actions.cpp
+msgid "Inventory"
+msgstr "Inventaris"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "South West"
+msgstr "Zuidwest"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "South East"
+msgstr "Zuidoost"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "Directly below you"
+msgstr "Recht onder jou"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "North West"
+msgstr "Noordwest"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "North East"
+msgstr "Noordoost"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "name"
+msgstr "naam"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "weight"
+msgstr "gewicht"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "category"
+msgstr "categorie"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid " (FULL)"
+msgstr "(VOL)"
+
+#: src/legacy_frontends/crafting_gui.cpp
+msgid "Searched"
+msgstr "Doorzocht"
+
+#: src/legacy_frontends/editmap.cpp src/legacy_frontends/menus/auto_note.cpp
+#: src/legacy_frontends/menus/crafting_gui_helpers_recipes.cpp
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+msgid "yes"
+msgstr "ja"
+
+#: src/legacy_frontends/editmap.cpp
+msgid " [vehicle]"
+msgstr "[voertuig]"
+
+#: src/legacy_frontends/editmap.cpp
+msgid " [indoors]"
+msgstr "[binnen]"
+
+#: src/legacy_frontends/editmap.cpp
+msgid " [roof]"
+msgstr "[plafond]"
+
+#: src/legacy_frontends/editmap.cpp
+msgid "Add item"
+msgstr "Voeg voorwerp toe"
+
+#: src/legacy_frontends/editmap.cpp
+#, c-format
+msgctxt "item manipulation debug menu entry"
+msgid "damage: %d"
+msgstr "schade: %d"
+
+#: src/legacy_frontends/editmap.cpp
+msgctxt "item manipulation debug menu entry for adding an item on a tile"
+msgid "Add item"
+msgstr "Voeg voorwerp toe"
+
+#: src/legacy_frontends/editmap.cpp src/legacy_frontends/menus/bionics_ui.cpp
+#: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
+msgid "OFF"
+msgstr "UIT"
+
+#: src/legacy_frontends/editmap.cpp src/legacy_frontends/menus/bionics_ui.cpp
+#: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
+msgid "ON"
+msgstr "AAN"
+
+#: src/legacy_frontends/game_inventory.cpp
+msgid "WARMTH"
+msgstr "WARMTE"
+
+#: src/legacy_frontends/game_inventory.cpp
+msgid "ENV"
+msgstr "OMGEV."
+
+#: src/legacy_frontends/game_inventory.cpp
+#: src/legacy_frontends/menus/game_inventory_compare.cpp
+#: src/legacy_frontends/menus/player_display_input.cpp
+msgid "You have nothing to wear."
+msgstr "Je hebt niets om te dragen."
+
+#: src/legacy_frontends/game_inventory.cpp
+msgid "Take off item"
+msgstr "Haal voorwerp af."
+
+#: src/legacy_frontends/imgui/adaptive_character_creator.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Age:"
+msgstr "Leeftijd:"
+
+#: src/legacy_frontends/imgui/adaptive_character_creator.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Height:"
+msgstr "Lengte:"
+
+#: src/legacy_frontends/imgui/adaptive_character_creator.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Blood type:"
+msgstr "Bloedgroep:"
+
+#: src/legacy_frontends/imgui/adaptive_character_creator.cpp
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+#: src/legacy_frontends/worldfactory.cpp
+msgid "Randomize"
+msgstr "Randomiseer"
+
+#: src/legacy_frontends/imgui/adaptive_character_creator.cpp
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/proficiency_ui.cpp
+msgid "Search:"
+msgstr "Zoek:"
+
+#: src/legacy_frontends/imgui/adaptive_character_creator.cpp
+#: src/legacy_frontends/menus/newcharacter_actions.cpp
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "Finish"
+msgstr "Beëindig"
+
 #: src/legacy_frontends/imgui/adaptive_imgui_dialog.cpp
 #: src/legacy_frontends/imgui/color_ui.cpp
 #: src/legacy_frontends/input/input_context_keybindings_ui.cpp
@@ -1161,6 +3661,11 @@ msgid "Light"
 msgstr "Licht"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/player_display.cpp
+msgid "Intelligence"
+msgstr "Intelligentie"
+
+#: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
@@ -1176,6 +3681,13 @@ msgstr "Moraal"
 msgid "Focus"
 msgstr "Focus"
 
+#: src/legacy_frontends/imgui/character_creator_ui.h
+#: src/legacy_frontends/imgui/npctalk_rules.cpp
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+#: src/legacy_frontends/menus/proficiency_ui.cpp
+msgid "ALL"
+msgstr "ALLE"
+
 #: src/legacy_frontends/imgui/color_ui.cpp
 msgid "default"
 msgstr "standaard"
@@ -1184,13 +3696,94 @@ msgstr "standaard"
 msgid "Food"
 msgstr "Voedsel"
 
+#: src/legacy_frontends/input/action_mp.cpp
+#: src/legacy_frontends/menus/legacy_prompt_ports_session.cpp
+msgid "Confirm:"
+msgstr "Bevestig:"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Wait 300 heartbeats"
+msgstr "Wacht 300 hartslagen (~5 min.)"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Wait 1800 heartbeats"
+msgstr "Wacht 1800 hartslagen (~30 min.)"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Wait till noon"
+msgstr "Wacht tot de middag"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Wait till midnight"
+msgstr "Wacht tot het middernacht is"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Wait till weather changes"
+msgstr "Wacht tot het weer veranderd"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Wait for how long?"
+msgstr "Hoe lang wil jij wachten?"
+
 #: src/legacy_frontends/input/action_rest.cpp
 msgid "Yes."
 msgstr "Ja."
 
 #: src/legacy_frontends/input/action_rest.cpp
+msgid "Yes, and save game before sleeping."
+msgstr "Ja, en sla het spel op voordat ik slaap."
+
+#: src/legacy_frontends/input/action_rest.cpp
 msgid "No."
 msgstr "Nee."
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Are you sure you want to sleep?"
+msgstr "Weet je zeker dat je wilt slapen?"
+
+#: src/legacy_frontends/input/action_toggles.cpp
+msgid "Save and quit?"
+msgstr "Het spel opslaan en afsluiten?"
+
+#: src/legacy_frontends/input/game_mouse_ui.cpp
+msgid "Move north"
+msgstr "Beweeg naar het noorden"
+
+#: src/legacy_frontends/input/game_mouse_ui.cpp
+msgid "Move northeast"
+msgstr "Beweeg naar het noordoosten"
+
+#: src/legacy_frontends/input/game_mouse_ui.cpp
+msgid "Move east"
+msgstr "Beweeg naar het oosten"
+
+#: src/legacy_frontends/input/game_mouse_ui.cpp
+msgid "Move southeast"
+msgstr "Beweeg naar het zuidoosten"
+
+#: src/legacy_frontends/input/game_mouse_ui.cpp
+msgid "Move south"
+msgstr "Beweeg naar het zuiden"
+
+#: src/legacy_frontends/input/game_mouse_ui.cpp
+msgid "Move southwest"
+msgstr "Beweeg naar het zuidwesten"
+
+#: src/legacy_frontends/input/game_mouse_ui.cpp
+msgid "Move west"
+msgstr "Beweeg naar het westen"
+
+#: src/legacy_frontends/input/game_mouse_ui.cpp
+msgid "Move northwest"
+msgstr "Beweeg naar het zuidwesten"
+
+#: src/legacy_frontends/input/input_context_coords.cpp
+msgid "any key"
+msgstr "een toets"
+
+#: src/legacy_frontends/input/input_context_coords.cpp
+msgid "mouse movement"
+msgstr "muisbeweging"
 
 #. ~ Key binding name
 #: src/legacy_frontends/input/input_context_keybindings_ui.cpp
@@ -1199,10 +3792,87 @@ msgstr "Nee."
 msgid "Search"
 msgstr "Zoek"
 
+#: src/legacy_frontends/legacy_world_globals_world.cpp
+msgid "Forest"
+msgstr "In een bos"
+
+#: src/legacy_frontends/main_menu.cpp
+#, c-format
+msgid "Version: %s"
+msgstr "Versie: %s"
+
+#: src/legacy_frontends/menus/advanced_inv_actions.cpp
+msgid "This is too heavy!"
+msgstr "Dit is te zwaar!"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "Properties"
+msgstr "Eigenschappen"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "Warmth:"
+msgstr "Warmte:"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "It fits you well."
+msgstr "Dit is jouw maat en past jou goed."
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "It has pockets."
+msgstr "Het heeft zakken."
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "It is waterproof."
+msgstr "Het is waterbestendig."
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+#, c-format
+msgid "Storage (%s)"
+msgstr "Opslag (%s)"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "Nothing to see here!"
+msgstr "Niets hier om te zien!"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "Can't put this on!"
+msgstr "Je kan dit niet aantrekken!"
+
+#: src/legacy_frontends/menus/auto_note.cpp
+msgctxt "color"
+msgid "yellow"
+msgstr "geel"
+
+#: src/legacy_frontends/menus/auto_note.cpp
+msgid "Pick a color:"
+msgstr "Kies een kleur:"
+
+#: src/legacy_frontends/menus/bionics_ui.cpp
+#, c-format
+msgid "ACTIVE (%i)"
+msgstr "ACTIEF (%i)"
+
+#: src/legacy_frontends/menus/bionics_ui.cpp
+#, c-format
+msgid "PASSIVE (%i)"
+msgstr "PASSIEF (%i)"
+
 #: src/legacy_frontends/menus/bodygraph.cpp
 #: src/legacy_frontends/menus/debug_menu_character_edit.cpp
 msgid "Health"
 msgstr "Gezondheid"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
+msgid "day"
+msgstr "dag"
+
+#: src/legacy_frontends/menus/construction_ui.cpp
+msgid " Construction "
+msgstr "Constructie"
+
+#: src/legacy_frontends/menus/construction_ui.cpp
+msgid "You can not construct anything here."
+msgstr "Je kan hier niets bouwen."
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
@@ -1211,6 +3881,15 @@ msgstr "Gezondheid"
 #: data/raw/keybindings.json
 msgid "Filter"
 msgstr "Filter"
+
+#: src/legacy_frontends/menus/crafting_gui_actions.cpp
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+msgid "Nothing selected!"
+msgstr "Je hebt niets geselecteerd!"
+
+#: src/legacy_frontends/menus/crafting_gui_helpers.cpp
+msgid "Easy"
+msgstr "Makkelijk"
 
 #: src/legacy_frontends/menus/crafting_gui_helpers.cpp
 msgid "Hard"
@@ -1228,6 +3907,15 @@ msgstr "5"
 msgid "head"
 msgstr "hoofd"
 
+#: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+#: src/legacy_frontends/menus/morale_ui.cpp
+msgid "Source"
+msgstr "Bron"
+
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+msgid "COMPONENTS"
+msgstr "COMPONENTEN"
+
 #. ~ Key binding name
 #: src/legacy_frontends/menus/crafting_gui_state.cpp
 #: src/legacy_frontends/menus/game_inventory_compare.cpp
@@ -1235,17 +3923,156 @@ msgstr "hoofd"
 msgid "Compare"
 msgstr "Vergelijk"
 
+#: src/legacy_frontends/menus/debug_menu_actions.cpp
+#: src/legacy_frontends/menus/debug_menu_uilists.cpp
+msgid "Kill all monsters"
+msgstr "Dood alle monsters"
+
+#: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+#: src/legacy_frontends/menus/player_display_input.cpp
+msgid "Female"
+msgstr "Vrouw"
+
+#: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+#: src/legacy_frontends/menus/player_display_input.cpp
+msgid "Male"
+msgstr "Man"
+
+#: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#, c-format
+msgid "Trust: %d"
+msgstr "Vertrouwen: %d"
+
+#: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#, c-format
+msgid "Fear: %d"
+msgstr "Angst: %d"
+
+#: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#, c-format
+msgid "Value: %d"
+msgstr "Waarde: %d"
+
+#: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#, c-format
+msgid "Anger: %d"
+msgstr "Woede: %d"
+
+#: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#, c-format
+msgid "Aggression: %d"
+msgstr "Agressie: %d"
+
+#: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#, c-format
+msgid "Bravery: %d"
+msgstr "Dapperheid: %d"
+
 #: src/legacy_frontends/menus/debug_menu_character_edit.cpp
 msgid "Radiation"
 msgstr "Straling"
+
+#: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+msgid "Player"
+msgstr "Speler"
+
+#: src/legacy_frontends/menus/debug_menu_magic.cpp
+msgid "Nothing found."
+msgstr "Niets gevonden."
+
+#: src/legacy_frontends/menus/debug_menu_magic.cpp
+#, c-format
+msgid "Only affects the monsters: %1$s"
+msgstr "Heeft enkel effect op volgende monsters: %1$s"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
 msgid "Head"
 msgstr "Hoofd"
 
+#: src/legacy_frontends/menus/debug_menu_world.cpp
+msgid "Left arm"
+msgstr "Linkerarm"
+
+#: src/legacy_frontends/menus/debug_menu_world.cpp
+msgid "Right arm"
+msgstr "Rechterarm"
+
+#: src/legacy_frontends/menus/debug_menu_world.cpp
+msgid "Left leg"
+msgstr "Linkerbeen"
+
+#: src/legacy_frontends/menus/debug_menu_world.cpp
+msgid "Right leg"
+msgstr "Rechterbeen"
+
+#: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/uistate_serialization.cpp
+msgid "Point"
+msgstr "Punt"
+
+#: src/legacy_frontends/menus/dialogue_win.cpp
+msgid "Your response:"
+msgstr "Jouw reactie:"
+
+#: src/legacy_frontends/menus/distraction_manager.cpp
+#: src/legacy_frontends/menus/veh_interact_display.cpp
+msgid "Noise"
+msgstr "Geluid"
+
 #: src/legacy_frontends/menus/distraction_manager.cpp
 msgid "Mutation"
 msgstr "Mutatie"
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid "Difficulty"
+msgstr "Moeilijkheidsgraad"
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "Origin"
+msgstr "Oorsprong"
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "Size"
+msgstr "Grootte"
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "hearing"
+msgstr "gehoor"
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "sight"
+msgstr "zicht"
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "smell"
+msgstr "geur"
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "Senses"
+msgstr "Zintuigen"
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "It can swim."
+msgstr "Het kan zwemmen."
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "It can fly."
+msgstr "Het kan vliegen."
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "It can climb."
+msgstr "Het kan klimmen."
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "It can inflict poison."
+msgstr "Het kan vergiftigen."
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "It can inflict paralysis."
+msgstr "Het kan verlammen."
 
 #: src/legacy_frontends/menus/faction_ui.cpp
 msgid "Your Followers"
@@ -1258,6 +4085,10 @@ msgid "Reload item"
 msgstr "Herlaad voorwerp"
 
 #: src/legacy_frontends/menus/game_inventory_activatable.cpp
+msgid "ACTION"
+msgstr "ACTIE"
+
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
 msgid "…"
 msgstr "…"
 
@@ -1267,11 +4098,136 @@ msgstr "…"
 msgid "Use item"
 msgstr "Gebruik voorwerp"
 
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
+msgid "always"
+msgstr "altijd"
+
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgid "SUCCESS CHANCE"
+msgstr "KANS OP SUCCES"
+
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
+msgid "DAMAGE RISK"
+msgstr "RISK OP SCHADE"
+
+#: src/legacy_frontends/menus/game_inventory_activatable.cpp
+#, c-format
+msgid "requires at least %s"
+msgstr "vereist minstens %s"
+
+#: src/legacy_frontends/menus/game_inventory_autopickup.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup_imgui.cpp
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "Rules"
+msgstr "Regels"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgid "TIME"
+msgstr "TIJD"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "Disassemble item"
+msgstr "Ontmantel voorwerp"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "Consume item"
+msgstr "Consumeer voorwerp"
+
+#: src/legacy_frontends/menus/game_inventory_ereader.cpp
+msgid "RECIPES"
+msgstr "RECEPTEN"
+
+#: src/legacy_frontends/menus/game_inventory_ereader.cpp
+msgid "FUN"
+msgstr "PLEZIER"
+
+#: src/legacy_frontends/menus/game_inventory_item_menu.cpp
+msgctxt "action"
+msgid "activate"
+msgstr "activeer"
+
+#: src/legacy_frontends/menus/game_inventory_item_menu.cpp
+msgctxt "action"
+msgid "read"
+msgstr "lees"
+
+#: src/legacy_frontends/menus/game_inventory_item_menu.cpp
+msgctxt "action"
+msgid "eat"
+msgstr "eet"
+
+#: src/legacy_frontends/menus/game_inventory_item_menu.cpp
+msgctxt "action"
+msgid "wield"
+msgstr "hanteer"
+
+#: src/legacy_frontends/menus/game_inventory_item_menu.cpp
+msgctxt "action"
+msgid "throw"
+msgstr "werp"
+
+#: src/legacy_frontends/menus/game_inventory_item_menu.cpp
+msgctxt "action"
+msgid "drop"
+msgstr "laat vallen"
+
+#: src/legacy_frontends/menus/game_inventory_item_menu.cpp
+msgctxt "action"
+msgid "reload"
+msgstr "herlaad"
+
+#: src/legacy_frontends/menus/game_inventory_item_menu.cpp
+msgctxt "action"
+msgid "disassemble"
+msgstr "ontmantelen"
+
+#: src/legacy_frontends/menus/game_inventory_item_menu.cpp
+msgctxt "action"
+msgid "view recipe"
+msgstr "toon recept"
+
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgctxt "Shot as damage"
+msgid "SHOT"
+msgstr "SHOTGUN"
+
+#: src/legacy_frontends/menus/game_inventory_tools.cpp
+msgid "Wield item"
+msgstr "Hanteer voorwerp"
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "Darkness."
+msgstr "Duisternis."
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "Unseen."
+msgstr "Ongezien."
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "-----TERRAIN-----"
+msgstr "-----TERREIN-----"
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "-----FURNITURE-----"
+msgstr "-----MEUBILAIR-----"
+
 #: src/legacy_frontends/menus/gunmod_ui.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
 msgid "Weight"
 msgstr "Gewicht"
+
+#: src/legacy_frontends/menus/input_popup.cpp
+#: src/legacy_frontends/menus/string_input_popup.cpp
+msgid "d: delete history"
+msgstr "d: verwijder geschiedenis"
+
+#: src/legacy_frontends/menus/inventory_ui_column_draw.cpp
+#, c-format
+msgid "Page %d/%d"
+msgstr "Pagina %d/%d"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/inventory_ui_input.cpp data/raw/keybindings.json
@@ -1283,15 +4239,266 @@ msgstr "Volgende kolom"
 msgid "Previous column"
 msgstr "Vorige kolom"
 
+#: src/legacy_frontends/menus/inventory_ui_input.cpp
+msgid "Confirm your selection"
+msgstr "Bevestig jouw selectie"
+
 #. ~ Key binding name
 #: src/legacy_frontends/menus/inventory_ui_input.cpp data/raw/keybindings.json
 msgid "Home"
 msgstr "Thuis"
 
+#: src/legacy_frontends/menus/inventory_ui_stats.cpp
+#: src/legacy_frontends/menus/wish_effects_monsters.cpp
+msgid "Max: "
+msgstr "Max:"
+
+#: src/legacy_frontends/menus/iuse_software_minesweeper.cpp
+msgid "Game Difficulty"
+msgstr "Moeilijkheidsgraad"
+
+#: src/legacy_frontends/menus/iuse_software_minesweeper.cpp
+msgid "Level width:"
+msgstr "Wijde:"
+
+#: src/legacy_frontends/menus/iuse_software_minesweeper.cpp
+msgid "Level height:"
+msgstr "Hoogte:"
+
+#: src/legacy_frontends/menus/iuse_software_minesweeper.cpp
+msgid "Number of bombs:"
+msgstr "Aantal bommen:"
+
+#: src/legacy_frontends/menus/iuse_software_minesweeper.cpp
+msgid "<n>ew level"
+msgstr "<n>ieuwe level"
+
+#: src/legacy_frontends/menus/iuse_software_snake.cpp
+#, c-format
+msgid "TOTAL SCORE: %d"
+msgstr "TOTALE SCORE: %d"
+
+#: src/legacy_frontends/menus/iuse_software_snake.cpp
+msgid "Press 'q' or ESC to exit."
+msgstr "Druk op 'q' of ESC om te stoppen."
+
+#: src/legacy_frontends/menus/main_menu_init.cpp
+msgctxt "Main Menu"
+msgid "<N|n>ew Game"
+msgstr "<N|n>ieuw Spel"
+
+#: src/legacy_frontends/menus/main_menu_init.cpp
+msgctxt "Main Menu"
+msgid "Lo<a|A>d"
+msgstr "L<a|A>ad"
+
+#: src/legacy_frontends/menus/main_menu_init.cpp
+msgctxt "Main Menu"
+msgid "<W|w>orld"
+msgstr "<W|w>ereld"
+
+#: src/legacy_frontends/menus/main_menu_init.cpp
+msgctxt "Main Menu"
+msgid "Se<t|T>tings"
+msgstr "Ins<t|T>ellingen"
+
+#: src/legacy_frontends/menus/main_menu_init.cpp
+msgctxt "Main Menu"
+msgid "<Q|q>uit"
+msgstr "<Q|q> - Sluit af"
+
+#: src/legacy_frontends/menus/main_menu_init.cpp
+msgctxt "Main Menu|World"
+msgid "<D|d>elete World"
+msgstr "Verwij<d|D>er Wereld"
+
+#: src/legacy_frontends/menus/main_menu_init.cpp
+msgctxt "Main Menu|World"
+msgid "<R|r>eset World"
+msgstr "<R|r>eset Wereld"
+
+#: src/legacy_frontends/menus/main_menu_init.cpp
+msgctxt "Main Menu|Settings"
+msgid "<O|o>ptions"
+msgstr "<O|o>pties"
+
+#: src/legacy_frontends/menus/main_menu_init.cpp
+msgid "No message today."
+msgstr "Geen bericht vandaag."
+
+#: src/legacy_frontends/menus/main_menu_screen.cpp
+msgid "Really quit?"
+msgstr "Wil je het spel echt afsluiten?"
+
+#: src/legacy_frontends/menus/main_menu_tabs.cpp
+msgid "Sorry, something went wrong."
+msgstr "Het spijt ons, maar er is iet fout gegaan."
+
+#: src/legacy_frontends/menus/medical_ui.cpp
+msgctxt "speed penalty"
+msgid "Pain"
+msgstr "Pijn"
+
+#: src/legacy_frontends/menus/medical_ui.cpp
+msgctxt "speed penalty"
+msgid "Thirst"
+msgstr "Dorst"
+
+#: src/legacy_frontends/menus/mission_ui.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "None!"
+msgstr "Geen!"
+
+#: src/legacy_frontends/menus/mod_manager_ui.cpp
+msgid "Mod version"
+msgstr "Modversie"
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid " - Active"
+msgstr "- Actief"
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid "Passive:"
+msgstr "Passief:"
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid "Active:"
+msgstr "Actief:"
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+#, c-format
+msgid "Only affects the monsters: %s"
+msgstr "Heeft enkel effect op volgende monsters: %s"
+
+#: src/legacy_frontends/menus/newcharacter_actions.cpp
+msgid "Return to main menu?"
+msgstr "Keer terug naar het hoofdmenu?"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgctxt "set_profession_item"
+msgid "None"
+msgstr "Geen"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Scenario Story:"
+msgstr "Scenario Verhaal:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Scenario Requirements:"
+msgstr "Scenario Vereisten:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Scenario Location:"
+msgstr "Scenario Locatie:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Scenario Vehicle:"
+msgstr "Scenario Voertuig:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Fire nearby"
+msgstr "Vuur in de buurt"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Zombies nearby"
+msgstr "Zombies in de buurt"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "No starting NPC"
+msgstr "Geen start-NPC"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "--- NO NAME ENTERED ---"
+msgstr "--- GEEN NAAM INGEGEVEN ---"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "--- RANDOM NAME ---"
+msgstr "--- WILLEKEURIGE NAAM ---"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Name:"
+msgstr "Naam:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Gender:"
+msgstr "Geslacht:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "Starting vehicle: "
+msgstr "Startvoertuig:"
+
+#. ~Description of a character's main stats. Should not exceed 18 characters
+#. of width.
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "inhuman"
+msgstr "bovenmenselijk"
+
+#. ~Description of a character's main stats. Should not exceed 18 characters
+#. of width.
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "extraordinary"
+msgstr "extraordinair"
+
+#. ~Description of a character's main stats. Should not exceed 18 characters
+#. of width.
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "above average"
+msgstr "bovengemiddeld"
+
+#. ~Description of a character's main stats. Should not exceed 18 characters
+#. of width.
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "average human"
+msgstr "gemiddeld mens"
+
+#. ~Description of a character's main stats. Should not exceed 18 characters
+#. of width.
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "below average"
+msgstr "ondergemiddeld"
+
+#. ~Description of a character's main stats. Should not exceed 18 characters
+#. of width.
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "impaired"
+msgstr "verzwakt"
+
+#. ~Description of a character's main stats. Should not exceed 18 characters
+#. of width.
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "incapacitated"
+msgstr "invalide"
+
+#: src/legacy_frontends/menus/newcharacter_martial_arts.cpp
+msgid "OTHER"
+msgstr "MISC"
+
+#: src/legacy_frontends/menus/newcharacter_uilist.cpp
+msgid "PROFESSION"
+msgstr "PROFESSIE"
+
+#: src/legacy_frontends/menus/newcharacter_uilist.cpp
+#: src/legacy_frontends/menus/player_display_internal.h
+msgid "TRAITS"
+msgstr "EIGENSCHAPPEN"
+
 #: src/legacy_frontends/menus/newcharacter_uilist.cpp
 #: src/legacy_frontends/menus/player_display_internal.h
 msgid "SKILLS"
 msgstr "VAARDIGHEDEN"
+
+#: src/legacy_frontends/menus/newcharacter_uistate.cpp
+msgid "Select a starting location."
+msgstr "Selecteer een startlocatie."
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Animations"
+msgstr "Animaties"
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Rain animation"
+msgstr "Regenanimatie"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/options_show.cpp
@@ -1299,11 +4506,321 @@ msgstr "VAARDIGHEDEN"
 msgid "Options"
 msgstr "Opties"
 
+#: src/legacy_frontends/menus/options_show.cpp
+msgid "Current world"
+msgstr "Huidige wereld"
+
+#: src/legacy_frontends/menus/options_show.cpp
+msgid "Note: "
+msgstr "Notitie:"
+
+#: src/legacy_frontends/menus/player_display_internal.h
+msgid "EFFECTS"
+msgstr "EFFECTEN"
+
+#: src/legacy_frontends/menus/player_display_internal.h
+msgid "SPEED"
+msgstr "SNELHEID"
+
 #: src/legacy_frontends/menus/player_display_internal.h
 msgid "PROFICIENCIES"
 msgstr "VAARDIGHEDEN"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Strength:"
+msgstr "Kracht:"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Dexterity:"
+msgstr "Behendigheid:"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Intelligence:"
+msgstr "Intelligentie:"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Perception:"
+msgstr "Perceptie:"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/ranged_target_ui.cpp data/raw/keybindings.json
 msgid "Aim"
 msgstr "Richt"
+
+#: src/legacy_frontends/menus/scores_ui.cpp
+msgid "You haven't killed any monsters yet!"
+msgstr "Je hebt nog geen monsters gedood!"
+
+#: src/legacy_frontends/menus/surroundings_menu.h
+msgctxt "surroundings menu"
+msgid "NEW!"
+msgstr "NIEUW!"
+
+#: src/legacy_frontends/menus/surroundings_menu_actions.cpp
+msgid "Actions for this tile"
+msgstr "Acties voor deze tegel"
+
+#: src/legacy_frontends/menus/surroundings_menu_actions.cpp
+msgid "Look"
+msgstr "Kijk"
+
+#: src/legacy_frontends/menus/surroundings_menu_actions.cpp
+msgid "Actions"
+msgstr "Acties"
+
+#: src/legacy_frontends/menus/surroundings_menu_actions.cpp
+msgid "MAIN MENU"
+msgstr "HOOFDMENU"
+
+#: src/legacy_frontends/menus/ui_extended_description.cpp
+msgid "You do not see any creature here."
+msgstr "Je ziet hier geen wezens rond."
+
+#: src/legacy_frontends/menus/ui_extended_description.cpp
+msgid "You do not see any furniture here."
+msgstr "Je ziet hier geen meubilair rond. "
+
+#: src/legacy_frontends/menus/ui_extended_description.cpp
+msgid "You can't see the terrain here."
+msgstr "Je kunt de terrein hier niet zien."
+
+#: src/legacy_frontends/menus/veh_interact_display.cpp
+msgid "<color_light_red>sinks</color>"
+msgstr "<color_light_red>zinkt</color>"
+
+#: src/legacy_frontends/menus/veh_interact_display.cpp
+#, c-format
+msgid "Boat: %s"
+msgstr "Boot: %s"
+
+#: src/legacy_frontends/menus/veh_interact_display.cpp
+#, c-format
+msgid "Wheels: %s"
+msgstr "Wielen: %s"
+
+#: src/legacy_frontends/menus/veh_interact_display.cpp
+msgid "Name: "
+msgstr "Naam:"
+
+#: src/legacy_frontends/menus/veh_interact_display.cpp
+msgid "Capacity"
+msgstr "Capaciteit"
+
+#: src/legacy_frontends/menus/veh_interact_install.cpp
+msgid "Search for part"
+msgstr "Zoek onderdeel"
+
+#: src/legacy_frontends/menus/veh_interact_overview.cpp
+msgid "like new"
+msgstr "zoals nieuw"
+
+#. ~ indicates that a vehicle part is inside
+#: src/legacy_frontends/menus/vehicle_display.cpp
+msgid "Interior"
+msgstr "Interieur"
+
+#. ~ indicates that a vehicle part is outside
+#: src/legacy_frontends/menus/vehicle_display.cpp
+msgid "Exterior"
+msgstr "Exterieur"
+
+#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
+msgid "full"
+msgstr "vol"
+
+#: src/legacy_frontends/menus/wish_effects_monsters.cpp
+msgid "Show only active"
+msgstr "Toon enkel actief"
+
+#: src/legacy_frontends/menus/wish_effects_monsters.cpp
+msgid "Change body part"
+msgstr "Verander lichaamsdeel"
+
+#: src/legacy_frontends/menus/wish_effects_monsters.cpp
+msgid "Choose bodypart"
+msgstr "Kies lichaamsdeel"
+
+#: src/legacy_frontends/menus/wish_effects_monsters.cpp
+msgid "INVALID ON THIS LIMB"
+msgstr "NIET GELDIG VOOR DIT LEDEMAAT"
+
+#: src/legacy_frontends/menus/wish_effects_monsters.cpp
+msgid "This effect can not be applied on this limb"
+msgstr "Dit effect kan niet toegepast worden op deze ledemaat."
+
+#: src/legacy_frontends/menus/wish_effects_monsters.cpp
+msgid " PERMANENT"
+msgstr "PERMANENT"
+
+#: src/legacy_frontends/menus/wish_effects_monsters.cpp
+msgid " (hallucination)"
+msgstr "(hallucinatie)"
+
+#: src/legacy_frontends/menus/wish_items.cpp
+msgid "How many?"
+msgstr "Hoe veel?"
+
+#. ~ Title text for the world creation menu.  The < and > characters decorate
+#. the border.
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+msgid "< Create World >"
+msgstr "< Creëer Wereld >"
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "World name:"
+msgstr "Wereldnaam:"
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+msgid "________NO NAME ENTERED!________"
+msgstr "________GEEN NAAM INGEGEVEN!________"
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#, c-format
+msgid "[<color_yellow>%s</color>] - Advanced options"
+msgstr "[<color_yellow>%s</color>] - Geavanceerde opties"
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+msgid "Advanced settings:"
+msgstr "Geavanceerde instellingen:"
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "Are you SURE you're finished?"
+msgstr "Weet je ZEKER dat je klaar bent?"
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "Are you sure you want to reset this world?"
+msgstr "Ben je zeker dat je deze wereld wil resetten?"
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "Do you want to abort World Generation?"
+msgstr "WIl je de Wereldgeneratie stopzetten?"
+
+#: src/legacy_frontends/menus/worldfactory_mods.cpp
+#: src/legacy_frontends/menus/worldfactory_modsel.cpp
+msgid "--NO ACTIVE MODS--"
+msgstr "--GEEN ACTIEVE MODS--"
+
+#: src/legacy_frontends/menus/worldfactory_modsel.cpp
+msgid "--NO AVAILABLE MODS--"
+msgstr "--GEEN BESCHIKBARE MODS--"
+
+#: src/legacy_frontends/menus/worldfactory_modsel.cpp
+msgid "--NO RESULTS FOUND--"
+msgstr "--GEEN RESULTATEN GEVONDEN--"
+
+#: src/legacy_frontends/menus/worldfactory_modsel.cpp
+msgid "Mod List"
+msgstr "Mod Lijst"
+
+#: src/legacy_frontends/player_display.cpp
+msgid "Malnourished"
+msgstr "Ondervoed"
+
+#: src/legacy_frontends/player_display.cpp
+msgid "In Sunlight"
+msgstr "In Zonlicht"
+
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "Dist"
+msgstr "Afst"
+
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "Whitelist"
+msgstr "Witte lijst"
+
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "Option: "
+msgstr "Optie:"
+
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "No monsters loaded.  Please start a game first."
+msgstr "Geen monsters geladen. Start alsjeblieft eerst het spel."
+
+#: src/legacy_frontends/uistate_serialization.cpp
+msgid "Rectangle"
+msgstr "Rechthoek"
+
+#: src/legacy_frontends/uistate_serialization.cpp
+msgid "Line"
+msgstr "Lijn"
+
+#: src/legacy_frontends/uistate_serialization.cpp
+msgid "Circle"
+msgstr "Cirkel"
+
+#: src/legacy_frontends/veh_interact.cpp
+msgid "Select part"
+msgstr "Selecteer onderdeel"
+
+#: src/legacy_frontends/wish.cpp
+msgid "Nonvalid"
+msgstr "Ongeldig"
+
+#: src/legacy_frontends/wish.cpp
+msgid "Valid"
+msgstr "Geldig"
+
+#: src/legacy_frontends/wish.cpp
+msgid "Becomes:"
+msgstr "Wordt:"
+
+#: src/legacy_frontends/wish.cpp
+msgid "Add-ons:"
+msgstr "Toevoegingen:"
+
+#: src/legacy_frontends/wish.cpp
+msgid "Category:"
+msgstr "Categorie:"
+
+#: src/legacy_frontends/wish.cpp
+msgid "Add 1"
+msgstr "Voeg 1 toe"
+
+#: src/legacy_frontends/wish.cpp
+msgid "Add 3"
+msgstr "Voeg 3 toe"
+
+#: src/legacy_frontends/wish.cpp
+msgid "Set to 0"
+msgstr "Zet naar 0"
+
+#: src/legacy_frontends/wish.cpp
+msgid "Subtract 1"
+msgstr "Trek 1 af"
+
+#: src/legacy_frontends/wish.cpp
+msgid "Subtract 3"
+msgstr "Trek 3 af"
+
+#: src/legacy_frontends/wish.cpp
+msgid "Set to 10"
+msgstr "Zet naar 10"
+
+#: src/legacy_frontends/wish.cpp
+msgid "Set to 5"
+msgstr "Zet naar 5"
+
+#: src/legacy_frontends/wish.cpp
+#, c-format
+msgid "%s Mutation changes: %d"
+msgstr "%s Mutatieveranderingen: %d"
+
+#: src/legacy_frontends/wish.cpp
+msgid " (current)"
+msgstr "(huidig)"
+
+#: src/legacy_frontends/worldfactory.cpp
+msgid "World selection"
+msgstr "Wereldselectie"
+
+#: src/legacy_frontends/worldfactory.cpp
+msgid "Choose a new name for this world."
+msgstr "Kies een nieuwe naam voor deze wereld."
+
+#: src/legacy_frontends/worldfactory.cpp
+msgid "World Options"
+msgstr "Wereldopties"

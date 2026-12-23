@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:31\n"
+"PO-Revision-Date: 2026-12-23 16:24\n"
 "Last-Translator: None\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -19,6 +19,11 @@ msgstr ""
 #: data/mods/Backrooms/snippets.lua
 msgid "DRIVING ON A WING AND A PRAYER: A New England man has proven it is possible to create a new car from scrap parts using almost nothing but duct tape.  When asked why he had done it, his answer was \"Well, I didn't have a welder.\""
 msgstr "FAHREN AUF GUT GLÜCK: Ein Mann aus Neuengland hat gezeigt, dass es möglich ist, ein neues Auto nur aus Schrottteilen, die von nichts anderem als Isolierband zusammengehalten werden, zusammenzubauen. Als er gefragt wurde, warum er es getan hat, war seine Antwort: »Nunja, ich hatte keinen Schweißbrenner.«."
+
+#: data/mods/CrazyCataclysm/bionics.lua
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "Ionic Overload Generator"
+msgstr "Ionenüberlastungserzeuger"
 
 #: data/mods/CrazyCataclysm/bionics.lua
 #: data/mods/CrazyCataclysm/crazy_items.data.lua
@@ -1078,9 +1083,25 @@ msgstr "Eine Schrothülse, die mit Sachen, die gerade in Reichweite lagen, gefü
 msgid "rifle ammo"
 msgstr "Gewehrmunition"
 
+#: data/mods/Generic_Guns/firearms/pistol.data.lua
+msgid "submachine gun"
+msgstr "Maschinenpistole"
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "assault rifle"
+msgstr "Sturmgewehr"
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "light machine gun"
+msgstr "Leichtes Maschinengewehr"
+
 #: data/mods/Generic_Guns/firearms/rifle.data.lua
 msgid "A handheld railgun which magnetically propels a ferromagnetic projectile using an alternating current.  Powered by UPS."
 msgstr "Eine tragbare Railgun, die ein ferromagnetisches Projektil mithilfe von Wechselstrom magnetisch beschleunigt. Wird von einer USV betrieben."
+
+#: data/mods/Generic_Guns/firearms/rifle_huge.data.lua
+msgid "heavy machine gun"
+msgstr "schweres Maschinengewehr"
 
 #: data/mods/Generic_Guns/generic_items/ammo/casings.lua
 msgid "rifle casing"
@@ -1123,6 +1144,10 @@ msgstr[1] "modifizierte Unterlaufschrotflinte"
 #: data/mods/Generic_Guns/gunmods/gunmods.data.lua
 msgid "A metal ramp that is installed near a shotgun's feeding port to index speedloader tubes."
 msgstr "Eine Metallrampe, die in der Nähe der Zuführungsöffnung eines Gewehrs angebracht wird, um Speedloader-Rohre zu indexieren."
+
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "ammo belt"
+msgstr "Munitionsgürtel"
 
 #: data/mods/Generic_Guns/mod.lua
 msgid "Generic Guns"
@@ -1856,6 +1881,10 @@ msgstr "Perfektes Tempo"
 msgid "Hit (1)"
 msgstr "Treffer (1)"
 
+#: data/mods/Perk_melee/enchantments_character_state.lua
+msgid "Something hides here."
+msgstr "Etwas versteckt sich hier."
+
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_COMBAT_TEMPO>]"
 msgstr "Lerne [<trait_name:MELEE_PERK_COMBAT_TEMPO>]"
@@ -2329,6 +2358,150 @@ msgstr ""
 "Du kannst den <color_light_cyan>Stahlspeer</color> in den <color_light_cyan>Speerriemen</color> legen, um deine Hände freizumachen. Drücke <keybind:apply>, um das Menü <color_light_cyan>Gegenstand benutzen</color> zu öffnen, wähle dann den Speerriemen aus, wähle den Speer aus und drücke schließlich <keybind:CONFIRM>, um zu bestätigen.\n"
 "\n"
 "Um das Tutorial fortzusetzen, lege bitte den <color_light_cyan>Stahlspeer</color> in den <color_light_cyan>Speerriemen</color> und gehe den Korridor hinunter."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid "You can also use the mouse to see things around you.  The <color_light_cyan>Mouse view</color> window will appear on the sidebar, and you'll be able to get information on the terrain, monsters, and items in the world around you.  Alternatively, you can press <keybind:look> to open the <color_light_cyan>Look Around</color> window."
+msgstr "Du kannst auch die Maus verwenden, um Dinge um dich herum zu sehen. Das Fenster <color_light_cyan>Mausansicht</color> wird in der Seitenleiste angezeigt und du kannst Informationen über das Gelände, Monster und Gegenstände in der Welt um dich herum erhalten. Alternativ kannst du <keybind:look> drücken, um das Fenster <color_light_cyan>Umschauen</color> zu öffnen."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Most of the time your character will be walking when you move.  But sometimes it's useful to change your movement mode to something else.\n"
+"\n"
+"There are four movement modes:\n"
+"<color_light_cyan>Walking</color>: default mode, average movement speed, stamina draining speed, and noise\n"
+"<color_light_cyan>Running</color>: <color_light_green>move much faster</color>, but will <color_light_red>drain your stamina quickly</color>\n"
+"<color_light_cyan>Crouching</color>: will make your character <color_light_green>less visible to monsters</color> by allowing you to hide behind some obstacles, <color_light_red>decreased movement speed</color> and <color_light_green>noise</color>\n"
+"<color_light_cyan>Prone</color>: <color_light_green>even less visibility</color> to monsters, <color_light_red>even less movement speed</color> and <color_light_green>noise</color>\n"
+"\n"
+"Pressing <keybind:open_movement> will open the <color_light_cyan>Movement Mode</color> menu, which allows you to switch the mode at any time.  There are extra keybindings that can be set to switch to each mode individually for convenience.\n"
+"\n"
+"To continue the tutorial, please move to the end of the corridor."
+msgstr ""
+"Die meiste Zeit wird dein Protagonist beim Bewegen gehen. Aber manchmal ist es nützlich, die Bewegungsart zu ändern.\n"
+"\n"
+"Es gibt vier Bewegungsarten:\n"
+"<color_light_cyan>Gehen</color>: Standardmodus, durchschnittliche Bewegungsgeschwindigkeit, Ausdauerverbrauch und Geräusch\n"
+"<color_light_cyan>Laufen</color>: <color_light_green>viel schneller bewegen</color>, aber deine Ausdauer <color_light_red>schnell verbrauchend</color>\n"
+"<color_light_cyan>Hocken</color>: macht deinen Protagonisten <color_light_green>für Monster weniger sichtbar</color>, indem du dich hinter einigen Hindernissen verstecken kannst, <color_light_red>verringerte Geschwindigkeit</color> und <color_light_green>Geräusch</color>\n"
+"<color_light_cyan>Liegen</color>: <color_light_green>noch weniger sichtbar</color> für Monster, <color_light_red>noch geringere Geschwindigkeit</color> und <color_light_green>Geräusch</color>\n"
+"\n"
+"Durch Drücken von <keybind:open_movement> wird das <color_light_cyan>Bewegungsarten</color>-Menü geöffnet, das es dir ermöglicht, den Modus jederzeit zu wechseln. Es gibt zusätzliche Tastenbelegungen, die für jede einzelne Bewegungsart individuell festgelegt werden können, um den Komfort zu erhöhen.\n"
+"\n"
+"Um das Tutorial fortzusetzen, bewege dich bitte ans Ende des Korridors."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"There is another <color_light_cyan>dummy</color> standing behind the counters.  Most melee weapons require standing directly adjacent to your target in order to hit it.\n"
+"\n"
+"Fortunately, some long weapons such as spears are able to perform reach attack with a range of 2 or 3, so if you have one, you don't need to climb onto the counters to stand next to the dummy.  The <color_light_cyan>steel spear</color> has a range of 2, so you can hit the dummy right over the counters.  To use the reach attack, press the <keybind:fire> key.  Once you select your target, press <keybind:CONFIRM> to confirm.\n"
+"\n"
+"After you've dealt with the dummy, please move to the corridor to the south."
+msgstr ""
+"Es steht ein weiterer <color_light_cyan>Dummy</color> hinter der Theke. Die meisten Nahkampfwaffen erfordern, dass du dich direkt neben dein Ziel stellst, um es zu treffen.\n"
+"\n"
+"Glücklicherweise können einige lange Waffen wie Speere einen Distanzangriff mit einer Reichweite von 2 oder 3 ausführen. Wenn du also einen hast, musst du nicht auf die Theken klettern, um neben dem Dummy zu stehen. Der <color_light_cyan>Stahlspeer</color> hat eine Reichweite von 2, sodass du den Dummy direkt über die Theke treffen kannst. Um den Distanzangriff zu verwenden, drücke die <keybind:fire> Taste. Sobald du dein Ziel ausgewählt hast, drücke <keybind:CONFIRM>, oder <keybind:fire> nochmal, um zu bestätigen.\n"
+"\n"
+"Nachdem du dich um den Dummy gekümmert hast, gehe bitte in den Korridor nach Süden."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Always wielding a <color_light_cyan>steel spear</color> in your hands might be inconvenient.  Fortunately, there is a <color_light_cyan>spear strap</color> lying on the rack nearby.  You can wear it by pressing <keybind:wear>.\n"
+"To take off any worn item, you can press <keybind:take_off>.\n"
+"\n"
+"To continue the tutorial, please wear the spear strap."
+msgstr ""
+"Immer einen <color_light_cyan>Stahlspeer</color> in den Händen zu halten, könnte unbequem sein. Glücklicherweise liegt ein <color_light_cyan>Speerriemen</color> auf dem Gestell in der Nähe. Du kannst ihn tragen, indem du <keybind:wear> drückst.\n"
+"Um ein getragenes Objekt abzulegen, kannst du <keybind:take_off> drücken.\n"
+"\n"
+"Um das Tutorial fortzusetzen, trage bitte den Speerriemen."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"In the next room you'll find a row of racks with a gun, a magazine for it, and ammo for it.  To be able to fire a gun, you'll need to insert a magazine with ammo in it.  Press <keybind:reload_item> to open the <color_light_cyan>Reload item</color> menu and put ammo in the magazine, and then press <keybind:reload_item> once again to insert a magazine into a gun.\n"
+"\n"
+"If you wish to unload your gun, possibly to change ammunition types, press <keybind:unload>."
+msgstr ""
+"Im nächsten Raum findest du eine Reihe von Gestellen, wo eine Waffe, einem Magazin und Munition zu finden ist. Um eine Waffe abzufeuern, musst du Munition in ein Magazin einlegen. Drücke <keybind:reload_item>, um das Menü <color_light_cyan>Gegenstand nachladen</color> zu öffnen und um Munition in das Magazin zu legen, und drücke dann erneut <keybind:reload_item>, um das Magazin in die Waffe zustecken.\n"
+"\n"
+"Wenn du deine Waffe entladen möchtest, möglicherweise um die Art der Munition zu ändern, drücke <keybind:unload>."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Cataclysm uses a container-based inventory.  Putting something into your inventory requires wearing some clothing or container with pockets that are big enough to hold it.  The <color_light_cyan>spear strap</color> is one example of such containers.  Pockets have finite dimensions, so you can't put an item that has more volume or is longer than a pocket.\n"
+"\n"
+"To view your inventory, press <keybind:inventory>.  You'll see that you have only your worn clothes, of which only your jeans have 4 small pockets.  Select your jeans and press <keybind:CONFIRM> to see their description and amount of pockets.  To scroll through the description, press <keybind:PAGE_UP> and <keybind:PAGE_DOWN>.\n"
+"\n"
+"To continue the tutorial, move to the western rack and wear (<keybind:wear>) the <color_light_cyan>backpack</color> to increase the available capacity of your inventory."
+msgstr ""
+"Cataclysm verwendet ein behälterbasiertes Inventar. Um etwas in dein Inventar zu legen, musst du etwas Kleidung oder einen Behälter tragen, der Taschen hat, die groß genug sind, um es aufzunehmen. Der <color_light_cyan>Speerriemen</color> ist ein Beispiel für solche Behälter. Taschen haben begrenzte Abmessungen, daher kannst du keinen Gegenstand hineinlegen, der mehr Volumen hat oder länger ist als eine Tasche.\n"
+"\n"
+"Um dein Inventar anzuzeigen, drücke <keybind:inventory>. Du wirst sehen, dass du nur deine getragene Kleidung hast, von der nur deine Jeans 4 kleine Taschen hat. Wähle deine Jeans aus und drücke <keybind:CONFIRM>, um ihre Beschreibung und die Anzahl der Taschen zu sehen. Um durch die Beschreibung zu scrollen, drücke <keybind:PAGE_UP> und <keybind:PAGE_DOWN>.\n"
+"\n"
+"Um das Tutorial fortzusetzen, gehe zum westlichen Gestell und ziehe (<keybind:wear>) den <color_light_cyan>Rucksack</color>an, um die verfügbare Kapazität deines Inventars zu erhöhen."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid "There is a <color_light_cyan>water dispenser</color> around the corner.  Pick up the <color_light_cyan>plastic bottle</color> from the rack and proceed to the dispenser."
+msgstr "Es gibt einen <color_light_cyan>Wasserspender</color> um die Ecke. Nehme die <color_light_cyan>Plastikflasche</color> aus dem Regal und gehe zum Wasserspender."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"A <color_light_cyan>flashlight</color> is a good thing to have, but it drains its battery quickly, so it won't last very long.  A much better solution for long-lasting lighting is a <color_light_cyan>gasoline lantern</color>.  Reload the lantern with <color_light_cyan>gasoline</color> (<keybind:reload_item>) and then activate it (<keybind:apply>) while standing nearby.  A <color_light_cyan>lighter</color> will help you to fire the lantern.\n"
+"\n"
+"Some tools (such as lamps, dehydrators, bathroom scales etc) don't need to be picked up before activating and allow remote use.\n"
+"\n"
+"After you light the lantern, you can safely turn off your flashlight to conserve its energy; the lit lantern will give you enough light for any actions and will last much longer.\n"
+"\n"
+"To continue the tutorial, please light the lantern and then move to the corridor to the east."
+msgstr ""
+"Eine <color_light_cyan>Taschenlampe</color> ist eine gute Sache, aber sie entlädt schnell ihre Batterie, daher wird sie nicht lange halten. Eine viel bessere Lösung für langlebige Beleuchtung ist eine <color_light_cyan>Benzinlaterne</color>. Lade die Laterne mit <color_light_cyan>Benzin</color> (<keybind:reload_item>) wieder auf und aktiviere sie dann (<keybind:apply>), während du in der Nähe stehst. Ein <color_light_cyan>Feuerzeug</color> wird dir helfen, die Laterne anzuzünden.\n"
+"\n"
+"Einige Geräte (z. B. Lampen, Dörrgeräte, Personenwaagen usw.) müssen vor der Aktivierung nicht in die Hand genommen werden und lassen sich aus der Ferne bedienen.\n"
+"\n"
+"Nachdem du die Laterne angezündet hast, kannst du deine Taschenlampe ausschalten, um Energie zu sparen; die angezündete Laterne gibt dir genug Licht für alle Aktionen und hält viel länger.\n"
+"\n"
+"Um das Tutorial fortzusetzen, zünde bitte die Laterne an und gehe dann in den Korridor im Osten."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Looks like you're hungry!  The hunger status is indicated on the sidebar.  Let's make a <color_light_cyan>peanut butter sandwich</color> from <color_light_cyan>peanut butter</color> and <color_light_cyan>crackers</color> on the counter next to the wall.\n"
+"\n"
+"To make food, you need to use the <color_light_cyan>Crafting</color> menu.  Press <keybind:craft> to open the menu.  Press <keybind:NEXT_TAB> and <keybind:PREV_TAB> to toggle crafting categories and select the <color_light_cyan>FOOD</color> category.  From there, select peanut butter sandwich and press <keybind:CONFIRM> to start crafting.\n"
+"\n"
+"Note that you don't need to stand directly near the counter to be able to craft.  The <color_light_cyan>crafting radius</color> is 6 tiles, so while you're standing no farther than 6 tiles from any crafting components and tools, your character is able to still get them in order to use them.\n"
+"\n"
+"To continue the tutorial, please craft the peanut butter sandwich and then eat it by pressing <keybind:eat>."
+msgstr ""
+"Es sieht so aus, als ob du hungrig bist! Der Hungerstatus wird in der Seitenleiste angezeigt. Lass uns ein <color_light_cyan>Erdnussbutter-Sandwich</color> aus <color_light_cyan>Erdnussbutter</color> und <color_light_cyan>Crackern</color> auf dem Tresen neben der Wand machen.\n"
+"\n"
+"Um Essen herzustellen, musst du das <color_light_cyan>Herstellen von Gegenständen</color>-Menü verwenden. Drücke <keybind:craft>, um das Menü zu öffnen. Drücke <keybind:NEXT_TAB> und <keybind:PREV_TAB>, um zwischen Kategorien zu wechseln und die Kategorie <color_light_cyan>ESSEN</color> auszuwählen. Wähle dann das Erdnussbutter-Sandwich aus und drücke <keybind:CONFIRM>, um mit der Fertigung zu beginnen.\n"
+"\n"
+"Beachte, dass du dich nicht direkt neben dem Tresen aufhalten musst, um handwerklich tätig zu sein. Der <color_light_cyan>Fertigungssradius</color> beträgt 6 Felder. Solange du dich nicht weiter als 6 Felder von den Fertigungskomponenten und Werkzeugen entfernst, kann dein Charakter sie immer noch erreichen und verwenden.\n"
+"\n"
+"Um das Tutorial fortzusetzen, stelle bitte das Erdnussbutter-Sandwich her und esse es dann, indem du <keybind:eat> drückst."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"In the next room, you can find a <color_light_cyan>paint brush</color> and several cans of <color_light_cyan>paint</color>.  You can use them to paint the wall in your preferred color.  To do this, open the <color_light_cyan>Construction</color> menu by pressing <keybind:construct> and toggling the categories with <keybind:LEFT> and <keybind:RIGHT>.  Find the <color_light_cyan>Decorative</color> category and select one of the options to paint the wall.\n"
+"\n"
+"To continue the tutorial, please paint some walls and move further south."
+msgstr ""
+"Im nächsten Raum findest du einen <color_light_cyan>Malerpinsel</color> und mehrere Dosen <color_light_cyan>Farbe</color>. Du kannst sie verwenden, um die Wand in deiner bevorzugten Farbe zu streichen. Öffne dazu das <color_light_cyan>Bau</color>-Menü, indem du die Taste <keybind:construct> drückst und die Kategorien mit den Tasten <keybind:LEFT> und <keybind:RIGHT> umschaltest. Finde die Kategorie <color_light_cyan>Dekoration</color> und wähle eine der Optionen, um die Wand zu streichen.\n"
+"\n"
+"Um das Tutorial fortzusetzen, streiche bitte einige Wände und gehe weiter nach Süden."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"There are 10 <color_light_cyan>baseballs</color> lying on the floor.  You might not need all 10, or you might not have enough space in your pockets.  To pick up a specific amount of items, press <keybind:pickup>, select the stack of items, and type a number on the keyboard (Multiple numbers can be used for large stacks).  Finish the selection with <keybind:INVENTORY:TOGGLE_ENTRY>.  The cursor should change to a <color_light_cyan>#</color> symbol.\n"
+"\n"
+"You can throw a baseball at the <color_light_cyan>dummy</color> in the end of the corridor by pressing <keybind:throw>.\n"
+"\n"
+"To complete the tutorial, throw some baseballs at the dummy and then move to the end of the corridor to the north."
+msgstr ""
+"Es liegen 10 <color_light_cyan>Baseball Bälle</color> auf dem Boden. Aber du brauchst vielleicht nicht alle 10 oder hast nicht genug Platz in deinen Taschen. Um eine bestimmte Anzahl von Gegenständen aufzuheben, drücke <keybind:pickup>, wähle den Stapel von Gegenstände aus und tippe die Anzahl ein. Beende die Auswahl mit <keybind:INVENTORY:TOGGLE_ENTRY>. Der Cursor sollte sich in ein <color_light_cyan>#</color> Symbol ändern.\n"
+"\n"
+"Du kannst einen Baseball auf die <color_light_cyan>Attrappe</color> am Ende des Korridors werfen, indem du <keybind:throw> drückst.\n"
+"\n"
+"Um das Tutorial abzuschließen, wirf einige Baseball Bälle auf die Attrappe und gehe dann zum Ende des Korridors nach Norden."
 
 #: data/mods/default/mod.lua
 msgid "contains all the mods recommended by the developers"

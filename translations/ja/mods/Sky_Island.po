@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:32\n"
+"PO-Revision-Date: 2026-12-23 16:25\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -15,6 +15,11 @@ msgstr ""
 "X-Crowdin-Language: ja\n"
 "X-Crowdin-File: /sources/mods/Sky_Island.pot\n"
 "X-Crowdin-File-ID: 38\n"
+
+#: data/mods/BombasticPerks/perks.data.lua
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Safety Net"
+msgstr "安全ネット"
 
 #: data/mods/Sky_Island/constructions.lua
 msgid "Cover soil with grass"
@@ -2627,8 +2632,32 @@ msgstr ""
 "不思議な運搬ハーネスMk.III"
 
 #: data/mods/Sky_Island/items.lua
+msgid "nearby warp obelisk"
+msgstr "転移のオベリスク"
+
+#: data/mods/Sky_Island/items.lua
+msgid "nearby infinity tree"
+msgstr "無限の樹木の傍"
+
+#: data/mods/Sky_Island/items.lua
+msgid "nearby infinity stone"
+msgstr "無限の岩石の傍"
+
+#: data/mods/Sky_Island/items.lua
+msgid "nearby infinity ore"
+msgstr "無限の鉱物の傍"
+
+#: data/mods/Sky_Island/items.lua
+msgid "warped excavator's bag"
+msgstr "不思議なバッグ(掘削者)"
+
+#: data/mods/Sky_Island/items.lua
 msgid "THIS ITEM HAS BEEN OBSOLETED.  If you have one from an old save, you may continue to use it, but no more may be crafted.  You can deconstruct this for a full refund on warp shards."
 msgstr "このアイテムは廃止されました。古いゲームデータを使っている場合は引き続き使用できますが、新たに製作できません。分解すると、このアイテムのために消費した転移の欠片が全て戻ってきます。"
+
+#: data/mods/Sky_Island/items.lua
+msgid "warped scrapper's bag"
+msgstr "不思議なバッグ(解体人)"
 
 #: data/mods/Sky_Island/items.lua
 msgid "warped hauler's harness"
@@ -2658,6 +2687,10 @@ msgid "A looped pair of shimmering blue-black straps that can be worn over the s
 msgstr "肩に掛けられる、青黒く光るループ状のベルトです。どんなサイズのアイテムでも一個であれば問題なく収納して快適に着用でき、通常の1/4の重さしか感じません。両手が塞がっているときや、荷物をパンパンに詰め込んだ容器にもう一つアイテムを追加して持ち帰りたいときに最適です！くれぐれも腰を痛めないよう気を付けて使いましょう。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "warped animal carrier"
+msgstr "不思議なアニマルケージ"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A hand-sized cage with a shimmering portal at its aperture.  Despite being shaped more like a cat carrier, the power of warp enables it to capture creatures far bigger than you.  This may be your best bet for bringing animals home to your island sanctuary.  Activate to capture an adjacent animal, or to release a carried animal."
 msgstr "開口部がキラキラと輝いている、手のひらサイズのケージです。ネコ用のケージに似た形状ですが、転移の力で人間より遥かに大きな生物も収容できます。動物を空島に保護したいなら、これを使うのが一番です。使用すると、隣接する位置にいる動物を収容するか、収容していた動物を外に出します。"
 
@@ -2680,8 +2713,16 @@ msgid "This strange obsidian-colored plate is capable of mimicking the advanced 
 msgstr "オートドクがもつ高度な機能をコピーし、空島内でオートドクを利用できるようにするための、黒曜石のような奇妙なプレートです。正常に起動しており、このプレートを材料に使って建設メニューからオートドクを設置できます。一度設置すると移動させることはできないため、注意が必要です。また、隣接する地形にソファーを設置し、建設メニューからオートドク手術台に変換する作業も必要です。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "warped autodoc enhancer"
+msgstr "不思議なオートドクエンハンサー"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A small device, so complex you can't entirely tell what it does.  You can see a miniature chair, a bed, some kind of machine, a computer console, a tangle of mechanical arms, all changing from moment to moment.  When used on an existing autodoc mark XI, you can upgrade it to a more advanced XXII model."
 msgstr "作りが複雑すぎてどのように機能するのかよく分からない小型装置です。ミニチュア模型のように見えますが、椅子、ベッド、何らかの機械、コンピュータ端末、複雑に絡み合うメカニカルアームなど、形状が刻々と変化しています。既存のオートドクMk.XIに対して使用すると、より高度なMk.XXIIモデルにアップグレードされます。"
+
+#: data/mods/Sky_Island/items.lua
+msgid "warped autodoc augmenter"
+msgstr "不思議なオートドクオーグメンター"
 
 #: data/mods/Sky_Island/items.lua
 msgid "A small device, so complex you can't entirely tell what it does.  You can see a miniature chair, a bed, some kind of machine, a computer console, a tangle of mechanical arms, all changing from moment to moment.  When used on an advanced autodoc mark XXII, you can upgrade it to its most advanced XXXIII form."
@@ -2733,6 +2774,10 @@ msgid "A group of small pieces of skin and meat, warm to the touch and fortunate
 msgstr "わずかに温かく幸い腐敗することはない、皮膚や肉の欠片の集合体です。使用すると、地面や壁面の材質が肉に変化します。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "vortex token"
+msgstr "渦流トークン"
+
+#: data/mods/Sky_Island/items.lua
 msgid "This irregular purplish lump seems to slowly pull in air even while you hold it in your hand.  If you have one with you when you activate the return obelisk and the obelisk is correctly configured, it will drag the entire contents of the room with you back up to your island."
 msgstr "紫がかった不定形の塊は、手に持っているだけで周囲の空気をゆっくりと吸い込んでいるように見えます。正常に機能している帰還のオベリスクを起動した際にこのアイテムを所持していると、室内のアイテムを全て空島に持ち帰ります。"
 
@@ -2777,28 +2822,56 @@ msgid "A very tiny disc-shaped blue wafer.  It seems to shift in your grasp, fee
 msgstr "非常に小さな円盤状の青いトークンです。握っていると感触が次々と変化し、ある瞬間は砂粒、また別のときは鋭い金属片や、木片のように感じることもあります。トークンは生き延びた報酬として得られ、島の中で無限資源を触媒として用いることで、基本的な資材を大量に製作する材料になります。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "Labs Catalyst"
+msgstr "研究触媒"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A bit of warp power, a magnetic stripe keycard from a dangerous place, and a little hope, blended well.  This item is required to begin a Labs expedition, and is consumed when leaving."
 msgstr "危険地帯で見つけた磁気ストライプ式キーカードに、転移の力と希望をほんの少し混ぜて作り出した物質です。研究所から遠征の開始するために必要なものであり、遠征開始時に消費されます。"
+
+#: data/mods/Sky_Island/items.lua
+msgid "Heartseed"
+msgstr "ハートシード"
 
 #: data/mods/Sky_Island/items.lua
 msgid "A whorl of black stone that feels impossibly heavy for its size.  Activate this on your island to place the Heart of the Island, the catalyst of future upgrades."
 msgstr "サイズの割に重量感のある、渦を巻く黒色の石です。空島で使用すると、今後のアップグレードに必要な空島の核が設置されます。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "infinity tree sapling"
+msgstr "無限の樹木の苗"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A fragile little wisp of a sapling.  Its leaves shake and quiver, shimmering with strange energies.  Activate this on your island to place an infinity tree, which can be used as a catalyst to turn material tokens into wooden resources."
 msgstr "葉が震え、きらめく奇妙なエネルギーをまとっている、小さく弱々しい苗木です。空島で使用すると、資材トークンを木材資源に変えるための触媒になる無限の樹木が設置されます。"
+
+#: data/mods/Sky_Island/items.lua
+msgid "infinity stone source"
+msgstr "無限の岩石の破片"
 
 #: data/mods/Sky_Island/items.lua
 msgid "A crackling little cluster of pebbles that spark as they knock together, tumbling about from forces unseen.  Activate this on your island to place an infinity stone, which can be used as a catalyst to turn material tokens into stony and earthen resources."
 msgstr "不可視の力で回転し続ける、打ち付けるとパチパチ鳴って火花を散らす小石の塊です。空島で使用すると、資材トークンを石や土の資源に変えるための触媒になる無限の岩石が設置されます。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "infinity ore crucible"
+msgstr "無限の鉱物の小塊"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A miniature tangle of metal that resembles a dust bunny made of barbed wire.  It twists in upon itself endlessly, folding and unfolding in ways that don't seem possible.  Activate this on your island to place an infinity ore, which can be used as a catalyst to turn material tokens into metal resources."
 msgstr "有刺鉄線の切れ端のようにも見える、捻じれた小さな金属屑です。縮まったり広がったりと、有り得ない形状に変化し続けています。空島で使用すると、資材トークンを金属資源に変えるための触媒になる無限の鉱物が設置されます。"
+
+#: data/mods/Sky_Island/items.lua data/mods/Sky_Island/mutations.lua
+msgid "Personal Sunblock"
+msgstr "島内日光無害化"
 
 #: data/mods/Sky_Island/items.lua
 msgid "The island is protecting you against the sun as long as you are on it."
 msgstr "空島にいる限り、太陽光による悪影響を受けません。"
+
+#: data/mods/Sky_Island/items.lua data/mods/Sky_Island/mutations.lua
+msgid "Personal Windblock"
+msgstr "島内風無害化"
 
 #: data/mods/Sky_Island/items.lua
 msgid "The island is protecting you against the winds as long as you are on it."
@@ -2850,20 +2923,40 @@ msgid "This flat purplish token has the image of a closed glass door on one side
 msgstr "片面には閉まっているガラス製の扉の図柄、もう片面にはじっと見ていると動いているように見える渦巻き状の溝が刻まれた、紫がかった板状のトークンです。ガラス製のドアに変化させることができます。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "Alpha Secure Container"
+msgstr "保護コンテナα"
+
+#: data/mods/Sky_Island/items.lua
 msgid "The most secure storage possible, even if it is tiny.  This metaphysical container is unique in that it is the only storage that will keep its contents on death.  Everything else will still be lost."
 msgstr "非常に小さいものの中身を確実に保護するコンテナです。極めて抽象的ですが、死後も内容物を保存し続ける唯一にして貴重な容器です。死亡した場合、コンテナの内容物以外の所持アイテムは全て失われます。"
+
+#: data/mods/Sky_Island/items.lua
+msgid "Beta Secure Container"
+msgstr "保護コンテナβ"
 
 #: data/mods/Sky_Island/items.lua
 msgid "A small secure storage.  This metaphysical container is unique in that it is the only storage that will keep its contents on death.  Everything else will still be lost."
 msgstr "小型サイズのコンテナです。極めて抽象的ですが、死後も内容物を保存し続ける唯一にして貴重な容器です。死亡した場合、コンテナの内容物以外の所持アイテムは全て失われます。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "Gamma Secure Container"
+msgstr "保護コンテナγ"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A medium-sized secure storage.  This metaphysical container is unique in that it is the only storage that will keep its contents on death.  Everything else will still be lost."
 msgstr "中型サイズのコンテナです。極めて抽象的ですが、死後も内容物を保存し続ける唯一にして貴重な容器です。死亡した場合、コンテナの内容物以外の所持アイテムは全て失われます。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "Epsilon Secure Container"
+msgstr "保護コンテナε"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A large secure storage.  This metaphysical container is unique in that it is the only storage that will keep its contents on death.  Everything else will still be lost."
 msgstr "大型サイズのコンテナです。極めて抽象的ですが、死後も内容物を保存し続ける唯一にして貴重な容器です。死亡した場合、コンテナの内容物以外の所持アイテムは全て失われます。"
+
+#: data/mods/Sky_Island/items.lua
+msgid "Kappa Secure Container"
+msgstr "保護コンテナκ"
 
 #: data/mods/Sky_Island/items.lua
 msgid "The perfect secure storage.  This metaphysical container is unique in that it is the only storage that will keep its contents on death.  Everything else will still be lost."
@@ -3136,6 +3229,10 @@ msgid "I sell people ammo in exchange for ammo."
 msgstr "弾薬の取り引きで生計を立てている。"
 
 #: data/mods/Sky_Island/npc_merchants/definitions.lua
+msgid "wīsdōmes uord"
+msgstr "本(一般/商用會話必携)"
+
+#: data/mods/Sky_Island/npc_merchants/definitions.lua
 msgid "Some kind of phrasebook."
 msgstr "何らかの会話集のようです。"
 
@@ -3254,6 +3351,10 @@ msgid "You feel somehow lighter."
 msgstr "なんだか身体が軽くなった気がします。"
 
 #: data/mods/Sky_Island/raid_consumables.lua
+msgid "homeward mote"
+msgstr "生還の小片"
+
+#: data/mods/Sky_Island/raid_consumables.lua
 msgid ""
 "Though visibly little more than a glowing dustbunny, this strange ethereal mote of warp essence reveals, on closer inspection, something more.  A tiny, twisting, half-visible thread of shimmering bluish-purple trails away into the sky and far out of sight, unimpeded by any obstacles.\n"
 "\n"
@@ -3266,6 +3367,10 @@ msgstr ""
 #: data/mods/Sky_Island/raid_consumables.lua
 msgid "A hasty escape."
 msgstr "急いで撤退します。"
+
+#: data/mods/Sky_Island/raid_consumables.lua
+msgid "earthbound pill"
+msgstr "大地の丸薬"
 
 #: data/mods/Sky_Island/raid_consumables.lua
 msgid "This pseudomagical pill extends the amount of time you can stay earthside by 4 pulses, or about 50% of a normal trip.  They're precious, but should help buy time for a difficult extract.  However, the air of the lower world destabilizes its structure and it will only last a single trip to the surface"
@@ -3296,6 +3401,10 @@ msgstr "渦巻き模様の滑らかな石です。触ると冷たく湿ってい
 #: data/mods/Sky_Island/raid_consumables.lua
 msgid "Cross the waters."
 msgstr "水面を移動できるようになります。"
+
+#: data/mods/Sky_Island/raid_consumables.lua
+msgid "quickheal pill"
+msgstr "急速回復薬"
 
 #: data/mods/Sky_Island/raid_consumables.lua
 msgid "This pseudomagical pill will heal all your damaged parts, but only if swallowed while on your sanctuary island.  No reason to bring this into the field."
@@ -5445,6 +5554,10 @@ msgstr ""
 "建設: エントランスに関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Miner's Cameo"
+msgstr "坑夫のカメオ"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact is used to build a structure on the island.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5453,6 +5566,10 @@ msgstr ""
 "空島に建造物を建てるために使われる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "建設: 中央部屋1に関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Hollow Carver"
+msgstr "虚ろなナイフ"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5465,6 +5582,10 @@ msgstr ""
 "建設: 中央部屋2に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Warped Reinforcement"
+msgstr "不思議な補強材"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact is used to build a structure on the island.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5473,6 +5594,10 @@ msgstr ""
 "空島に建造物を建てるために使われる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "建設: 中央部屋3に関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Cavernous Soul"
+msgstr "空洞状の魂"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5485,6 +5610,10 @@ msgstr ""
 "建設: 中央部屋4に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Glass Figurine"
+msgstr "ガラスの人形"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact is used to build a structure on the island.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5495,6 +5624,10 @@ msgstr ""
 "建設: 中央天窓2に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Crystalline Mirror"
+msgstr "結晶の鏡"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact is used to build a structure on the island.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5503,6 +5636,10 @@ msgstr ""
 "空島に建造物を建てるために使われる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "建設: 中央天窓3に関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Transparent Cube"
+msgstr "透明な立方体"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5685,6 +5822,10 @@ msgstr ""
 "建設: 露店"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Lukewarm Sphere"
+msgstr "生暖かい球体"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact is used to build infrastructure on the island.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5693,6 +5834,10 @@ msgstr ""
 "空島に建造物を建てるために使われる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "建設: 室温制御システムに関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Solar Refractor"
+msgstr "太陽光反射装置"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5705,6 +5850,10 @@ msgstr ""
 "解禁: 島内日光無害化に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Focused Scrubber"
+msgstr "集中清浄システム"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will make the island protect you from radiation while you are on it.  There might never be a single source of radiation on the island, but better prepared than sorry.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5713,6 +5862,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用され、空島での放射線の悪影響を無効化します。島に放射線源が一つもない場合も、用心に越したことはありません。一度しか使用できません。\n"
 "\n"
 "解禁: 島内放射線無害化に関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Wind Redirector"
+msgstr "風向反転装置"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5725,6 +5878,10 @@ msgstr ""
 "解禁: 島内風無害化に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Unyielding Sinew"
+msgstr "不屈の筋繊維"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will make the island maintain your speed while you are not earthside.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5733,6 +5890,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "解禁: 島内行動速度維持に関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Climate Self-Injector"
+msgstr "気候自動流入装置"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5925,6 +6086,10 @@ msgstr ""
 "建設: 西側面部屋に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Eternal Obelisk"
+msgstr "不滅のオベリスク"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5933,6 +6098,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "解禁: チャレンジモードに関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Escape Charm"
+msgstr "脱出の護符"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5960,6 +6129,10 @@ msgstr ""
 "解禁: 3箇所の帰還地点に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Thrice-Sided Door"
+msgstr "三面扉"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5970,6 +6143,10 @@ msgstr ""
 "解禁: 4箇所の帰還地点に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Intangible Door Stopper"
+msgstr "無形のドアストッパー"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5978,6 +6155,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "解禁: 5箇所の帰還地点に関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Landing Pad"
+msgstr "着地パッド"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6000,6 +6181,10 @@ msgstr ""
 "強化: 開始時効果2に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Warped Parachute"
+msgstr "不思議なパラシュート"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6008,6 +6193,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "強化: 開始時効果3に関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Ethereal Cushion"
+msgstr "霊妙なクッション"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6035,6 +6224,10 @@ msgstr ""
 "強化: 開始時効果5に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Familiarity Gemstone"
+msgstr "熟知の宝石"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6045,6 +6238,10 @@ msgstr ""
 "強化: 開始時効果6に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Warm Welcome"
+msgstr "温かな歓待"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6053,6 +6250,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "強化: 開始時効果7に関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Emissary's Herald"
+msgstr "使者の伝令"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6078,6 +6279,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "強化: 開始時水上歩行に関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Inverted Gravity Bubble"
+msgstr "反重力バブル"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6120,6 +6325,10 @@ msgstr ""
 "解禁: 長期遠征に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Watch of Flowing Time"
+msgstr "移ろう時計"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6145,6 +6354,10 @@ msgstr ""
 "解禁: 殺戮ミッションに関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Warped Decree"
+msgstr "不思議な布告"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6153,6 +6366,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "解禁: 遠征時ミッションに関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Order's Blade"
+msgstr "秩序の刃"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6180,6 +6397,10 @@ msgstr ""
 "解禁: 3つの遠征時ミッションに関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Petrified Duty's Call"
+msgstr "石化した職務命令書"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6190,6 +6411,10 @@ msgstr ""
 "解禁: 4つの遠征時ミッションに関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Oath of the Island's Enforcer"
+msgstr "執行者の宣誓書"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6198,6 +6423,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "解禁: 5つの遠征時ミッションに関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Ordinator's Sigil"
+msgstr "規定者の紋章"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6240,6 +6469,10 @@ msgstr ""
 "強化: 偵察1に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Scouting Scope"
+msgstr "偵察スコープ"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6250,6 +6483,10 @@ msgstr ""
 "強化: 偵察2に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Vision Amplifier"
+msgstr "視野増強装置"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6258,6 +6495,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "強化: 偵察3に関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Third Eye Charm"
+msgstr "第三の眼の護符"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6330,6 +6571,10 @@ msgstr ""
 "強化: 偵察8に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Higher Viewpoint"
+msgstr "高次の視点"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6355,6 +6600,10 @@ msgstr ""
 "強化: 開始時透視2に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Warped Tincture"
+msgstr "不思議な混合物"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6365,6 +6614,10 @@ msgstr ""
 "強化: 安定性1に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Surreal Shield"
+msgstr "超現実の盾"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6373,6 +6626,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "強化: 安定性2に関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Warpstream Plating"
+msgstr "転移装甲"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6400,6 +6657,10 @@ msgstr ""
 "強化: 安定性4に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Explorer's Ward"
+msgstr "探検家の守り"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6408,6 +6669,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "強化: 安定性5に関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Island-Bound Armor"
+msgstr "島守の鎧"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6420,6 +6685,10 @@ msgstr ""
 "強化: 安定性6に関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Triune Anchor"
+msgstr "三位一体の錨"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6428,6 +6697,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "強化: 安定性7に関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Basement Locator"
+msgstr "地下室探知機"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6440,6 +6713,10 @@ msgstr ""
 "解禁: 地下室スタートに関連しています。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Rooftop Locator"
+msgstr "屋上探知機"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6448,6 +6725,10 @@ msgstr ""
 "空島に力を与え、今後の恒久的なアップグレードを実行するために必要になる、抽象的で奇妙なアーティファクトです。製作すると自動的に使用されます。一度しか使用できません。\n"
 "\n"
 "解禁: 屋上スタートに関連しています。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Laboratory Locator"
+msgstr "研究所探知機"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""

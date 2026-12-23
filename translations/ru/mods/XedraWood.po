@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-21 13:24+0800\n"
-"PO-Revision-Date: 2026-12-23 13:29\n"
+"PO-Revision-Date: 2026-12-23 16:24\n"
 "Last-Translator: None\n"
 "Language-Team: Russian\n"
 "Language: ru\n"
@@ -407,6 +407,10 @@ msgid "The skull of a larger dragon-bird with sharp teeth."
 msgstr "Череп крупной драконьей птицы с острыми зубами."
 
 #: data/mods/XedraWood/items/armor/head.data.lua
+msgid "dragon-bird skull helmet"
+msgstr "шлем из черепа драконьей птицы"
+
+#: data/mods/XedraWood/items/armor/head.data.lua
 msgid "The top part of a dragon-bird skull, equipped with leather straps to secure it on your head.  Every inch of the skull has been carved with a maze of fine, intertwined symbols."
 msgstr "Верхняя часть черепа драконьей птицы, снабжённая кожаными ремнями для крепления на голове.  Каждый дюйм черепа вырезан лабиринтом мельчайших переплетённых символов."
 
@@ -479,8 +483,16 @@ msgid "A simple ink made by boiling fruit and vinegar with herbs.  It won't hold
 msgstr "Простые чернила, изготовленные кипячением фруктов и уксуса с травами.  Они не удержат ничего сложнее элементарного зачарования."
 
 #: data/mods/XedraWood/items/eggs.data.lua
+msgid "dragon-bird egg"
+msgstr "яйцо драконьей птицы"
+
+#: data/mods/XedraWood/items/eggs.data.lua
 msgid "Pale, round egg laid by a dragon-bird."
 msgstr "Бледное круглое яйцо, снесённое драконьей птицей."
+
+#: data/mods/XedraWood/items/eggs.data.lua
+msgid "claw hunter egg"
+msgstr "яйцо когтистого охотника"
 
 #: data/mods/XedraWood/items/eggs.data.lua
 msgid "Pale, football-shaped egg laid by a dragon-bird."
@@ -511,6 +523,10 @@ msgid "A large leaf from the morningflower plant.  It has been dehydrated in a s
 msgstr "Большой лист утреннего цветка, высушенный в коптильне.  Его характерное золотое сияние теперь гораздо слабее."
 
 #: data/mods/XedraWood/items/harvest_plant_items.data.lua
+msgid "harfry root"
+msgstr "корень харфри"
+
+#: data/mods/XedraWood/items/harvest_plant_items.data.lua
 msgid "The large, brilliant-green root of the harfry plant.  It's edible, if barely, and smells faintly sweet."
 msgstr "Большой ярко-зелёный корень растения харфри.  Съедобен, хотя и едва ли, и источает слабый сладковатый запах."
 
@@ -529,6 +545,30 @@ msgstr[3] "шляпки огонька мертвеца"
 #: data/mods/XedraWood/items/harvest_plant_items.data.lua
 msgid "The cap of a corpsefire mushroom.  It still has a faint glow about it."
 msgstr "Шляпка гриба огонька мертвеца.  От неё всё ещё исходит слабое свечение."
+
+#: data/mods/XedraWood/logic/wilderness_magic.lua
+msgid "You see flickering lights in the distance."
+msgstr "Вы видите мерцающие огоньки вдали."
+
+#: data/mods/XedraWood/logic/wilderness_magic.lua
+msgid "As your footsteps thud on the ancient road, you suddenly hear the sound of other footsteps behind you."
+msgstr "Когда ваши шаги глухо отдаются по древней дороге, вы внезапно слышите позади себя другие шаги."
+
+#: data/mods/XedraWood/logic/wilderness_magic.lua
+msgid "Shadows suddenly move around you under the boughs of the trees."
+msgstr "Внезапно тени зашевелились вокруг вас под ветвями деревьев."
+
+#: data/mods/XedraWood/logic/wilderness_magic.lua
+msgid "Time passes before you wake up.  You don't know how much.  When you finally do awaken, you're in an unfamiliar part of the forest, and something about you is different."
+msgstr "Проходит время, прежде чем вы приходите в себя.  Вы не знаете, сколько именно.  Когда вы наконец просыпаетесь, вы оказываетесь в незнакомой части леса, и что-то в вас изменилось."
+
+#: data/mods/XedraWood/logic/wilderness_magic.lua
+msgid "You collapse to the ground as darkness creeps in across your vision and the pain grows more and more distant.  The last thing you see are the cloaked forms closing in around you and reaching for you with their clawed hands."
+msgstr "Вы падаете на землю, пока тьма смыкается перед вашими глазами, а боль становится всё более отдалённой.  Последнее, что вы видите, — приближающиеся к вам фигуры в плащах, тянущиеся к вам когтистыми руками."
+
+#: data/mods/XedraWood/logic/wilderness_magic.lua
+msgid "You will gain <context_val:chirurgeons_iterations> mutations."
+msgstr "Вы получите <context_val:chirurgeons_iterations> мутаций."
 
 #: data/mods/XedraWood/magic/hedge_magic/hedge_magic_overrides.data.lua
 msgid "To See Beyond the Barriers"
@@ -867,6 +907,10 @@ msgid "%1$s tries to slashes <npcname>, but they dodge!"
 msgstr "<npcname> уворачивается от удара %1$s!"
 
 #: data/mods/XedraWood/monsters/monster_special_attacks.data.lua
+msgid "hollow short bow"
+msgstr "короткий лук полых"
+
+#: data/mods/XedraWood/monsters/monster_special_attacks.data.lua
 msgid "The bows carried by the hollow one hunters."
 msgstr "Луки, что носят охотники полых."
 
@@ -1036,6 +1080,14 @@ msgctxt "profession_male"
 msgid "paraclesian_sylph"
 msgstr "Сильф"
 
+#: data/mods/XedraWood/practice_recipes.lua
+msgid "natural observations"
+msgstr "наблюдения за природой"
+
+#: data/mods/XedraWood/practice_recipes.lua
+msgid "Observe the flight of birds, the movement of the stars, the wind among the trees, and the tremors of the earth.  There's something more out there, if you look for it."
+msgstr "Наблюдайте за полётом птиц, движением звёзд, ветром среди деревьев и толчками земли.  Там, внешне, есть нечто большее, если вы будете искать."
+
 #: data/mods/XedraWood/proficiencies.data.lua
 msgid "Occult Research"
 msgstr "Оккультные исследования"
@@ -1067,6 +1119,18 @@ msgstr "Переплётное дело"
 #: data/mods/XedraWood/proficiencies.data.lua
 msgid "Turning paper, leather, wood, and thread into a book."
 msgstr "Превращение бумаги, кожи, дерева и ниток в книгу."
+
+#: data/mods/XedraWood/requirements.lua
+msgid "Writing"
+msgstr "Письменные принадлежности"
+
+#: data/mods/XedraWood/requirements.lua
+msgid "Magical herbs"
+msgstr "Магические травы"
+
+#: data/mods/XedraWood/requirements.lua
+msgid "Apprentice occult writing"
+msgstr "Оккультные записи ученика"
 
 #: data/mods/XedraWood/species.lua
 msgid "a creature bizarre and inexplicable."

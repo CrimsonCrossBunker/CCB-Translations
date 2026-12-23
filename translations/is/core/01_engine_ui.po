@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:30\n"
+"PO-Revision-Date: 2026-12-23 16:24\n"
 "Last-Translator: None\n"
 "Language-Team: Icelandic\n"
 "Language: is\n"
@@ -202,6 +202,40 @@ msgstr " <color_white>Raki</color>"
 msgid "Body Graph (wetness)"
 msgstr "Líkamstafla (raki)"
 
+#: src/activities/p1_consume_sleep_unload.cpp
+msgid "You lie down preparing to fall asleep."
+msgstr "Þú leggst niður og býrð þig undir svefn."
+
+#: src/activities/p1_consume_sleep_unload.cpp
+msgid "You feel you should've fallen asleep by now, but somehow you're still awake."
+msgstr "Þér finnst að þú ættir að hafa sofnað fyrir löngu, en af einhverri ástæðu ertu ennþá vakandi."
+
+#: src/activities/p1_consume_sleep_unload.cpp
+msgid "Stop trying to fall asleep and get up."
+msgstr "Hætta að reyna að sofna og rísa á fætur."
+
+#: src/activities/p1_consume_sleep_unload.cpp
+msgid "Continue trying to fall asleep."
+msgstr "Halda áfram að reyna að sofna."
+
+#: src/activities/p1_consume_sleep_unload.cpp
+msgid "Continue trying to fall asleep and don't ask again."
+msgstr "Halda áfram að reyna að sofna og ekki spyrja aftur."
+
+#: src/activities/p1_ebook_atm.cpp
+msgid "book"
+msgid_plural "books"
+msgstr[0] "bók"
+msgstr[1] "bækur"
+
+#: src/domains/character/char_health_ailments_senses.cpp
+msgid "It looks like you woke up before your alarm."
+msgstr "Þú vaknar áður en vekjaraklukkan hringir."
+
+#: src/domains/character/char_health_ailments_senses.cpp
+msgid "It looks like you've slept through the alarm…"
+msgstr "Þú svafst yfir þig og vaknaðir ekki við vekjaraklukkuna."
+
 #. ~spore-release sound
 #. ~ the sound of a fungus releasing spores
 #. ~ That spore sound again
@@ -209,6 +243,17 @@ msgstr "Líkamstafla (raki)"
 #: src/domains/creatures/monattack_plants_fungus.cpp
 msgid "Pouf!"
 msgstr "Púff!"
+
+#: src/domains/character/char_identity_cosmetics.cpp
+#: src/domains/creatures/monster.cpp
+msgid "armor"
+msgstr "vörn"
+
+#: src/domains/character/char_mount.cpp
+#: src/domains/creatures/monexamine_saddle_items.cpp
+#, c-format
+msgid "You fail to budge your %s!"
+msgstr "Þér tekst ekki að bifa %s!"
 
 #: src/domains/character/char_stats_encumb.cpp
 #: src/legacy_frontends/imgui/android_hud.cpp
@@ -232,6 +277,10 @@ msgstr "Undirþyngd"
 msgid "Normal"
 msgstr "Eðlilegur"
 
+#: src/domains/character/effect_modifiers.cpp src/domains/iuse/iuse_helpers.cpp
+msgid "good"
+msgstr "gott"
+
 #: src/domains/character/effect_modifiers.cpp src/domains/combat/bonuses.cpp
 #: src/domains/combat/melee_defense_effects.cpp
 #: src/domains/crafting/recipe_proficiencies.cpp
@@ -242,6 +291,17 @@ msgid "none"
 msgid_plural "none"
 msgstr[0] "ekkert"
 msgstr[1] "ekkert"
+
+#: src/domains/character/player_session_ops_core.cpp
+#: src/domains/creatures/monexamine.cpp
+#: src/session/multiplayer/mp_inv_client_items.cpp
+#, c-format
+msgid "What to do with your %s?"
+msgstr "%s: Hvað á að gera?"
+
+#: src/domains/character/sleep.cpp
+msgid "You start trying to fall asleep."
+msgstr "Þú reynir að sofna."
 
 #: src/domains/combat/bonuses.cpp src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/player_display_skills_tabs.cpp
@@ -254,16 +314,425 @@ msgstr "Vörn"
 
 #: src/domains/combat/combat_helpers.cpp
 #, c-format
+msgid "You gut %s"
+msgstr "Þú flakar  1 %s"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "You chop %s"
+msgstr "Þú heggur  1 %s"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "You slash %s"
+msgstr "Þú ristir á 1 %s"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "You mutilate %s"
+msgstr "Þú verður %s að fjörtjóni"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "You maim %s"
+msgstr "Þú limlestir %s"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "You stab %s"
+msgstr "Þú stingur %s"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "You slice %s"
+msgstr "Þú sneiðir %s"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "You cut %s"
+msgstr "Þú skerð %s"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "You nick %s"
+msgstr "Þú heggur í %s"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
 msgid "You smash %s"
 msgstr "Þú rústar %s"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "You thrash %s"
+msgstr "Þú leggur %s í eyði"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "You batter %s"
+msgstr "Þú lemur %s"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "You whack %s"
+msgstr "Þú berð á %s"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "You hit %s"
+msgstr "Þú slærð %s"
+
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "The bugs attack %s"
+msgstr "Pöddurnar ráðast á %s"
+
+#. ~ NPC hits something but does no damage
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "%s but does no damage."
+msgstr "%s, en engin meiðsli verða."
+
+#. ~ someone hits something but do no damage
+#: src/domains/combat/combat_helpers.cpp
+#, c-format
+msgid "%s but do no damage."
+msgstr "%s en engin meiðsli verða."
+
+#: src/domains/combat/combat_helpers.cpp
+msgid "You can't smash things while you're in your shell."
+msgstr "Þú getur ekki stappað neitt þegar þú ert í skelinni."
+
+#: src/domains/combat/melee_eval.cpp
+#, c-format
+msgid "You sneakily steal %1$s from %2$s!"
+msgstr "Þú laumast til að stela %1$s frá %2$s!"
+
+#: src/domains/combat/melee_reach_smash.cpp
+msgid "There's nothing there to smash!"
+msgstr "Þarna er ekkert sem er hægt að stappa!"
+
+#: src/domains/combat/weakpoint_combat.cpp
+msgid "You carefully record the creature's vulnerabilities."
+msgstr "Þú vandsamlega skráir niður veikleika skepnunnar."
 
 #: src/domains/crafting/craft_npc.cpp
 msgid "Work on craft"
 msgstr "Vinna að handverki"
 
+#: src/domains/creatures/mon_combat.cpp
+#, c-format
+msgid "You dodge %s."
+msgstr "Þú forðast %s."
+
+#: src/domains/creatures/mon_combat.cpp
+#, c-format
+msgid "%1$s dodges %2$s attack."
+msgstr "%1$s forðast %2$s árás."
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s shoots a dart but you dodge it."
+msgstr "%s skýtur pílu en þú nærð að víkja þér undan."
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s shoots a dart into you!"
+msgstr "%s skýtur í þig pílu!"
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s shoots a dart but it bounces off your armor."
+msgstr "%s skýtur pílu en pílan skoppar af brynjunni sem þú ert í."
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s lets out a high-pitched cry!"
+msgstr "%s gefur frá sér skerandi væl!"
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s swings its arms from side to side!"
+msgstr "%s veflar örmum sér til hliðar!"
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s does some fancy footwork!"
+msgstr "%s stígur lipran dans!"
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s shrugs its shoulders!"
+msgstr "%s yppir öxlum!"
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s spins in place!"
+msgstr "%s snýst í hring!"
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s crouches on the ground!"
+msgstr "%s krýpur!"
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s looks left and right!"
+msgstr "%s lítur til beggja hliða!"
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s jumps back and forth!"
+msgstr "%s hoppar fram og aftur!"
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s raises its arms in the air!"
+msgstr "%s lyftir höndum upp fyrir höfuð!"
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s swings its hips!"
+msgstr "%s sveiflar mjöðmunum!"
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s claps!"
+msgstr "%s klappar saman lófunum!"
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+#, c-format
+msgid "The %s's head explodes in a mass of roiling tentacles!"
+msgstr "Hausinn á %s springur og það koma iðandi armar út!"
+
+#: src/domains/creatures/monattack_blob_swarm.cpp
+msgid "The slime cleans you out!"
+msgstr "Slímið hreinsar þig!"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+msgid "gun"
+msgstr "byssa"
+
 #: src/domains/creatures/monattack_bots_security.cpp
 msgid "weapon"
 msgstr "vopn"
+
+#: src/domains/creatures/monattack_consume_sonic.cpp
+msgid "a terrible shriek!"
+msgstr "skerandi vein!"
+
+#: src/domains/creatures/monattack_consume_sonic.cpp
+msgid "a piercing wail!"
+msgstr "skerandi vein!"
+
+#: src/domains/creatures/monattack_consume_sonic.cpp
+msgid "a sibilant rattling sound!"
+msgstr "hvæsir og skröltir!"
+
+#: src/domains/creatures/monattack_elemental_melee.cpp
+msgid "a spitting noise."
+msgstr "tuff-hljóð."
+
+#: src/domains/creatures/monattack_elemental_melee.cpp
+#, c-format
+msgid "A glob of acid hits the %s!"
+msgstr "Sýrugusur ganga yfir %s!"
+
+#: src/domains/creatures/monattack_elemental_melee.cpp
+#, c-format
+msgid "The %s barfs acid at you, but you dodge!"
+msgstr "%s gubbar á þig sýru, en þú nærð að skjóta þér undan!"
+
+#: src/domains/creatures/monattack_elemental_melee.cpp
+#, c-format
+msgid "The %s barfs acid at <npcname>, but they dodge!"
+msgstr "%s gubbar sýru á <npcname> sem nær að víkja sér undan!"
+
+#. ~ 1$s is monster name, 2$s bodypart in accusative
+#: src/domains/creatures/monattack_elemental_melee.cpp
+#, c-format
+msgid "The %1$s barfs acid on your %2$s for %3$d damage!"
+msgstr "%1$s gubbar sýru sem fer í %2$s hjá þér og veldur %3$d skaða!"
+
+#: src/domains/creatures/monattack_elemental_melee.cpp
+msgid "But nothing seems to happen."
+msgstr "Reyndar virðist ekkert gerast."
+
+#: src/domains/creatures/monattack_plants_fungus.cpp
+#, c-format
+msgid "Delicious snacks are released from the %s!"
+msgstr "%s gefur frá sér gómsætt snarl!"
+
+#: src/domains/creatures/monattack_plants_fungus.cpp
+#, c-format
+msgid "The %s pulses, and fresh fungal material bursts forth!"
+msgstr "%s hnyklar sig og það brýst fram meiri sveppamassi!"
+
+#: src/domains/creatures/monattack_plants_fungus.cpp
+#, c-format
+msgid "The %s suddenly inhales!"
+msgstr "%s dregur skyndilega andann!"
+
+#: src/domains/creatures/monattack_plants_fungus.cpp
+#, c-format
+msgid "The %s discharges an immense flow of spores, smothering the flames!"
+msgstr "Það fossa gró úr %s sem kæfir eldinn!"
+
+#. ~Sound of a giant fungal blossom blowing out the dangerous fire!
+#: src/domains/creatures/monattack_plants_fungus.cpp
+msgid "POUFF!"
+msgstr "PÚFFF!"
+
+#. ~ That spore sound, much louder
+#: src/domains/creatures/monattack_plants_fungus.cpp
+msgid "POUF."
+msgstr "PÚFF."
+
+#: src/domains/creatures/monattack_plants_fungus.cpp
+#, c-format
+msgid "The %s falls to the ground and bursts!"
+msgstr "%s dettur á jörðina og springur!"
+
+#: src/domains/creatures/monexamine.cpp src/domains/game/game_menus_info.cpp
+msgid "Swap positions"
+msgstr "Skipta um stað"
+
+#: src/domains/creatures/monexamine.cpp
+msgid "Rename"
+msgstr "Endurskíra"
+
+#: src/domains/creatures/monexamine.cpp src/domains/game/game_menus_info.cpp
+#: src/legacy_frontends/menus/distraction_manager.cpp
+msgid "Attack"
+msgstr "Ráðast á"
+
+#: src/domains/creatures/monexamine.cpp
+msgid "Untie"
+msgstr "Leysa"
+
+#: src/domains/creatures/monexamine.cpp
+msgid "Tie"
+msgstr "Binda"
+
+#: src/domains/creatures/monexamine.cpp
+#, c-format
+msgid "Spend a few minutes to play with your %s?"
+msgstr "Eyða smástund í að leika við %s?"
+
+#: src/domains/creatures/monexamine.cpp
+#, c-format
+msgid "Push %s"
+msgstr "Ýta %s"
+
+#: src/domains/creatures/monexamine_saddle_items.cpp
+#, c-format
+msgid "You swap positions with your %s."
+msgstr "Þú skiptir um stað við %s."
+
+#: src/domains/creatures/monexamine_saddle_items.cpp
+#, c-format
+msgid "You pushed the %s, but it resisted."
+msgstr "Þú ýttir %s, en það streittist á móti."
+
+#: src/domains/creatures/monexamine_saddle_items.cpp
+#, c-format
+msgid "You pushed the %s."
+msgstr "Þú ýttir %s."
+
+#: src/domains/creatures/monexamine_saddle_items.cpp
+msgid "Enter new pet name:"
+msgstr "Skrifaðu nýtt nafn gæludýrsins."
+
+#: src/domains/creatures/monexamine_saddle_items.cpp
+msgid "Bag item"
+msgstr "Poka hlutnum"
+
+#: src/domains/creatures/monexamine_saddle_items.cpp
+#, c-format
+msgid "You dump the contents of the %s's bag on the ground."
+msgstr "Þú tæmir innihald poka %sá jörðina."
+
+#: src/domains/creatures/monexamine_saddle_items.cpp
+#, c-format
+msgid "There is no container on your %s to put things in!"
+msgstr "Það er engin geymsla á %s til að setja hluti í!"
+
+#: src/domains/creatures/monster.cpp
+msgid "an animal"
+msgstr "dýr"
+
+#: src/domains/creatures/monster.cpp
+#, c-format
+msgid "It has the following senses: %s."
+msgstr "Það hefur eftirfarandi skilningarvit: %s."
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Hearing as sense"
+msgid "hearing"
+msgstr "heyrn"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Sight as sense"
+msgid "sight"
+msgstr "sjón"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Smell as sense"
+msgid "smell"
+msgstr "lyktarskyn"
+
+#: src/domains/creatures/monster.cpp
+msgid "It doesn't have senses."
+msgstr "Það skynjar ekki neitt."
+
+#: src/domains/creatures/monster.cpp
+#, c-format
+msgid "It can %s."
+msgstr "Það getur %s."
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Swim as an action"
+msgid "swim"
+msgstr "synt"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Fly as an action"
+msgid "fly"
+msgstr "flogið"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Dig as an action"
+msgid "dig"
+msgstr "grafið"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Climb as an action"
+msgid "climb"
+msgstr "klifrað"
+
+#: src/domains/creatures/monster.cpp
+#, c-format
+msgid "<bad>In fight it can %s.</bad>"
+msgstr "<bad>Það getur %s í bardaga.</bad>"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Grab as an action"
+msgid "grab"
+msgstr "gripið"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Poison as an action"
+msgid "poison"
+msgstr "eitrað"
+
+#: src/domains/creatures/monster.cpp
+msgctxt "Paralyze as an action"
+msgid "paralyze"
+msgstr "lamað"
+
+#: src/domains/creatures/monster.cpp
+msgid "It has a head."
+msgstr "Það hefur höfuð."
 
 #: src/domains/creatures/mtype.cpp
 msgid "Tiny"
@@ -274,10 +743,80 @@ msgstr "Agnarsmá(r)"
 msgid "Style"
 msgstr "Aðferð"
 
+#: src/domains/game/game_interact_doors.cpp
+#, c-format
+msgid "You dive from the %s."
+msgstr "Þú stekkur úr %s."
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "There is a fire here."
+msgstr "Það er eldur hérna."
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "It's too big and unpredictable to evaluate how long it will last."
+msgstr "Það er of stórt og óútreiknanlegt til að meta hversu lengi það mun endast."
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "It's going to go out soon without extra fuel."
+msgstr "Það mun"
+
+#: src/domains/game/game_look_around.cpp
+msgid "You can't travel there."
+msgstr "Þú getur ekki ferðast þangað."
+
+#: src/domains/game/game_menus_info.cpp
+msgid "Talk"
+msgstr "Tala"
+
+#: src/domains/game/game_menus_info.cpp
+msgid "Push away"
+msgstr "Ýta í burtu"
+
+#: src/domains/game/game_menus_info.cpp
+msgid "Examine wounds"
+msgstr "Skoða sár"
+
+#: src/domains/game/game_menus_info.cpp
+msgid "Use item on"
+msgstr "Nota hlut á"
+
 #. ~ Key binding name
 #: src/domains/game/game_menus_info.cpp data/raw/keybindings.json
 msgid "Sort armor"
 msgstr "Flokka brynjur"
+
+#: src/domains/game/game_menus_info.cpp
+msgid "Steal"
+msgstr "Stela"
+
+#: src/domains/game/game_menus_info.cpp
+#, c-format
+msgid "You swap places with %s."
+msgstr "Þú skiptir um stað við %s."
+
+#: src/domains/game/game_menus_info.cpp
+#, c-format
+msgid "%s moves out of the way."
+msgstr "%s færir sig frá."
+
+#: src/domains/game/game_menus_info.cpp
+#, c-format
+msgid "%s has nowhere to go!"
+msgstr "%s kemst ekki neitt!"
+
+#: src/domains/game/game_menus_info.cpp
+#: src/domains/iexamine/iexamine_actors.cpp
+msgid "Use which item?"
+msgstr "Nota hvaða hlut?"
+
+#: src/domains/game/game_menus_info.cpp
+msgid "Limbs of: "
+msgstr "Útlimir:"
+
+#: src/domains/game/game_menus_info.cpp
+#, c-format
+msgid "What to do with %s?"
+msgstr "Hvað á gera við %s?"
 
 #: src/domains/game/init_finalize.cpp
 msgid "Traps"
@@ -295,6 +834,12 @@ msgstr "Byggingar"
 #: src/legacy_frontends/menus/newcharacter_tabs.cpp
 msgid "Bionics"
 msgstr "Bíóník"
+
+#: src/domains/game/init_finalize.cpp
+#: src/domains/systems/options_reg_general.cpp
+#: src/legacy_frontends/menus/surroundings_menu.h
+msgid "Items"
+msgstr "Hlutir"
 
 #: src/domains/game/init_finalize.cpp
 msgid "Vehicle parts"
@@ -317,6 +862,17 @@ msgid_plural "diesel"
 msgstr[0] "dísel"
 msgstr[1] "dísel"
 
+#: src/domains/items/item_factory_finalize_pre.cpp
+msgid "manual"
+msgstr "handbók"
+
+#: src/domains/items/item_info_ranged.cpp
+#: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/menus/inventory_ui_pick.cpp
+#, c-format
+msgid "Location: %s"
+msgstr "Staðsetning: %s"
+
 #: src/domains/items/item_unload.cpp
 #: src/domains/systems/options_reg_general.cpp
 #: src/domains/systems/options_reg_interface.cpp
@@ -335,9 +891,63 @@ msgstr "Allt"
 msgid "bionic"
 msgstr "bíóník"
 
+#: src/domains/iuse/iuse_actor_misc.cpp
+msgid "Play music"
+msgstr "Spila tónlist"
+
+#: src/domains/iuse/iuse_actor_misc.cpp
+msgid "Turn off music"
+msgstr "Slökkva á tónlist"
+
 #: src/domains/iuse/iuse_actor_repair.cpp
 msgid "Repairing"
 msgstr "Viðgerðir"
+
+#: src/domains/iuse/iuse_efile.cpp src/domains/systems/options_data.cpp
+msgid "General"
+msgstr "Almennt"
+
+#: src/domains/iuse/iuse_helpers.cpp
+msgid "bad"
+msgstr "slæmt"
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "You wash the slime from your eyes."
+msgstr "Þú skolar slímið úr augunum."
+
+#: src/domains/iuse/iuse_washing.cpp
+#, c-format
+msgid "You use the %s to clean yourself off, saturating it with slime!"
+msgstr "Þú þurrkar af þér. Nú er %s alsett slími!"
+
+#: src/domains/map/clzones_options.cpp src/domains/systems/options_data.cpp
+#: src/domains/systems/options_reg_interface.cpp
+#: src/legacy_frontends/menus/auto_note.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup.cpp
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "False"
+msgstr "Rangt"
+
+#: src/domains/map/clzones_options.cpp src/domains/systems/options_data.cpp
+#: src/legacy_frontends/menus/auto_note.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup.cpp
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "True"
+msgstr "Rétt"
+
+#: src/domains/map/gates.cpp
+#, c-format
+msgid "A %s shatters!"
+msgstr "%s tvístrast!"
+
+#: src/domains/map/gates.cpp
+msgid "Something shatters!"
+msgstr "Eitthvað tvístrast!"
+
+#: src/domains/map/gates.cpp
+#, c-format
+msgid "The %s hits you."
+msgstr "%sinn hittir þig."
 
 #: src/domains/map/mapdata_props.cpp
 #: src/domains/vehicles/vehicle_move_collision.cpp
@@ -368,10 +978,57 @@ msgstr "Yfirþyngd"
 msgid "Skeletal"
 msgstr "Beinagrind"
 
+#: src/domains/systems/magic_data.cpp
+msgctxt "Valid spell target"
+msgid "none"
+msgstr "ekkert"
+
 #: src/domains/systems/magic_spell_cast.cpp
 #: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
 msgid "kJ"
 msgstr "kJ"
+
+#: src/domains/systems/messages.cpp
+msgctxt "message type"
+msgid "good"
+msgstr "gott"
+
+#: src/domains/systems/messages.cpp
+msgctxt "message type"
+msgid "bad"
+msgstr "slæmt"
+
+#: src/domains/systems/messages.cpp
+msgctxt "message type"
+msgid "mixed"
+msgstr "beggja blands"
+
+#: src/domains/systems/messages.cpp
+msgctxt "message type"
+msgid "warning"
+msgstr "viðvörun"
+
+#: src/domains/systems/messages.cpp
+msgctxt "message type"
+msgid "info"
+msgstr "upplýsingar"
+
+#: src/domains/systems/messages.cpp
+msgctxt "message type"
+msgid "neutral"
+msgstr "hlutlaust"
+
+#: src/domains/systems/options_data.cpp
+msgid "Interface"
+msgstr "Viðmót"
+
+#: src/domains/systems/options_data.cpp
+msgid "Graphics"
+msgstr "Grafík"
+
+#: src/domains/systems/options_data.cpp
+msgid "World Defaults"
+msgstr "Heimsdefault"
 
 #: src/domains/systems/options_data.cpp
 #: src/legacy_frontends/menus/overmap_ui_sidebar.cpp
@@ -379,9 +1036,190 @@ msgstr "kJ"
 msgid "Debug"
 msgstr "Aflúsa"
 
+#: src/domains/systems/options_data.cpp
+#, c-format
+msgid "Default: %s - Values: %s"
+msgstr "Sjálfgefið: %s - Gildi: %s"
+
+#: src/domains/systems/options_data.cpp
+#: src/legacy_frontends/menus/auto_note.cpp
+#, c-format
+msgid "Default: %s"
+msgstr "Sjálfgefið: %s"
+
+#: src/domains/systems/options_data.cpp
+msgid "Default: False"
+msgstr "Sjálfgefið: Slökkt"
+
+#: src/domains/systems/options_data.cpp
+msgid "Default: True"
+msgstr "Sjálfgefið: Kveikt"
+
+#: src/domains/systems/options_data.cpp
+#, c-format
+msgid "Default: %d - Min: %d, Max: %d"
+msgstr "Sjálfgefið: 1%d - Lágmark: 1%d, Hámark: 1%d"
+
+#: src/domains/systems/options_data.cpp
+#, c-format
+msgid "Default: %.2f - Min: %.2f, Max: %.2f"
+msgstr "Sjálfgefið: 1%.2f - Lágmark: 1%.2f, Hámark: 1%.2f"
+
+#: src/domains/systems/options_data.cpp
+msgid "System language"
+msgstr "Kerfismál"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Auto pickup enabled"
+msgstr "Þinns tínir upp dót af sjálfu sér"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Auto pickup adjacent"
+msgstr "Sjálfvirk tínsla umhverfis þig"
+
 #: src/domains/systems/options_reg_general.cpp
 msgid "Ask"
 msgstr "Spyrja"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Default character name"
+msgstr "Sjálfgefið nafn leikmanns"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Set a default character name that will be used instead of a random name on character creation."
+msgstr "Festa sjálfgefið nafn leikmanns sem verður notað í stað handahófsvals við sköpun heims."
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Language"
+msgstr "Tungumál"
+
+#: src/domains/systems/options_reg_world.cpp
+#: src/legacy_frontends/menus/inventory_ui_pickup.cpp
+msgid "Auto"
+msgstr "Sjálfvirkt"
+
+#: src/domains/systems/output_text.cpp
+msgid "food"
+msgstr "matur"
+
+#: src/domains/systems/sounds_gameplay.cpp
+msgid "Something is making noise."
+msgstr "Eitthvað er að gefa frá sér hljóð."
+
+#: src/domains/systems/units.cpp
+msgctxt "energy unit: watt"
+msgid "W"
+msgstr "V"
+
+#: src/domains/systems/units_utility.cpp
+msgctxt "Volume unit"
+msgid "c"
+msgstr "k"
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "Activate the autoclave (1.5 hours)"
+msgstr "Virkja gufusæfi (1,5 klst)"
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "Deactivate the autoclave"
+msgstr "Slökkva á gufusæfi"
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "Activate the washing machine (1.5 hours)"
+msgstr "Virkja þvottavél (1,5 klst)"
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "Deactivate the washing machine"
+msgstr "Slökkva á þvottavél"
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "Activate the dishwasher (1.5 hours)"
+msgstr "Virkja uppþvottavél (1,5 klst)"
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "Deactivate the dishwasher"
+msgstr "Slökkva á uppþvottavél"
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Let go of controls"
+msgstr "Sleppa stýri"
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Stop driving"
+msgstr "Hætta að aka"
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Turn off the engine"
+msgstr "Slökkva á vélinni"
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Turn on the engine"
+msgstr "Kveikja á vélinni"
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Honk horn"
+msgstr "Flauta"
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Trigger the alarm"
+msgstr "Virkja viðvörunarkerfi"
+
+#: src/domains/vehicles/vehicle_control_execute.cpp
+#: src/domains/vehicles/vehicle_use.cpp
+#, c-format
+msgid "You take control of the %s."
+msgstr "Þú tekur við stjórn á %s."
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "freezer"
+msgstr "frystir"
+
+#: src/domains/vehicles/vehicle_harness.cpp
+msgid "Where is the creature to harness?"
+msgstr "Hvar er skepnan sem á að beisla?"
+
+#: src/domains/vehicles/vehicle_harness.cpp
+msgid "No creature there."
+msgstr "Engin skepna þarna."
+
+#: src/domains/vehicles/vehicle_use_doors_and_appliances.cpp
+msgid "Bike rack is empty"
+msgstr "Hjólarekki er tómur"
+
+#: src/domains/vehicles/vehicle_use_doors_and_appliances.cpp
+msgid "Nothing to take off or put on the rack is nearby."
+msgstr "Ekkert nálægt sem hægt væri að taka af eða setja á rekkann"
+
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Forget vehicle position"
+msgstr "Gleyma staðsetningu ökutækis"
+
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Remember vehicle position"
+msgstr "Merkja staðsetningu bíls"
+
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Trigger the alarm to make noise."
+msgstr "Virkja viðvörunarkerfi til að skapa hávaða."
+
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Stop controlling"
+msgstr "Hætta að stýra"
+
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Peek through the closed curtains"
+msgstr "Gá í gegnum lokuðu gardínurnar"
+
+#: src/domains/vehicles/vehicle_water.cpp
+msgid "Fill a container with water"
+msgstr "Fylla ílát með vatni"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 msgid "Monday"
@@ -410,6 +1248,14 @@ msgstr "Fimmtudagur"
 #: src/domains/worldgen/weather_display_wind.cpp
 msgid "Saturday"
 msgstr "Laugardagur"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Tonight"
+msgstr "Í kvöld"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Today"
+msgstr "Í dag"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
@@ -445,8 +1291,100 @@ msgstr "SV"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+msgid "W"
+msgstr "L"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+#: src/legacy_frontends/advanced_inv.cpp
 msgid "NW"
 msgstr "NV"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "North-East"
+msgstr "Norðaustur"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "South-East"
+msgstr "Suðaustur"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "South-West"
+msgstr "Suðvestur"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "North-West"
+msgstr "Norðvestur"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Calm"
+msgstr "Logn"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Light Air"
+msgstr "Andvari"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Light Breeze"
+msgstr "Kul"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Gentle Breeze"
+msgstr "Gola"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Moderate Breeze"
+msgstr "Stinningsgola"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Fresh Breeze"
+msgstr "Kaldi"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Strong Breeze"
+msgstr "Stinningskaldi"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Moderate Gale"
+msgstr "Allhvasst"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Gale"
+msgstr "Hvassviðri"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Strong Gale"
+msgstr "Stormur"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Whole Gale"
+msgstr "Rok"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Violent Storm"
+msgstr "Illviðri"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Hurricane"
+msgstr "Fellibylur"
+
+#: src/legacy_frontends/crafting_gui.cpp
+msgctxt "crafting gui"
+msgid "Filter"
+msgstr "Síga"
+
+#: src/legacy_frontends/game_inventory.cpp
+#: src/legacy_frontends/menus/game_inventory_compare.cpp
+#: src/legacy_frontends/menus/inventory_ui_pickup.cpp
+#: src/legacy_frontends/menus/pet_transfer_ui.cpp
+msgid "Your inventory is empty."
+msgstr "Eignaskráin þín er tóm."
+
+#: src/legacy_frontends/imgui/adaptive_character_creator.cpp
+#: src/legacy_frontends/menus/newcharacter_actions.cpp
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "Finish"
+msgstr "Ljúka"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 msgid "Vehicle"
@@ -482,6 +1420,21 @@ msgstr "Matur"
 msgid "Drink"
 msgstr "Drekka"
 
+#: src/legacy_frontends/input/action_world.cpp
+msgid "Smash where?"
+msgstr "Stappa hvar?"
+
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid "Clear"
+msgstr "Heiðskýrt"
+
+#: src/legacy_frontends/menus/advanced_inv_ui.cpp
+#: src/legacy_frontends/menus/inventory_ui_pickup.cpp
+#: src/legacy_frontends/menus/worldfactory_modsel.cpp
+#, c-format
+msgid "[%s] Filter"
+msgstr "[%s] Sía"
+
 #. ~ Key binding name
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
 #: src/legacy_frontends/menus/veh_interact_install.cpp
@@ -498,6 +1451,18 @@ msgstr "höfuð"
 msgid "Set"
 msgstr "Leggja"
 
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "hearing"
+msgstr "heyrn"
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "sight"
+msgstr "sjón"
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+msgid "smell"
+msgstr "lyktarskyn"
+
 #: src/legacy_frontends/menus/game_inventory_activatable.cpp
 msgid "…"
 msgstr "..."
@@ -508,16 +1473,208 @@ msgstr "..."
 msgid "Read"
 msgstr "Lesa"
 
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+#, c-format
+msgctxt "%s is the name of the item.  %d is the quantity of that item."
+msgid "%s [%d]"
+msgstr " %s [%d]"
+
 #: src/legacy_frontends/menus/gunmod_ui.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
 msgid "Weight"
 msgstr "Þyngd"
 
+#: src/legacy_frontends/menus/inventory_ui_column_draw.cpp
+#, c-format
+msgid "Page %d/%d"
+msgstr "Síða %d/%d"
+
+#: src/legacy_frontends/menus/inventory_ui_input.cpp
+msgid "Confirm your selection"
+msgstr "Staðfestu val þitt"
+
+#: src/legacy_frontends/menus/inventory_ui_input.cpp
+msgid "Switch category selection mode"
+msgstr "Skiptu um flokkavalsstillingu"
+
+#: src/legacy_frontends/menus/inventory_ui_input.cpp
+msgid "Toggle favorite"
+msgstr "Stilla uppáhalds"
+
+#: src/legacy_frontends/menus/inventory_ui_input.cpp
+msgid "Category selection mode"
+msgstr "Flokkavalsstilling"
+
+#: src/legacy_frontends/menus/inventory_ui_internal.h
+#, c-format
+msgid "(remains %s, %s) max length %s"
+msgstr "(afgangs %s, %s) hámarkslengd %s"
+
+#: src/legacy_frontends/menus/inventory_ui_multi.cpp
+#: src/legacy_frontends/menus/inventory_ui_pickup.cpp
+#, c-format
+msgid "No items were selected.  Use %s to select them."
+msgstr "Engir hlutir voru valdir.  Ýttu á %s til að velja þá."
+
+#: src/legacy_frontends/menus/inventory_ui_multi.cpp
+msgid "ITEMS TO COMPARE"
+msgstr "HLUTIR TIL AÐ BERA SAMAN"
+
+#: src/legacy_frontends/menus/inventory_ui_multi.cpp
+#, c-format
+msgid "You need two items for comparison.  Use %s to select them."
+msgstr "Þú þarft tvo hluti til að bera saman.  Ýttu á %s til að velja þá."
+
+#: src/legacy_frontends/menus/inventory_ui_multi.cpp
+msgid "ITEMS TO HAUL"
+msgstr "HLUTIR TIL AÐ DRAGA"
+
+#: src/legacy_frontends/menus/inventory_ui_multi.cpp
+msgid "Cannot haul contents of containers"
+msgstr "Ekki hægt að draga innihald íláta"
+
+#: src/legacy_frontends/menus/inventory_ui_multi.cpp
+msgid "You are dropping liquid from its container.  You might not be able to pick it back up.  Really do so?"
+msgstr "Þú ert að hella vökva úr íláti.  Mögulega er ekki hægt að taka hann aftur upp.  Hella úr íláti?"
+
+#: src/legacy_frontends/menus/inventory_ui_pick.cpp
+#: src/legacy_frontends/menus/inventory_ui_pickup.cpp
+#, c-format
+msgid "You can't wear the %s."
+msgstr "Þú getur ekki klæðst í %s."
+
+#: src/legacy_frontends/menus/inventory_ui_pick.cpp
+msgid "Mark/unmark selected item"
+msgstr "Merkja/afmerkja valinn hlut"
+
+#: src/legacy_frontends/menus/inventory_ui_pick.cpp
+msgid "Mark a specific amount of selected item"
+msgstr "Merkja ákveðið magn af völdum hlut"
+
+#: src/legacy_frontends/menus/inventory_ui_pick.cpp
+msgid "Mark/unmark non-favorite items"
+msgstr "Merkja/afmerkja ó-uppáhaldshluti"
+
+#: src/legacy_frontends/menus/inventory_ui_pickup.cpp
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Manual"
+msgstr "Handvirkt"
+
+#: src/legacy_frontends/menus/inventory_ui_pickup.cpp
+msgid "There are no available choices"
+msgstr "Það eru engir valkostir í boði"
+
+#: src/legacy_frontends/menus/inventory_ui_pickup.cpp
+#: src/legacy_frontends/menus/worldfactory_modsel.cpp
+#, c-format
+msgid "[%s] Filter: "
+msgstr "[%s] Sía: "
+
+#: src/legacy_frontends/menus/inventory_ui_selector_add.cpp
+msgid "Destination has no pockets."
+msgstr "Áfangastaður hefur enga vasa"
+
+#: src/legacy_frontends/menus/inventory_ui_selector_add.cpp
+msgid "Select pocket"
+msgstr "Velja vasa"
+
+#: src/legacy_frontends/menus/inventory_ui_selector_add.cpp
+#, c-format
+msgid "%s - %s/%s | %d moves"
+msgstr "%s - %s/%s | %d hreyfingar"
+
+#: src/legacy_frontends/menus/inventory_ui_selector_add.cpp
+#, c-format
+msgid "%s contains no pockets that can contain item."
+msgstr "%s hefur enga vasa sem geta geymt hlutinn."
+
+#: src/legacy_frontends/menus/inventory_ui_selector_add.cpp
+#, c-format
+msgid "Cannot put item in pocket: %s"
+msgstr "Ekki hægt að koma hlutnum fyrir í vasa: %s"
+
+#: src/legacy_frontends/menus/inventory_ui_selector_add.cpp
+msgid "Numpad ON"
+msgstr "Talnaborð KVEIKT"
+
+#: src/legacy_frontends/menus/ranged_target_ui_draw.cpp
+msgctxt "aim_confidence"
+msgid "Normal"
+msgstr "Eðlilegur"
+
+#: src/legacy_frontends/menus/surroundings_menu.cpp
+msgid "You can't see that destination."
+msgstr "Þú getur ekki séð þann áfangastað."
+
+#: src/legacy_frontends/menus/wish_effects_monsters.cpp
+msgid "Change body part"
+msgstr "Breyta líkamshluta"
+
+#: src/legacy_frontends/menus/wish_effects_monsters.cpp
+msgid "Choose bodypart"
+msgstr "Veldu líkamshluta"
+
+#. ~ Title text for the world creation menu.  The < and > characters decorate
+#. the border.
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+msgid "< Create World >"
+msgstr "< Skapa Heim >"
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "World name:"
+msgstr "Nafn heims:"
+
 #: src/legacy_frontends/menus/worldfactory_basic_android.cpp
 msgid "Mods"
 msgstr "Viðbætur"
 
+#: src/legacy_frontends/menus/worldfactory_mods.cpp
+msgid "OBSOLETE MODS"
+msgstr "ÚRELT MOD"
+
+#: src/legacy_frontends/menus/worldfactory_mods.cpp
+#: src/legacy_frontends/menus/worldfactory_modsel.cpp
+msgid "--NO ACTIVE MODS--"
+msgstr "--ENGIN VIRK MOD--"
+
+#: src/legacy_frontends/menus/worldfactory_modsel.cpp
+msgid "--NO AVAILABLE MODS--"
+msgstr "--ENGIN MODS Í BOÐI--"
+
+#: src/legacy_frontends/menus/worldfactory_modsel.cpp
+msgid "--NO RESULTS FOUND--"
+msgstr "--ENGAR NIÐURSTÖÐUR FUNDUST--"
+
 #: src/legacy_frontends/safemode_ui.cpp
 msgid "Mode"
 msgstr "Máti"
+
+#: src/legacy_frontends/worldfactory.cpp
+msgid "Choose a new name for this world."
+msgstr "Veldu nýtt nafn fyrir þennan heim."
+
+#: src/legacy_frontends/worldfactory.cpp
+msgid "World name is empty.  Randomize the name?"
+msgstr "Nafn heims vantar. Slemba nýju nafni?"
+
+#: src/legacy_frontends/zone_manager_ui.cpp
+msgid "No Zones defined."
+msgstr "Engin svæði skilgreind"
+
+#: src/legacy_frontends/zone_manager_ui.cpp
+msgid "Edit name"
+msgstr "Breyta nafni"
+
+#: src/legacy_frontends/zone_manager_ui.cpp
+msgid "Edit type"
+msgstr "Breyta gerð"
+
+#: src/legacy_frontends/zone_manager_ui.cpp
+msgid "Edit options"
+msgstr "Breyta valmöguleikum"
+
+#: src/legacy_frontends/zone_manager_ui.cpp
+msgid "Edit position"
+msgstr "Breyta staðsetningu"

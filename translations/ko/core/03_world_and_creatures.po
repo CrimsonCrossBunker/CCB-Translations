@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:35\n"
+"PO-Revision-Date: 2026-12-23 16:26\n"
 "Last-Translator: None\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
@@ -1882,6 +1882,10 @@ msgstr "다리 달린 높은 금속 접시로, 내용물들을 안전하게 불�
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A metal bucket with holes, in which you can safely start a fire.  It's too small to fit any fuel item larger than some splintered wood."
 msgstr "구멍이 뚫린 금속 양동이로, 안전하게 불을 피울 수 있습니다. 나무 조각보다 큰 연료는 넣을 수 없을 만큼 작습니다."
+
+#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
+msgid "hobo stove"
+msgstr "간이 조리기구"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A small improvised wood stove, made from a metal can.  It's too small to fit any fuel much larger than splintered wood."
@@ -5024,6 +5028,14 @@ msgstr "검은 덤불"
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "A wall of tangled roots blocks the path here, you'd have destroy it to get past."
 msgstr "엉킨 뿌리 벽이 길을 막고 있다. 지나가려면 파괴해야 할 것이다."
+
+#: data/json/furniture_and_terrain/furniture-triffid.data.lua
+#: data/json/furniture_and_terrain/terrain-fungal.data.lua
+#: data/mods/Magiclysm/furniture_and_terrain/furniture.data.lua
+#: data/mods/XedraWood/furniture_and_terrain/furniture_plants.data.lua
+#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture-plants.data.lua
+msgid "smash"
+msgstr "콰직"
 
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "composting midden"
@@ -14779,6 +14791,11 @@ msgid "%1$s hits <npcname>'s %2$s with a shiv!"
 msgstr "%1$s가 <npcname>의 %2$s을 칼로 때렸습니다!"
 
 #: data/json/monster_special_attacks/monster_ammo.data.lua
+#: data/mods/dda/ammunition_types.lua
+msgid "bone dart"
+msgstr "뼈 다트"
+
+#: data/json/monster_special_attacks/monster_ammo.data.lua
 msgid "A naturally fletched projectile made of bone and cartilage.  It feels denser than you'd expect."
 msgstr "뼈와 연골로 만들어진, 자연적으로 깃털이 달린 투사체입니다. 생각보다 밀도가 높습니다."
 
@@ -21364,6 +21381,11 @@ msgstr[0] "족제비"
 #: data/json/monsters/mammal.data.lua
 msgid "The long-tailed weasel, a small but ubiquitous predator whose range extends across the continent.  It forms its den in small burrows, preferring to occupy the nesting holes of its prey."
 msgstr "긴 꼬리가 달린 족제비. 작은 동물이지만, 전 세계 어디에서나 볼 수 있는 육식동물입니다. 주로 작은 굴을 파 집으로 삼으며, 잡아먹힌 생물이 살던 굴을 집으로 사용하는 것을 선호합니다."
+
+#: data/json/monsters/mammal.data.lua
+msgid "wolf"
+msgid_plural "wolves"
+msgstr[0] "늑대"
 
 #: data/json/monsters/mammal.data.lua
 msgid "A cunning pack predator, once extinct in the New England area, the wolf was successfully reintroduced and their numbers reached record highs in the decade before the Cataclysm.  Lucky you."
@@ -31281,13 +31303,25 @@ msgstr "콘크리트 믹서기 드럼통"
 msgid "A plastic 100-liter drum of a portable concrete mixer."
 msgstr "콘크리트 믹서기에 사용되는 100리터 짜리 플라스틱 드럼통입니다. "
 
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/science_items.lua
+msgid "mobile weather station"
+msgstr "이동식 기상 관측소"
+
 #: data/json/vehicleparts/utilities.data.lua
 msgid "A mobile weather station.  Its instruments are deployed on its tall telescoping stand."
 msgstr "이동식 기상 관측소. 계측 장비는 높이 조절이 가능한 스탠드 위에 설치되어 있습니다."
 
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/nre_recorder.lua
+msgid "mobile hazardous environment weather station"
+msgstr "이동식 위험 환경 기상 관측소"
+
 #: data/json/vehicleparts/utilities.data.lua
 msgid "A mobile hazardous environment weather station.  Its instruments are deployed on its tall telescoping stand."
 msgstr "이동식 위험 환경 기상 관측소. 계측 장비는 높이 조절이 가능한 망원 스탠드에 설치되어 있습니다."
+
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/nre_recorder.lua
+msgid "mobile HEW-NRE station"
+msgstr "이동식 HEW-NRE 관측소"
 
 #: data/json/vehicleparts/vehicle_parts.data.lua
 msgid "cart handle"
@@ -31787,6 +31821,10 @@ msgstr "경주용 카약"
 #: data/json/vehicles/boats.data.lua
 msgid "raft"
 msgstr "뗏목"
+
+#: data/json/vehicles/boats.data.lua
+msgid "inflatable boat"
+msgstr "고무보트"
 
 #: data/json/vehicles/boats.data.lua
 msgid "motor boat"

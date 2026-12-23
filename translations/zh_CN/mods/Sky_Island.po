@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:33\n"
+"PO-Revision-Date: 2026-12-23 16:25\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -15,6 +15,11 @@ msgstr ""
 "X-Crowdin-Language: zh-CN\n"
 "X-Crowdin-File: /sources/mods/Sky_Island.pot\n"
 "X-Crowdin-File-ID: 38\n"
+
+#: data/mods/BombasticPerks/perks.data.lua
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Safety Net"
+msgstr "安全网"
 
 #: data/mods/Sky_Island/constructions.lua
 msgid "Cover soil with grass"
@@ -2616,8 +2621,32 @@ msgstr ""
 "翘曲搬运轭带 Mk III"
 
 #: data/mods/Sky_Island/items.lua
+msgid "nearby warp obelisk"
+msgstr "靠近翘曲尖碑"
+
+#: data/mods/Sky_Island/items.lua
+msgid "nearby infinity tree"
+msgstr "靠近无限树"
+
+#: data/mods/Sky_Island/items.lua
+msgid "nearby infinity stone"
+msgstr "靠近无限石"
+
+#: data/mods/Sky_Island/items.lua
+msgid "nearby infinity ore"
+msgstr "靠近无限矿"
+
+#: data/mods/Sky_Island/items.lua
+msgid "warped excavator's bag"
+msgstr "翘曲掘土背包"
+
+#: data/mods/Sky_Island/items.lua
 msgid "THIS ITEM HAS BEEN OBSOLETED.  If you have one from an old save, you may continue to use it, but no more may be crafted.  You can deconstruct this for a full refund on warp shards."
 msgstr "此物品已过时。如果你从旧存档中得到一个，你可以继续使用它，但不能再制作。你可以分解它以获得翘曲碎片。"
+
+#: data/mods/Sky_Island/items.lua
+msgid "warped scrapper's bag"
+msgstr "翘曲废铁背包"
 
 #: data/mods/Sky_Island/items.lua
 msgid "warped hauler's harness"
@@ -2647,6 +2676,10 @@ msgid "A looped pair of shimmering blue-black straps that can be worn over the s
 msgstr "一对闪耀着蓝黑色光泽的环形带子，可以像背带一样戴在肩上。它们能紧密地适应几乎任何尺寸的单件物品，并且在这里携带的任何负担感觉减轻四分之三。当你的双手已经满满当当时，它是理想的选择，可以让你挤出一条路，带着一个笨重的物品回家，甚至是装满其他物品的容器！只是要小心不要因此伤到你的背。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "warped animal carrier"
+msgstr "翘曲动物携具"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A hand-sized cage with a shimmering portal at its aperture.  Despite being shaped more like a cat carrier, the power of warp enables it to capture creatures far bigger than you.  This may be your best bet for bringing animals home to your island sanctuary.  Activate to capture an adjacent animal, or to release a carried animal."
 msgstr "一个手掌大小的笼子，开口处闪闪发光。尽管形状更像猫笼，但翘曲力量使其能够捕获比你大得多的生物。这可能是你将动物带回岛上的最佳选择。激活以捕获邻近的动物，或释放携带的动物。"
 
@@ -2669,8 +2702,16 @@ msgid "This strange obsidian-colored plate is capable of mimicking the advanced 
 msgstr "这块奇异的黑曜石颜色板子可以拟态现代全自动医疗仪中的先进技术，在你的避难岛上创建一个可以运转的复制品。它已被成功激活为建造用的引物，通过建造菜单在你选择的位置创建一个新的全自动医疗仪。请注意，全自动医疗仪一旦放置就不能再安全地移动了，旁边还需要放一个沙发，然后将其转换为全自动医疗仪用沙发。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "warped autodoc enhancer"
+msgstr "翘曲全自动医疗仪增强剂"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A small device, so complex you can't entirely tell what it does.  You can see a miniature chair, a bed, some kind of machine, a computer console, a tangle of mechanical arms, all changing from moment to moment.  When used on an existing autodoc mark XI, you can upgrade it to a more advanced XXII model."
 msgstr "一个小设备，如此复杂，你无法完全分辨它的功能。你可以看到一张微型椅子，一张床，某种机器，一个电脑控制台，一堆机械臂，所有这些都在不断变化。在现有的全自动医疗仪 XI 型上使用，您可以将其升级到更先进的 XXII 型。"
+
+#: data/mods/Sky_Island/items.lua
+msgid "warped autodoc augmenter"
+msgstr "翘曲全自动医疗仪增压器"
 
 #: data/mods/Sky_Island/items.lua
 msgid "A small device, so complex you can't entirely tell what it does.  You can see a miniature chair, a bed, some kind of machine, a computer console, a tangle of mechanical arms, all changing from moment to moment.  When used on an advanced autodoc mark XXII, you can upgrade it to its most advanced XXXIII form."
@@ -2766,28 +2807,56 @@ msgid "A very tiny disc-shaped blue wafer.  It seems to shift in your grasp, fee
 msgstr "一个非常小的圆盘形蓝色晶片。在你掌握它的时候，它似乎会发生变化，一会儿像一粒沙子，一会儿像一个锋利的金属碎片，一会儿又像一个木头碎片。这些代币是活着完成突袭的奖励，可以在你的岛上使用无限源来制作大量普通资源。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "Labs Catalyst"
+msgstr "实验室门卡"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A bit of warp power, a magnetic stripe keycard from a dangerous place, and a little hope, blended well.  This item is required to begin a Labs expedition, and is consumed when leaving."
 msgstr "一些翘曲之力，来自危险地带密钥，还有一点希望，融合得很好。此物品是开始实验室探险所必需的，在离开时消耗掉。"
+
+#: data/mods/Sky_Island/items.lua
+msgid "Heartseed"
+msgstr "空岛之心种子"
 
 #: data/mods/Sky_Island/items.lua
 msgid "A whorl of black stone that feels impossibly heavy for its size.  Activate this on your island to place the Heart of the Island, the catalyst of future upgrades."
 msgstr "一块黑色的石头漩涡，感觉其重量与其大小极不相符。在你的岛屿上激活它，以放置空岛之心，可用于升级。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "infinity tree sapling"
+msgstr "无限树之苗"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A fragile little wisp of a sapling.  Its leaves shake and quiver, shimmering with strange energies.  Activate this on your island to place an infinity tree, which can be used as a catalyst to turn material tokens into wooden resources."
 msgstr "一株脆弱的小树苗。它的树叶颤抖，闪烁着奇怪的能量。在你的岛屿上激活它，以放置一棵无限树，它可以当作无限源，将材料代币变成木制品。"
+
+#: data/mods/Sky_Island/items.lua
+msgid "infinity stone source"
+msgstr "无限石之种"
 
 #: data/mods/Sky_Island/items.lua
 msgid "A crackling little cluster of pebbles that spark as they knock together, tumbling about from forces unseen.  Activate this on your island to place an infinity stone, which can be used as a catalyst to turn material tokens into stony and earthen resources."
 msgstr "一簇噼啪作响的小卵石，当它们碰撞在一起时会迸发出火花，在看不见的力量的作用下翻滚着。在你的岛屿上激活它，以放置一块无限石，它可以当作无限源，将材料代币转化为岩石和泥土制品。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "infinity ore crucible"
+msgstr "无限矿之炉"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A miniature tangle of metal that resembles a dust bunny made of barbed wire.  It twists in upon itself endlessly, folding and unfolding in ways that don't seem possible.  Activate this on your island to place an infinity ore, which can be used as a catalyst to turn material tokens into metal resources."
 msgstr "一团纠缠的金属小物件，似乎是由带刺的金属丝编织而成的，形状犹如t铁丝球。它无止无尽地扭曲着，以一种违反牛顿的方式展开又折叠。在你的岛屿上激活它，以放置一块无限矿，它可以当作无限源，将材料代币转化为金属制品。"
+
+#: data/mods/Sky_Island/items.lua data/mods/Sky_Island/mutations.lua
+msgid "Personal Sunblock"
+msgstr "个人防晒强化"
 
 #: data/mods/Sky_Island/items.lua
 msgid "The island is protecting you against the sun as long as you are on it."
 msgstr "只要身处岛上，岛屿的庇护效应将使你免受阳光伤害。"
+
+#: data/mods/Sky_Island/items.lua data/mods/Sky_Island/mutations.lua
+msgid "Personal Windblock"
+msgstr "个人挡风屏"
 
 #: data/mods/Sky_Island/items.lua
 msgid "The island is protecting you against the winds as long as you are on it."
@@ -2839,20 +2908,40 @@ msgid "This flat purplish token has the image of a closed glass door on one side
 msgstr "这块扁平的紫色代币一面印着一扇关着的玻璃门图案，另一面则有一圈看起来似乎会随着目光移动的螺旋状凹槽。如果您喜欢，可以将一扇关着的门转换玻璃门。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "Alpha Secure Container"
+msgstr "Alpha 安全容器"
+
+#: data/mods/Sky_Island/items.lua
 msgid "The most secure storage possible, even if it is tiny.  This metaphysical container is unique in that it is the only storage that will keep its contents on death.  Everything else will still be lost."
 msgstr "最安全的存储方式，即使它很小。这个神奇容器的独特之处在于，它是唯一在死亡时仍能保留容器内物品的存储方式。容器之外的物品都将遗失。"
+
+#: data/mods/Sky_Island/items.lua
+msgid "Beta Secure Container"
+msgstr "Beta 安全容器"
 
 #: data/mods/Sky_Island/items.lua
 msgid "A small secure storage.  This metaphysical container is unique in that it is the only storage that will keep its contents on death.  Everything else will still be lost."
 msgstr "小型安全箱。这个神奇容器的独特之处在于，它是唯一在死亡时仍能保留容器内物品的存储方式。容器之外的物品都将遗失。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "Gamma Secure Container"
+msgstr "Gamma 安全容器"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A medium-sized secure storage.  This metaphysical container is unique in that it is the only storage that will keep its contents on death.  Everything else will still be lost."
 msgstr "中等大小的安全箱。这个神奇容器的独特之处在于，它是唯一在死亡时仍能保留容器内物品的存储方式。容器之外的物品都将遗失。"
 
 #: data/mods/Sky_Island/items.lua
+msgid "Epsilon Secure Container"
+msgstr "Epsilon 安全容器"
+
+#: data/mods/Sky_Island/items.lua
 msgid "A large secure storage.  This metaphysical container is unique in that it is the only storage that will keep its contents on death.  Everything else will still be lost."
 msgstr "大型安全箱。这个神奇容器的独特之处在于，它是唯一在死亡时仍能保留容器内物品的存储方式。容器之外的物品都将遗失。"
+
+#: data/mods/Sky_Island/items.lua
+msgid "Kappa Secure Container"
+msgstr "Kappa 安全容器"
 
 #: data/mods/Sky_Island/items.lua
 msgid "The perfect secure storage.  This metaphysical container is unique in that it is the only storage that will keep its contents on death.  Everything else will still be lost."
@@ -3125,6 +3214,10 @@ msgid "I sell people ammo in exchange for ammo."
 msgstr "我卖给人们弹药来交换弹药。"
 
 #: data/mods/Sky_Island/npc_merchants/definitions.lua
+msgid "wīsdōmes uord"
+msgstr "智慧之言"
+
+#: data/mods/Sky_Island/npc_merchants/definitions.lua
 msgid "Some kind of phrasebook."
 msgstr "某种短语手册。"
 
@@ -3243,6 +3336,10 @@ msgid "You feel somehow lighter."
 msgstr "你感觉很轻松。"
 
 #: data/mods/Sky_Island/raid_consumables.lua
+msgid "homeward mote"
+msgstr "溯返之尘"
+
+#: data/mods/Sky_Island/raid_consumables.lua
 msgid ""
 "Though visibly little more than a glowing dustbunny, this strange ethereal mote of warp essence reveals, on closer inspection, something more.  A tiny, twisting, half-visible thread of shimmering bluish-purple trails away into the sky and far out of sight, unimpeded by any obstacles.\n"
 "\n"
@@ -3255,6 +3352,10 @@ msgstr ""
 #: data/mods/Sky_Island/raid_consumables.lua
 msgid "A hasty escape."
 msgstr "仓促逃跑。"
+
+#: data/mods/Sky_Island/raid_consumables.lua
+msgid "earthbound pill"
+msgstr "迟返药丸"
 
 #: data/mods/Sky_Island/raid_consumables.lua
 msgid "This pseudomagical pill extends the amount of time you can stay earthside by 4 pulses, or about 50% of a normal trip.  They're precious, but should help buy time for a difficult extract.  However, the air of the lower world destabilizes its structure and it will only last a single trip to the surface"
@@ -3285,6 +3386,10 @@ msgstr "这块光滑的螺旋状石头摸起来又凉又湿，但当你把手从
 #: data/mods/Sky_Island/raid_consumables.lua
 msgid "Cross the waters."
 msgstr "穿过水域。"
+
+#: data/mods/Sky_Island/raid_consumables.lua
+msgid "quickheal pill"
+msgstr "速愈药丸"
 
 #: data/mods/Sky_Island/raid_consumables.lua
 msgid "This pseudomagical pill will heal all your damaged parts, but only if swallowed while on your sanctuary island.  No reason to bring this into the field."
@@ -5444,6 +5549,10 @@ msgstr ""
 "相关建筑:地堡入口"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Miner's Cameo"
+msgstr "矿工之章"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact is used to build a structure on the island.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5452,6 +5561,10 @@ msgstr ""
 "这种奇特的神器用于在岛屿上建造一个建筑物。它会在制造后自动使用，而且只能使用一次。\n"
 "\n"
 "相关建筑:主室 1级"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Hollow Carver"
+msgstr "洞窟刻石"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5464,6 +5577,10 @@ msgstr ""
 "相关建筑:主室 2级"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Warped Reinforcement"
+msgstr "拓展令"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact is used to build a structure on the island.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5472,6 +5589,10 @@ msgstr ""
 "这种奇特的神器用于在岛屿上建造一个建筑物。它会在制造后自动使用，而且只能使用一次。\n"
 "\n"
 "相关建筑:主室 3级"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Cavernous Soul"
+msgstr "洞穴之魂"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5484,6 +5605,10 @@ msgstr ""
 "相关建筑:主室 4级"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Glass Figurine"
+msgstr "玻璃雕像"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact is used to build a structure on the island.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5494,6 +5619,10 @@ msgstr ""
 "相关建筑:中央天窗 2级"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Crystalline Mirror"
+msgstr "结晶镜"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact is used to build a structure on the island.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5502,6 +5631,10 @@ msgstr ""
 "这种奇特的神器用于在岛屿上建造一个建筑物。它会在制造后自动使用，而且只能使用一次。\n"
 "\n"
 "相关建筑:中央天窗 3级"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Transparent Cube"
+msgstr "透明立方"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5684,6 +5817,10 @@ msgstr ""
 "相关建筑：商贩摊位"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Lukewarm Sphere"
+msgstr "卢克温球体"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact is used to build infrastructure on the island.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5692,6 +5829,10 @@ msgstr ""
 "这件奇特的神器用于在岛上建造基础设施。制作完成后将自动使用，并且只能使用一次。\n"
 "\n"
 "相关建筑：气候控制"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Solar Refractor"
+msgstr "日光折射器"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5704,6 +5845,10 @@ msgstr ""
 "关联升级项：个人防晒强化。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Focused Scrubber"
+msgstr "聚焦净化器"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will make the island protect you from radiation while you are on it.  There might never be a single source of radiation on the island, but better prepared than sorry.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5712,6 +5857,10 @@ msgstr ""
 "这件奇特的神器，将使岛屿在你身处其上时保护你免遭辐射。或许岛上根本不存在任何辐射源，但有备无患。制造后将自动使用，且仅能使用一次。\n"
 "\n"
 "关联升级：个人辐射护盾。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Wind Redirector"
+msgstr "风向偏导器"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5724,6 +5873,10 @@ msgstr ""
 "关联升级：个人风障。"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Unyielding Sinew"
+msgstr "恒韧肌腱"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will make the island maintain your speed while you are not earthside.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5732,6 +5885,10 @@ msgstr ""
 "这件奇特的神器，将使你在非陆地区域时，由岛屿维持你的移动速度。制造后将自动使用，且仅能使用一次。\n"
 "\n"
 "关联升级：岛屿韧力。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Climate Self-Injector"
+msgstr "气候自注射器"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5924,6 +6081,10 @@ msgstr ""
 "相关建筑：西房间侧室"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Eternal Obelisk"
+msgstr "永恒尖碑"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5932,6 +6093,10 @@ msgstr ""
 "这件奇特的神器将强化空岛，并为所有后续行动解锁一项永久升级。它在制作完成后会自动使用，且只能使用一次。\n"
 "\n"
 "关联升级：挑战模式"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Escape Charm"
+msgstr "逃脱护符"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5959,6 +6124,10 @@ msgstr ""
 "相关升级：每次探险可以找到三个撤离点"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Thrice-Sided Door"
+msgstr "三相门"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5969,6 +6138,10 @@ msgstr ""
 "关联升级：每次探险四个撤离点"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Intangible Door Stopper"
+msgstr "无形门挡"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -5977,6 +6150,10 @@ msgstr ""
 "这件奇特的神器将为岛屿注入力量，并为所有未来的征程解锁一项永久升级。制造完成后将自动使用，且只能使用一次。\n"
 "\n"
 "关联升级：每次探险五个撤离点"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Landing Pad"
+msgstr "着陆台"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -5999,6 +6176,10 @@ msgstr ""
 "相关升级：着陆 2级"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Warped Parachute"
+msgstr "翘曲之翼"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6007,6 +6188,10 @@ msgstr ""
 "这件奇特的神器将增强岛屿的力量，并为所有未来的探险解锁一个永久升级。它会在制作完成后自动使用，且只能使用一次。\n"
 "\n"
 "相关升级：着陆 3级"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Ethereal Cushion"
+msgstr "虚灵软垫"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6029,6 +6214,10 @@ msgstr ""
 "相关升级：着陆 5级"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Familiarity Gemstone"
+msgstr "熟识宝石"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6039,6 +6228,10 @@ msgstr ""
 "关联升级：着陆 6级"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Warm Welcome"
+msgstr "暖心之迎"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6047,6 +6240,10 @@ msgstr ""
 "这件奇特的神器将强化空岛，并为所有后续行动解锁一项永久升级。它在制作完成后会自动使用，且只能使用一次。\n"
 "\n"
 "关联升级：着陆 7级"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Emissary's Herald"
+msgstr "使节信标"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6072,6 +6269,10 @@ msgstr ""
 "这件奇特的神器将强化空岛，并为所有后续行动解锁一项永久升级。它在制作完成后会自动使用，且只能使用一次。\n"
 "\n"
 "关联升级：着陆增幅：水上行走。"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Inverted Gravity Bubble"
+msgstr "反重力泡"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6114,6 +6315,10 @@ msgstr ""
 "相关升级: 大型探险"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Watch of Flowing Time"
+msgstr "时流之表"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6134,6 +6339,10 @@ msgstr ""
 "相关升级：歼灭任务"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Warped Decree"
+msgstr "翘曲法令"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6142,6 +6351,10 @@ msgstr ""
 "这个奇特的神器将增强这个岛屿，并为所有未来的探险解锁一个永久升级。它将在制造完成后自动使用，并且只能使用一次。\n"
 "\n"
 "相关升级：探险任务"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Order's Blade"
+msgstr "秩序之刃"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6164,6 +6377,10 @@ msgstr ""
 "相关升级: 每次探险三个任务"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Petrified Duty's Call"
+msgstr "石化使命呼唤"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6174,6 +6391,10 @@ msgstr ""
 "关联升级：每次探险四个任务"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Oath of the Island's Enforcer"
+msgstr "岛屿执行者之誓"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6182,6 +6403,10 @@ msgstr ""
 "这件奇特的神器将为岛屿注入力量，并为所有未来的征程解锁一项永久升级。制造完成后将自动使用，且只能使用一次。\n"
 "\n"
 "关联升级：每次探险五个任务"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Ordinator's Sigil"
+msgstr "秩序之印"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6219,6 +6444,10 @@ msgstr ""
 "相关升级:侦察 1级"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Scouting Scope"
+msgstr "侦查透镜"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6229,6 +6458,10 @@ msgstr ""
 "相关升级:侦察 2级"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Vision Amplifier"
+msgstr "视觉增强器"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6237,6 +6470,10 @@ msgstr ""
 "这件奇特的神器将增强岛屿力量，并为所有未来的探险解锁一个永久升级。制作完成后将自动使用，且只能使用一次。\n"
 "\n"
 "相关升级:侦察 3级"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Third Eye Charm"
+msgstr "三眼护符"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6299,6 +6536,10 @@ msgstr ""
 "关联升级：侦察 8级"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Higher Viewpoint"
+msgstr "超然视点"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6324,6 +6565,10 @@ msgstr ""
 "关联升级：天眼通侦察 2级"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Warped Tincture"
+msgstr "反扭药剂"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6334,6 +6579,10 @@ msgstr ""
 "相关升级：稳定 1级"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Surreal Shield"
+msgstr "脉冲之盾"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6341,6 +6590,10 @@ msgid ""
 msgstr ""
 "这件奇特的神器将增强岛屿的力量，并为所有未来的探险解锁一个永久升级。它会在制作完成后自动使用，且只能使用一次。\n"
 "相关升级：稳定 2级"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Warpstream Plating"
+msgstr "曲锚之铠"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6363,6 +6616,10 @@ msgstr ""
 "相关升级：稳定性 4级"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Explorer's Ward"
+msgstr "探索者护符"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6371,6 +6628,10 @@ msgstr ""
 "这件奇特的神器将强化空岛，并为所有后续行动解锁一项永久升级。它在制作完成后会自动使用，且只能使用一次。\n"
 "\n"
 "关联升级：稳定性 5级"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Island-Bound Armor"
+msgstr "固岛之铠"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6383,6 +6644,10 @@ msgstr ""
 "关联升级：稳定性 6级"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Triune Anchor"
+msgstr "三合之锚"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6391,6 +6656,10 @@ msgstr ""
 "这件奇特的神器将为岛屿赋能，并为未来的所有征程解锁一项永久升级。神器在制作完成后会自动消耗，且只能使用一次。\n"
 "\n"
 "关联升级：稳定性 7级"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Basement Locator"
+msgstr "定位器—地下室"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
@@ -6403,6 +6672,10 @@ msgstr ""
 "相关升级: 解锁起始位置:地下室"
 
 #: data/mods/Sky_Island/upgrade_items.lua
+msgid "Rooftop Locator"
+msgstr "定位器—屋顶"
+
+#: data/mods/Sky_Island/upgrade_items.lua
 msgid ""
 "This strange metaphysical artifact will empower the island and unlock a permanent upgrade for all future runs.  Will be used automatically upon crafting, and can only be used once.\n"
 "\n"
@@ -6411,6 +6684,10 @@ msgstr ""
 "这个奇特的神器将增强岛屿的力量，并为未来所有探险解锁一个永久升级。它会在制造后自动使用，且只能使用一次。\n"
 "\n"
 "相关升级: 解锁起始位置:屋顶"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+msgid "Laboratory Locator"
+msgstr "定位器—实验室"
 
 #: data/mods/Sky_Island/upgrade_items.lua
 msgid ""

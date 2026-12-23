@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:32\n"
+"PO-Revision-Date: 2026-12-23 16:25\n"
 "Last-Translator: None\n"
 "Language-Team: Polish\n"
 "Language: pl\n"
@@ -145,6 +145,11 @@ msgstr "\"Zostałem pobłogosławiony\"."
 #: data/mods/Backrooms/snippets.lua
 msgid "DRIVING ON A WING AND A PRAYER: A New England man has proven it is possible to create a new car from scrap parts using almost nothing but duct tape.  When asked why he had done it, his answer was \"Well, I didn't have a welder.\""
 msgstr "JAZDA Z BOŻĄ POMOCĄ: Mieszkaniec Nowej Anglii udowodnił, że można zrobić nowy samochód ze złomu i części używając niemalże samej taśmy klejącej. Zapytany czemu to zrobił powiedział „Cóż, nie miałem spawarki”."
+
+#: data/mods/CrazyCataclysm/bionics.lua
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "Ionic Overload Generator"
+msgstr "Generator przeładowania jonowego"
 
 #: data/mods/CrazyCataclysm/bionics.lua
 #: data/mods/CrazyCataclysm/crazy_items.data.lua
@@ -1504,28 +1509,60 @@ msgid "A paper cartridge containing black powder and a lead ball.  Historically 
 msgstr "Pocisk z papierową „łuską”, czyli gilzą właściwą, ołowianym pociskiem i czarnym prochem strzelniczym. Historycznie używany do przyspieszania ładowania broni odprzodowej."
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "grenade cartridge"
+msgstr "nabój z granatem"
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "HEDP grenade cartridge"
+msgstr "nabój z granatem HEDP"
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A grenade cartridge with a high explosive dual purpose load, capable of producing good penetration and a high number of damaging fragments.  Good for armored or soft targets."
 msgstr "Nabój granatu z dwufunkcyjnym ładunkiem wybuchowym, zdolny do uzyskania dobrej penetracji i dużej liczby niszczących odłamków. Dobry przeciwko celom opancerzonym i miękkim."
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "beanbag grenade cartridge"
+msgstr "nabój z granatem gumowym"
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A less-lethal beanbag grenade cartridge that delivers strong impact on target, causing major pain and disorientation.  May still injure or kill."
 msgstr "Mniej śmiercionośny nabój granatu z woreczkiem fasolowym, który silnie uderza w cel, powodując silny ból i dezorientację. Nadal może ranić lub zabijać."
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "flare grenade cartridge"
+msgstr "nabój z granatem flarowym"
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A signal flare grenade cartridge.  It will burn brightly for up to a minute, and will also leave a streak of smoke cover in its wake."
 msgstr "Nabój granatu - flara sygnałowa. Płonie jasnym ogniem przez około minutę, a wytworzony dym może zapewnić tymczasową zasłonę."
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "buckshot grenade cartridge"
+msgstr "nabój z granatem śrutowym"
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A grenade cartridge with a powerful buckshot load, designed to provide some defensive options when carrying a grenade launcher."
 msgstr "Nabój do granatów z silnym ładunkiem śrutu, zaprojektowany w celu zapewnienia pewnych opcji obronnych podczas noszenia granatnika."
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "smoke grenade cartridge"
+msgstr "nabój z granatem dymnym"
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A grenade cartridge grenade designed to provide smoke cover."
 msgstr "Nabój granatu przeznaczony do kładzenia zapory dymnej."
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "teargas grenade cartridge"
+msgstr "nabój z granatem łzawiącym"
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A grenade cartridge with a teargas load.  It will disburse a cloud of highly incapacitating gas."
 msgstr "Nabój granatu wypełniony gazem łzawiącym. Wybucha kłębem wysoce obezwładniającego gazu."
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "slug grenade cartridge"
+msgstr "nabój z granatem breneką"
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A grenade cartridge loaded with a massive bullet.  Say goodbye to your shoulder, I guess."
@@ -1918,116 +1955,244 @@ msgstr[2] "kabur z dzikiego zachodu"
 msgstr[3] "kabury z dzikiego zachodu"
 
 #: data/mods/Generic_Guns/firearms/black_powder.data.lua
+msgid "antique pistol"
+msgstr "antyczny pistolet"
+
+#: data/mods/Generic_Guns/firearms/black_powder.data.lua
 msgid "This antiquated single shot pistol would complete a pirate's outfit nicely.  While its loading may be slow, it does not require brass casings to fire, and is theoretically sustainable.  Range and accuracy are hampered by lack of rifling, but this old design is still plenty lethal."
 msgstr "Ten przestarzały, jednostrzałowy pistolet mógłby ładnie uzupełnić strój pirata. Chociaż jego ładowanie może być powolne, nie wymaga mosiężnych łusek do wystrzału i teoretycznie jest trwały. Zasięg i celność są ograniczone przez brak ryflowania, ale ta stara konstrukcja jest nadal bardzo śmiercionośna."
 
 #: data/mods/Generic_Guns/firearms/black_powder.data.lua
+msgid "antique revolver"
+msgstr "antyczny rewolwer"
+
+#: data/mods/Generic_Guns/firearms/black_powder.data.lua
 msgid "This is an old revolver designed during the period of westward expansion.  Black powder paper cartridges must be loaded for each shot, which is a fairly lengthy process.  Despite its age, this type of weapon would perform adequately against most two-legged threats."
 msgstr "Jest to stary rewolwer zaprojektowany w okresie ekspansji na zachód. Papierowe naboje z czarnym prochem muszą być ładowane do każdego strzału, co jest dość długim procesem. Pomimo swojego wieku, ten typ broni będzie działał odpowiednio przeciwko większości dwunożnych zagrożeń."
+
+#: data/mods/Generic_Guns/firearms/black_powder.data.lua
+msgid "antique musket"
+msgstr "antyczny muszkiet"
+
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "grenade launcher"
+msgstr "granatnik"
 
 #: data/mods/Generic_Guns/firearms/grenade.data.lua
 msgid "An older single shot grenade launcher, looking something like a sawn off shotgun.  Though it's mostly been replaced by underbarrel launchers, dedicated models like this have seen use by law enforcement and riot personnel.  Still deadly against hard or soft targets, depending on what cartridges are available."
 msgstr "Starszy jednostrzałowy granatnik, wyglądający jak ścięta strzelba. Choć w większości został zastąpiony przez wyrzutnie podlufowe, dedykowane modele, takie jak ten, były używane przez służby porządkowe i policję. Nadal jest zabójczy dla twardych i miękkich celów, w zależności od dostępnych nabojów."
 
 #: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "automatic grenade launcher"
+msgstr "automatyczny granatnik"
+
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
 msgid "This large, clumsy looking launcher looks like the offspring of a machine gun and a mortar; its bore is huge, and its action is just as massive.  A huge belt of grenade cartridges loads into its tray, allowing several grenades to be launched in rapid succession.  If one grenade fired from this isn't enough to solve your problems, surely a dozen more are.  This must be mounted on a frame to be fired, and reloading is a bit slow."
 msgstr "Ta duża, niezgrabnie wyglądająca wyrzutnia wygląda jak potomstwo karabinu maszynowego i moździerza; jej otwór jest ogromny, a zasada działania równie imponująca. Ogromną taśmę z nabojami ładuje się do jej zasobnika, co pozwala na wystrzelenie kilku granatów w krótkim czasie. Jeśli jeden granat wystrzelony z niego nie wystarczy do rozwiązania twoich problemów, to z pewnością kilkanaście innych już tak. Aby wystrzelić, trzeba go zamontować na stelażu, a przeładowywanie jest nieco powolne."
+
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "revolver grenade launcher"
+msgstr "obracalny granatnik"
 
 #: data/mods/Generic_Guns/firearms/grenade.data.lua
 msgid "Looking something like a large revolver from a cartoon this launcher is capable of firing six grenades in rapid succession.  Its huge cylinder is wound by a clock spring, which hastens firing, but slows reloading, as it must be re-wound.  Needless to say, six well placed shots is an incredible amount of firepower, depending on the cartridges loaded."
 msgstr "Ta wyglądająca jak wielki rewolwer z kreskówki wyrzutnia jest w stanie wystrzelić sześć granatów w krótkim odstępie czasu. Jej ogromny cylinder jest nawijany przez sprężynę zegarową, co przyspiesza wystrzał, ale spowalnia przeładowanie, gdyż trzeba go ponownie nawijać. Nie trzeba dodawać, że sześć dobrze ulokowanych strzałów to niesamowita siła ognia, zależna od załadowanych nabojów."
 
 #: data/mods/Generic_Guns/firearms/pistol.data.lua
+msgid "cowboy carbine"
+msgstr "karabin kowbojski"
+
+#: data/mods/Generic_Guns/firearms/pistol.data.lua
 msgid "Since the early days of western expansion, when ammunition supply was infrequent, shooters sought to share ammo between their sidearms and long arms.  This tube magazine lever-action carbine allows the shooter to reduce the number of calibers carried and squeeze more power from their pistol ammunition."
 msgstr "Od wczesnych dni ekspansji na zachodzie, kiedy zaopatrzenie w amunicję było rzadkie, strzelcy starali się dzielić amunicję pomiędzy broń boczną i długą. Ten karabinek dźwigniowy z magazynkiem rurowym pozwala strzelcowi ograniczyć liczbę noszonych kalibrów i wycisnąć więcej mocy z amunicji pistoletowej."
+
+#: data/mods/Generic_Guns/firearms/pistol.data.lua
+msgid "machine pistol"
+msgstr "pistolet maszynowy"
 
 #: data/mods/Generic_Guns/firearms/pistol.data.lua
 msgid "This pistol is a tiny machinegun you can stuff into a holster, with which you could dump its magazine at a blistering rate into any close range foes.  Machine pistols mostly see use by vehicle crewmen or bodyguards of VIPs.  Due to its preposterous rate of fire it is difficult to control."
 msgstr "Ten pistolet to malutki pistolet maszynowy, który można wsadzić do kabury i z którego magazynka można strzelać z zawrotną szybkością do każdego wroga na bliskim dystansie. Pistolety maszynowe są najczęściej używane przez załogantów pojazdów lub ochroniarzy VIP-ów. Ze względu na nieprawdopodobną szybkostrzelność jest on trudny do opanowania."
 
 #: data/mods/Generic_Guns/firearms/pistol.data.lua
+msgid "defensive pistol"
+msgstr "uszkodzony pistolet"
+
+#: data/mods/Generic_Guns/firearms/pistol.data.lua
 msgid "A modern pistol fit for duty, military service, or personal defense, with a detachable box magazine and a reliable action.  Though its chambering is capable of meeting FBI penetration minimums, the lack of a shoulder stock limits its utility."
 msgstr "Nowoczesny pistolet na służbę, do wojska lub obrony osobistej, z odłączanym magazynkiem pudełkowym i niezawodną akcją. Mimo, że jego komora nabojowa jest w stanie spełnić minimalne wymagania FBI w zakresie penetracji, to brak kolby na ramię ogranicza jego użyteczność."
+
+#: data/mods/Generic_Guns/firearms/pistol.data.lua
+msgid "survivalist carbine"
+msgstr "karabinek przetrwania"
 
 #: data/mods/Generic_Guns/firearms/pistol.data.lua
 msgid "These small carbines share ammunition and magazines with common pistols, offering a more controllable carbine than a normal rifle, while also reducing ammunition costs.  Because of their compatibility, they pair well with duty pistols, allowing one to transition to a more stable weapon without carrying extra ammo or magazines."
 msgstr "Te małe karabinki dzielą amunicję i magazynki z popularnymi pistoletami, oferując tym samym większą kontrolę nad karabinkiem niż zwykły karabin, jednocześnie zmniejszając koszty amunicji. Ze względu na ich kompatybilność, dobrze współgrają z pistoletami służbowymi, pozwalając na przejście do bardziej stabilnej broni bez noszenia dodatkowej amunicji lub magazynków."
 
 #: data/mods/Generic_Guns/firearms/pistol.data.lua
+msgid "police revolver"
+msgstr "rewolwer policyjny"
+
+#: data/mods/Generic_Guns/firearms/pistol.data.lua
 msgid "Revolvers like this, chambered for standard defensive calibers, were a favorite of police departments for nearly a century, up until the 1986 Miami shootout.  Afterwards, the slow reloading and shooting of revolvers were considered liabilities; still, this model's accuracy and moderate recoil make for a serviceable sidearm, and there are no magazines for you to lose or damage."
 msgstr "Rewolwery takie jak ten, wyposażone w komory na standardowe kalibry obronne, były ulubioną bronią wydziałów policji przez prawie sto lat, aż do strzelaniny w Miami w 1986 roku. Później powolne przeładowywanie i strzelanie z rewolwerów uznano za wadę; mimo to, celność tego modelu i umiarkowany odrzut sprawiają, że jest to przydatna broń boczna, a do tego nie ma magazynków, które można zgubić lub uszkodzić."
 
 #: data/mods/Generic_Guns/firearms/pistol.data.lua
+msgid "submachine gun"
+msgstr "pistolet maszynowy"
+
+#: data/mods/Generic_Guns/firearms/pistol.data.lua
 msgid "Chambered in common pistol ammunition, this compact long arm is perfect for trench raiders, vehicular crewmen, SWAT teams and special forces.  Though not as accurate as a proper rifle, especially at longer ranges, it is very controllable in automatic fire.  It feeds from detachable box magazines, which are easy to unload into close range targets."
 msgstr "Ta kompaktowa broń długa, strzelająca amunicją pistoletową, jest idealna dla żołnierzy walczących w okopach, załóg pojazdów, oddziałów SWAT i sił specjalnych. Choć nie jest tak celna jak prawdziwy karabin, zwłaszcza na większych odległościach, jest bardzo stabilna w ogniu automatycznym. Broń zasilana jest z odłączanych magazynków pudełkowych, które można łatwo opróżnić do celów znajdujących się w bliskiej odległości."
+
+#: data/mods/Generic_Guns/firearms/pistol.data.lua
+msgid "survivor subgun"
+msgstr "mały pistolet ocalonych"
+
+#: data/mods/Generic_Guns/firearms/pistol_magnum.data.lua
+msgid "hand cannon"
+msgstr "ręczne działo"
 
 #: data/mods/Generic_Guns/firearms/pistol_magnum.data.lua
 msgid "This large pistol is almost as heavy as a small carbine, and just about as powerful too.  Chambered in hard hitting magnum calibers, it is suitable for hunting medium game, humans, or offsetting any of one's perceived deficiencies.  Though traditionally such magnums are revolvers, this one is a magazine fed semi-automatic."
 msgstr "Ten duży pistolet jest prawie tak ciężki jak mały karabinek i równie potężny. Strzelający mocnymi kalibrami magnum, nadaje się do polowania na średnią zwierzynę, ludzi lub do zniwelowania czyichś odczuwalnych niedostatków. Choć tradycyjnie takie magnumy to rewolwery, ten jest półautomatem zasilanym z magazynka."
 
 #: data/mods/Generic_Guns/firearms/pistol_magnum.data.lua
+msgid "magnum levergun"
+msgstr "karabin dźwigniowy magnum"
+
+#: data/mods/Generic_Guns/firearms/pistol_magnum.data.lua
 msgid "A modern re-imagining of the classic western lever-action, this larger rifle accepts powerful magnum pistol ammunition as well as weaker pistol ammo.  Carrying this along side a magnum pistol would allow one to reduce the number of calibers carried, and allow you to squeeze more power from ammunition."
 msgstr "Nowoczesna interpretacja klasycznego westernowego karabinu dźwigniowego. Ten duży karabin akceptuje zarówno potężną amunicję pistoletową magnum, jak i słabszą amunicję pistoletową. Noszenie tego karabinu obok pistoletu magnum pozwoliłoby zredukować ilość noszonych kalibrów, oraz pozwoliłoby wycisnąć więcej mocy z amunicji."
+
+#: data/mods/Generic_Guns/firearms/pistol_magnum.data.lua
+msgid "handmade magnum carbine"
+msgstr "domowy karabinek magnum"
 
 #: data/mods/Generic_Guns/firearms/pistol_magnum.data.lua
 msgid "A crudely constructed carbine, chambered for magnum pistol ammo and standard pistol ammo.  It feeds from commercial magnum pistol magazines, and locks with a rudimentary lever-action system.  Its powerful cartridge and relative precision should serve well against zombies and medium game."
 msgstr "Prymitywnie skonstruowany karabinek, posiadający komory na amunicję pistoletową magnum i standardową amunicję pistoletową. Karabinek zasilany jest z komercyjnych magazynków pistoletowych i ryglowany za pomocą prostego systemu dźwigniowego. Jego mocny nabój i względna precyzja powinny dobrze służyć przeciwko zombie i średniej zwierzynie."
 
 #: data/mods/Generic_Guns/firearms/pistol_magnum.data.lua
+msgid "pipe magnum"
+msgstr "rurowy magnum"
+
+#: data/mods/Generic_Guns/firearms/pistol_magnum.data.lua
 msgid "A firearm made from a stout pipe, reinforced at the chamber.  It holds a single a round of standard or magnum pistol ammunition, and has a crude assembly to fire it.  There's no extractor, so it might be slow to reload, and its construction makes for poor reliability and longevity."
 msgstr "Broń palna wykonana z mocnej rury, wzmocniona przy komorze. Mieści jeden nabój na amunicję pistoletową standardową lub magnum, a do jej odpalania służy prymitywny mechanizm. Nie ma wyciągu, więc przeładowywanie może być powolne, a jej konstrukcja sprawia, że jest zawodna i nietrwała."
+
+#: data/mods/Generic_Guns/firearms/pistol_magnum.data.lua
+msgid "hunting magnum"
+msgstr "magnum do polowań"
 
 #: data/mods/Generic_Guns/firearms/pistol_magnum.data.lua
 msgid "Early handgun hunters helped develop this revolver's magnum ammunition from standard calibers, which needed heavier revolvers to safely fire it.  These revolvers' cylinders can thus chamber both magnum and standard pistol ammunition.  You could take medium to large game with this hefty piece."
 msgstr "Wcześni myśliwi z bronią palną pomogli rozwinąć tę rewolwerową amunicję magnum ze standardowych kalibrów, które wymagały cięższych rewolwerów, aby bezpiecznie z niej strzelać. Cylindry tych rewolwerów mogą więc pomieścić zarówno amunicję magnum, jak i standardową amunicję pistoletową. Można z niego strzelać do średniej i dużej zwierzyny."
 
 #: data/mods/Generic_Guns/firearms/pistol_tiny.data.lua
+msgid "plinker carbine"
+msgstr "karabinek do strzelania do celu"
+
+#: data/mods/Generic_Guns/firearms/pistol_tiny.data.lua
 msgid "With near non-existent recoil and inexpensive ammunition, rifles like this one are popular introductory firearms.  It has a built in magazine, capable of holding an impressive amount of its small cartridges.  You could take small game with this, but anything bigger might not even notice."
 msgstr "Z prawie nieistniejącym odrzutem i niedrogą amunicją, karabiny takie jak ten są popularną bronią dla początkujących. Posiada wbudowany magazynek, który jest w stanie pomieścić imponującą ilość małych naboi. Można z niego strzelać do małej zwierzyny, ale coś większego może nawet nie zauważyć."
+
+#: data/mods/Generic_Guns/firearms/pistol_tiny.data.lua
+msgid "target pistol"
+msgstr "pistolet do strzelania do celu"
 
 #: data/mods/Generic_Guns/firearms/pistol_tiny.data.lua
 msgid "This medium sized pistol fires cheap and plentiful plinking ammo, and is exceptionally popular for practice or target shooting.  This pistol is unsuited for taking on anything but small game, as it is meant to poke holes in paper.  Accepts box magazines."
 msgstr "Ten średniej wielkości pistolet wystrzeliwuje tanią i powszechną amunicję, i jest wyjątkowo popularny do ćwiczeń lub strzelania do celu. Pistolet ten nie nadaje się do strzelania do niczego poza drobną zwierzyną, gdyż jego przeznaczeniem jest robienie dziur w papierze. Akceptuje magazynki pudełkowe."
 
 #: data/mods/Generic_Guns/firearms/pistol_tiny.data.lua
+msgid "zip gun"
+msgstr "pistolet-samoróbka"
+
+#: data/mods/Generic_Guns/firearms/pistol_tiny.data.lua
 msgid "A crude single shot firearm made from improvised or homemade components, chambered for tiny plinking ammunition.  Zip guns like these often turned up in the hands of criminals and insurgents.  There's no extractor, so it might be slow to reload, and its construction leaves its longevity in question."
 msgstr "Prymitywna, jednostrzałowa broń palna wykonana z improwizowanych lub domowej roboty elementów, z komorą na drobną amunicję. Takie pistolety często znajdowały się w rękach przestępców i powstańców. Nie posiada wyciągu, więc przeładowywanie może być powolne, a jej konstrukcja stawia pod znakiem zapytania jej długowieczność."
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "assault rifle"
+msgstr "karabin automatyczny"
 
 #: data/mods/Generic_Guns/firearms/rifle.data.lua
 msgid "The products of decades of improvement, rifle such as this are handy, reliable, and adaptable.  An 'assault rifle', it is capable of providing both accurate semi-automatic fire and bursts of automatic fire.  Short of large creatures and light vehicles, this should take care of most of your problems out to several hundred meters."
 msgstr "Karabiny takie jak ten, będące efektem dziesięcioleci udoskonaleń, są poręczne, niezawodne i łatwe do przystosowania. Jako karabin automatyczny, jest w stanie zapewnić zarówno celny ogień półautomatyczny, jak i serie ognia automatycznego. W przypadku dużych stworzeń i lekkich pojazdów, powinien załatwić większość twoich problemów na dystansie do kilkuset metrów."
 
 #: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "light machine gun"
+msgstr "lekki karabin maszynowy"
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
 msgid "The light machine gun is a formidable implement for suppressive fire, an important part of squad tactics.  Its belt feed allows for hundreds of rounds to be loaded, and its heavy components can withstand long bursts of fire.  While perhaps not as precise as a service rifle, a light machinegun does allow for a considerable amount of energy to be sent down range.  Slow to reload."
 msgstr "Lekki karabin maszynowy jest doskonałym narzędziem do prowadzenia ognia zaporowego, ważnej części taktyki oddziału. Jego podajnik taśmowy pozwala na załadowanie setek pocisków, a ciężkie komponenty wytrzymują długie serie ognia. Lekki karabin maszynowy nie jest może tak precyzyjny jak karabin służbowy, ale pozwala na wysłanie znacznej ilości energii na odległość. Wolno się przeładowuje."
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "sniper rifle"
+msgstr "karabin snajperski"
 
 #: data/mods/Generic_Guns/firearms/rifle.data.lua
 msgid "Sniper rifles fill military, police and civilian needs for precise, accurate fire.  Modern examples feature detachable magazines and various mounting interfaces for optics and supports.  With care and practice, all should be quite capable of eliminating bipedal threats from very safe ranges."
 msgstr "Karabiny snajperskie zaspokajają potrzeby wojska, policji i osób cywilnych w zakresie precyzyjnego, celnego ognia. Nowoczesne egzemplarze posiadają odłączane magazynki i różne interfejsy montażowe dla optyki i podpór. Przy odpowiedniej dbałości i praktyce, wszystkie powinny być w stanie wyeliminować dwunożne zagrożenie z bezpiecznego dystansu."
 
 #: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "sporter carbine"
+msgstr "karabinek sportowy"
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
 msgid "Though often mislabeled an assault rifle, this common, cheap magazine fed carbine isn't capable of automatic fire.  While almost as effective as a proper rifle, the wider variety of components and varying levels of maintenance make these less reliable than their military brethren.  These rifles are just as adequate for taking on anything smaller than large game, however."
 msgstr "Choć często błędnie nazywany karabinkiem automatycznym, ten powszechny, tani karabinek zasilany z magazynka nie jest zdolny do prowadzenia ognia automatycznego. Choć są prawie tak samo skuteczne jak prawdziwy karabin, szersza gama komponentów i różny poziom konserwacji sprawiają, że są one mniej niezawodne niż ich wojskowi bracia. Karabinki te są jednak równie odpowiednie do walki z wszystkim, co nie jest zbyt dużą zwierzyną."
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "foreign assault rifle"
+msgstr "obcy karabin automatyczny"
 
 #: data/mods/Generic_Guns/firearms/rifle.data.lua
 msgid "A battle rifle popular among the Exodii.  Reliable and powerful, though slightly unwieldy to use as an infantry weapon.  Just different enough from local weaponry that the same ammunition cannot be shared between them."
 msgstr "Karabin popularny wśród Exodii. Niezawodny i potężny, choć nieco nieporęczny w użyciu jako broń piechoty. Na tyle różny od lokalnej broni, że nie można używać do niego tej samej amunicji."
 
 #: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "foreign sniper rifle"
+msgstr "obcy karabin snajperski"
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
 msgid "A sniper rifle popular among the Exodii.  Just different enough from local weaponry that the same ammunition cannot be shared between them."
 msgstr "Karabin snajperski popularny wśród Exodii. Różni się od lokalnej broni na tyle, że nie można używać tej samej amunicji."
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "railgun rifle"
+msgstr "działo elektromagnetyczne"
 
 #: data/mods/Generic_Guns/firearms/rifle.data.lua
 msgid "A handheld railgun which magnetically propels a ferromagnetic projectile using an alternating current.  Powered by UPS."
 msgstr "Ręczne działo elektromagnetyczne, które magnetycznie napędza ferromagnetyczny pocisk za pomocą prądu zmiennego. Zasilany przez UPS."
 
 #: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "combination rifle shotgun"
+msgstr "łączony karabin-strzelba"
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
 msgid "A break action firearm comprised of a rifle barrel over two smooth bore shotgun barrels.  Historically used by egomaniac hunters in Africa, now used by their egomaniac descendants in New England."
 msgstr "Broń palna łamana, składająca się z lufy karabinu i dwóch luf strzelby gładkolufowej. Historycznie używana przez egomaniaków w Afryce, obecnie używana przez ich egomaniackich potomków w Nowej Anglii."
 
 #: data/mods/Generic_Guns/firearms/rifle_huge.data.lua
+msgid "anti-materiel rifle"
+msgstr "wielkokalibrowy karabin wyborowego"
+
+#: data/mods/Generic_Guns/firearms/rifle_huge.data.lua
+msgid "elephant rifle"
+msgstr "karabin na słonie"
+
+#: data/mods/Generic_Guns/firearms/rifle_huge.data.lua
 msgid "Elegantly engraved, with deep glossy blued steel and figured wood, this break-action double rifle is almost too nice to shoot.  Your shoulder might beg you not to; the chambers are almost wide enough for two fingers and the recoil is monstrous.  You could probably kill anything with this, especially if you were to fire both barrels at once."
 msgstr "Elegancko grawerowany podwójny karabin, wykonany z niebieskiej stali o wysokim połysku i z rzeźbionego drewna, jest prawie zbyt ładny, by z niego strzelać. Twoje ramię może cię błagać, żebyś tego nie robił; komory są prawie na tyle szerokie, że zmieszczą się w nich dwa palce, a odrzut jest potworny. Prawdopodobnie można by tym zabić wszystko, zwłaszcza gdybyś wystrzelił z obu luf naraz."
+
+#: data/mods/Generic_Guns/firearms/rifle_huge.data.lua
+msgid "heavy machine gun"
+msgstr "ciężki karabin maszynowy"
 
 #: data/mods/Generic_Guns/firearms/rifle_huge.data.lua
 msgid "This large, ungainly  belt-fed machine gun fires huge projectiles, originally intended for turn of the century anti-vehicular use.  While no longer suitable for modern tanks or aircraft, thinner skinned vehicles or drones are just as susceptible, as are any other 'smaller' threats.  Slow to reload, incredibly loud, and must be mounted to be fired."
@@ -2036,6 +2201,10 @@ msgstr "Ten duży, nieporęczny karabin maszynowy z napędem pasowym wystrzeliwu
 #: data/mods/Generic_Guns/firearms/rocket.data.lua
 msgid "Constructed of fiberglass, with crude plastic sights and a titanium barrel, this is a launcher for a single rocket.  Though not as effective as other anti-armor weapons, the true value in this disposable rocket launcher is its portability and lack of dead weight once expended.  Has a backblast, so make sure nothing you mind destroying is behind you."
 msgstr "Wyrzutnia na jedną rakietę, zbudowana z włókna szklanego, z plastikowymi celownikami i tytanową lufą. Choć nie jest tak skuteczna jak inne bronie przeciwpancerne, prawdziwą wartością tej jednorazowej wyrzutni rakiet jest jej poręczność i brak zbędnego balastu po zużyciu. Ma odrzut wsteczny, więc upewnij się, że nic, co nie planujesz zniszczyć, nie znajduje się za tobą."
+
+#: data/mods/Generic_Guns/firearms/rocket.data.lua
+msgid "recoilless rocket launcher"
+msgstr "bezodrzutowa wyrzutnia rakiet"
 
 #: data/mods/Generic_Guns/firearms/rocket.data.lua
 msgid "This heavy, gigantic rifled tube features a complex optical sight and can launch a wide variety of payloads, including rockets or laser guided missiles.  Depending on the warhead loaded, such weapons are effective against older tanks, most vehicles, bunkers and personnel.  These are meant to be operated by a two-man crew, so reloading might be a bit slow.  Its recoilless design allows for superior range and damage, but it produces tremendous backblast, so make sure nothing you mind destroying is behind you."
@@ -2050,16 +2219,32 @@ msgid "A crudely handmade double barreled shotgun, with a trigger for each barre
 msgstr "Prymitywnie wykonana, dwulufowa strzelba, ze spustem dla każdej lufy. Strzały z niej są niezwykle szybkie, ale przeładowywanie jest powolne, ponieważ nie ma wyciągu ani wyrzutnika. Naboje śrutowe występują w wielu odmianach, a strzelby nadają się do wszystkiego, od dużej zwierzyny po małe ptaki."
 
 #: data/mods/Generic_Guns/firearms/shot.data.lua
+msgid "sporting shotgun"
+msgstr "strzelba sportowa"
+
+#: data/mods/Generic_Guns/firearms/shot.data.lua
 msgid "A simple, popular design, sporting shotguns are used by law enforcement, civilians and occasionally militaries.  Its internal magazine is small by modern standards, and reloading can be quite slow.  Shotshells come in many varieties, and shotguns are suitable for anything from some large game to small birds."
 msgstr "Strzelby sportowe, o prostej, popularnej konstrukcji, są używane przez stróżów prawa, cywilów i czasami przez wojsko. Jej wewnętrzny magazynek jest niewielki jak na współczesne standardy, a przeładowywanie może być dość powolne. Naboje śrutowe występują w wielu odmianach, a strzelby nadają się do wszystkiego, od dużej zwierzyny po małe ptaki."
+
+#: data/mods/Generic_Guns/firearms/shot.data.lua
+msgid "short shotgun"
+msgstr "krótka strzelba"
 
 #: data/mods/Generic_Guns/firearms/shot.data.lua
 msgid "A simple, shotgun without a stock used by law enforcement and occasionally militaries.  Its internal magazine is small, and reloading can be quite slow.  Shotshells come in many varieties, and shotguns are suitable for anything from some large game to small birds."
 msgstr "Prosta strzelba bez magazynka, używana przez służby porządkowe i czasami wojsko. Jej wewnętrzny magazynek jest niewielki, a przeładowywanie może być dość powolne. Naboje śrutowe występują w wielu odmianach, a strzelby nadają się do wszystkiego, od dużej zwierzyny po małe ptaki."
 
 #: data/mods/Generic_Guns/firearms/shot.data.lua
+msgid "tactical shotgun"
+msgstr "strzelba taktyczna"
+
+#: data/mods/Generic_Guns/firearms/shot.data.lua
 msgid "A detachable magazine fed shotgun, mostly oriented towards overly enthusiastic civilians.  Featuring rails and a menacing black appearance, this sort of shotgun doesn't really look like it has a sporting use.  The magazines reduce lengthy reloading times associated with shotguns.  Though known for being somewhat finicky, these can be tuned to run with some reliability."
 msgstr "Strzelba z odłączanym magazynkiem, skierowana głównie do zbyt entuzjastycznych cywilów. Ten rodzaj strzelby, wyposażony w szyny i groźny czarny wygląd, nie wygląda na broń o przeznaczeniu sportowym. Magazynki skracają czas przeładowania związany z bronią śrutową. Choć znane są z tego, że są nieco kłopotliwe, można je dostroić tak, aby działały z pewną niezawodnością."
+
+#: data/mods/Generic_Guns/firearms/shot.data.lua
+msgid "compact shotgun"
+msgstr "kompaktowa strzelba"
 
 #: data/mods/Generic_Guns/firearms/shot.data.lua
 msgid "Small shotgun, assembled from underbarrel shotgun modification and a pistol grip.  Not the best weapon, but has a really small size and weight."
@@ -2226,64 +2411,128 @@ msgstr[2] "zepsutych karabinów UGV TALON"
 msgstr[3] "zepsutego karabinu UGV TALON"
 
 #: data/mods/Generic_Guns/magazines/grenade.data.lua
+msgid "grenade machine gun belt"
+msgstr "taśma nabojowa na granaty karabinu maszynowego"
+
+#: data/mods/Generic_Guns/magazines/grenade.data.lua
 msgid "An ammo belt consisting of metal linkages which separate from the belt upon firing.  This one holds grenade cartridges and is too bulky to be worn like other ammo belts."
 msgstr "Taśma nabojowa składająca się z metalowych łączników, które odpadają przy strzelaniu. Ta mieści granaty i jest zbyt masywna, by nosić ją jak inne taśmy nabojowe."
+
+#: data/mods/Generic_Guns/magazines/pistol.data.lua
+msgid "pistol magazine"
+msgstr "magazynek pistoletowy"
 
 #: data/mods/Generic_Guns/magazines/pistol.data.lua
 msgid "A flush fitting magazine for use with pistols and submachine guns.  Holds 15 rounds of standard pistol ammo."
 msgstr "Kryjący się w rączce magazynek do pistoletów i pistoletów maszynowych na 15 naboi standardowej amunicji pistoletowej."
 
 #: data/mods/Generic_Guns/magazines/pistol.data.lua
+msgid "SMG magazine"
+msgstr "magazynek pistoletu maszynowego"
+
+#: data/mods/Generic_Guns/magazines/pistol.data.lua
 msgid "A long stick magazine for use with pistols and submachine guns.  Holds 30 rounds of standard pistol ammo."
 msgstr "Długi magazynek do pistoletów i pistoletów maszynowych na 30 naboi standardowej amunicji pistoletowej."
+
+#: data/mods/Generic_Guns/magazines/pistol.data.lua
+msgid "revolver speedloader"
+msgstr "szybkoładowacz rewolwerowy"
 
 #: data/mods/Generic_Guns/magazines/pistol.data.lua
 msgid "A 'speedloader', a metal block capable of holding and releasing ammunition to aid in loading revolvers.  Accepts 6 standard or magnum pistol cartridges."
 msgstr "Szybkoładowacz rewolwerowy. To metalowy blok zdolny chwytać i uwalniać amunicję, co pomaga w ładowaniu rewolwerów. Mieści 6 standardowych pocisków pistoletowych lub pocisków magnum."
 
 #: data/mods/Generic_Guns/magazines/pistol_magnum.data.lua
+msgid "magnum pistol magazine"
+msgstr "magazynek pistoletowy magnum"
+
+#: data/mods/Generic_Guns/magazines/pistol_magnum.data.lua
 msgid "An 8 round magazine for use with semi-automatic magnum pistols."
 msgstr "8-nabojowy magazynek do półautomatycznych pistoletów magnum."
+
+#: data/mods/Generic_Guns/magazines/pistol_tiny.data.lua
+msgid "target pistol magazine"
+msgstr "magazynek pistoletu sportowego"
 
 #: data/mods/Generic_Guns/magazines/pistol_tiny.data.lua
 msgid "A flush fitting magazine for use with target pistols, capable of feeding 10 tiny pistol cartridges."
 msgstr "Kryjący się w rączce magazynek do pistoletów sportowych na 10 naboi małej amunicji pistoletowej."
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "ammo belt"
+msgstr "taśma nabojowa"
+
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "An ammo belt consisting of metal linkages which separate from the belt upon firing.  Holds rifle ammunition."
 msgstr "Taśma nabojowa składająca się z metalowych łączników, które odpadają przy strzelaniu. Przechowuje amunicję karabinową."
+
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "standard rifle magazine"
+msgstr "standardowy magazynek karabinu"
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "A 30 round standard capacity magazine for service rifles, cheaper than the cost of a meal due to its adoption by nearly every other common rifle.  They're made of aluminum and were originally meant to be disposable, so they're not the most durable; don't let them get damaged."
 msgstr "30-nabojowy magazynek standardowej pojemności do karabinów służby wojskowej, tańszy niż koszt metalu z uwagi na zaadoptowanie przez niemal każdy powszechny karabin. Zrobione z aluminum i oryginalnie pomyślane jako jednorazowe, więc nie są zbyt trwałe; nie uszkodź ich."
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "compact rifle magazine"
+msgstr "kompaktowy magazynek karabinu"
+
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "A short 5 round steel magazine compatible with nearly every common rifle.  Although it has a low capacity it is easy to store and quick to reload."
 msgstr "Krótki 5-nabojowy magazynek kompatybilny z niemal każdym powszechnym karabinem. Pomimo małej pojemności jest łatwy do przechowywania i szybki do przeładowania."
+
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "foreign rifle magazine"
+msgstr "magazynek obcego karabinu"
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "An unreasonably large magazine for the unusual Exodii rifles, custom designed and manufactured by the Exodii."
 msgstr "Nadmiernie duży magazynek do niezwykłych karabinów Exodii, opracowany i produkowany wyłącznie przez Exodii."
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "foreign sniper rifle magazine"
+msgstr "magazynek obcego karabinu snajperskiego"
+
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "A small, sleek magazine for the unusual Exodii sniper rifles."
 msgstr "Mały płaski magazynek do niezwykłych karabinów snajperskich Exodii."
+
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "railgun rifle magazine"
+msgstr "magazynek karabinu elektromagnetycznego"
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "A railgun rifle magazine which can hold up to 20 ferromagnetic projectiles."
 msgstr "Magazynek do karabinu elektromagnetycznego, który mieści 20 ferromagnetycznych pocisków."
 
 #: data/mods/Generic_Guns/magazines/rifle_huge.data.lua
+msgid "heavy machine gun belt"
+msgstr "taśma nabojowa karabinu maszynowego"
+
+#: data/mods/Generic_Guns/magazines/rifle_huge.data.lua
 msgid "An ammo belt consisting of metal linkages which separate from the belt upon firing.  Holds huge rifle ammunition."
 msgstr "Taśma nabojowa składająca się z metalowych łączników, które odpadają przy strzelaniu. Przechowuje wielką amunicję karabinową."
+
+#: data/mods/Generic_Guns/magazines/rifle_huge.data.lua
+msgid "anti-materiel rifle magazine"
+msgstr "magazynek wielkokalibrowego karabinu wyborowego"
 
 #: data/mods/Generic_Guns/magazines/rifle_huge.data.lua
 msgid "A huge 10 round magazine for anti-materiel rifles."
 msgstr "Wielki 10-nabojowy magazynek do wielkokalibrowych karabinów wyborowych."
 
 #: data/mods/Generic_Guns/magazines/shot.data.lua
+msgid "shotgun box magazine"
+msgstr "magazynek pudełkowy do strzelby"
+
+#: data/mods/Generic_Guns/magazines/shot.data.lua
 msgid "An 8 round box magazine for tactical shotguns.  Shotshells tend to not work well in box magazines due to their plastic hulls and the compression from the magazine spring."
 msgstr "8-nabojowy magazynek pudełkowy do strzelb taktycznych. Naboje do strzelb lubią nie współpracować z pudełkowym magazynkiem z uwagi na plastikową powłokę i ucisk sprężyny magazynka."
+
+#: data/mods/Generic_Guns/magazines/shot.data.lua
+msgid "shotgun speedloader"
+msgstr "szybkoładowacz strzelby"
 
 #: data/mods/Generic_Guns/magazines/shot.data.lua
 msgid "A shotshell 'speedloader', a long plastic tube with a prominent plastic follower.  You can feed 6 shotshells into an appropriately modified shotgun by pushing the follower against the shotgun's loading port.  Bulky, but sees use in competition occasionally."
@@ -3401,6 +3650,10 @@ msgstr "szlip."
 #: data/mods/My_Sweet_Cataclysm/species.lua
 msgid "Shlop."
 msgstr "Szlop."
+
+#: data/mods/My_Sweet_Cataclysm/sweet_comestibles.data.lua
+msgid "necco corpse"
+msgstr "zwłoki necco"
 
 #: data/mods/My_Sweet_Cataclysm/sweet_comestibles.data.lua
 msgid "The corpse of a necco.  Now it really looks like a giant necco wafer.  Surely a bite wouldn't hurt, right?"
@@ -5288,16 +5541,32 @@ msgid "Freshly cooked cnidarian.  Looks translucent and tasteless, you may want 
 msgstr "Świeżo ugotowany parzydełkowiec. Wygląda na półprzezroczystego i nie ma smaku, możesz dodać coś do smaku."
 
 #: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
+msgid "snake egg"
+msgstr "jajo węża"
+
+#: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
 msgid "The egg of a tropical snake."
 msgstr "Jajo tropikalnego węża."
+
+#: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
+msgid "lizard egg"
+msgstr "jajo jaszczurki"
 
 #: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
 msgid "The egg of a tropical lizard."
 msgstr "Jajo tropikalnej jaszczurki."
 
 #: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
+msgid "iguana egg"
+msgstr "jajo iguany"
+
+#: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
 msgid "The egg of an iguana."
 msgstr "Jajo iguany."
+
+#: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
+msgid "turtle egg"
+msgstr "jajo żółwia"
 
 #: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
 msgid "The round egg of a turtle.  It is covered in leaves."
@@ -5308,12 +5577,24 @@ msgid "The round egg of a tortoise.  It is covered in dirt."
 msgstr "Okrągłe jajo żółwia lądowego. Jest pokryte brudem."
 
 #: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
+msgid "termite egg"
+msgstr "jajo termita"
+
+#: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
 msgid "The small translucent egg of a termite.  It will grow quickly into a nymph if allowed."
 msgstr "Małe, półprzezroczyste jajo termita. Jeśli się mu pozwoli, szybko wyrośnie w nimfę."
 
 #: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
+msgid "triffid pod"
+msgstr "strąk tryfida"
+
+#: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
 msgid "A strange green pod produced by a triffid.  Based on observation it may be the closest thing to triffid seeds (or eggs?)."
 msgstr "Dziwny zielony strąk produkowany przez tryfida. Na podstawie obserwacji można stwierdzić, że jest to najbliższa rzecz do nasion (lub jaj?) tryfidów."
+
+#: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
+msgid "fungal pod"
+msgstr "grzybiczy strąk"
 
 #: data/mods/TropiCataclysm/items/comestibles/egg.data.lua
 msgid "A strange gray pod that was dropped by one of the giant fungus.  It may be the closest thing to a fungal egg."
@@ -6688,6 +6969,10 @@ msgid "Why is it so cold in here?  And so hot, at the same time?"
 msgstr "Dlaczego tu jest tak zimno? I jednocześnie tak gorąco?"
 
 #: data/mods/classic_zombies/items/guns.data.lua
+msgid "C7 assault rifle"
+msgstr "karabinek automatyczny C7"
+
+#: data/mods/classic_zombies/items/guns.data.lua
 msgid "The C7A1 is the standard issue rifle for the Canadian military manufactured by Diemaco.  It is a gas-operated, rotating bolt rifle known for its accuracy and controllable recoil."
 msgstr "C7A1 jest standardowym karabinkiem kanadyjskiego wojska, produkowanym przez firmę Diemaco. Jest to karabin działający przy pomocy gazów z ryglem obrotowym, znany ze swojej celności i łatwego do opanowania odrzutu."
 
@@ -6698,6 +6983,10 @@ msgstr "Standardowy karabin kanadyjskich sił zbrojnych, wyposażony w lufę o d
 #: data/mods/classic_zombies/items/guns.data.lua
 msgid "This is the updated model of the C7 carbine, using a modified Weaver rail instead of a carrying handle/iron sight assembly to assist in mounting optics."
 msgstr "Jest to unowocześniony model karabinka C7, w którym zamiast uchwytu do przenoszenia i żelaznego celownika zastosowano zmodyfikowaną szynę Weaver, ułatwiającą montaż optyki."
+
+#: data/mods/classic_zombies/items/guns.data.lua
+msgid "C8 carbine"
+msgstr "karabinek C8"
 
 #: data/mods/classic_zombies/items/guns.data.lua
 msgid "A carbine variant of the C7A1, recently introduced by the Canadian armed forces.  Though accurate, small, and lightweight, it is infamous for its unreliability when not properly maintained.  It is chambered in 5.56x45mm and accepts STANAG magazines."
@@ -6979,6 +7268,149 @@ msgstr ""
 "\n"
 "Aby kontynuować samouczek, przypnij <color_light_cyan>stalową włócznię</color> do <color_light_cyan>pasa na włócznię</color> i ruszaj w dół korytarza."
 
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid "You can also use the mouse to see things around you.  The <color_light_cyan>Mouse view</color> window will appear on the sidebar, and you'll be able to get information on the terrain, monsters, and items in the world around you.  Alternatively, you can press <keybind:look> to open the <color_light_cyan>Look Around</color> window."
+msgstr "Możesz też użyć myszki, aby obejrzeć rzeczy wokół siebie. Okno <color_light_cyan>Widok myszy</color> pojawi się na panelu bocznym i będziesz móc uzyskać informacje na temat terenu, potworów i przedmiotów w otaczającym Cię świecie. Alternatywnie możesz nacisnąć <keybind:look>, aby otworzyć okno <color_light_cyan>Rozejrzyj się</color>."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Most of the time your character will be walking when you move.  But sometimes it's useful to change your movement mode to something else.\n"
+"\n"
+"There are four movement modes:\n"
+"<color_light_cyan>Walking</color>: default mode, average movement speed, stamina draining speed, and noise\n"
+"<color_light_cyan>Running</color>: <color_light_green>move much faster</color>, but will <color_light_red>drain your stamina quickly</color>\n"
+"<color_light_cyan>Crouching</color>: will make your character <color_light_green>less visible to monsters</color> by allowing you to hide behind some obstacles, <color_light_red>decreased movement speed</color> and <color_light_green>noise</color>\n"
+"<color_light_cyan>Prone</color>: <color_light_green>even less visibility</color> to monsters, <color_light_red>even less movement speed</color> and <color_light_green>noise</color>\n"
+"\n"
+"Pressing <keybind:open_movement> will open the <color_light_cyan>Movement Mode</color> menu, which allows you to switch the mode at any time.  There are extra keybindings that can be set to switch to each mode individually for convenience.\n"
+"\n"
+"To continue the tutorial, please move to the end of the corridor."
+msgstr ""
+"Przez większość czasu twoja postać będzie poruszać się w trybie chodzenia. Czasami jednak warto zmienić tryb poruszania się na coś innego.\n"
+"\n"
+"Istnieją cztery tryby ruchu:\n"
+"<color_light_cyan>Chodzenie</color>: tryb domyślny, średnia prędkość ruchu, szybkość zużywania wytrzymałości i hałas.\n"
+"<color_light_cyan>Bieganie</color>: <color_light_green>poruszasz się znacznie szybciej</color>, ale <color_light_red>szybko wyczerpuje Twoją wytrzymałość</color>.\n"
+"<color_light_cyan>Kucanie</color>: sprawi, że twoja postać <color_light_green>będzie mniej widoczna dla potworów</color>, pozwalając ci ukryć się za niektórymi przeszkodami, <color_light_red>zmniejszy prędkość poruszania się</color> i <color_light_green>hałas</color>.\n"
+"<color_light_cyan>Leżenie</color>: <color_light_green>jeszcze mniejsza widoczność</color> dla potworów, <color_light_red>jeszcze mniejsza prędkość ruchu</color> i <color_light_green>hałas</color>.\n"
+"\n"
+"Naciśnięcie <keybind:open_movement> otworzy menu <color_light_cyan>Tryb ruchu</color>, które pozwala na zmianę trybu w dowolnym momencie. Istnieją dodatkowe przypisania klawiszy, które mogą być ustawione, aby przełączać się do każdego trybu indywidualnie dla wygody.\n"
+"\n"
+"Aby kontynuować samouczek, przejdź na koniec korytarza."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"There is another <color_light_cyan>dummy</color> standing behind the counters.  Most melee weapons require standing directly adjacent to your target in order to hit it.\n"
+"\n"
+"Fortunately, some long weapons such as spears are able to perform reach attack with a range of 2 or 3, so if you have one, you don't need to climb onto the counters to stand next to the dummy.  The <color_light_cyan>steel spear</color> has a range of 2, so you can hit the dummy right over the counters.  To use the reach attack, press the <keybind:fire> key.  Once you select your target, press <keybind:CONFIRM> to confirm.\n"
+"\n"
+"After you've dealt with the dummy, please move to the corridor to the south."
+msgstr ""
+"Za ladą stoi jeszcze jeden <color_light_cyan>manekin</color>. Większość broni do walki w zwarciu wymaga, aby stać bezpośrednio przy celu, by go trafić.\n"
+"\n"
+"Na szczęście niektóre bronie długie, takie jak włócznie, potrafią wykonać atak zasięgowy o zasięgu 2 lub 3 pól, więc jeśli masz taką broń, nie musisz wchodzić na lady, aby stanąć obok manekina. <color_light_cyan>Stalowa włócznia</color> ma zasięg 2 pól, więc możesz uderzyć manekina tuż nad ladami. Aby użyć ataku zasięgowego, wciśnij klawisz <keybind:fire>. Po wybraniu celu wciśnij klawisz <keybind:CONFIRM>, aby potwierdzić.\n"
+"\n"
+"Po uporaniu się z manekinem przejdź do korytarza na południu."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Always wielding a <color_light_cyan>steel spear</color> in your hands might be inconvenient.  Fortunately, there is a <color_light_cyan>spear strap</color> lying on the rack nearby.  You can wear it by pressing <keybind:wear>.\n"
+"To take off any worn item, you can press <keybind:take_off>.\n"
+"\n"
+"To continue the tutorial, please wear the spear strap."
+msgstr ""
+"Ciągłe trzymanie <color_light_cyan>stalowej włóczni</color> w rękach może być niewygodne. Na szczęście, na stojaku leży <color_light_cyan>pas na włócznię</color>. Możesz go założyć wciskając <keybind:wear>.\n"
+"Aby zdjąć noszony przedmiot, możesz wcisnąć <keybind:take_off>.\n"
+"\n"
+"Aby kontynuować samouczek, załóż pas do noszenia włóczni."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"In the next room you'll find a row of racks with a gun, a magazine for it, and ammo for it.  To be able to fire a gun, you'll need to insert a magazine with ammo in it.  Press <keybind:reload_item> to open the <color_light_cyan>Reload item</color> menu and put ammo in the magazine, and then press <keybind:reload_item> once again to insert a magazine into a gun.\n"
+"\n"
+"If you wish to unload your gun, possibly to change ammunition types, press <keybind:unload>."
+msgstr ""
+"W następnym pomieszczeniu znajdziesz rząd stojaków z bronią palną, magazynkiem do niej i odpowiednią amunicją. Aby móc strzelać z broni palnej, musisz włożyć do niej magazynek zawierający amunicję. Wciśnij <keybind:reload_item>, aby otworzyć menu <color_light_cyan>Przeładowania</color> i umieścić amunicję w magazynku, a następnie wciśnij <keybind:reload_item> ponownie, aby umieścić magazynek w broni.\n"
+"Jeżeli chcesz rozładować broń, ewentualnie zmienić rodzaj amunicji, wciśnij <keybind:unload>."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Cataclysm uses a container-based inventory.  Putting something into your inventory requires wearing some clothing or container with pockets that are big enough to hold it.  The <color_light_cyan>spear strap</color> is one example of such containers.  Pockets have finite dimensions, so you can't put an item that has more volume or is longer than a pocket.\n"
+"\n"
+"To view your inventory, press <keybind:inventory>.  You'll see that you have only your worn clothes, of which only your jeans have 4 small pockets.  Select your jeans and press <keybind:CONFIRM> to see their description and amount of pockets.  To scroll through the description, press <keybind:PAGE_UP> and <keybind:PAGE_DOWN>.\n"
+"\n"
+"To continue the tutorial, move to the western rack and wear (<keybind:wear>) the <color_light_cyan>backpack</color> to increase the available capacity of your inventory."
+msgstr ""
+"Cataclysm wykorzystuje ekwipunek oparty na pojemnikach. Umieszczenie czegoś w ekwipunku wymaga założenia ubrania lub pojemnika z wystarczająco dużymi kieszeniami, aby to pomieścić. <color_light_cyan>Pas do włóczni</color> jest jednym z przykładów takich pojemników. Kieszenie mają skończone wymiary, więc nie możesz włożyć do nich przedmiotu, który ma większą objętość lub jest dłuższy niż kieszeń.\n"
+"\n"
+"Aby wyświetlić swój ekwipunek, wciśnij <keybind:inventory>. Zobaczysz, że masz tylko ubrane przez Ciebie ubrania, z których tylko Twoje dżinsy mają 4 małe kieszenie. Wybierz jeansy i wciśnij <keybind:CONFIRM>, aby zobaczyć ich opis i ilość kieszeni. Aby przewijać opis, wciśnij klawisze <keybind:PAGE_UP> i <keybind:PAGE_DOWN>.\n"
+"\n"
+"Aby kontynuować samouczek, przejdź do zachodniej półki i załóż (<keybind:wear>) <color_light_cyan>plecak</color>, aby zwiększyć dostępną pojemność ekwipunku."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid "There is a <color_light_cyan>water dispenser</color> around the corner.  Pick up the <color_light_cyan>plastic bottle</color> from the rack and proceed to the dispenser."
+msgstr "Za rogiem znajduje się <color_light_cyan>dystrybutor wody</color>. Podnieś <color_light_cyan>plastikową butelkę</color> ze stojaka i podejdź do dystrybutora."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"A <color_light_cyan>flashlight</color> is a good thing to have, but it drains its battery quickly, so it won't last very long.  A much better solution for long-lasting lighting is a <color_light_cyan>gasoline lantern</color>.  Reload the lantern with <color_light_cyan>gasoline</color> (<keybind:reload_item>) and then activate it (<keybind:apply>) while standing nearby.  A <color_light_cyan>lighter</color> will help you to fire the lantern.\n"
+"\n"
+"Some tools (such as lamps, dehydrators, bathroom scales etc) don't need to be picked up before activating and allow remote use.\n"
+"\n"
+"After you light the lantern, you can safely turn off your flashlight to conserve its energy; the lit lantern will give you enough light for any actions and will last much longer.\n"
+"\n"
+"To continue the tutorial, please light the lantern and then move to the corridor to the east."
+msgstr ""
+"<color_light_cyan>Latarka</color> to rzecz, którą warto mieć, ale szybko rozładowuje baterię, więc nie wystarczy na długo. O wiele lepszym rozwiązaniem dla uzyskania długotrwałego oświetlenia jest <color_light_cyan>latarnia benzynowa</color>. Napełnij latarnię <color_light_cyan>benzyną</color> (<keybind:reload_item>), a następnie uruchom ją (<keybind:apply>) stojąc w pobliżu. W zapaleniu latarni pomoże Ci <color_light_cyan>zapalniczka</color>.\n"
+"\n"
+"Niektóre narzędzia (takie jak lampy, suszarki, wagi łazienkowe itp.) nie muszą być podnoszone przed aktywacją i pozwalają na zdalne użycie.\n"
+"\n"
+"Po zapaleniu latarni możesz bezpiecznie wyłączyć latarkę, aby oszczędzać jej energię, a zapalona latarnia zapewni Ci wystarczającą ilość światła do wszelkich działań i będzie działać bardzo długo.\n"
+"\n"
+"Aby kontynuować samouczek, zapal latarnię, a następnie przejdź do korytarza na wschodzie."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Looks like you're hungry!  The hunger status is indicated on the sidebar.  Let's make a <color_light_cyan>peanut butter sandwich</color> from <color_light_cyan>peanut butter</color> and <color_light_cyan>crackers</color> on the counter next to the wall.\n"
+"\n"
+"To make food, you need to use the <color_light_cyan>Crafting</color> menu.  Press <keybind:craft> to open the menu.  Press <keybind:NEXT_TAB> and <keybind:PREV_TAB> to toggle crafting categories and select the <color_light_cyan>FOOD</color> category.  From there, select peanut butter sandwich and press <keybind:CONFIRM> to start crafting.\n"
+"\n"
+"Note that you don't need to stand directly near the counter to be able to craft.  The <color_light_cyan>crafting radius</color> is 6 tiles, so while you're standing no farther than 6 tiles from any crafting components and tools, your character is able to still get them in order to use them.\n"
+"\n"
+"To continue the tutorial, please craft the peanut butter sandwich and then eat it by pressing <keybind:eat>."
+msgstr ""
+"Wygląda na to, że czujesz głód! Stan głodu jest pokazany na panelu bocznym. Zróbmy <color_light_cyan>kanapkę z masłem orzechowym</color> z <color_light_cyan>krakersów</color> i <color_light_cyan>masła orzechowego</color> znajdujących się na ladzie obok ściany.\n"
+"\n"
+"Aby zrobić jedzenie, musisz użyć menu <color_light_cyan>Wytwarzania przedmiotów</color>. Wciśnij <keybind:craft>, aby otworzyć menu. Wciskaj <keybind:NEXT_TAB> i <keybind:PREV_TAB>, aby przełączać kategorie rzemiosła i wybierz kategorię <color_light_cyan>ŻYWNOŚĆ</color>. Stamtąd wybierz kanapkę z masłem orzechowym i wciśnij <keybind:CONFIRM>, aby rozpocząć wytwarzanie.\n"
+"\n"
+"Zauważ, że nie musisz stać bezpośrednio przy ladzie, aby móc wytwarzać produkty. <color_light_cyan>Zasięg wytwarzania</color> wynosi 6 pól, więc jeśli stoisz w odległości nie większej niż 6 pól od komponentów i narzędzi do wytwarzania, Twoja postać jest w stanie sama je pobrać.\n"
+"\n"
+"Aby kontynuować samouczek, zrób kanapkę z masłem orzechowym, a następnie zjedz ją wciskając <keybind:eat>."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"In the next room, you can find a <color_light_cyan>paint brush</color> and several cans of <color_light_cyan>paint</color>.  You can use them to paint the wall in your preferred color.  To do this, open the <color_light_cyan>Construction</color> menu by pressing <keybind:construct> and toggling the categories with <keybind:LEFT> and <keybind:RIGHT>.  Find the <color_light_cyan>Decorative</color> category and select one of the options to paint the wall.\n"
+"\n"
+"To continue the tutorial, please paint some walls and move further south."
+msgstr ""
+"W następnym pokoju znajdziesz <color_light_cyan>pędzel malarski</color> i kilka puszek <color_light_cyan>farby</color>. Możesz ich użyć do pomalowania ściany na wybrany kolor. Aby to zrobić, otwórz menu <color_light_cyan>Konstrukcja</color>, wciskając <keybind:construct> i przełączając kategorie za pomocą klawiszy <keybind:LEFT> i <keybind:RIGHT>. Znajdź kategorię <color_light_cyan>Ozdoby</color> i wybierz jedną z opcji, aby pomalować ścianę.\n"
+"\n"
+"Aby kontynuować samouczek, pomaluj kilka ścian i ruszaj dalej na południe."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"There are 10 <color_light_cyan>baseballs</color> lying on the floor.  You might not need all 10, or you might not have enough space in your pockets.  To pick up a specific amount of items, press <keybind:pickup>, select the stack of items, and type a number on the keyboard (Multiple numbers can be used for large stacks).  Finish the selection with <keybind:INVENTORY:TOGGLE_ENTRY>.  The cursor should change to a <color_light_cyan>#</color> symbol.\n"
+"\n"
+"You can throw a baseball at the <color_light_cyan>dummy</color> in the end of the corridor by pressing <keybind:throw>.\n"
+"\n"
+"To complete the tutorial, throw some baseballs at the dummy and then move to the end of the corridor to the north."
+msgstr ""
+"Na podłodze leży 10 <color_light_cyan>piłek baseballowych</color>. Możesz nie potrzebować wszystkich 10 lub możesz nie mieć wystarczająco dużo miejsca w kieszeniach. Aby podnieść określoną ilość przedmiotów, wciśnij <keybind:pickup>, wybierz stos przedmiotów i wciśnij cyfrę na klawiaturze (wiele cyfr może być użytych dla dużych stosów). Zakończ wybór wciskając <keybind:INVENTORY:TOGGLE_ENTRY>. Kursor powinien zmienić się na symbol <color_light_cyan>#</color>.\n"
+"\n"
+"Możesz rzucić piłką baseballową w <color_light_cyan>manekina</color> na końcu korytarza, wciskając <keybind:throw>.\n"
+"\n"
+"Aby ukończyć samouczek, rzuć kilka piłek baseballowych w manekina, a następnie przejdź na koniec korytarza na północ."
+
 #: data/mods/default/mod.lua
 msgid "contains all the mods recommended by the developers"
 msgstr "zawiera wszystkie mody rekomendowane przez twórców"
@@ -7107,6 +7539,10 @@ msgstr "cylindropuntia"
 msgid "A shrub-like cactus belonging to the 'Cylindropuntia' genus, commonly found throughout the deserts of North America.  If you look closely, you can see some unharvested cholla buds hiding behind clusters of stiff spines."
 msgstr "Krzewopodobny kaktus należący do rodzaju Cylindropuntia, powszechnie występujący na pustyniach Ameryki Północnej. Przyglądając się uważnie, można dostrzec kilka niezbieranych pąków, ukrytych za skupiskami sztywnych kolców."
 
+#: data/mods/desert_region/logic/desert_weather.lua
+msgid "WIND"
+msgstr "WIATR"
+
 #: data/mods/desert_region/mod.lua
 msgid "Desert Region"
 msgstr "Region pustynny"
@@ -7174,6 +7610,14 @@ msgstr "chmura piasku"
 #: data/mods/desert_region/weather/fd_dust.data.lua
 msgid "wall of dust"
 msgstr "ściana piasku"
+
+#: data/mods/desert_region/weather_types.lua
+msgid "Early Dust Storm"
+msgstr "wczesna burza piaskowa"
+
+#: data/mods/desert_region/weather_types.lua
+msgid "Dust Storm"
+msgstr "burza piaskowa"
 
 #: data/mods/extra_mut_scen/mod.lua
 msgid "Extra Mutated Scenarios"

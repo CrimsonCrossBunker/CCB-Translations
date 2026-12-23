@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:29\n"
+"PO-Revision-Date: 2026-12-23 16:23\n"
 "Last-Translator: None\n"
 "Language-Team: Danish\n"
 "Language: da\n"
@@ -27,6 +27,41 @@ msgid_plural "battery"
 msgstr[0] "batteri"
 msgstr[1] "batteri"
 
+#: src/domains/character/char_actions.cpp
+msgid " (deaf)"
+msgstr "(døv)"
+
+#: src/domains/character/char_actions.cpp
+msgid " (reading aloud to you)"
+msgstr "(læser højt til dig)"
+
+#: src/domains/character/char_actions.cpp
+#, c-format
+msgid "%s reads aloud…"
+msgstr "%s læser højt..."
+
+#: src/domains/character/char_actions.cpp
+msgid "You read aloud…"
+msgstr "Du læser højt..."
+
+#: src/domains/character/char_actions.cpp
+#, c-format
+msgid "%s studies with you."
+msgstr "%s studerer med dig."
+
+#: src/domains/character/char_actions.cpp
+#, c-format
+msgid "%s study with you."
+msgstr "%s studerer med dig."
+
+#: src/domains/character/char_actions.cpp
+msgid "You are too exhausted to train martial arts."
+msgstr "Du er alt for udmattet til at træne kampsport."
+
+#: src/domains/character/character_knowledge.cpp
+msgid "Your eyes won't focus without reading glasses."
+msgstr "Dine øjne vil ikke fokusere uden læse briller."
+
 #. ~ Key binding name
 #: src/domains/combat/melee_attack.cpp
 #: src/domains/game/game_wait_sleep_zones.cpp src/domains/items/pickup.cpp
@@ -40,6 +75,28 @@ msgstr[1] "batteri"
 #: data/raw/keybindings.json
 msgid "No"
 msgstr "Nej"
+
+#: src/domains/items/advanced_inv_area.cpp
+msgid "All 9 squares"
+msgstr "Alle 9 firkanter"
+
+#: src/domains/items/advanced_inv_area.cpp
+msgid " <color_white_red>FIRE</color>"
+msgstr "<color_white_red>ILD</color>"
+
+#: src/domains/items/advanced_inv_area.cpp
+msgid " DANGER"
+msgstr "FARE"
+
+#: src/domains/items/advanced_inv_area.cpp
+msgid " WATER"
+msgstr "VAND"
+
+#: src/domains/items/item_info_armor_protection.cpp
+#: src/legacy_frontends/menus/armor_layers.cpp
+#: src/legacy_frontends/menus/bodygraph.cpp
+msgid "Protection"
+msgstr "Beskyttelse"
 
 #: src/domains/items/item_unload.cpp
 #: src/domains/systems/options_reg_general.cpp
@@ -71,9 +128,222 @@ msgstr "Altid"
 msgid "Never"
 msgstr "Aldrig"
 
+#: src/domains/items/pickup.cpp
+msgid "Spilt liquid cannot be picked back up.  Try mopping it instead."
+msgstr "Spildt væske kan ikke samles op igen. Prøv at moppe det op i stedet."
+
+#: src/domains/iuse/iuse_efile.cpp src/domains/systems/options_data.cpp
+msgid "General"
+msgstr "Generel"
+
+#: src/domains/map/clzones_options.cpp src/domains/systems/options_data.cpp
+#: src/domains/systems/options_reg_interface.cpp
+#: src/legacy_frontends/menus/auto_note.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup.cpp
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "False"
+msgstr "Falsk"
+
+#: src/domains/map/clzones_options.cpp src/domains/systems/options_data.cpp
+#: src/legacy_frontends/menus/auto_note.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup.cpp
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "True"
+msgstr "Sand"
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Spring"
+msgstr "Forår"
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Summer"
+msgstr "Sommer"
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Autumn"
+msgstr "Efterår"
+
+#. ~First letter is supposed to be uppercase
+#: src/domains/systems/calendar.cpp
+msgid "Winter"
+msgstr "Vinter"
+
+#: src/domains/systems/cata_utility.cpp
+#: src/domains/systems/options_reg_interface.cpp
+msgid "km/h"
+msgstr "km/t"
+
+#: src/domains/systems/options_data.cpp
+msgid "Interface"
+msgstr "Grænseflade"
+
+#: src/domains/systems/options_data.cpp
+msgid "Graphics"
+msgstr "Grafik"
+
+#: src/domains/systems/options_data.cpp
+msgid "System language"
+msgstr "Systemsprog"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Auto pickup enabled"
+msgstr "Auto-opsamling aktiveret"
+
 #: src/domains/systems/options_reg_general.cpp
 msgid "Ask"
 msgstr "Sprøg"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Choose soundpack"
+msgstr "Vælg lydpakke"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Circular distances"
+msgstr "Cirkulære afstande"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Drop empty containers"
+msgstr "Slip tomme beholdere"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Watertight"
+msgstr "Vandtæt"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Default character name"
+msgstr "Standard karakternavn"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Set a default character name that will be used instead of a random name on character creation."
+msgstr "Bestem et standard karakternavn som skal bruges i stedet for et tilfældigt navn når De laver en karakter."
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Temperature units"
+msgstr "Temperaturenheder"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Speed units"
+msgstr "Hastighedsenheder"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Mass units"
+msgstr "Masseenheder"
+
+#: src/domains/systems/options_reg_interface.cpp
+#: src/domains/systems/units_utility.cpp
+msgid "lbs"
+msgstr "lb"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Volume units"
+msgstr "Volumenenheder"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Time format"
+msgstr "Tidsformat"
+
+#: src/domains/systems/options_reg_interface.cpp
+#: src/legacy_frontends/menus/options_android.cpp
+msgid "Left"
+msgstr "Venstre"
+
+#: src/domains/systems/options_reg_interface.cpp
+#: src/legacy_frontends/menus/options_android.cpp
+msgid "Right"
+msgstr "Højre"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Language"
+msgstr "Sprog"
+
+#: src/domains/systems/output_bars_sct.cpp
+msgid "yellow"
+msgstr "gul"
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "The washing machine is empty; there's no point in starting it."
+msgstr "Vaskemaskinen er tom; der er ingen pointe i at starte den."
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "You need to remove all non-filthy items from the washing machine to start the washing program."
+msgstr "Du skal fjerne alle ikke-beskidte ting fra vaskemaskinen for at starte vaskeprogrammet."
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "CBMs can't be cleaned in a washing machine.  You need to remove them."
+msgstr "CBMer kan ikke vaskes i en vaskemaskine. Du skal fjerne dem."
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "Activate the washing machine (1.5 hours)"
+msgstr "Aktiver vaskemaskinen (1.5 timer)"
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "Deactivate the washing machine"
+msgstr "Deaktiver vaskemaskinen"
+
+#: src/domains/vehicles/vehicle_construct_parts.cpp
+#, c-format
+msgid "folded %s"
+msgstr "foldet %s"
+
+#: src/domains/vehicles/vehicle_construct_parts.cpp
+#, c-format
+msgid "A folded %s."
+msgstr "En foldet %s."
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Stop driving"
+msgstr "Stop med at køre"
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Turn off the engine"
+msgstr "Sluk motoren"
+
+#: src/domains/vehicles/vehicle_control_access.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Turn on the engine"
+msgstr "Tænd motoren"
+
+#: src/domains/vehicles/vehicle_control_execute.cpp
+msgid "The alarm stops."
+msgstr "Alarmen stopper."
+
+#: src/domains/vehicles/vehicle_control_execute.cpp
+msgid "You turn the engine off."
+msgstr "Du slukker motoren."
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "fridge"
+msgstr "køleskab"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "freezer"
+msgstr "fryser"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "cooler"
+msgstr "køler"
+
+#: src/domains/vehicles/vehicle_harness.cpp
+msgid "No creature there."
+msgstr "Intet væsen der."
+
+#: src/domains/vehicles/vehicle_use.cpp
+#, c-format
+msgid "You cannot use %s with a broken arm."
+msgstr "Du kan ikke bruge %s med en brækket arm."
+
+#: src/domains/vehicles/vehicle_use.cpp
+#, c-format
+msgid "Looks like the %1$s is out of %2$s."
+msgstr "Det ligner at %1$s er ude af %2$s."
 
 #. ~ Key binding name
 #: src/domains/vehicles/vehicle_use_interact_menu.cpp
@@ -108,6 +378,14 @@ msgstr "Torsdag"
 #: src/domains/worldgen/weather_display_wind.cpp
 msgid "Saturday"
 msgstr "Lørdag"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Tonight"
+msgstr "I nat"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Today"
+msgstr "I dag"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
@@ -145,3 +423,200 @@ msgstr "SV"
 #: src/legacy_frontends/advanced_inv.cpp
 msgid "NW"
 msgstr "NV"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "North"
+msgstr "Nord"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "North-East"
+msgstr "Nord-øst"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "East"
+msgstr "Øst"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "South-East"
+msgstr "Syd-øst"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "South"
+msgstr "Syd"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "South-West"
+msgstr "Syd-vest"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "West"
+msgstr "Vest"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "North-West"
+msgstr "Nord-vest"
+
+#: src/domains/worldgen/worldfactory_ops.cpp
+#, c-format
+msgid "%s is a reserved name!"
+msgstr "%s er et reserveret navn!"
+
+#: src/domains/worldgen/worldfactory_ops.cpp
+#, c-format
+msgid "A world named %s already exists!"
+msgstr "En verden kaldt %s eksisterer allerede!"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "South West"
+msgstr "Sydvest"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "South East"
+msgstr "Sydvest"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "Directly below you"
+msgstr "Direkte under dig"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "North West"
+msgstr "Nordvest"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "North East"
+msgstr "Nordøst"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "name"
+msgstr "navn"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "weight"
+msgstr "vægt"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "category"
+msgstr "kategori"
+
+#: src/legacy_frontends/editmap.cpp src/legacy_frontends/menus/auto_note.cpp
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+msgid "no"
+msgstr "nej"
+
+#: src/legacy_frontends/editmap.cpp src/legacy_frontends/menus/auto_note.cpp
+#: src/legacy_frontends/menus/crafting_gui_helpers_recipes.cpp
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+msgid "yes"
+msgstr "ja"
+
+#: src/legacy_frontends/imgui/color_ui.cpp
+#: src/legacy_frontends/input/input_context_menu.cpp
+#: src/legacy_frontends/menus/auto_note.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup_imgui.cpp
+#: src/legacy_frontends/menus/options_show_imgui.cpp
+#: src/legacy_frontends/safemode_ui.cpp
+#: src/legacy_frontends/zone_manager_ui.cpp
+msgid "Save changes?"
+msgstr "Gem ændringer?"
+
+#: src/legacy_frontends/menus/advanced_inv_actions.cpp
+#, c-format
+msgid "How many do you want to move?  [Have %d] (0 to cancel)"
+msgstr "Hvor mange vil du flytte? [Har %d] (0 for at annullere)"
+
+#: src/legacy_frontends/menus/advanced_inv_actions.cpp
+msgid "This is too heavy!"
+msgstr "Dette er alt for tungt!"
+
+#: src/legacy_frontends/menus/advanced_inv_move.cpp
+msgid "You try to put your bags into themselves, but physics won't let you."
+msgstr "Du prøver at sætte tasker ind i dem selv, men fysik vil ikke lade dig."
+
+#: src/legacy_frontends/menus/advanced_inv_ui.cpp
+msgid "Sort by…"
+msgstr "Sorter efter..."
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "This is strapped onto you."
+msgstr "Dette er spændt fast på dig."
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "Properties"
+msgstr "Egenskaber:"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "Warmth:"
+msgstr "Varme:"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "It fits you well."
+msgstr "Den passer dig godt."
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "It has a hood."
+msgstr "Den har en hætte"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "It has pockets."
+msgstr "Den har lommer."
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "It is waterproof."
+msgstr "Den er vandtæt."
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "It helps you to see clearly underwater."
+msgstr "Det hjælper dig at se under vand."
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "(Innermost)"
+msgstr "(Inderste)"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "(Outermost)"
+msgstr "(Yderste)"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "Nothing to see here!"
+msgstr "Intet at se her!"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+#, c-format
+msgid "Swap side for %s?"
+msgstr "Skift side for %s?"
+
+#: src/legacy_frontends/menus/auto_note.cpp
+msgid "<S>witch "
+msgstr "<S>heks"
+
+#: src/legacy_frontends/menus/auto_note.cpp
+msgctxt "color"
+msgid "yellow"
+msgstr "gul"
+
+#: src/legacy_frontends/menus/auto_note.cpp
+msgid "Pick a color:"
+msgstr "Vælg en farve:"
+
+#: src/legacy_frontends/menus/game_inventory_autopickup.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup_imgui.cpp
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "Rules"
+msgstr "Regler"
+
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "<+-> Move up/down"
+msgstr "<+-> Flyt op/ned"
+
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "<Tab>-Switch Page"
+msgstr "<Tab>-Skift Side"
+
+#: src/legacy_frontends/wish.cpp
+msgid "Category:"
+msgstr "Kategorier:"

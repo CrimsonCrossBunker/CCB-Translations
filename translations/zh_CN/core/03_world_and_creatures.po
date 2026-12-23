@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:33\n"
+"PO-Revision-Date: 2026-12-23 16:25\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -2030,6 +2030,10 @@ msgstr "一个金属盆，用于安全的燃烧物品。"
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A metal bucket with holes, in which you can safely start a fire.  It's too small to fit any fuel item larger than some splintered wood."
 msgstr "一个带孔的金属桶，你可以在其中安全地点燃火焰。但它太小了，放不进任何比碎木片更大的燃料物品。"
+
+#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
+msgid "hobo stove"
+msgstr "流浪汉火炉"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A small improvised wood stove, made from a metal can.  It's too small to fit any fuel much larger than splintered wood."
@@ -5222,6 +5226,14 @@ msgstr "荆棘"
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "A wall of tangled roots blocks the path here, you'd have destroy it to get past."
 msgstr "一堵纠缠在一起的根茎组成的墙挡住了这条路，你必须摧毁它才能通过。"
+
+#: data/json/furniture_and_terrain/furniture-triffid.data.lua
+#: data/json/furniture_and_terrain/terrain-fungal.data.lua
+#: data/mods/Magiclysm/furniture_and_terrain/furniture.data.lua
+#: data/mods/XedraWood/furniture_and_terrain/furniture_plants.data.lua
+#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture-plants.data.lua
+msgid "smash"
+msgstr "嚓啦"
 
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "composting midden"
@@ -15801,6 +15813,11 @@ msgid "%1$s hits <npcname>'s %2$s with a shiv!"
 msgstr "%1$s用短刃刺中了<npcname>的%2$s！"
 
 #: data/json/monster_special_attacks/monster_ammo.data.lua
+#: data/mods/dda/ammunition_types.lua
+msgid "bone dart"
+msgstr "骨镖"
+
+#: data/json/monster_special_attacks/monster_ammo.data.lua
 msgid "A naturally fletched projectile made of bone and cartilage.  It feels denser than you'd expect."
 msgstr "一种由骨骼和软骨制成的投射物，带有天然形成的箭羽。它的手感比预想中要更密实。"
 
@@ -22623,6 +22640,11 @@ msgstr[0] "黄鼠狼"
 #: data/json/monsters/mammal.data.lua
 msgid "The long-tailed weasel, a small but ubiquitous predator whose range extends across the continent.  It forms its den in small burrows, preferring to occupy the nesting holes of its prey."
 msgstr "长尾黄鼠狼，虽然体型很小，但是活动范围蔓延到整个欧洲大陆，他不喜欢窝在小洞穴里，而是喜欢猎食其他动物。"
+
+#: data/json/monsters/mammal.data.lua
+msgid "wolf"
+msgid_plural "wolves"
+msgstr[0] "狼"
 
 #: data/json/monsters/mammal.data.lua
 msgid "A cunning pack predator, once extinct in the New England area, the wolf was successfully reintroduced and their numbers reached record highs in the decade before the Cataclysm.  Lucky you."
@@ -31975,6 +31997,10 @@ msgid "A balloon that provides lift, but requires aircraft propellers for horizo
 msgstr "一种能够提供升力，但需要依靠飞艇螺旋桨来获得水平动量的气球。"
 
 #: data/json/vehicleparts/airship.data.lua
+msgid "airship balloon"
+msgstr "飞艇气球"
+
+#: data/json/vehicleparts/airship.data.lua
 msgid "external airship balloon"
 msgstr "外挂飞艇气球"
 
@@ -32017,6 +32043,10 @@ msgstr "可更换蓄电池（大型）"
 #: data/json/vehicleparts/battery.data.lua
 msgid "A battery for storing electrical power, and discharging it to power electrical devices built into the vehicle.  This one is mounted on a quick release framework to allow it to be easily swapped, though it still weighs so much that a lifting tool of some kind is necessary for some people."
 msgstr "一块能够存储电力的电池，能够为车上其他电子设备提供所需电力。这块电池安装在一个能够快速插拔的框架上，可以方便地替换。但对普通人来说还是需要一些起重工具才能提起这么重的东西。"
+
+#: data/json/vehicleparts/battery.data.lua
+msgid "portable power station"
+msgstr "便携户外电源"
 
 #: data/json/vehicleparts/battery.data.lua
 msgid "A portable power station wired for grid use."
@@ -33012,13 +33042,25 @@ msgstr "混凝土搅拌桶"
 msgid "A plastic 100-liter drum of a portable concrete mixer."
 msgstr "便携式混凝土搅拌机的100升塑料滚筒。"
 
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/science_items.lua
+msgid "mobile weather station"
+msgstr "移动气象观测站"
+
 #: data/json/vehicleparts/utilities.data.lua
 msgid "A mobile weather station.  Its instruments are deployed on its tall telescoping stand."
 msgstr "移动气象观测站。其仪器部署在高大的伸缩支架上。"
 
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/nre_recorder.lua
+msgid "mobile hazardous environment weather station"
+msgstr "移动危险环境气象观测站"
+
 #: data/json/vehicleparts/utilities.data.lua
 msgid "A mobile hazardous environment weather station.  Its instruments are deployed on its tall telescoping stand."
 msgstr "移动危险环境气象观测站。其仪器部署在高大的伸缩支架上。"
+
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/nre_recorder.lua
+msgid "mobile HEW-NRE station"
+msgstr "移动HEW-NRE观测站"
 
 #: data/json/vehicleparts/vehicle_parts.data.lua
 msgid "cart handle"
@@ -33554,6 +33596,10 @@ msgstr "电动摩托艇"
 #: data/json/vehicles/boats.data.lua
 msgid "raft"
 msgstr "木筏"
+
+#: data/json/vehicles/boats.data.lua
+msgid "inflatable boat"
+msgstr "折叠充气船"
 
 #: data/json/vehicles/boats.data.lua
 msgid "motor boat"

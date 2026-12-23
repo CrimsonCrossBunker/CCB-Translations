@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:32\n"
+"PO-Revision-Date: 2026-12-23 16:25\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -78,6 +78,11 @@ msgstr "%1$sによる%2$sを狙った噛み付きを回避しました！"
 #, lua-format
 msgid "You smash %s with your tail!"
 msgstr "尾で%sを砕きました！"
+
+#: data/mods/Limb_WIP/limb_changing.lua
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Your legs are too tired to perform a jump."
+msgstr "脚が疲れており跳躍できません。"
 
 #: data/mods/MMA/mutations.data.lua
 #: data/mods/Xedra_Evolved/mutations/mutations.data.lua
@@ -566,6 +571,15 @@ msgstr "大地がその秘密を明らかにしました。"
 msgid "A thin and flat knife made for throwing.  Its ineffective cutting edge and odd shape make it unsuitable for use as a tool."
 msgstr "投擲用の薄く平らなナイフです。切れ味が悪く形状も独特なため、道具としての使用には不向きです。"
 
+#: data/mods/Magiclysm/inline_special_vision.lua
+#: data/mods/MindOverMatter/inline_special_vision.lua
+#: data/mods/Xedra_Evolved/effect_enchantments.lua
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+#: data/mods/Xedra_Evolved/location_enchantments.lua
+#: data/mods/aftershock_exoplanet/enchantment_variables.lua
+msgid "You sense something moving here."
+msgstr "この位置で何かが動いているのを感知しました。"
+
 #: data/mods/Magiclysm/logic/shapeshift_and_species.lua
 #: data/mods/Xedra_Evolved/goblin_fruit_consumables.lua
 msgid "Your body shrinks and warps as your size decreases!"
@@ -575,6 +589,11 @@ msgstr "肉体が縮み、捩れ、小さくなりました！"
 #: data/mods/Xedra_Evolved/goblin_fruit_consumables.lua
 msgid "Your body swells and warps as your size increases!"
 msgstr "肉体が膨らみ、反り返り、大きくなりました！"
+
+#: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
+#: data/mods/Xedra_Evolved/items/ethereal_items.data.lua
+msgid "magic light"
+msgstr "魔法の灯火"
 
 #: data/mods/Magiclysm/migration_and_obsoletion/spells.data.lua
 #: data/mods/Xedra_Evolved/mutations/spells.data.lua
@@ -650,6 +669,16 @@ msgstr "%1$sが<npcname>を締め付けようとして装甲に阻まれまし�
 #, lua-format
 msgid "The %s rots into nothingness in moments."
 msgstr "%sは一瞬で枯れて消えました。"
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+#: data/mods/Xedra_Evolved/enchantments.lua
+msgid "%1$s's body jets fire and heat out from the wound."
+msgstr "%1$sの傷口から炎と熱が噴き出しました。"
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+#: data/mods/Xedra_Evolved/enchantments.lua
+msgid "Flames and heat flash out from where you've been hit."
+msgstr "攻撃を受けた箇所から炎と熱が噴き出しました。"
 
 #: data/mods/Magiclysm/mutations/mutation_paths/manatouched.data.lua
 #: data/mods/Magiclysm/mutations/mutations.data.lua
@@ -859,8 +888,18 @@ msgstr "乱流"
 
 #: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "OA jumpsuit"
+msgstr "ジャンプスーツ(OA)"
+
+#: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A brown jumpsuit with OA written in big yellow block letters on the back."
 msgstr "茶色のジャンプスーツです。背面に黄色のブロック体で大きくOAと記されています。"
+
+#: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "υ jumpsuit"
+msgstr "ジャンプスーツ(υ)"
 
 #: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
@@ -869,13 +908,28 @@ msgstr "背中に白い「υ」のマークが入った黒色のジャンプス�
 
 #: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "ϴ jumpsuit"
+msgstr "ジャンプスーツ(ϴ)"
+
+#: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A black jumpsuit with white symbol \"ϴ\" on the back."
 msgstr "背中に白い「ϴ」のマークが入った黒色のジャンプスーツです。"
 
 #: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "ν jumpsuit"
+msgstr "ジャンプスーツ(ν)"
+
+#: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A black jumpsuit with white symbol \"ν\" on the back."
 msgstr "背中に白い「ν」のマークが入った黒色のジャンプスーツです。"
+
+#: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "τ jumpsuit"
+msgstr "ジャンプスーツ(τ)"
 
 #: data/mods/MindOverMatter/mod_interactions/xedra_evolved/clothes.data.lua
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
@@ -1163,8 +1217,20 @@ msgid "You finish your meditations."
 msgstr "瞑想を終えました。"
 
 #: data/mods/Xedra_Evolved/activity_types.lua
+msgid "The numpad glows green and emits a happy chirp as the door unlocks."
+msgstr "テンキーが緑色に光って成功を告げる音を鳴らし、ドアのロックが解除されました。"
+
+#: data/mods/Xedra_Evolved/activity_types.lua
+msgid "The numpad flashes while beeping angrily at you."
+msgstr "テンキーのライトが点滅し、失敗を告げる音が鳴りました。"
+
+#: data/mods/Xedra_Evolved/activity_types.lua
 msgid "pressing keys"
 msgstr "キー入力"
+
+#: data/mods/Xedra_Evolved/activity_types.lua
+msgid "As your song fades, you open your eyes to find a large growth of wood lying on the ground in front of you, separated from the tree without violence."
+msgstr "歌が消え、目を開けると、樹木の一部が何の暴力も受けずに切り離され、目の前の地面に横たわっています。"
 
 #: data/mods/Xedra_Evolved/activity_types.lua
 #: data/mods/Xedra_Evolved/nested_recipes.lua
@@ -1250,6 +1316,19 @@ msgstr "9x21mm弾"
 #: data/mods/Xedra_Evolved/ammunition_types.lua
 msgid "throwing knives"
 msgstr "投げナイフ"
+
+#: data/mods/Xedra_Evolved/ammunition_types.lua
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "bio-warhead"
+msgstr "バイオ弾"
+
+#: data/mods/Xedra_Evolved/anathema_encounters.lua
+msgid ""
+"You feel a threat closing in, more dangerous than anything you've ever faced.  Your vampiric instincts urge you to flee, as fighting them is certain to cause your death.\n"
+"RUN."
+msgstr ""
+"これまで直面したあらゆるものよりも危険な脅威が迫っているのを感じます。吸血鬼の本能が逃走を促しています。抗えば、死が待っています。\n"
+"逃げましょう。"
 
 #: data/mods/Xedra_Evolved/anathema_progression.lua
 msgid "Suddenly you feel your blood boiling and you realize a new ability."
@@ -1455,6 +1534,14 @@ msgstr "血液浄化剤を投与しました。"
 #: data/mods/Xedra_Evolved/spells/item_spells.data.lua
 msgid "You imbibed the concoction and you feel your veins flex in a warm glow."
 msgstr "調合物を摂取すると、全身の血管が暖かい光で覆われているように感じました。"
+
+#: data/mods/Xedra_Evolved/blotted_sun.lua
+msgid "The darkness you summoned fades away, clearing the sky."
+msgstr "呼び起こした闇は消え去り、空が晴れ渡りました。"
+
+#: data/mods/Xedra_Evolved/blotted_sun.lua
+msgid "Blotted Sun"
+msgstr "日蝕"
 
 #: data/mods/Xedra_Evolved/body_parts.lua
 msgid "upper right karma arm"
@@ -1986,6 +2073,47 @@ msgid "A short parchment that will supposedly teach you how to see through walls
 msgstr "壁の向こうを見通す方法を伝授する小さな羊皮紙です。"
 
 #: data/mods/Xedra_Evolved/book_of_lies.lua
+msgid "Your sight darkens as the visions overtake you!"
+msgstr "目の前が真っ暗になり、何も見えません！"
+
+#: data/mods/Xedra_Evolved/book_of_lies.lua
+msgid "You gained almost no knowledge from this session.  Maybe if you read more, you will gain more."
+msgstr "ここまで読み進めて得られた知識はほとんどありません。もっと読めば、何かが分かるかもしれません。"
+
+#: data/mods/Xedra_Evolved/book_of_lies.lua
+msgid "You gained a decent amount of knowledge from this read."
+msgstr "書物を読み進めて知識を得ました。"
+
+#: data/mods/Xedra_Evolved/book_of_lies.lua
+msgid "You bear the marks inflicted by beings that do not want you to know this much.  Not moderating your use of this book will have consequences, but what you are gaining from it might be worth the cost."
+msgstr "重要な知識の流出を好まない存在がこちらに牙を向く可能性があります。節度を守って読めば、得るものもそれなりです。しかし、代償を支払うことで、それに値するものを得られるかもしれません。"
+
+#: data/mods/Xedra_Evolved/book_of_lies.lua
+msgid "Fortunately, you lack the deductive abilities to understand this book."
+msgstr "幸いなことに、この書物を理解するだけの推理力がないようです。"
+
+#: data/mods/Xedra_Evolved/book_of_lies.lua
+msgid "Rejoice, for you have no reason to read this book anymore."
+msgstr "ありがたいことに、もうこの書物を読む理由はありません。"
+
+#: data/mods/Xedra_Evolved/book_of_lies.lua
+msgid "You begin your read, for better or worse."
+msgstr "幸か不幸か、書物を読み始めました。"
+
+#: data/mods/Xedra_Evolved/book_of_lies.lua
+msgid "Lies"
+msgid_plural "copies of Lies"
+msgstr[0] "本(学習/『嘘』)"
+
+#: data/mods/Xedra_Evolved/book_of_lies.lua
+msgid ""
+"A haphazardly-written book filled with ramblings about something it calls \"the Lies\".  You feel threatened by this book, uneasy at the thought of having it on your person, but parsing its texts could give you insight on how things truly are.\n"
+"Only the first third of the pages are filled with text, and the last written page is splattered in red."
+msgstr ""
+"いわゆる「嘘」についての取り留めもない話が綴られた、でたらめな書物です。どこか不穏で、手元に置いておくことに不安を覚えますが、深く読み込めば真実を知ることができるかもしれません。\n"
+"最初から三分の一あたりまでは文章が隙間なく書かれていますが、残りのページは全て赤く塗り潰されています。"
+
+#: data/mods/Xedra_Evolved/book_of_lies.lua
 #: data/mods/Xedra_Evolved/inherited_items/items/book_lore.lua
 msgid "Read the book."
 msgstr "本を読みます。"
@@ -2105,6 +2233,87 @@ msgstr "夢の中で、月涙鉱を使ったレシピを習得しました。"
 #: data/mods/Xedra_Evolved/changeling_dreams.lua
 msgid "You dream of the lands Under the Hill.  Though you've never been there, it calls to your spirit, reminding you of your true home.  You belong to one of the great Courts of the Fair Folk, but which one?"
 msgstr "丘のふもとの世界の夢を見ました。見覚えのない場所でしたが、心が高鳴り、故郷を思い出しました。貴族として、どの派閥に属していたのでしょうか？"
+
+#: data/mods/Xedra_Evolved/changeling_glamours.lua
+msgid "Effects are being removed"
+msgstr "効果が失われます"
+
+#: data/mods/Xedra_Evolved/changeling_glamours.lua
+msgid "You cast a spell and effects are being removed"
+msgstr "呪文を詠唱したため効果が失われます"
+
+#: data/mods/Xedra_Evolved/changeling_glamours.lua
+msgid "The glamour disguising you fades."
+msgstr "全身を覆い隠していた幻が消え去りました。"
+
+#: data/mods/Xedra_Evolved/changeling_glamours.lua
+msgid "You moved and effects are being removed"
+msgstr "移動したため効果が失われます"
+
+#: data/mods/Xedra_Evolved/changeling_glamours.lua
+msgid "You need to be among nature to disguise yourself within nature."
+msgstr "自然の中に身を隠すには、自然環境にいる必要があります。"
+
+#: data/mods/Xedra_Evolved/changeling_glamours.lua
+msgid "You wrap yourself up in a glamour."
+msgstr "全身を幻で覆い隠しました。"
+
+#: data/mods/Xedra_Evolved/changeling_glamours.lua
+msgid "Your weapon kindles into white-gold flame."
+msgstr "武器が白金の炎に包まれました。"
+
+#: data/mods/Xedra_Evolved/changeling_glamours.lua
+msgid "Fires of Bealtaine requires a weapon to affect in order to take hold."
+msgstr "ベルティンの火を起こすには、対象となるアイテムを装備する必要があります。"
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "daydreaming"
+msgstr "夢想"
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "You are a mighty sorcerer, and the power of spring has but few secrets which are unknown to you."
+msgstr "春の魔法を知り尽くしました。"
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "You are a mighty sorcerer, and the power of summer has but few secrets which are unknown to you."
+msgstr "夏の魔法を知り尽くしました。"
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "You are a mighty sorcerer, and the power of autumn has but few secrets which are unknown to you."
+msgstr "秋の魔法を知り尽くしました。"
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "You are a mighty sorcerer, and the power of winter has but few secrets which are unknown to you."
+msgstr "冬の魔法を知り尽くしました。"
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "Somehow, you researched a glamour without having enough dreamdross for it.  Please report this bug."
+msgstr "何らかの原因で、夢鉱の量が足りない状態で妖精魔法を研究しました。バグを報告してください。"
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+#, lua-format
+msgid "Your research bears fruit!  You learn the %s glamour."
+msgstr "研究が実を結びました！%sの魔法を習得しました。"
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "You don't have enough dreamdross for your research into new magicks to be effective.  You need at least <u_val:changeling_seasonal_magic_dreamdross_research_cost> scraps of dreamdross."
+msgstr "夢鉱の量が不足しており、新たな魔法を十分に研究できません。<u_val:changeling_seasonal_magic_dreamdross_research_cost>以上の夢鉱屑が必要です。"
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "You reach into the dreamdross and draw on the dreams of mortals for inspiration."
+msgstr "夢鉱に触れ、人間の夢から力を得ました。"
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "Which branch of glamour will you research?"
+msgstr "どの妖精魔法を研究しますか？"
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "You need dreamdross to extract dreamsparks!"
+msgstr "夢芒を抽出するには夢鉱が必要です！"
+
+#: data/mods/Xedra_Evolved/changeling_research.lua
+msgid "Dreamsparks are evanescent things, and to hold more would be to have them fade away."
+msgstr "夢芒は束の間のものであり、これ以上所持すると消え去ってしまいます。"
 
 #: data/mods/Xedra_Evolved/chronomancy.lua
 msgid "You gain a large amount of insight into the workings of time!"
@@ -2403,6 +2612,22 @@ msgstr "時間識の獲得メッセージを表示する。"
 #: data/mods/Xedra_Evolved/dialogue/chronomancer_insight_menu.data.lua
 msgid "Main Menu."
 msgstr "メインメニューに戻る。"
+
+#: data/mods/Xedra_Evolved/dialogue/fae_paraclesians.lua
+msgid "Boann dismissively waves a hand before you can say anything, and you are enveloped by a swirl of multicolored lights."
+msgstr "こちらが言葉を発するより早く、ボアンは話を打ち切るように手を振るいました。色とりどりの光の渦が押し寄せてきます。"
+
+#: data/mods/Xedra_Evolved/dialogue/vampire.lua
+msgid "<npc_name> thanks you for the cure and departs."
+msgstr "<npc_name>は礼を述べて立ち去りました。"
+
+#: data/mods/Xedra_Evolved/dialogue/vampire.lua
+msgid "<npc_name> reluctantly takes the cure and departs."
+msgstr "<npc_name>は渋々治療を受け、立ち去りました。"
+
+#: data/mods/Xedra_Evolved/dialogue/xedra_generic.lua
+msgid "A loud alarm sounds!"
+msgstr "[大音量のアラーム！]"
 
 #: data/mods/Xedra_Evolved/dissect.data.lua
 msgid "You search for any salvageable hardware in what's left of this monstrous ghoul."
@@ -2828,10 +3053,36 @@ msgid "Your attempts to save anything are hopeless…"
 msgstr "あなたは何一つ救うことができない..."
 
 #: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+msgid "Shape the armor you imagine, using your powers and some dreamdross ingots.  The result is unclear, and the effects are uncontrollable."
+msgstr "頭の中で思い描いた鎧を、夢鉱を使って自力で作り上げます。何ができるかは完成まで分からず、効果を選ぶこともできません。"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "dreamforged full helmet"
+msgstr "夢鉱フルヘルメット"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "dreamforged helmet"
+msgstr "夢鉱ヘルメット"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "dreamforged plate armor"
 msgid_plural "dreamforged plate armors"
 msgstr[0] "夢鉱プレートアーマー"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+msgid "dreamforged arm guards"
+msgstr "夢鉱アームガード"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+msgid "dreamforged boots"
+msgstr "夢鉱ブーツ"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+msgid "Shape the weapon you imagine, using your powers and some dreamdross ingots.  The result is unclear, and the effects are uncontrollable."
+msgstr "頭の中で思い描いた鎧を、夢鉱鋳塊を使って自力で作り上げます。何ができるかは完成まで分からず、効果を選ぶこともできません。"
 
 #: data/mods/Xedra_Evolved/dreamforged_recipes.lua
 #: data/mods/Xedra_Evolved/inherited_items/items/melee.lua
@@ -2864,6 +3115,10 @@ msgid_plural "dreamforged halberds"
 msgstr[0] "夢鉱ハルバード"
 
 #: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+msgid "dreamforged glaive"
+msgstr "夢鉱グレイブ"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
 #: data/mods/Xedra_Evolved/items/melee.data.lua
 msgid "dreamforged naginata"
 msgid_plural "dreamforged naginata"
@@ -2894,6 +3149,10 @@ msgid_plural "dreamforged arming swords"
 msgstr[0] "夢鉱アーミングソード"
 
 #: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+msgid "dreamforged broadsword"
+msgstr "夢鉱ブロードソード"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
 #: data/mods/Xedra_Evolved/inherited_items/items/melee.lua
 msgid "dreamforged battle axe"
 msgid_plural "dreamforged battle axes"
@@ -2904,6 +3163,10 @@ msgstr[0] "夢鉱バトルアックス"
 msgid "dreamforged katana"
 msgid_plural "dreamforged katana"
 msgstr[0] "夢鉱刀"
+
+#: data/mods/Xedra_Evolved/dreamforged_recipes.lua
+msgid "dreamforged combat knife"
+msgstr "夢鉱コンバットナイフ"
 
 #: data/mods/Xedra_Evolved/dreamforged_recipes.lua
 #: data/mods/Xedra_Evolved/inherited_items/items/melee.lua
@@ -6297,11 +6560,39 @@ msgid "You can still faintly taste that cloudy fruit.  Any cloudy fruit you migh
 msgstr "まだかすかに混濁したフルーツの味が口内に残っています。後味が消える前に再び同じフルーツを食べても何の効果もありません。"
 
 #: data/mods/Xedra_Evolved/enchantments.lua
+msgid "Charm of Spring"
+msgstr "春の守り"
+
+#: data/mods/Xedra_Evolved/enchantments.lua
+msgid "You are wearing equipment that helps handle harsh climates and protects from damaging cold."
+msgstr "過酷な温度に適応し、邪悪な冷気から身を守るアイテムを着用しています。"
+
+#: data/mods/Xedra_Evolved/enchantments.lua
+msgid "Absolute best friend"
+msgstr "最高の仲間"
+
+#: data/mods/Xedra_Evolved/enchantments.lua
+msgid "This person considers you their absolute best friend, the best person in the entire world."
+msgstr "あなたのことを世界で最も信頼できる仲間だと思っています。"
+
+#: data/mods/Xedra_Evolved/enchantments.lua
 #: data/mods/Xedra_Evolved/mapgen/start_locations.data.lua
 #: data/mods/Xedra_Evolved/mutation_categories.lua
 #: data/mods/Xedra_Evolved/mutations/mutation_thresh.data.lua
 msgid "Salamander"
 msgstr "サラマンダー"
+
+#: data/mods/Xedra_Evolved/enchantments.lua
+msgid "Your Fire Elemental abilities grant you good resistance to temperature conditions and heat damage.  Also your body emits streams of heat into anyone who attack you."
+msgstr "ファイアエレメンタルの能力によって、温度と熱ダメージに対する優れた耐性が付与されます。更に、攻撃を受けると熱を放出して反撃します。"
+
+#: data/mods/Xedra_Evolved/enchantments.lua
+msgid "Salamonstrous"
+msgstr "サラマンダーの炎"
+
+#: data/mods/Xedra_Evolved/enchantments.lua
+msgid "Your cloud skin grant you good resistance to temperature conditions.  Also your hands emit a small amount of electricity, increasing your damage in melee."
+msgstr "雲の皮膚の変異によって、温度に対する優れた耐性が付与されます。更に、手から弱い電撃を放出し、近接攻撃による与ダメージが増加します。"
 
 #: data/mods/Xedra_Evolved/enchantments.lua
 #: data/mods/Xedra_Evolved/items/armor/integrated.data.lua
@@ -6310,10 +6601,30 @@ msgid_plural "cloud skin"
 msgstr[0] "雲の皮膚"
 
 #: data/mods/Xedra_Evolved/enchantments.lua
+msgid "Your storm skin grant you good resistance to temperature conditions.  Also your hands emit a moderate amount of electricity, increasing your damage in melee."
+msgstr "嵐の皮膚の変異によって、温度に対する優れた耐性が付与されます。更に、手から電撃を放出し、近接攻撃による与ダメージが増加します。"
+
+#: data/mods/Xedra_Evolved/enchantments.lua
 #: data/mods/Xedra_Evolved/items/armor/integrated.data.lua
 msgid "storm skin"
 msgid_plural "storm skin"
 msgstr[0] "嵐の皮膚"
+
+#: data/mods/Xedra_Evolved/enchantments_character_state.lua
+msgid "Calm or Bored"
+msgstr "退屈な平穏"
+
+#: data/mods/Xedra_Evolved/enchantments_character_state.lua
+msgid "Your mood is stable and stilled.  Your ability to regenerate mana is nonexistent."
+msgstr "気分が安定し、凪いでいます。マナを回復する力が湧きません。"
+
+#: data/mods/Xedra_Evolved/enchantments_character_state.lua
+msgid "Passionate"
+msgstr "熱情"
+
+#: data/mods/Xedra_Evolved/enchantments_character_state.lua
+msgid "You can feel your emotions filling your reservoirs of magickal energy."
+msgstr "感情がマナを溢れさせました。"
 
 #: data/mods/Xedra_Evolved/factions.lua
 msgid "Vampire Hunters"
@@ -8073,6 +8384,44 @@ msgstr "ドリームイーターとしての潜在能力が高まっています
 msgid "You feel your Dreamer potential grow!"
 msgstr "ドリーマーとしての潜在能力が高まっています！"
 
+#: data/mods/Xedra_Evolved/heartvine_communion.lua
+msgid "The twitching of your heartvines subsides.  You have unlocked new gifts of nature."
+msgstr "宿り蔦の震えが止まり、新たな自然の力を解放しました。"
+
+#: data/mods/Xedra_Evolved/heartvine_communion.lua
+msgid ""
+"You feel the heartvines extending themselves into your arms, coiling and lurking near your wrists.  With a moment's concentration, you could extend part of them into a whip and scourge the blood-drinkers with it, and in doing so, feed your heartvines.  Call them forth and rid the world of the vampiric scourge.\n"
+"\n"
+"Kills with the heartwhip will empower your heartvines; enough kills and further gifts will be revealed to you."
+msgstr ""
+"宿り蔦が腕まで伸び、手首のあたりに巻き付いて潜んでいる気配を感じます。少し集中すれば、その一部を鞭のように伸ばし、吸血鬼共を打ち据えることができそうです。この攻撃は宿り蔦に活力を与ます。鞭を生み出し、吸血鬼の災厄をこの世界から消し去りましょう。\n"
+"\n"
+"宿り蔦の鞭で敵を倒すことで、宿り鞭に活力を与えられます。十分な量の敵を倒せば、更なる力を授かることができます。"
+
+#: data/mods/Xedra_Evolved/heartvine_communion.lua
+msgid "You've reached the pinnacle of druidic powers.  Now the blood-drinkers will tremble."
+msgstr "ドルイドの魔法を極めました。吸血鬼共もきっと震え上がっていることでしょう。"
+
+#: data/mods/Xedra_Evolved/heartvine_communion.lua
+msgid "Your heartvine is not ready to grow.  You must water it with vampire blood."
+msgstr "宿り蔦の生長の準備が整っていません。吸血鬼の血で活力を与えましょう。"
+
+#: data/mods/Xedra_Evolved/heartvine_communion.lua
+msgid "You must commune with nature in the wild places.  Seek the depths of the sylvan wilderness."
+msgstr "自然に囲まれた場所で実行する必要があります。森の奥深くへ向かいましょう。"
+
+#: data/mods/Xedra_Evolved/heartvine_communion.lua
+msgid "communing with nature"
+msgstr "自然との交信"
+
+#: data/mods/Xedra_Evolved/heartvine_communion.lua
+msgid "heartvine communion"
+msgstr "宿り蔦の生長"
+
+#: data/mods/Xedra_Evolved/heartvine_communion.lua
+msgid "Your heartvine has drunk up enough vampire blood that it is ready to grant you a new gift.  Seek out the wild places to allow it to grow."
+msgstr "吸血鬼の血によって宿り蔦が十分な活力を蓄え、新たな力を授かる準備が整いました。自然の地形を探し、宿り蔦を生長させましょう。"
+
 #: data/mods/Xedra_Evolved/hedge_magic_squares.lua
 msgid "A piece of paper.  A magic square is carefully written on it."
 msgstr "魔法陣が丁寧に書き込まれた一枚の紙です。"
@@ -9407,6 +9756,139 @@ msgstr[0] "内蔵型吸血鬼血液タンク"
 msgid "Internal tank for vampire blood power generator bionic."
 msgstr "吸血鬼の血液を燃料にして発電するCBM用の内蔵型タンクです。"
 
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+#: data/mods/Xedra_Evolved/item_enchantments.lua
+msgid "You sense fae here."
+msgstr "妖精の気配を感じます。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You detect a vampire here."
+msgstr "この位置に吸血鬼の存在を察知しました。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense a sorcerer here."
+msgstr "この位置に魔法使いがいる気がします。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense one of the vampires' servants here."
+msgstr "この位置で吸血鬼の手下の存在を感じました。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense a vampire here."
+msgstr "この位置で吸血鬼の存在を感じました。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You can smell something bleeding here."
+msgstr "この位置から流血の匂いがします。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense one of the creatures of the night."
+msgstr "夜の子らの存在を感じます。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense a human here."
+msgstr "この位置で人間の気配を感じました。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "Intruder!"
+msgstr "侵入者！"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You smell the scent of a human."
+msgstr "人間の匂いがします。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You smell something long-dead."
+msgstr "新鮮ではない死体の匂いがします。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You smell a wild animal."
+msgstr "野生動物の匂いがします。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You smell the dull smell of a mutated bug."
+msgstr "変異した虫の匂いがします。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You smell something strange."
+msgstr "何か妙な匂いがします。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense a creature of Faerie."
+msgstr "妖精の存在を感じています。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense an alien being."
+msgstr "未知の生命体の存在を感じています。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense an otherworldly horror."
+msgstr "異界の怪物の存在を感じています。"
+
+#: data/mods/Xedra_Evolved/inline_special_vision.lua
+msgid "You sense one of the blood-drinkers or their minions."
+msgstr "血を吸う怪物、またはその手下の存在を感じています。"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "You reach the limit of what can be done at this level.  It is time to move forward."
+msgstr "このレベルでできることの限界に達しました。今こそ前に進むときです。"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "novice research"
+msgstr "研究(初級)"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "Research the unknown parts of your powers, brainstorm the ways to use them."
+msgstr "自分自身に秘められた未知の力を研究し、使い道を試行錯誤します。"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "intermediate research"
+msgstr "研究(中級)"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "difficult research"
+msgstr "研究(上級)"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "bionic research"
+msgstr "CBM研究"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "Research how to create devices that are contained within the body."
+msgstr "肉体に埋め込むデバイスを開発する方法について研究します。"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "novice energy research"
+msgstr "エネルギー研究(初級)"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "Research an innovative ways to generate and use energy."
+msgstr "革新的なエネルギー生成法と利用法を研究します。"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "intermediate energy research"
+msgstr "エネルギー研究(中級)"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "difficult energy research"
+msgstr "エネルギー研究(上級)"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "intelligent agent research"
+msgstr "自律知能研究"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "Research a practical approaches to use different intelligent agents as a tool or weapon."
+msgstr "自律知性を道具や武器として使うための実用的なアプローチを研究します。"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "dimensionalism research"
+msgstr "次元学研究"
+
+#: data/mods/Xedra_Evolved/inventor_research.lua
+msgid "Research practical methods of using netherium based physics."
+msgstr "異次元の物理現象を活用する方法について研究します。"
+
 #: data/mods/Xedra_Evolved/items/alchemy.data.lua
 msgid "Bored, the blackout rage drink"
 msgid_plural "Bored, the blackout rage drink"
@@ -9634,8 +10116,16 @@ msgid "While looking in a mirror, Faewild and Dreamdross are ground to dust.  Th
 msgstr "鏡を見ながら、妖精の粉と夢鉱を混ぜて粉々に砕きます。その粉末に妖精の肉体の一部、少量の妖精と人間の血を加えて更によく混ぜます。そうして出来上がったのが、磁器を溶かしたような滑らかな混合液です。"
 
 #: data/mods/Xedra_Evolved/items/ammo.data.lua
+msgid "moon tears fastener"
+msgstr "月涙鉱の留め具"
+
+#: data/mods/Xedra_Evolved/items/ammo.data.lua
 msgid "A pin-shaped piece of moon tears and dreamdross.  It can be used to repair items made of moon tears."
 msgstr "月涙鉱と夢鉱でできた、ピン型の留め具です。月涙鉱製のアイテムの修理に仕えます。"
+
+#: data/mods/Xedra_Evolved/items/ammo.data.lua
+msgid "moon tear chain link"
+msgstr "チェーンリンク(月涙鉱)"
 
 #: data/mods/Xedra_Evolved/items/ammo.data.lua
 msgid "Small metal rings, suitable for constructing chainmail, made from moon tears."
@@ -9655,12 +10145,24 @@ msgid "Charged ether pulled out of the void between all things."
 msgstr "万物の空隙から取り出されたエーテルです。"
 
 #: data/mods/Xedra_Evolved/items/ammo.data.lua
+msgid "elastic sinew"
+msgstr "弾性腱"
+
+#: data/mods/Xedra_Evolved/items/ammo.data.lua
 msgid "An extremely elastic sinew cut from a corpse, usable as a makeshift slinky."
 msgstr "死体から採取した、糸として代用できる伸縮自在の腱です。"
 
 #: data/mods/Xedra_Evolved/items/ammo.data.lua
+msgid "springy sinew"
+msgstr "バネ状腱"
+
+#: data/mods/Xedra_Evolved/items/ammo.data.lua
 msgid "An tightly wound sinew cut from a corpse, usable as thread."
 msgstr "死体から採取した、糸として使えるきつく巻かれた腱です。"
+
+#: data/mods/Xedra_Evolved/items/ammo.data.lua
+msgid "underdeveloped sinew"
+msgstr "細い腱"
 
 #: data/mods/Xedra_Evolved/items/ammo.data.lua
 msgid "An short and tightly elastic sinew cut from a corpse, usable as thread."
@@ -9698,28 +10200,56 @@ msgid "A hefty pair of fae fur-lined pants."
 msgstr "裏地に妖魔由来の毛皮を用いた丈夫なズボンです。"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "glimmer fur cloak"
+msgstr "光輝クローク"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A heavy glimmer fur cloak meant to be thrown over your body.  The shimmering nature of the fur made these garments coveted before the Cataclysm."
 msgstr "きらめく毛皮で作られた重厚な外套です。光り輝く毛皮は大変動以前から珍重されていました。"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "glimmer fur coat"
+msgstr "光輝コート"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A glimmer fur coat with a couple small pockets.  Extremely warm and very rare before the Cataclysm."
 msgstr "2つの小さなポケットが付いた光輝毛皮製のコートです。非常に暖かく、大変動以前から珍重されていました。"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "glimmer fur trenchcoat"
+msgstr "光輝トレンチコート"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A thick glimmer fur trenchcoat, lined with pockets.  Great for storage."
 msgstr "厚手の光輝毛皮製トレンチコートです。複数のポケットが付いており、収納力に優れています。"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "sleeveless glimmer fur trenchcoat"
+msgstr "光輝袖無しトレンチコート"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A thick glimmer fur trenchcoat without sleeves, leaving your arms unencumbered.  Has plenty of storage space due to its many pockets."
 msgstr "袖がない厚手の光輝毛皮製トレンチコートです。ポケットが多く、物をたくさん収納できます。"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "glimmer fur duster"
+msgstr "光輝ダスターコート"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A thick glimmer fur full-length duster.  Has many pockets for storage.  Shimmers in direct sunlight and would have been fancy clothing prior to the Cataclysm."
 msgstr "厚手の光輝毛皮で作った、全身を覆うダスターコートです。収納用にたくさんのポケットが付いています。直射日光に当たるとキラキラと輝き、大変動以前から豪華な衣装として扱われていました。"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "sleeveless glimmer fur duster"
+msgstr "光輝袖無しダスターコート"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A thick glimmer fur full-length duster without sleeves, leaving your arms unencumbered.  Has plenty of storage space due to its many pockets."
 msgstr "丈が長く袖がない、厚手の光輝毛皮製ダスターコートです。ポケットが多く、物をたくさん収納できます。"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "gossamer gambeson"
+msgstr "薄衣のギャンベソン"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A padded greatcoat assembled by quilting gossamer and stuffing the layers with more scraps of gossamer.  It shimmers in a soft rainbow of colors."
@@ -9733,6 +10263,10 @@ msgstr[0] "薄衣のアーミングパンツ"
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "Thick pants made of gossamer, meant to be worn alongside a gambeson under or without armor.  Stylish and as comfortable as armor can be."
 msgstr "装甲の下、あるいはギャンベソンと共に着用するように作られた、厚みのある薄衣のズボンです。お洒落かつ快適な鎧として活躍します。"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "gossamer gambeson coif"
+msgstr "薄衣のギャンベソンコイフ"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A gossamer coif with neck and forehead protection.  Resting on your shoulders, it serves as padding for a helmet.  The sort of thing a fae knight guarding a crossroads would wear when challenging travelers to duels."
@@ -9774,6 +10308,10 @@ msgid "Moon tears chainmail gloves that fully enclose the hand."
 msgstr "手をすっぽりと包み込む、月涙鉱製チェーンメイルグローブです。"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "moon tears chainmail coif"
+msgstr "チェーンメイルコイフ(月涙鉱)"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A fine moon tears chainmail hood.  Can be worn comfortably under helmets."
 msgstr "月涙鉱製チェーンメイルで作られたフードです。ヘルメットの下に快適に着用できます。"
 
@@ -9795,16 +10333,32 @@ msgid "Moon tears chainmail leggings for the smallest of pooka.  Their straps ke
 msgstr "プーカ以外には着こなせないほど小さな、月涙鉱製チェーンメイルで作られた脚部装甲です。固定用のストラップが付いており、つま先とかかと部分が開いているため、足に着用するアイテムと併用できます。"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "moon tears chainmail hauberk"
+msgstr "チェーンメイルホーバーク(月涙鉱)"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A fully customized high steel chainmail outfit, leaving the head uncovered.  Combine with a gambeson or other padded layer for optimal protection."
 msgstr "高炭素鋼製チェーンメイルでできた、頭部以外を覆う手製の防具です。ギャンベソンなどの厚い衣服と組み合わせれば、肉体を守る効果は更に高まります。"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "moon tears chainmail armor"
+msgstr "チェーンメイルアーマー(月涙鉱)"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A fully customized moon tears chainmail suit.  Combine with a gambeson or other padded layer for optimal protection."
 msgstr "月涙鉱製チェーンメイルで作られた防具です。ギャンベソンなどの厚い衣服と組み合わせれば、肉体を守る効果は更に高まります。"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "moon tears chainmail vest"
+msgstr "チェーンメイルベスト(月涙鉱)"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A customized moon tears chainmail vest.  It's a sleeveless piece of chainmail with small straps designed to better distribute the weight."
 msgstr "月涙鉱製チェーンメイルで作られたベストです。細いストラップでチェーンメイルスリーブを接合し、鎧の重量を上手く分散します。"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "troll armor"
+msgstr "トロールの鎧"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "An enormous suit of plate armor once worn by a troll, made of moon's tears almost 15 mm thick.  This would make you a walking tank, if you can move in it."
@@ -9820,6 +10374,10 @@ msgid "A pair of gigantic gauntlets with mail links of moon's tears protecting t
 msgstr "指と掌を月涙鉱のチェーンメイルで守っている、手の甲と手首を覆う巨大なガントレットです。片腕分だけで子供一人がすっぽり収まりそうな大きさがあります。"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "troll helm"
+msgstr "トロールの兜"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "Similar to a type of helmet that was developed in the late 15th century, but on a much larger scale.  It includes a bevor to protect the neck, if your neck is as thick as a tree trunk."
 msgstr "15世紀後半に搭乗された兜の一種に似ていますが、通常のものより遥かに大きなサイズです。木の幹のように太い首も保護するベフォーアが備わっています。"
 
@@ -9833,8 +10391,16 @@ msgid "A pair of greaves made of shimmering fabric sandwiched between alternatin
 msgstr "きらめく布地を月涙鉱で挟んだ、巨人サイズのグリーブです。"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "dreamforged ballistic plate"
+msgstr "防弾プレート(夢鉱)"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "Manually forged ballistic plate, made to fit the common ballistic plate.  Probably not as good as steel one, but lightweight, and additionally hardened with magic."
 msgstr "一般的な防弾ベスト用プレートと同じ規格の、夢鉱を鍛造して作ったプレートです。軽量で、鋼鉄製のものには及びませんが魔法によって防御力が向上しています。"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "small dreamforged ballistic plate"
+msgstr "小型防弾プレート(夢鉱)"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "Manually forged ballistic plate, made to fit the common ballistic plate.  Probably not as good as steel one, but lightweight, and additionally hardened with magic.  Smaller in size, and can fit a side pocket of plate carrier."
@@ -9970,8 +10536,16 @@ msgid "A old-fashioned padded coat with deep pockets.  As you touch it, you feel
 msgstr "深いポケットが付いた、中綿入りの古びたコートです。触れるだけで、このコートを着ていればいつでもどこでも寝られそうだと感じます。"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "trenchcoat, aramid"
+msgstr "アラミドトレンチコート"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A trenchoat made of aramid fibers to provide level 1 stab/cut protection up to 24 joules.  Lots of pockets and low profile."
 msgstr "最大24ジュールの刺突、切創エネルギーに対してレベル1の防刃性能を備えた、アラミド繊維製のトレンチコートです。生地は薄手で多数のポケットが付いています。"
+
+#: data/mods/Xedra_Evolved/items/armor/armor.data.lua
+msgid "blazer, aramid"
+msgstr "アラミドブレザー"
 
 #: data/mods/Xedra_Evolved/items/armor/armor.data.lua
 msgid "A professional-looking wool blazer.  It's made of aramid fibers to provide Level 1 cut/stab resistance up to 24 joules."
@@ -10022,6 +10596,10 @@ msgstr[0] "イージスの礼服"
 msgid "banner of thunderous rush"
 msgid_plural "banners of thunderous rush"
 msgstr[0] "軍旗(雷嵐)"
+
+#: data/mods/Xedra_Evolved/items/armor/headgear.data.lua
+msgid "phrygian cap"
+msgstr "フリジア帽"
 
 #: data/mods/Xedra_Evolved/items/armor/headgear.data.lua
 msgid "A soft conical hat with the apex bent over.  Commonly worn in antiquity by various cultures in Eastern Europe and Anatolia.  It later signified freedom in both the American and French Revolutions."
@@ -10088,6 +10666,10 @@ msgstr[0] "岩の拳"
 #: data/mods/Xedra_Evolved/items/armor/integrated.data.lua
 msgid "Your stone-like skin means your hands hit like hammers, and can be used like hammers as well."
 msgstr "石のように硬い皮膚を活かし、ハンマーのように敵を殴ります。拳を道具のハンマーの代わりにすることもできます。"
+
+#: data/mods/Xedra_Evolved/items/armor/integrated.data.lua
+msgid "vegetal cuticle"
+msgstr "植物質の表皮"
 
 #: data/mods/Xedra_Evolved/items/armor/integrated.data.lua
 msgid "A pliable but hefty layer of living plant matter impregnated with various waxy polymers."
@@ -10427,32 +11009,64 @@ msgid "Tasty meat that has been heavily smoked for preservation.  It could be fu
 msgstr "長期保存のためにしっかりと燻製した肉です。更に燻製して完全に脱水することも可能です。"
 
 #: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "omnivore stomach"
+msgstr "雑食動物の胃"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
 msgid "The stomach of an omnivorous creature.  It is surprisingly durable."
 msgstr "雑食性の動物の胃袋です。耐久性に優れています。"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "ruminant stomach"
+msgstr "反芻動物の胃"
 
 #: data/mods/Xedra_Evolved/items/carnivore.data.lua
 msgid "The four stomachs of a grazing creature.  It is surprisingly durable."
 msgstr "草食動物の四つ連なった胃袋です。耐久性に優れています。"
 
 #: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "herbivore stomach"
+msgstr "草食動物の胃"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
 msgid "The stomach of a herbivore.  It is surprisingly durable."
 msgstr "草食動物の胃袋です。耐久性に優れています。"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "carnivore stomach"
+msgstr "肉食動物の胃"
 
 #: data/mods/Xedra_Evolved/items/carnivore.data.lua
 msgid "The stomach of an carnivorous creature.  It is surprisingly durable."
 msgstr "肉食動物の胃袋です。耐久性に優れています。"
 
 #: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "small carnivore stomach"
+msgstr "小型肉食動物の胃"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
 msgid "The stomach of a small carnivorous creature.  It is surprisingly durable."
 msgstr "小さな肉食動物の胃袋です。耐久性に優れています。"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "small omnivore stomach"
+msgstr "小型雑食動物の胃"
 
 #: data/mods/Xedra_Evolved/items/carnivore.data.lua
 msgid "The stomach of a small omnivorous creature.  It is surprisingly durable."
 msgstr "小さな雑食性の動物の胃袋です。耐久性に優れています。"
 
 #: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "small herbivore stomach"
+msgstr "小型草食動物の胃"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
 msgid "The stomach of a small herbivore.  It is surprisingly durable."
 msgstr "小さな草食動物の胃袋です。耐久性に優れています。"
+
+#: data/mods/Xedra_Evolved/items/carnivore.data.lua
+msgid "ant stomach"
+msgstr "アリの胃"
 
 #: data/mods/Xedra_Evolved/items/carnivore.data.lua
 msgid "The two stomachs of a giant ant.  One stomach is for digestion and one stomach is for storing food for the colony."
@@ -10517,6 +11131,10 @@ msgid_plural "Datacores: Mi-go Weakpoints"
 msgstr[0] "データコア: ミ＝ゴ弱点看破"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "slightly off t-shirt"
+msgstr "Tシャツ(歪)"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A short-sleeved cotton tee featuring a uniquely odd design that sets it apart from any you've seen before."
 msgstr "今までに見たこともない独特の奇抜なデザインが特徴的な、綿製の半袖Tシャツです。"
 
@@ -10530,36 +11148,72 @@ msgid "A pink t-shirt with seven ominous figures in bridal wear facing towards s
 msgstr "ピンク色の生地にデザインがプリントされたTシャツです。ブライダルウェアに身を包んだ不気味な7人分の人影が、容貌が全て同じ7人の男性と対峙しています。男性たちの目からは涙が流れています。"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "Sawzall the Musical t-shirt"
+msgstr "Tシャツ(ｿｰｻﾞﾙ･ｻﾞ･ﾐｭｰｼﾞｶﾙ)"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A shirt that says Sawzall the Musical in bold letters, over a giant Sawzall tool."
 msgstr "巨大なノコギリ型工具の上に、ソーザル・ザ・ミュージカルと太字で書かれたTシャツです。"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "go t-shirt"
+msgstr "Tシャツ(碁)"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "This t-shirt displays a picture of a man standing behind a go table, the text is using an unfamiliar alphabet.  His features seem subtly off."
 msgstr "碁盤の前に立つ男がプリントされたTシャツです。見慣れない文字のようなものが書かれており、男の姿にもどこか違和感があります。"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "Tachli t-shirt"
+msgstr "Tシャツ(ﾀｸﾘ)"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A short-sleeved cotton shirt with the logo of a Tachli team printed on its front and back.  It looks like it might be a violent sport."
 msgstr "綿製の半袖シャツです。正面と背面にタクリのチームのロゴがプリントされています。よく分かりませんが、暴力的なスポーツのような気がします。"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "rollerball t-shirt"
+msgstr "Tシャツ(ﾛｰﾗｰﾎﾞｰﾙ)"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A short-sleeved cotton shirt with the logo of a rollerball team, whatever that is, printed on its front and back."
 msgstr "綿製の半袖シャツです。正面と背面に、それが何かは分かりませんが、ローラーボールのチームのロゴがプリントされています。"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "sunnyvale t-shirt"
+msgstr "Tシャツ(ｻﾆｰﾍﾞｰﾙ)"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "This t-shirt displays a purple sun rising over a town that looks like it came out of a Doctor Seuss book."
 msgstr "ドクター・スースの絵本から飛び出してきたような街の上に紫色の太陽が昇っているデザインのTシャツです。"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "CSA t-shirt"
+msgstr "Tシャツ(CSA)"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A short-sleeved cotton shirt with a globe at the bottom with a C above the globe with an S to the left and A to the right.  The background is like a flag with the top left being the corner of a black triangle and the bottom right is a red triangle.  They meet in the middle with the globe."
 msgstr "綿製の半袖シャツです。下部に地球儀が描かれ、その上にC、左側にS、右側にAの文字が書いてあります。背景は、地球儀の中央で斜めに二分割するように、左上は黒、右下は赤で塗られた旗のようなものが描いてあります。"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer tunic"
+msgstr "薄衣のチュニック"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A simple garment made of gossamer.  It's very light, and the fabric shimmers in a rainbow of colors in the sunlight."
 msgstr "薄衣で作られたシンプルな装束です。非常に軽く、太陽の光を浴びると生地が虹色に輝きます。"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "sleeveless gossamer tunic"
+msgstr "薄衣の袖無しチュニック"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A simple, sleeveless garment made of gossamer.  It's very light, and the fabric shimmers in a rainbow of colors in the sunlight."
 msgstr "薄衣で作られた袖のないシンプルな装束です。非常に軽く、太陽の光を浴びると生地が虹色に輝きます。"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer doublet"
+msgstr "薄衣のダブレット"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A thick overshirt of gossamer, shimmering in a rainbow of colors.  This would have made you the king of the Renn Faire."
@@ -10575,16 +11229,32 @@ msgid "A gossamer dress, shimmering in a mix of rainbow colors."
 msgstr "虹色にきらめく薄衣のドレスです。"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer evening gown"
+msgstr "薄衣のイブニングドレス"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A full-length gossamer gown, like a waterfall of coruscating light."
 msgstr "光の滝のように見える、丈の長い薄衣のガウンです。"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer cloak"
+msgstr "薄衣のクローク"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A gossamer cloak meant to be thrown over your body.  It looks like ripples of multicolored light when worn."
 msgstr "羽織って着用する薄衣で作られた外套です。ひるがえすと色とりどりの光の波紋が広がります。"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer jacket"
+msgstr "薄衣のジャケット"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A thin gossamer jacket.  Despite its lack of heft, its surprisingly warm."
 msgstr "薄衣で作られた薄手のジャケットです。ほとんど重さを感じませんが、驚くほど暖かいです。"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer robe"
+msgstr "薄衣のローブ"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A flowing gossamer robe, like a waterfall of light.  There are a surprising amount of pockets cunningly hidden in the iridescent folds."
@@ -10598,6 +11268,10 @@ msgstr[0] "薄衣のグローブ"
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A pair of gossamer gloves."
 msgstr "薄衣で作られたグローブです。"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "gossamer breechcloth"
+msgstr "薄衣の腰布"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A gossamer covering for your loins, for when you want to feel like you're wearing moonbeams."
@@ -10630,6 +11304,10 @@ msgstr[0] "薄衣のスカート"
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A loose gossamer skirt, like a waterfall of light."
 msgstr "光の滝のように見える、ゆったりとした薄衣のスカートです。"
+
+#: data/mods/Xedra_Evolved/items/clothes.data.lua
+msgid "long gossamer skirt"
+msgstr "薄衣のロングスカート"
 
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A long gossamer skirt that shimmers like a woven rainbow.  It's warmer and more fashionable than a shorter gossamer skirt."
@@ -10671,6 +11349,10 @@ msgstr[0] "新緑のクローク"
 #: data/mods/Xedra_Evolved/items/clothes.data.lua
 msgid "A heavy cloak made of living leaves with long twigs and branches connecting them, meant to be thrown over your body."
 msgstr "瑞々しい葉とそれらを繋ぐ長い細枝でできた、重い外套です。胴に羽織って着用します。"
+
+#: data/mods/Xedra_Evolved/items/cold_iron.data.lua
+msgid "cold iron ingot"
+msgstr "冷鉄鋳塊"
 
 #: data/mods/Xedra_Evolved/items/cold_iron.data.lua
 msgid "A five-liter ingot of solid cold iron."
@@ -10747,6 +11429,10 @@ msgstr[0] "ゴブリンフルーツ(清涼)"
 #: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
 msgid "This dark purple goblin fruit has an overpowering minty smell.  The smell even escapes sealed containers."
 msgstr "濃い紫色のゴブリンフルーツです。ミントの香りがプンプン漂っており、容器に密閉しても匂いが漏れ出します。"
+
+#: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
+msgid "cubic goblin fruit"
+msgstr "ゴブリンフルーツ(箱型)"
 
 #: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
 msgid "This pale blue goblin fruit is a cube, and the edges are fine enough to leave a line in your thumb when you press on them.  It smells incredibly sour."
@@ -10879,6 +11565,10 @@ msgid "This goblin fruit is hard to perceive.  You think it's black, you believe
 msgstr "目立たないゴブリンフルーツです。小さな黒色の果実がここにあることは確かですが、視界から外れた瞬間にフルーツの詳細な記憶が記憶から抜け落ちてしまいます。"
 
 #: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
+msgid "heavy goblin fruit"
+msgstr "ゴブリンフルーツ(過重)"
+
+#: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
 msgid "This green goblin fruit is much heavier than it should be.  Its scent is heavy, pressing down your nose and throat as you smell it."
 msgstr "想像よりずっと重い、緑色のゴブリンフルーツです。嗅ぐと濃厚な香りが鼻と喉を満たします。"
 
@@ -10991,8 +11681,16 @@ msgid "This dark red half-liquid fruit fills you with dread and sadness as it en
 msgstr "濃い赤色のスライム状のフルーツです。分裂しようとして失敗し続けており、見ていると恐怖と悲しみの感情が沸き起こります。食べられたがっているような気はしますが、食べて利点があるかは分かりません。"
 
 #: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
+msgid "patchwork goblin fruit"
+msgstr "ゴブリンフルーツ(継接)"
+
+#: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
 msgid "This fruit is closer to an art project than to a fruit.  Numerous stitches hold together red-tinted parts of many different fruits so tightly it acts as a single, consistent whole."
 msgstr "フルーツというよりもアート作品のような外見です。赤みがかった様々な形状が縫い目によって繋ぎ合わされ、一つのフルーツを形作っています。"
+
+#: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
+msgid "pristine goblin fruit"
+msgstr "ゴブリンフルーツ(清純)"
 
 #: data/mods/Xedra_Evolved/items/comestibles/goblin_fruits.data.lua
 msgid "This fruit has a perfectly unblemished surface that cannot be tarnished or dirtied, no matter what happens to it."
@@ -11212,16 +11910,32 @@ msgid "Dense clusters of edible red berries grow enormously during autumn, but t
 msgstr "秋に収穫できる、食用の赤い果実がたっぷり実った房です。ただし、種にはシアン化物が含まれているので、吐き出すようにしましょう。酸味が強すぎてあまり美味しくないため、大抵はジャムやゼリーなどに加工されます。"
 
 #: data/mods/Xedra_Evolved/items/comestibles/raw_fruit.data.lua
+msgid "fig"
+msgstr "イチジク"
+
+#: data/mods/Xedra_Evolved/items/comestibles/raw_fruit.data.lua
 msgid "Figs are a unique fruit resembling a teardrop.  They're about the size of your thumb, filled with hundreds of tiny seeds, and have an edible purple or green peel.  The flesh of the fruit is pink and has a mild, sweet taste.  The scientific name for the fig is Ficus carica."
 msgstr "涙滴型のユニークな果物です。紫色や緑色をした親指ほどの果実は食べることができ、中には数百粒の小さな種が詰まっています。果肉はピンク色で、甘く優しい味わいです。樹木の学名はフィカス・カリカです。"
+
+#: data/mods/Xedra_Evolved/items/components.data.lua
+msgid "dreamforged nail"
+msgstr "夢鉱釘"
 
 #: data/mods/Xedra_Evolved/items/components.data.lua
 msgid "A pin-shaped piece of steel.  It can be used to construct various things with a hammer.  Forged from dreamdross, which makes it much lighter.  They do curse and scream at you in an eldritch tongue while you hammer them in and sometimes refuse to be used in specific purposes."
 msgstr "針状に尖った金属部品です。これとハンマーがあれば様々なものを作れます。夢鉱から鍛造されているため、非常に軽量です。ハンマーで叩くと呪いの言葉を吐き、特定の用途で使われるのを拒むこともあります。"
 
 #: data/mods/Xedra_Evolved/items/containers.data.lua
+msgid "blood bank"
+msgstr "血液貯蔵瓶"
+
+#: data/mods/Xedra_Evolved/items/containers.data.lua
 msgid "A large moon tear canteen.  It radiates the cold of the grave and smells strongly of blood.  Any blood stored inside is protected from spoilage by some kind of fae enchantment."
 msgstr "月涙鉱でできた大きな便です。墓場の冷気を放ち、血の香りを漂わせています。内部に保存されている血液は、何らかの魔法によって腐敗しないように保護されています。"
+
+#: data/mods/Xedra_Evolved/items/containers.data.lua
+msgid "blood camel"
+msgstr "血液貯蔵タンク"
 
 #: data/mods/Xedra_Evolved/items/containers.data.lua
 msgid "A slim and lightweight insulated moon tear bladder worn on the back or within a hydration pouch in a backpack.  Perfect for the renfield on the go.  It has a large pocket and a capped mouth for filling with blood, with a hose that allows the wearer to drink hands-free.  Any blood stored inside is protected from spoilage by some kind of fae enchantment."
@@ -11433,16 +12147,32 @@ msgid "Fae iron essence."
 msgstr "鉄のように硬い精霊の真髄です。"
 
 #: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
+msgid "SR-1 Vektor 18-round magazine"
+msgstr "弾倉(9x21mm/SR-1ﾍﾞｸﾀｰ)"
+
+#: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
 msgid "An 18-round box magazine for use with the SR-1 Vektor 9x21mm pistol."
 msgstr "9x21mmSR-1ベクターハンドガンに対応する18発箱型弾倉です。"
+
+#: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
+msgid "AA-12 8-round box magazine"
+msgstr "弾倉(12ga/AA-12/8発)"
 
 #: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
 msgid "A removable plastic 8-round box magazine, for use with the AA-12 shotgun."
 msgstr "AA-12ショットガンに対応する、12ゲージ弾を8発装填できる着脱式のプラスチック製箱型弾倉です。"
 
 #: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
+msgid "AA-12 32-round drum magazine"
+msgstr "弾倉(12ga/AA-12/32発)"
+
+#: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
 msgid "A removable plastic 32-round drum magazine, for use with the HAMMER dual AA-12 turret system."
 msgstr "2丁のAA-12を備えたタレットに対応する、12ゲージ弾を32発装填できる着脱式のプラスチック製ドラム型弾倉です。"
+
+#: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
+msgid "AA-12 vehicle drum magazine"
+msgstr "弾倉(12ga/AA-12/64発)"
 
 #: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
 msgid "A removable plastic 64-round drum magazine, for use with the AA-12 shotgun."
@@ -11458,6 +12188,10 @@ msgid "This is the integrated suppressor for the FN Five-seveN suppressed.  Its 
 msgstr "FNのファイブセブンに内蔵されたサプレッサーです。大きな拡張銃身内の複数の空気室を介すことで、弾薬の威力を犠牲にして亜音速まで減速させます。最新のものほど効果的ではありません。"
 
 #: data/mods/Xedra_Evolved/items/guns.data.lua
+msgid "FN Five-seveN suppressed"
+msgstr "FNファイブセブンサプレッサー"
+
+#: data/mods/Xedra_Evolved/items/guns.data.lua
 msgid "Designed to work with FN's proprietary 5.7x28mm round and with a built in suppressor, the Five-seveN is a lightweight integrally suppressed pistol with a very high capacity, best used against armored opponents."
 msgstr "FN社独自の5.7x28mm弾に対応する、サプレッサーを内蔵したピストルです。軽量で装弾数が非常に高く、武装した敵に対して使うのが有効です。"
 
@@ -11471,8 +12205,16 @@ msgid "The SR-1 Vektor also known as the Gyurza (Гюрза, Russian for 'blunt-
 msgstr "ギュルザ(Гюрза、ロシア語でマルハナクサリヘビという意味)という別名でも知られるSR-1ベクター、あるいはセルジュコフSPSは、ロシア製の軍用9x21mmセミオートピストルです。アメリカ国内では珍しい9x21mm弾を発射します。"
 
 #: data/mods/Xedra_Evolved/items/guns.data.lua
+msgid "Auto Assault-12"
+msgstr "ショットガン(12ga/AA-12)"
+
+#: data/mods/Xedra_Evolved/items/guns.data.lua
 msgid "The Atchisson Assault Shotgun, is an automatic combat shotgun developed in 1972 by Maxwell Atchisson.  The most prominent feature is reduced recoil."
 msgstr "アッチソン・アサルトショットガンは、1972年にマックスウェル・アッチソンが開発したフルオートコンバットショットガンです。反動をほとんど感じない点が特徴です。"
+
+#: data/mods/Xedra_Evolved/items/guns.data.lua
+msgid "HAMMER dual AA-12 turret system"
+msgstr "ショットガン(12ga/HAMMERﾃﾞｭｱﾙAA-12ﾀﾚｯﾄｼｽﾃﾑ)"
 
 #: data/mods/Xedra_Evolved/items/guns.data.lua
 msgid "An electrically driven dual AA-12s mounted together to match to a turret."
@@ -11522,12 +12264,24 @@ msgid "A disgusting mixture of blood, ashes, and certain herbs.  Using it will a
 msgstr "血、灰、ある種の薬草が混じった気味の悪いペーストです。使用すると、暗闇や壁越しでも異界の存在を感知できるようになります。"
 
 #: data/mods/Xedra_Evolved/items/hedge_magic_items.data.lua
+msgid "Curative tea"
+msgstr "悪疫封じの薬茶"
+
+#: data/mods/Xedra_Evolved/items/hedge_magic_items.data.lua
 msgid "Tea with herbs, iron, and a bit of magick.  If you're sick, there's nothing better for your body than this."
 msgstr "薬草、鉄分、そして少しの魔法を加えたお茶です。病気に罹っているなら、これほど効果的な飲み物はありません。"
 
 #: data/mods/Xedra_Evolved/items/hedge_magic_items.data.lua
+msgid "drained bearskin talisman"
+msgstr "変化の熊皮(使用済)"
+
+#: data/mods/Xedra_Evolved/items/hedge_magic_items.data.lua
 msgid "A heavy fur mantle attached to the skull of a bear.  The charm worked into it has been expended."
 msgstr "重い毛皮のマントが取り付けられたクマの頭蓋骨です。魔法の効果は失われています。"
+
+#: data/mods/Xedra_Evolved/items/hedge_magic_items.data.lua
+msgid "bearskin talisman"
+msgstr "変化の熊皮"
 
 #: data/mods/Xedra_Evolved/items/hedge_magic_items.data.lua
 msgid "A heavy fur mantle attached to the skull of a bear.  When you put it on, the charm will take effect and grant you the bear's power."
@@ -11635,6 +12389,10 @@ msgstr[0] "キャリーハンズ"
 #: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
 msgid "A passive exoskeleton consisting of two metal arms ready to hold anything.  The arms refuse to hold more than a single thing at a time and won't make it easier to carry heavy items."
 msgstr "あらゆる荷物を持ってくれる、2本の金属製アームで構成された動力不要の外骨格です。アームは一度に1個のアイテムしか保持できず、重量の軽減効果などもありません。"
+
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
+msgid "heavy CQC system"
+msgstr "ヘビーCQCシステム"
 
 #: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
 msgid "This robust system begins at your hands, where it features a squarish steel frame enhanced with strategic protrusions to amplify impact damage by focusing the point of contact.  It extends along your forearms with thick, hardened steel shields protecting both your limbs and the underlying hydraulic mechanisms.  Aluminum tubes channel these hydraulics up into your upper arms, culminating at your back where the central hub for the hydraulic servos is located.  While the system recovers some energy with each movement, its substantial weight and bulk significantly limit the use of your hands for anything else."
@@ -11771,12 +12529,24 @@ msgid "The Portable Dark Age™ is now active and will soon end all electronic d
 msgstr "ポータブルダークエイジ™は既に起動しており、まもなく範囲内の全ての電子機器が使用できなくなります。少なくとも半径60mの範囲では、MP3プレーヤーや携帯電話のない生活を覚悟してください。"
 
 #: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "battery-powered laser pistol"
+msgstr "ハンドガン(電池式ﾚｰｻﾞｰﾋﾟｽﾄﾙ)"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
 msgid "This handgun looks like it came from some sci-fi journal.  It has a recharge slot that is somehow capable of using almost any type of battery."
 msgstr "SF雑誌に掲載されそうな見た目のハンドガンです。充電スロットが付いており、原理は不明ですがほぼあらゆる種類の電池に対応しています。"
 
 #: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "ray gun"
+msgstr "サブマシンガン(ﾚｲｶﾞﾝ)"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
 msgid "A ray gun with lots of cylinders and whorling cables that light up. It has a recharge slot that is somehow capable of using almost any type of battery."
 msgstr "たくさんのシリンダーや渦巻くケーブルがピカピカ光っている光線銃です。充電スロットが付いており、原理は不明ですがほぼあらゆる種類の電池に対応しています。"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "the hyperboloid"
+msgstr "ライフル(ﾊｲﾊﾟｰﾎﾞﾛｲﾄﾞ)"
 
 #: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
 msgid "Pretty bulky, this laser rifle has double the amount of lenses and emitters, which makes it really devastating after some modding."
@@ -11824,12 +12594,24 @@ msgid "A hand-made lever action sniper rifle with an extremely long barrel.  Log
 msgstr "非常に長い銃身をもつ、手製のレバーアクションスナイパーライフルです。常識的に考えて、これほど長い銃身がまともに機能するはずがないのですが、何故か不具合はなく、しかも弾丸を想定以上に加速させます。銃身の下にある2本のチューブ型弾倉には、それぞれ15発の7.62x51弾を装填できます。"
 
 #: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "shredder shotgun"
+msgstr "ショットガン(12ga/ｼｭﾚｯﾀﾞｰ)"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
 msgid "An abominably huge, two barrel Gast system shotgun.  Recoil from the first shot powers the piston that loads a shell into the second barrel, and vice versa, making it shoot approximately 1000rpm at max.  The biggest part of this weapon is a giant, multi tube magazine, which can store 240 shells at once.  It makes the weapon extremely bulky, so the only way you can utilize it is by handling it like a chainsaw or installing it on a turret base."
 msgstr "巨大なガスト式二連ショットガンです。片方の銃身から弾を発射した反動でピストンが動き、もう片方の銃身に薬莢を装填して、という動きを繰り返すことで最大1000RPMの連射速度を実現します。この銃の中でも最大のパーツは、一度に240発の弾薬を装填できる巨大なマルチチューブ型弾倉です。弾倉のせいで非常に嵩張るため、チェーンソーのように腰だめで構えるか、あるいはタレットに搭載するくらいしか活用法がありません。"
 
 #: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "acceleratron"
+msgstr "ライフル(ｱｸｾﾗﾚｲﾄﾛﾝ)"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
 msgid "A carbine-sized particle cannon.  It shoots microscopic particles, and due the size of projectile you don't need to reload it for decades.  Instead, you need a ton of energy to generate enough magnetic force.  The damage of the weapon is not great, but it has perfect armor penetration, and no physical armor can stop its bullets."
 msgstr "カービン銃サイズの粒子砲です。非常に微細な粒子を発射するため、一度粒子を装填しておけば、その先数十年は再装填の必要がありません。その代わり、粒子を発射できるだけの磁力を発生させるには大量の電力が必要です。威力はそれほど高くありませんが、優れた装甲貫通性能をもっており、どんな物理装甲もこの弾丸を止めることはできません。"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "inventor's grenade launcher"
+msgstr "ライフル(ｲﾝﾍﾞﾝﾀｰｽﾞｸﾞﾚﾈｰﾄﾞﾗﾝﾁｬｰ)"
 
 #: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
 msgid "Transformed from a tool, this weapon can emit giant clouds of energy, destroying everything on their path."
@@ -11872,8 +12654,16 @@ msgid "A bunch of powerful lenses and reflectors that transform the energy outpu
 msgstr "強力なレンズと反射装置を使い、電力を威力の高い指向性レーザービームに変換します。"
 
 #: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "sonic gun"
+msgstr "ソニックガン"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
 msgid "A small, square tube with a pistol grip that can emit a sonic waves, creating cavitation and tissue damage inside living creatures.  It's pretty weak as a weapon, but using extremely high frequency sounds makes it silent for most creatures you can meet.  It would be fun to listen some music using it, but alas."
 msgstr "音波の放射で生物の体内に空洞現象を発生させてダメージを与える、ピストルグリップが付いた小さな四角い筒です。銃器としての威力はかなり弱いですが、超高周波の音しか発さないため、大抵の生物には察知されません。これで音楽でも流せたら楽しそうなのですが、残念ながらそれは不可能です。"
+
+#: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
+msgid "blocky pistol"
+msgstr "ハンドガン(ﾌﾞﾛｯｸﾋﾟｽﾄﾙ)"
 
 #: data/mods/Xedra_Evolved/items/inventor/gun.data.lua
 msgid "A square abomination resembling a pistol, but with a collapsible outer magazine under the barrel.  This overengineered piece of metal is able to vary the size of chamber, which makes it able to shoot any round up to shotgun shells.  You spent a really long time to make it fit into a common holster."
@@ -12270,24 +13060,49 @@ msgid "An incredibly hard cracker.  Squeezing it in your hand it feels as though
 msgstr "手でも割れにくく、噛めば前歯が折れてしまいそうなほど硬いクラッカーです。パッケージの側面には、角をもつ四足歩行生物にこのクラッカーを食べさる背の高い人物が描かれています。"
 
 #: data/mods/Xedra_Evolved/items/range.data.lua
+msgid "dreamforged arrow"
+msgstr "矢(夢鉱)"
+
+#: data/mods/Xedra_Evolved/items/range.data.lua
 msgid "A dreamforged arrow with a razor-sharp tip."
 msgstr "先端がカミソリのように鋭く尖った夢鉱製の矢です。"
+
+#: data/mods/Xedra_Evolved/items/range.data.lua
+msgid "dreamforged crossbow"
+msgstr "夢鉱クロスボウ"
 
 #: data/mods/Xedra_Evolved/items/range.data.lua
 msgid "A medieval crossbow, forged entirely from dreamdross, including its strings.  Probably not the optimal weapon in our modern world, but still capable of doing devastating damage while being completely silent."
 msgstr "弦も含め全て夢鉱から鍛造された、中世風のクロスボウです。現代世界で最適な射撃武器とは言えませんが、それでも全く音を立てずに壊滅的なダメージを与えられる武器は貴重です。"
 
 #: data/mods/Xedra_Evolved/items/range.data.lua
+msgid "dreamforged bolt"
+msgstr "ボルト(夢鉱)"
+
+#: data/mods/Xedra_Evolved/items/range.data.lua
 msgid "A dreamforged crossbow bolt with broadhead tip."
 msgstr "放射状に広がる鋭い矢尻が先端に付いた、夢鉱製のボルトです。"
+
+#: data/mods/Xedra_Evolved/items/range_treesung.data.lua
+msgid "treesung bow"
+msgstr "木立のショートボウ"
 
 #: data/mods/Xedra_Evolved/items/range_treesung.data.lua
 msgid "A wooden shortbow with a thin vine for a string, all formed from a single piece of wood, with twists and curves like it grew in place rather than being made."
 msgstr "弦の代わりに細い蔓が張ってある木製のショートボウです。全体が一つの木からできており、まるで樹木がそのまま成長してこの形になったように捻じれています。"
 
 #: data/mods/Xedra_Evolved/items/range_treesung.data.lua
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung greatbow"
+msgstr "木立のグレートボウ"
+
+#: data/mods/Xedra_Evolved/items/range_treesung.data.lua
 msgid "A truly enormous wooden bow with a thin vine for a string, all formed from a single piece of wood, with twists and curves like it grew in place rather than being made."
 msgstr "弦の代わりに細い蔓が張ってある、とてつもなく大きな木製の弓です。全体が一つの木からできており、まるで樹木がそのまま成長してこの形になったように捻じれています。"
+
+#: data/mods/Xedra_Evolved/items/range_treesung.data.lua
+msgid "treesung arrow"
+msgstr "矢(木立)"
 
 #: data/mods/Xedra_Evolved/items/range_treesung.data.lua
 msgid "An arrow all formed from a single piece of wood, with twists and curves like it grew in place rather than being made.  It even has leaves for fletching."
@@ -12390,17 +13205,183 @@ msgid_plural "revenant's effigy"
 msgstr[0] "亡霊の似姿"
 
 #: data/mods/Xedra_Evolved/items/vegetables.data.lua
+msgid "triffid heart chunk"
+msgstr "トリフィドの心臓塊"
+
+#: data/mods/Xedra_Evolved/items/vegetables.data.lua
 msgid "A thick, hulking mass of plant matter and wood that's easily the size of your head, torn from a triffid heart."
 msgstr "トリフィドの心臓から引き剥がされた、植物質と木質から成る人間の頭部ほどのサイズの分厚く巨大な塊です。"
+
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "longbow"
+msgstr "ロングボウ"
+
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "blackwood greatbow"
+msgstr "黒檀のグレートボウ"
+
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "short bow"
+msgstr "ショートボウ"
+
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "survival bow"
+msgstr "サバイバルボウ"
+
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "wooden greatbow"
+msgstr "木製グレートボウ"
+
+#: data/mods/Xedra_Evolved/items/xedra_gear.data.lua
+msgid "zebra badge"
+msgstr "ゼブラバッジ"
 
 #: data/mods/Xedra_Evolved/items/xedra_gear.data.lua
 msgid "A white piece of plastic with a picture of an agent and a barcode underneath.  The lack of other details on badges like it led to them being called 'Zebra Badges'.  It might grant basic access to some Xedra areas."
 msgstr "スタッフの写真の下にバーコードが記された、プラスチック製の白い札です。この種のバッジには詳細な情報が記されておらずどれも同じように見えるため、通称「ゼブラバッジ」と呼ばれています。XEDRAが管理する一部のエリアへのアクセスが許可されます。"
 
 #: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You don't have enough ruach to dedicate any to increasing your powers!"
+msgstr "霊気が不足しているため、能力を強化できません！"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Your spirit is still fragile after your brush with death.  You have no ruach to spare."
+msgstr "死の淵から生還したため、霊気は依然として脆弱であり不足しています。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You rend the illusions around yourself to tatters."
+msgstr "身にまとった幻覚が霧消しました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You are already so beautiful no illusion could enhance your appearance."
+msgstr "既に極限まで美しくなっており、これ以上幻を重ねても意味はありません。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You spin a beguiling web of illusion around yourself."
+msgstr "魅惑的な幻を身にまといました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You don't have enough ruach to enhance your appearance."
+msgstr "霊気が不足しているため、魅惑的な外見を作り出せません。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You feel a chill on your skin as you maintain your web of pleasing illusions."
+msgstr "肌に寒気を感じながら、美しい幻を維持しました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Your physical abilities return to normal."
+msgstr "身体能力が元に戻りました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You draw on your ruach to enhance your physical abilities."
+msgstr "霊気を利用して身体能力を高めました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You don't have enough ruach to enhance your physical abilities."
+msgstr "霊気が不足しているため、身体能力を高められません。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You feel a chill on your skin as you maintain your enhanced physical abilities."
+msgstr "肌に寒気を感じながら、身体能力の強化を維持しました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Your wings recede and you land on now-humanoid legs."
+msgstr "翼が退化し、人間の足で着地しました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Your eyes grow wide as feathers sprout from your arms and you take to the air on silent wings."
+msgstr "腕から羽が生え、両目を大きく見開き、静かに翼を広げて空へ飛び立ちました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You don't have enough ruach to transform into an owl."
+msgstr "霊気が不足しているため、フクロウに変化できません。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Your accelerated healing slows to a stop."
+msgstr "上昇した治癒速度が遅くなり、元に戻りました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You pour ruach into your wounds and your body begins healing."
+msgstr "傷口に霊気を注ぐと、肉体が治り始めました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You don't have enough ruach to heal your wounds."
+msgstr "霊気が不足しているため、ダメージを回復できません。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You feel icy pinpricks on your skin as your wounds heal."
+msgstr "傷の治癒と共に、皮膚に氷を当てられているような刺激を感じます。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "With your body restored, you no longer need to dedicate ruach to healing it."
+msgstr "肉体が回復したため、霊気を消費して治癒を続ける必要はなくなりました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You don't have enough ruach accelerate your healing."
+msgstr "霊気が不足しているため、治癒速度を上昇させられません。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Your wings, feathers, and talons all vanish as you return to your human form."
+msgstr "翼や羽毛、鉤爪が全て消え去り、人間の姿に戻りました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Wings erupt from your shoulders and talons grow from your fingers as you assume the strix form."
+msgstr "両肩から翼が生え、指先から鉤爪が伸び、人梟の姿に変身しました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You don't have enough ruach to transform into a strix."
+msgstr "霊気が不足しているため、人梟に変化できません。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
 #: data/mods/Xedra_Evolved/spells/lilin_spells.data.lua
 msgid "You squat down, build up tension in your legs, then with a mighty beat of your wings, you leap."
 msgstr "屈んで脚に力をこめ、力強く羽ばたいて跳躍しました。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "Lilit"
+msgstr "リリス"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid ""
+"You are one of the lilin, a hunter in the night, driven to feed on the spiritual essence (some might say the soul) of your prey.  Probably you were born that way, but maybe it happened to due to a malediction, or some artifact you found in a place best forgotten.  Regardless, it is your gift and your curse now, and you must use your powers to survive.\n"
+"\n"
+"You may activate this trait to spend some ruach toward increasing your power.  You must be outside under the moonlight to have a chance of gaining new lilin powers."
+msgstr ""
+"夜の狩人リリスは、獲物の霊的エッセンス(魂と言い換えてもいいでしょう)を吸って生きる種族です。生まれながらにリリスだったのか、もしくは呪い、あるいは禁忌の土地でアーティファクトを拾ったためリリスになった可能性もあります。いずれにせよこの体質は難儀な天賦の才であり、生き残るために力を活用するほかありません。\n"
+"\n"
+"この変異を有効化すると、霊気を消費して能力を高めます。屋外で月明りを浴びることによって、新たな力に目覚める可能性があります。"
+
+#: data/mods/Xedra_Evolved/lilin_ability.lua
+msgid "You dedicate some ruach to increasing your power."
+msgstr "霊気を捧げて能力を強化しました。"
+
+#: data/mods/Xedra_Evolved/location_enchantments.lua
+msgid "The forest nervously whispers to you about the presence of humans."
+msgstr "森は近くに人間がいることを不安そうに告げました。"
+
+#: data/mods/Xedra_Evolved/location_enchantments.lua
+msgid "The forest gently whispers to you about the creatures of nature."
+msgstr "森は近くに自然の生き物がいることを優しく告げました。"
+
+#: data/mods/Xedra_Evolved/location_enchantments.lua
+msgid "The forest whispers warnings of unnatural creatures nearby."
+msgstr "森は近くに妙な生き物がいることを警告しました。"
+
+#: data/mods/Xedra_Evolved/logic/changeling_courts_autumn_winter.lua
+msgid "Select target."
+msgstr "標的を選択してください。"
+
+#: data/mods/Xedra_Evolved/logic/chronomancer.lua
+msgid "Your time loop ends!"
+msgstr "時間のループが途切れました！"
+
+#: data/mods/Xedra_Evolved/logic/conditions_traits.lua
+msgid "Time rewinds!"
+msgstr "時間が巻き戻りました！"
+
+#: data/mods/Xedra_Evolved/logic/lilin.lua
+msgid "You let out a piercing cry!"
+msgstr "鋭い叫び声をあげました！"
 
 #: data/mods/Xedra_Evolved/lunar_gifts.lua
 msgid "Gifts of the Moon: Level One"
@@ -13488,6 +14469,10 @@ msgid "You learn how to expand your blood gifts and reshuffle your weaknesses."
 msgstr "吸血鬼としての才能を伸ばし、弱点を変更する方法を学びます。"
 
 #: data/mods/Xedra_Evolved/mod_interactions/skyisland/vampire_amplifiers.lua
+msgid "Vampiric Amplificator"
+msgstr "吸血鬼性増幅器"
+
+#: data/mods/Xedra_Evolved/mod_interactions/skyisland/vampire_amplifiers.lua
 msgid ""
 "This strange metaphysical artifact will push your vampirism beyond the point of no return when you will use it.\n"
 "\n"
@@ -13502,6 +14487,10 @@ msgid "Empower your vampirism."
 msgstr "吸血鬼性を強化します。"
 
 #: data/mods/Xedra_Evolved/mod_interactions/skyisland/vampire_amplifiers.lua
+msgid "Superior Vampiric Amplificator"
+msgstr "吸血鬼性強化増幅器"
+
+#: data/mods/Xedra_Evolved/mod_interactions/skyisland/vampire_amplifiers.lua
 msgid ""
 "This strange metaphysical artifact will push your vampirism to its absolute limit.\n"
 "\n"
@@ -13510,6 +14499,10 @@ msgstr ""
 "吸血鬼性を極限まで高める、抽象的で奇妙なアーティファクトです。\n"
 "\n"
 "吸血鬼性増幅器と同様に、製作した後で使わなければ効果を発揮しません。"
+
+#: data/mods/Xedra_Evolved/mod_interactions/skyisland/vampire_amplifiers.lua
+msgid "Key of Vampiric Knowledge"
+msgstr "吸血鬼の知恵の鍵"
 
 #: data/mods/Xedra_Evolved/mod_interactions/skyisland/vampire_amplifiers.lua
 msgid ""
@@ -14538,6 +15531,10 @@ msgid "A crackling sound!"
 msgstr "バチチチッ！"
 
 #: data/mods/Xedra_Evolved/monsters/monsterattacks.data.lua
+msgid "thrown knife"
+msgstr "投げナイフ"
+
+#: data/mods/Xedra_Evolved/monsters/monsterattacks.data.lua
 msgid "Shiny reflective throwing knife at the ready."
 msgstr "光を受けてキラキラと輝くナイフが用意されています。"
 
@@ -14881,6 +15878,22 @@ msgstr "妖精、トロウ"
 #: data/mods/Xedra_Evolved/mutation_categories.lua
 msgid "Lilin"
 msgstr "リリス"
+
+#: data/mods/Xedra_Evolved/mutation_enchantments.lua
+msgid "%1$s's vines whip out at their attacker."
+msgstr "%1$sの蔓が勢いよく伸びて反撃を繰り出しました。"
+
+#: data/mods/Xedra_Evolved/mutation_enchantments.lua
+msgid "Your vines whip out at your attacker."
+msgstr "蔓が勢いよく伸びて反撃を繰り出しました。"
+
+#: data/mods/Xedra_Evolved/mutation_enchantments.lua
+msgid "%1$s vanishes in a fine mist."
+msgstr "%1$sは霧の中に溶け消えました。"
+
+#: data/mods/Xedra_Evolved/mutation_enchantments.lua
+msgid "You're not supposed to see this.  Open a bug report on GitHub about having the Mentor's Peace trait."
+msgstr "通常は表示されません。「師の平穏」特質に関するバグレポートをGitHubで報告してください。"
 
 #: data/mods/Xedra_Evolved/mutations/bloodthorne_druid_traits.data.lua
 msgid ""
@@ -20531,6 +21544,42 @@ msgstr "月涙鉱を武器に加工するレシピです。"
 msgid "Recipes related to turning sung wood into furniture and items."
 msgstr "木々の歌の魔法によって得た木材を家具やアイテムに変えるレシピです。"
 
+#: data/mods/Xedra_Evolved/nether_sorcery_study.lua
+msgid "You've already discerned everything you need here."
+msgstr "学ぶべきことは既に全て学び終えています。"
+
+#: data/mods/Xedra_Evolved/nether_sorcery_study.lua
+msgid "You attempt to discern the meaning of the strange text."
+msgstr "奇妙な文章の意味を理解しようと努めました。"
+
+#: data/mods/Xedra_Evolved/nether_sorcery_study.lua
+msgid "Nothing in this book makes any sense.  It talks in circles, goes on tangents, and abruptly ends thoughts midsentence…but you can see through the words to meaning hidden behind them.  You know enough about the way the universe really works that you can finish the author's thoughts when they don't bother to.  There is true power hidden in this book, and your studies have enabled you to reach out and grasp it."
+msgstr "この書物に書かれていることは明白です。筆致は回りくどく、横道に逸れ、唐突に途切れています...しかし、言葉の裏に隠された意味がはっきりと浮かんできます。真の宇宙の理を理解したことで、記述にない著者の思考すら読み通すことができます。この本に秘められていた真の力に手を伸ばし、掴み取りました。"
+
+#: data/mods/Xedra_Evolved/nether_sorcery_study.lua
+msgid "Others would call the author of this book mad, but they are fools.  They cannot see as you can see, hear as you can hear, feel as you can feel.  The twists and paths are laid plain before you, and you swim through the words like water and reach the whirlpool at the center.  The Opening of the Way, it is called, and the way opens before you."
+msgstr "この書物の著者を狂人と呼ぶ者は愚かです。賢人の見るもの、聞くもの、感じるものなど、愚者に理解できる筈がありません。はっきりと浮かび上がった波打つ道を辿り、言葉の洪水を泳ぎ渡り、渦の中心に至りました。『道を啓く』とは、まさにこのことだったのです。"
+
+#: data/mods/Xedra_Evolved/nether_sorcery_study.lua
+msgid "No matter how many times you study the book, you can't seem to figure out its secrets.  You're starting to wonder if it even has any, or if it was written as a sick joke by someone who should have been in an asylum."
+msgstr "いくら読んでも、この書物の秘密を解き明かせません。そもそも秘密など存在するのか、実のところ精神病院に入院中の病人が執筆した下らない冗談なのではないか、と疑念が浮かび始めました。"
+
+#: data/mods/Xedra_Evolved/nether_sorcery_study.lua
+msgid "Nothing in this book makes any sense.  It talks in circles, goes on tangents, and abruptly ends thoughts midsentence.  You can't get anything useful out of it.  You'd have to be mad to understand it."
+msgstr "この書物に書かれていることは明白です。筆致は回りくどく、横道に逸れ、唐突に途切れており、役に立つ情報など一つも見つかりません。気でも狂わなければ理解できそうにありません。"
+
+#: data/mods/Xedra_Evolved/nether_sorcery_study.lua
+msgid "studying the text"
+msgstr "書物研究"
+
+#: data/mods/Xedra_Evolved/nether_sorcery_study.lua
+msgid "study On the Opening of the Way"
+msgstr "『道を啓く』研究"
+
+#: data/mods/Xedra_Evolved/nether_sorcery_study.lua
+msgid "Study On the Opening of the Way and see what you can learn from the text."
+msgstr "書物『道を啓く』を研究し、学びます。"
+
 #: data/mods/Xedra_Evolved/npc/boann.data.lua
 msgid "Lady Boann"
 msgstr "ﾚﾃﾞｨ ﾎﾞｱﾝ"
@@ -23112,6 +24161,78 @@ msgstr "吸った生き血を体内の重要部位に送り込み、スタミナ
 msgid "Turning your blood mastery inwards, magically enhancing your flesh.  Rather than strength of healing, it staves off blood loss and purges wounds before they can turn septic, at the cost of increased hunger and thirst."
 msgstr "体内の血液を操作し、魔法の力で肉体を強化します。回復力は上昇しませんが、空腹と喉の渇きを犠牲にして、敗血症になる前に失血を抑えて傷口を清潔に保つことができます。"
 
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Leap two stories up"
+msgstr "2階層上に跳躍する"
+
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Leap straight up two stories."
+msgstr "2階層上に跳躍します。"
+
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Leap four stories up"
+msgstr "4階層上に跳躍する"
+
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Leap straight up four stories."
+msgstr "4階層上に跳躍します。"
+
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Leap six stories up"
+msgstr "6階層上に跳躍する"
+
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Leap straight up six stories."
+msgstr "6階層上に跳躍します。"
+
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Do nothing."
+msgstr "何もしません。"
+
+#: data/mods/Xedra_Evolved/paraclesian_fae_bans.lua
+msgid "You feel a stabbing pain as the tree falls.  One of your own, murdered by your hand."
+msgstr "樹木が倒れると、刺すような痛みを感じました。自分自身の一部を、自ら殺したのです。"
+
+#: data/mods/Xedra_Evolved/paraclesian_fae_bans.lua
+msgid "Your heart races as you spark the fire.  A fire, outdoors, in the view of the trees and the grasses.  Visions of charred wood, of blackened trunks and broken branches, fill your mind."
+msgstr "火を起こすと心臓が高鳴りました。炎、野外、辺りに生えた木々や草花。焼けた木、黒ずんだ幹、折れた枝。そのようなビジョンが心を満たしました。"
+
+#: data/mods/Xedra_Evolved/paraclesian_fae_bans.lua
+msgid "You awaken with a groggy head, blinking bleary eyes.  Sleeping near the remnants of civilization away from the bounty of nature, your sleep was not as restful as it should have been."
+msgstr "起床しましたが、頭がボーっとしており、瞼が重く感じます。自然の恵みから離れ、文明の残骸の近くでは、睡眠を取ってもあまり安らげません。"
+
+#: data/mods/Xedra_Evolved/paraclesian_fae_bans.lua
+msgid "You awaken in pain, your muscles stiff, your body groaning in protest.  Away from the depths of the living earth, your sleep was not as restful as it should have been."
+msgstr "痛みを感じて目覚めました。筋肉がこわばり、身体のあちこちが軋んでいます。生きた大地から遠く離れた場所では、睡眠を取ってもあまり安らげません。"
+
+#: data/mods/Xedra_Evolved/paraclesian_fae_bans.lua
+msgid "You feel a stabbing pain as your tools dig into the living earth.  Tools made of material torn from the earth by humans.  You should not be using them."
+msgstr "生きた大地に道具をねじ込ませると、刺すような痛みを感じました。人類が地球から引き剥がした素材で作った道具は、使わない方がよさそうです。"
+
+#: data/mods/Xedra_Evolved/paraclesian_fae_bans.lua
+msgid "You feel a stab of pain as the human collapses in a puddle of their own blood.  A human, slain by your hand, in defiance of your nature."
+msgstr "人間が倒れてその場に血だまりを作ると、刺すような痛みを感じました。自らの手で人間を殺すのは、根本的な気質に反した行動です。"
+
+#: data/mods/Xedra_Evolved/paraclesian_fae_bans.lua
+msgid "You awaken with a start as a terrible feeling of crushing loneliness grips you.  You were meant to live in close contact with humans, not wake up to an empty home."
+msgstr "突然目が覚め、圧倒的な孤独感に襲われました。空っぽの家で寝起きする生活は、人間と密接に関わって生きる者にとっては耐え難いものです。"
+
+#: data/mods/Xedra_Evolved/paraclesian_fae_bans.lua
+msgid "Accursed water!  The touch of it burns you like acid, reminding you of your nature.  Your flames must not be dowsed."
+msgstr "忌々しい水！少し触れただけで酸のように肉体が溶け、自らの気質を思い出しました。炎を消すような行動は慎みましょう。"
+
+#: data/mods/Xedra_Evolved/paraclesian_fae_bans.lua
+msgid "You gasp as you awaken, the still air barely moving into your lungs.  You long for the blowing winds."
+msgstr "息苦しさで目覚め、淀んだ空気をかろうじて吸い込みました。自由に動き回る風を恋しく感じます。"
+
+#: data/mods/Xedra_Evolved/paraclesian_fae_bans.lua
+msgid "The walls seem like they're closing in on you.  You were born to fly free, to dance on the winds, not to cower underground like a worm.  You have to get out to the open sky."
+msgstr "壁が迫ってきているような気がします。自由に飛び回り、風に乗って踊るために生まれてきた筈が、今は虫のように地下で縮こまっています。広い空が見たくて仕方ありません。"
+
+#: data/mods/Xedra_Evolved/paraclesian_fae_bans.lua
+msgid "You gasp as you awaken, thin air barely filling your lungs as you struggle to breath.  You long for the soothing embrace of the waters."
+msgstr "息苦しさに目覚め、やっとのことで薄い空気を肺に取り込みました。心地よい水の抱擁を恋しく感じます。"
+
 #: data/mods/Xedra_Evolved/paraclesian_training.lua
 msgid "Your time spent under the shadows of the trees has increased your facility with your stolen fey magicks."
 msgstr "木陰で長い時間を過ごしたことで、一時的に借りている精霊の力をより上手く使えるようになりました。"
@@ -24013,6 +25134,14 @@ msgstr "動物の姿に変身しています。個々の部位を変化させる
 #: data/mods/Xedra_Evolved/pooka_shapeshifting.lua
 msgid "You do not have enough mana to maintain all of your shapeshifts!"
 msgstr "マナが不足しており、全ての変化を維持できません！"
+
+#: data/mods/Xedra_Evolved/pooka_shapeshifting.lua
+msgid "Quadruped"
+msgstr "四足歩行"
+
+#: data/mods/Xedra_Evolved/pooka_shapeshifting.lua
+msgid "Your arms, hands, and legs are animal-like, allowing you to move quickly when running on all fours, but preventing you from wearing shoes or gloves."
+msgstr "四肢が四足歩行動物のような形状になっており、四つん這いでより速く走れます。両足と両手にアイテムを着用できなくなります。"
 
 #: data/mods/Xedra_Evolved/proficiencies.data.lua
 msgid "Principles of Alien Biology"
@@ -27782,6 +28911,22 @@ msgstr "ダンピールの馬が血に飢えた怪物に変身します。"
 msgid "The world is falling apart but that is no reason to cease the hunt.  You can close a tear in reality, if you can get close enough to it and have enough time."
 msgstr "世界は崩壊しつつありますが、それは狩りを止める理由にはなりません。事象の裂け目のすぐ傍まで近寄り、十分な時間をかけて塞ぐことができます。"
 
+#: data/mods/Xedra_Evolved/storm_triggers.lua
+msgid "The ritual harnesses the energies of the tear to infuse some blood with it, leaving behind a small ball of almost-solid blood.  It only needs to bath in the energies of the storms until it is fully charged and it will be ready to use."
+msgstr "この儀式では、事象の裂け目の力を血液に注入することで固体に近い小さな血球を作り出します。ポータルの嵐のエネルギーを十分に浴びせることで、血球は活性化します。"
+
+#: data/mods/Xedra_Evolved/storm_triggers.lua
+msgid "Without the proximity of a tear in reality, the ritual fails to harness any energy and the blood boils away."
+msgstr "事象の裂け目が付近に存在しないため、儀式を行ってもエネルギーを活用できず、血液が蒸発してしまいます。"
+
+#: data/mods/Xedra_Evolved/storm_triggers.lua
+msgid "stormwrought blood"
+msgstr "嵐乱の血球"
+
+#: data/mods/Xedra_Evolved/storm_triggers.lua
+msgid "Attempt to create one unit of inert stormwrought blood.  Will only work if you stand close enough to a tear in reality."
+msgstr "嵐乱の血球を1単位製作します。事象の裂け目の近くにいる場合にのみ製作できます。"
+
 #: data/mods/Xedra_Evolved/sub_body_parts.lua
 msgid "karma hand"
 msgstr "カルマ手"
@@ -28134,6 +29279,338 @@ msgstr "ARGくくり罠"
 msgid "changeling snare trap"
 msgstr "チェンジリングくくり罠"
 
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "You do not have enough mana to treesing the wood properly."
+msgstr "マナが不足しており、歌によって樹木を変化させることができません。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "Your attempts to sing the wood fail, ruining it!"
+msgstr "歌によって樹木を変化させる試みに失敗しました！"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a chair.\n"
+"\n"
+"You must know <color_yellow>5 Arvore spells</color> and have at least <color_yellow>300 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太を椅子に変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文5個</color>の習得と<color_yellow>300マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a wooden chair all made of a single solid piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない堅い樹木でできた椅子が現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung wooden wardrobe"
+msgstr "木立のワードローブ"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a wardrobe.\n"
+"\n"
+"You must know <color_yellow>8 Arvore spells</color> and have at least <color_yellow>750 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太をワードローブに変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文8個</color>の習得と<color_yellow>750マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a wardrobe all made of a single solid piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない堅い樹木でできたワードローブが現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a table.\n"
+"\n"
+"You must know <color_yellow>6 Arvore spells</color> and have at least <color_yellow>400 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太をテーブルに変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文6個</color>の習得と<color_yellow>400マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a table all made of a single solid piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない堅い樹木でできたテーブルが現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung wooden bed frame"
+msgstr "木立のベッドフレーム"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a bed frame.\n"
+"\n"
+"You must know <color_yellow>4 Arvore spells</color> and have at least <color_yellow>200 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太をベッドフレームに変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文4個</color>の習得と<color_yellow>200マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a bed frame all made of a single solid piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない堅い樹木でできたベッドフレームが現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "verdant helm"
+msgstr "新緑の兜"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a helmet made of living wood.\n"
+"\n"
+"You must know <color_yellow>7 Arvore spells</color> and have at least <color_yellow>500 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太を兜に変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文7個</color>の習得と<color_yellow>500マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a helmet all made of a single solid piece of wood, with a cushioning of moss and green leaves underneath it, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない堅い樹木の内側に苔と瑞々しい葉のクッションを詰めた兜が現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a cuirass made of living wood.\n"
+"\n"
+"You must know <color_yellow>10 Arvore spells</color> and have at least <color_yellow>950 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太をキュイラスに変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文10個</color>の習得と<color_yellow>950マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a cuirass all made of a single solid piece of wood, with a cushioning of moss and green leaves underneath it, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない堅い樹木の内側に苔と瑞々しい葉のクッションを詰めたキュイラスが現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "verdant gauntlets"
+msgstr "新緑のガントレット"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a set of gauntlets made of living wood.\n"
+"\n"
+"You must know <color_yellow>9 Arvore spells</color> and have at least <color_yellow>850 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太をガントレットに変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文9個</color>の習得と<color_yellow>850マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a set of gauntlets all made of a single solid piece of wood, with a cushioning of moss and green leaves underneath it, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない堅い樹木の内側に苔と瑞々しい葉のクッションを詰めたガントレットが現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "verdant leg guards"
+msgstr "新緑のレッグガード"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a set of leg guards made of living wood.\n"
+"\n"
+"You must know have <color_yellow>10 Arvore spells</color> and have at least <color_yellow>850 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太をレッグガードに変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文10個</color>の習得と<color_yellow>850マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a set of leg guards all made of a single solid piece of wood, with a cushioning of moss and green leaves underneath it, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない堅い樹木の内側に苔と瑞々しい葉のクッションを詰めたレッグガードが現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "verdant boots"
+msgstr "新緑のブーツ"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a set of boots made of living wood.\n"
+"\n"
+"You must know <color_yellow>8 Arvore spells</color> and have at least <color_yellow>750 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太をブーツに変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文8個</color>の習得と<color_yellow>750マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a set of boots all made of a single solid piece of wood, with a cushioning of moss and green leaves underneath it, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない堅い樹木の内側に苔と瑞々しい葉のクッションを詰めたブーツが現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a cloak made of living wood and leaves.\n"
+"\n"
+"You must know <color_yellow>7 Arvore spells</color> and have at least <color_yellow>500 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太を葉が生えたクロークに変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文7個</color>の習得と<color_yellow>500マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a cloak all made of a living leaves woven together with thin branches, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、細い枝と瑞々しい葉が織り重なったクロークが現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung shortbow"
+msgstr "木立のショートボウ"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a self bow made of living wood and a thin vine.\n"
+"\n"
+"You must know <color_yellow>4 Arvore spells</color> and have at least <color_yellow>350 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太を細い蔓が張られた弓に変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文4個</color>の習得と<color_yellow>350マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a bow all made of a single piece of wood with a thin vine for a string, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない樹木と細い蔓でできた弓が現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into an enormous bow made of living wood and a thin vine.\n"
+"\n"
+"You must know <color_yellow>6 Arvore spells</color> and have at least <color_yellow>600 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太を細い蔓が張られた巨大な弓に変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文6個</color>の習得と<color_yellow>600マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold an enormous bow all made of a single piece of wood with a thin vine for a string, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない樹木と細い蔓でできた巨大な弓が現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung arrows"
+msgstr "矢(木立)"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a set of arrows made of living wood fletched with leaves.\n"
+"\n"
+"You must know <color_yellow>4 Arvore spells</color> and have at least <color_yellow>400 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太を葉の矢羽が付いた矢に変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文4個</color>の習得と<color_yellow>400マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a set of arrows fletched with leaves, as though they had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、葉の矢羽が付いた矢が現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung spear"
+msgstr "木立の槍"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a spear made of living wood.\n"
+"\n"
+"You must know <color_yellow>3 Arvore spells</color> and have at least <color_yellow>200 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太を槍に変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文3個</color>の習得と<color_yellow>200マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a spear all made of a single piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない樹木でできた槍が現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung long spear"
+msgstr "木立の長槍"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a long spear made of living wood.\n"
+"\n"
+"You must know <color_yellow>5 Arvore spells</color> and have at least <color_yellow>350 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太を長槍に変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文5個</color>の習得と<color_yellow>350マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a long spear all made of a single piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない樹木でできた長槍が現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a heavy mace made of living wood.\n"
+"\n"
+"You must know <color_yellow>5 Arvore spells</color> and have at least <color_yellow>350 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太を重厚なメイスに変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文5個</color>の習得と<color_yellow>350マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a mace all made of a single piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない樹木でできたメイスが現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a quarterstaff made of living wood.\n"
+"\n"
+"You must know <color_yellow>3 Arvore spells</color> and have at least <color_yellow>150 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太をクォータースタッフに変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文3個</color>の習得と<color_yellow>150マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a quarterstaff all made of a single piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない樹木でできたクォータースタッフが現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a heavy warhammer made of living wood.\n"
+"\n"
+"You must know <color_yellow>6 Arvore spells</color> and have at least <color_yellow>400 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太を重厚なウォーハンマーに変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文6個</color>の習得と<color_yellow>400マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a warhammer all made of a single piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない樹木でできたウォーハンマーが現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "treesung sword-spear"
+msgstr "木立のソードスピア"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a long spear crowned with a blade made of living wood.\n"
+"\n"
+"You must know <color_yellow>7 Arvore spells</color> and have at least <color_yellow>500 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太を刃が付いた長槍に変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文7個</color>の習得と<color_yellow>500マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a long staff with a sword blade at the end all made of a single piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない樹木でできた先端に刃をもつ長柄武器が現れました。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid ""
+"Use your magick to turn treesung wood into a large knife made of living wood.\n"
+"\n"
+"You must know <color_yellow>4 Arvore spells</color> and have at least <color_yellow>200 mana</color> to create the item."
+msgstr ""
+"歌の魔法によって木立の丸太を大型のナイフに変えます。\n"
+"\n"
+"アイテムを製作するには<color_yellow>アルボレの呪文4個</color>の習得と<color_yellow>200マナ</color>が必要です。"
+
+#: data/mods/Xedra_Evolved/treesinging_recipes.lua
+msgid "As your song fades, you behold a large knife all made of a single piece of wood, as though it had grown that way in the depths of the forest."
+msgstr "歌い終えると、まるで森の中から生えてきたかのように、継ぎ目のない樹木でできた大型のナイフが現れました。"
+
 #: data/mods/Xedra_Evolved/ui/mana_widgets.data.lua
 msgid "Xedra Current/Max Mana"
 msgstr "XEDRA現在/最大マナ"
@@ -28226,6 +29703,10 @@ msgstr "<color_red><u_val:blood_amount_for_graph></color>     最大: <color_red
 #: data/mods/Xedra_Evolved/ui/vamp_blood_levels.data.lua
 msgid "<color_green><u_val:blood_amount_for_graph></color>     Max: <color_green><u_val:max_blood_amount_for_graph></color>"
 msgstr "<color_green><u_val:blood_amount_for_graph></color>     最大: <color_green><u_val:max_blood_amount_for_graph></color>"
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Stolen blood allows you to move as quick as lightning, scything through your enemies or outrunning a car."
+msgstr "充填血液を消費することで、稲妻のように素早く動き、敵をなぎ倒したり自動車を追い越したりできるようになります。"
 
 #: data/mods/Xedra_Evolved/vampire_ascension.lua
 msgid "Your eyes redden even more as you pass a point of no return."
@@ -28587,6 +30068,18 @@ msgstr "血を飲むことで、破壊行為への忌避感が薄れました。
 msgid "The blood in your mouth makes you realise that anything that isn't blood isn't worth caring about."
 msgstr "口内に広がる血の味が、それ以外のあらゆるものは無意味だということに気付かせてくれました。"
 
+#: data/mods/Xedra_Evolved/vampire_torpor.lua
+msgid "Your sleep has been restful, thanks to the proximity of the earth."
+msgstr "大地を近くに感じて安らかに眠りました。"
+
+#: data/mods/Xedra_Evolved/vampire_torpor.lua
+msgid "You struggle to awaken, feeling tired and weakened.  Having slept away from the earth, your sleep wasn't as restful as it should've been."
+msgstr "頭がボーっとしており、全身が疲れて弱っていると感じます。大地から離れた場所で寝たため、ぐっすり眠れませんでした。"
+
+#: data/mods/Xedra_Evolved/vampire_torpor.lua
+msgid "slumbering"
+msgstr "鈍麻"
+
 #: data/mods/Xedra_Evolved/vampire_weakness_messages.lua
 msgid "Your thirst for blood intensifies."
 msgstr "血を欲する気持ちが強まりました。"
@@ -28840,6 +30333,22 @@ msgstr "アレフの文字"
 #, lua-format
 msgid "The aleph letter carving breaks, the word 'met' is formed, and the %s returns into a lifeless pile of clay."
 msgstr "刻まれていたアレフの文字が崩れ、'met'という単語になりました。%sは命を失い、粘土の塊に戻りました。"
+
+#: data/mods/Xedra_Evolved/weather_types.lua
+msgid "Dense Fog"
+msgstr "濃霧"
+
+#: data/mods/Xedra_Evolved/werewolf_research.lua
+msgid "You can only learn a new Gift of the Moon under the moon's light."
+msgstr "新たな月の恩寵を獲得するには月明かりの下にいる必要があります。"
+
+#: data/mods/Xedra_Evolved/werewolf_research.lua
+msgid "You learned a new Gift of the Moon."
+msgstr "新たな月の恩寵を獲得しました。"
+
+#: data/mods/Xedra_Evolved/werewolf_research.lua
+msgid "learning a new gift"
+msgstr "新たな恩寵の習得"
 
 #: data/mods/Xedra_Evolved/werewolf_research.lua
 msgid "Do nothing for now"

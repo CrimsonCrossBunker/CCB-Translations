@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-21 13:24+0800\n"
-"PO-Revision-Date: 2026-12-23 13:34\n"
+"PO-Revision-Date: 2026-12-23 16:26\n"
 "Last-Translator: None\n"
 "Language-Team: Spanish\n"
 "Language: es\n"
@@ -617,6 +617,11 @@ msgstr "microjet 25mm"
 msgid "10mm microjet"
 msgstr "microjet 10mm"
 
+#: data/mods/aftershock_exoplanet/ammunition_types.lua
+#: data/mods/aftershock_exoplanet/items/armor/exosuit/exosuit_components.data.lua
+msgid "exosuit interface fitting"
+msgstr "accesorio de interfaz de exotraje"
+
 #: data/mods/aftershock_exoplanet/associated_effects.lua
 msgid "Sadie's injection"
 msgstr "inyección de Sadie"
@@ -885,6 +890,11 @@ msgid_plural "issues of Augmentative Tech Review"
 msgstr[0] "Reseña de Tecnología De Aumentos"
 msgstr[1] "ediciones de Reseña de Tecnología De Aumentos"
 
+#: data/mods/aftershock_exoplanet/conditional_enchantments.lua
+#: data/mods/aftershock_exoplanet/enchantments.lua
+msgid "Exosuit Climate Control"
+msgstr "Control de Temperatura de Exotraje"
+
 #: data/mods/aftershock_exoplanet/damage_types.lua
 msgctxt "damage_type"
 msgid "heat"
@@ -1069,6 +1079,22 @@ msgstr "Tu piel está perdiendo su carga."
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 msgid "You are capable of hacking into computers with only the power of your mind."
 msgstr "Eres capaz de piratear ordenadores solo con el poder de tu mente."
+
+#: data/mods/aftershock_exoplanet/enchantments.lua
+msgid "Load Support Module"
+msgstr "Cargar Módulo de Soporte"
+
+#: data/mods/aftershock_exoplanet/enchantments.lua
+msgid "Small Load Support Module"
+msgstr "Módulo de Soporte de Cargas Pequeñas"
+
+#: data/mods/aftershock_exoplanet/enchantments.lua
+msgid "Your gun aims itself, reducing your dispersion by 90%."
+msgstr "Tu arma se apunta sola, reduciendo tu dispersión en un 90%."
+
+#: data/mods/aftershock_exoplanet/esper_contemplation.lua
+msgid "Contemplate your powers and improve your ability to recharge large-scale batteries or connected power grids."
+msgstr "Contempla tus poderes y mejora tu capacidad para recargar baterías a lo grande o redes eléctricas conectadas."
 
 #: data/mods/aftershock_exoplanet/factions.lua
 msgid "PrepNet Phyle"
@@ -2651,8 +2677,16 @@ msgid "Civilian-legal 7.50mm ammunition featuring a reduced propellant case and 
 msgstr "Munición de 7.50mm de uso civil con carcasa de propelente reducido y proyectiles sin chaqueta. La munición RP de 7.50mm es extremadamente débil, con un poder de parada muy bajo, un corto alcance y un retroceso insignificante. Aunque es más barata que la munición militar, sólo es útil para el entrenamiento con rifles y para cazar animales pequeños."
 
 #: data/mods/aftershock_exoplanet/items/ammo/ammo.data.lua
+msgid "x-ray laser barrel"
+msgstr "cañón láser de rayos X"
+
+#: data/mods/aftershock_exoplanet/items/ammo/ammo.data.lua
 msgid "Your very own Project Excalibur.  Better get to defending America with it."
 msgstr "Tu propio Proyecto Excalibur. Mejor empezar a defender a América con ello."
+
+#: data/mods/aftershock_exoplanet/items/ammo/ammo.data.lua
+msgid "nano printed combat arrow"
+msgstr "flecha de combate nanoimpresa"
 
 #: data/mods/aftershock_exoplanet/items/ammo/ammo.data.lua
 msgid "Arrows made from nanoprinted materials where each layer of the arrow is designed for improved efficiency.  A layer that provides the least possible air resistance, followed by a layer of armor piercing, then followed by a frangible layer.  However, this makes each arrow single use."
@@ -2677,6 +2711,10 @@ msgid "Pressurized and cryo-cooled rods of solidified hydrogen, used within plas
 msgstr "Barras de hidrógeno solidificado presurizadas y criogenizadas, utilizadas en armas de plasma o centrales de energia eléctrica portátiles."
 
 #: data/mods/aftershock_exoplanet/items/ammo/shot.data.lua
+msgid "12 gauge explosive slug"
+msgstr "calibre 12 bala explosiva"
+
+#: data/mods/aftershock_exoplanet/items/ammo/shot.data.lua
 msgid "A shotgun shell shooting a small explosive.  Banned in several states.  While an explosive from a shotgun sounds impressive, its practical applications are limited at best.  The loss in mass in order to accommodate an explosive give it much less impact force compared to traditional ammunition.  The relatively small size of the slug can only accommodate a limited amount of explosives, resulting in a fairly underwhelming explosion.  These traits make it a utility tool for damaging barriers and disrupting other explosive devices, rather than something for anti-personnel use."
 msgstr "Un cartucho de escopeta que dispara un pequeño explosivo. Prohibido en varios estados. Aunque un explosivo disparado con una escopeta suena impresionante, sus aplicaciones prácticas son, en el mejor de los casos limitados. La pérdida de masa para alojar un explosivo le confiere una fuerza de impacto mucho menor en comparación con la munición tradicional. El tamaño relativamente pequeño del proyectil sólo puede alojar una cantidad limitada de explosivo, lo que da lugar a una explosión bastante pobre. Estas características lo convierten en una herramienta útil para dañar barricadas y desbaratar otros artefactos explosivos, más que en algo para uso antipersonal."
 
@@ -2689,6 +2727,10 @@ msgstr[1] "bolsas de retención"
 #: data/mods/aftershock_exoplanet/items/armor.data.lua
 msgid "A sleek, unfathomably-complicated machine covered in dozens of blinking lights, worn on the back by sturdy faux-leather straps.  An electrode dangles from the back, attaching to your forehead.  How it operates without annihilating spacetime isn't quite clear, but a localized portal allows things to be stored in an extradimensional space."
 msgstr "Una máquina elegante e insondablemente complicada cubierta por docenas de luces parpadeantes, llevada en la espalda por robustas correas de cuero falso. Un electrodo cuelga de la espalda, pegado a la frente. No está claro cómo funciona sin aniquilar el espacio-tiempo, pero un portal localizado permite que las cosas se almacenen en un espacio extradimensional."
+
+#: data/mods/aftershock_exoplanet/items/armor.data.lua
+msgid "titanium vest"
+msgstr "chaleco de titanio"
 
 #: data/mods/aftershock_exoplanet/items/armor.data.lua
 msgid "hologram cloak Mk. II"
@@ -2733,12 +2775,24 @@ msgstr[0] "traje de buceo de combate"
 msgstr[1] "trajes de buceo de combate"
 
 #: data/mods/aftershock_exoplanet/items/armor.data.lua
+msgid "nanomesh vest"
+msgstr "chaleco de nanomalla"
+
+#: data/mods/aftershock_exoplanet/items/armor.data.lua
 msgid "A lightweight nanomesh vest designed to face down many of the perils of space travel.  These vests are mass produced and often stacked in starship lockers."
 msgstr "Un chaleco ligero de nanomalla diseñado para hacer frente a muchos de los peligros de los viajes espaciales. Estos chalecos se fabrican en serie y suelen apilarse en las taquillas de las naves estelares."
 
 #: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "crew jumpsuit"
+msgstr "traje de tripulación"
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
 msgid "A lightweight cloth jumpsuit adorned with the faded corporate regalia of some freight hauling association or another.  This one is a standard design favored by spacers, with ample, easy access pockets."
 msgstr "Un ligero mono de tela adornado con los descoloridos ropajes corporativos de alguna asociación de transporte de mercancías u otra. Este es un diseño estándar favorecido por los astronautas, con amplios bolsillos de fácil acceso."
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "communications cap"
+msgstr "casco de comunicación"
 
 #: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
 msgid "A padded cotton cap built around an augmented reality headset.  During normal operation it would provide visual information about a ship subsystems and a communications link with the rest of the crew, but severed from a spaceship, only their hearing protection function retains any utility."
@@ -2753,6 +2807,10 @@ msgstr[1] "aparejos HERC"
 #: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
 msgid "A lightweight steel-reinforced tool carrier.  Keeps your tools safe and about in zero-g, Mars, the bottom of the Pacific, or other generally inhospitable environments.  It has several deep pockets, and two mounting points for pressurized canisters or other large magazines."
 msgstr "Un portaherramientas de acero reforzado ligero. Mantiene tus herramientas seguras y a salvo en gravedad cero, Marte, el fondo del Pacífico, u otros ambientes generalmente inhóspitos. Tiene varios bolsillos profundos, y dos puntos de montaje para tanques presurizados o cargadores grandes."
+
+#: data/mods/aftershock_exoplanet/items/armor/exosuit/exosuit_ammo.data.lua
+msgid "mining rod"
+msgstr "barra de minería"
 
 #: data/mods/aftershock_exoplanet/items/armor/exosuit/exosuit_ammo.data.lua
 msgid "A surprisingly heavy rod with a tungsten core, this looks like it could pierce a tank.  When fired from a mining rod launcher, it will briefly map out the area surrounding the impact."
@@ -3721,6 +3779,10 @@ msgid "An all-environment combat helmet issued to UICA espatiers.  Commonly know
 msgstr "Un casco de combate para todos los entornos, usado por los espatiers de UICA. Comúnmente conocido como 'el tarro' debido a su inusual polímero transparente que deja visible la cara del usuario."
 
 #: data/mods/aftershock_exoplanet/items/armor_helmets.data.lua
+msgid "UICAS Point of Impact helmet"
+msgstr "casco Punto de Impacto UICAS"
+
+#: data/mods/aftershock_exoplanet/items/armor_helmets.data.lua
 msgid "A lightweight black helmet that provides excellent protection from all sorts of damage, unless it's airborne.  UICAS makes the point of designing all headgear whenever possible with clear faceplates, in order to provide a human touch to all interactions."
 msgstr "Un casco negro y ligero que proporciona una excelente protección contra todo tipo de daños. UICAS se esfuerzan por diseñar todos los cascos, siempre que sea posible, con placas faciales transparentes, para dar un toque humano a todas las interacciones."
 
@@ -3951,6 +4013,10 @@ msgid "A freshly cooked slice of human meat, it has severe frostburn."
 msgstr "Rebanada de carne humana recién cocinada, esta quemada por el frío."
 
 #: data/mods/aftershock_exoplanet/items/comestibles/alienfood.data.lua
+msgid "frostbitten human stomach"
+msgstr "estómago humano quemados por el frio"
+
+#: data/mods/aftershock_exoplanet/items/comestibles/alienfood.data.lua
 msgid "A shriveled gray stomach, it hasn't seen use in a very long time."
 msgstr "Un estómago gris marchito, no ha visto uso en mucho tiempo."
 
@@ -4019,8 +4085,16 @@ msgstr[0] "resto cocinado de carne alienígena"
 msgstr[1] "restos cocinados de carne alienígena"
 
 #: data/mods/aftershock_exoplanet/items/comestibles/alienfood.data.lua
+msgid "alien stomach"
+msgstr "estómago alienígena"
+
+#: data/mods/aftershock_exoplanet/items/comestibles/alienfood.data.lua
 msgid "A balloon-like organ you can only guess is a stomach.  It is surprisingly durable."
 msgstr "Un órgano parecido a un globo que sólo puedes adivinar que es un estómago. Es sorprendentemente resistente."
+
+#: data/mods/aftershock_exoplanet/items/comestibles/alienfood.data.lua
+msgid "large alien stomach"
+msgstr "gran estómago alienígena"
 
 #: data/mods/aftershock_exoplanet/items/comestibles/alienfood.data.lua
 msgid "A balloon-like organ of a large alien you can only guess is a stomach.  It is surprisingly durable."
@@ -4193,6 +4267,10 @@ msgstr "Los engordadores de larvas son un producto acuícola básico, apreciado 
 #: data/mods/aftershock_exoplanet/items/comestibles/bug_brew.data.lua
 msgid "Thousands of mature mealworms, squirming in the viscous remains of their growth medium.  They are ready for harvest, and in fact require speedy cleaning and processing, as the harvest can quickly rot in this stage."
 msgstr "Miles de gusanos de la harina maduros, retorciéndose en los restos viscosos de su medio de crecimiento. Están listos para la cosecha, y de hecho requieren una rápida limpieza y procesamiento, ya que la cosecha puede pudrirse rápidamente en esta etapa."
+
+#: data/mods/aftershock_exoplanet/items/comestibles/cheap_food.data.lua
+msgid "nutriment"
+msgstr "nutrimento"
 
 #: data/mods/aftershock_exoplanet/items/comestibles/cheap_food.data.lua
 msgid "A crumbly white biscuit half the size of your thumb, packed with vitamins and calories.  Provides a whole meal's nutrition in portable form, but it's a little hard to keep down, thanks to the rancid taste and chalky texture."
@@ -4408,8 +4486,16 @@ msgid "This is an active grenade, and will explode any second now.  Once it expl
 msgstr "Esta es una granada activada, y explotará en cualquier momento. Una vez que explote esparcirá metralla exótica altamente termodinámica. ¡Mejor lanzarla!"
 
 #: data/mods/aftershock_exoplanet/items/gun/10mm.data.lua
+msgid "10mm Pistol"
+msgstr "pistola de 10mm"
+
+#: data/mods/aftershock_exoplanet/items/gun/10mm.data.lua
 msgid "Commonly carried by shipping crews that can afford it, Seyfert Armistice's 84K pistol doesn't particularly shine or show anything special but it keeps you safe on long journeys in the vast dark of Orion's Arm."
 msgstr "La pistola 84K de Seyfert Armistice, que suelen llevar las tripulaciones que pueden permitírselo, no brilla ni muestra nada especial, pero te mantiene a salvo en los largos viajes por la vasta oscuridad del Brazo de Orión."
+
+#: data/mods/aftershock_exoplanet/items/gun/10mm.data.lua
+msgid "vatforged pistol"
+msgstr "pistola forjada en depósito"
 
 #: data/mods/aftershock_exoplanet/items/gun/10mm.data.lua
 msgid "Across the Orion Arm, there exist pistols that possess subtle elegance, unmatched precision, or even just straightforward lethality.  This one simply shoots bullets."
@@ -4460,12 +4546,24 @@ msgid "When the design board first convened, it was decided that the Rectifier w
 msgstr "Cuando se reunió por primera vez el comité de diseño, se decidió que el rectificador se diseñaría teniendo en cuenta dos aspectos: en primer lugar, que debía ser capaz de lanzar un penetrador antiblindaje de 2 kg a una velocidad no inferior a 3000 m/s y, en segundo lugar, que se montaría en una nave espacial de al menos 40 toneladas. Resulta que los ingenieros de Gibson son realmente excelentes y se puede desmontar todo el conjunto del acelerador electromagnético, fijarlo a un trípode con una batería SEU y una mira inteligente y tener un rifle antimaterial de largo alcance increíble. El retroceso es brutal, la potencia de frenado es inigualable y el calor residual te derretirá la cara."
 
 #: data/mods/aftershock_exoplanet/items/gun/40mm_grenade.data.lua
+msgid "vatforged grenade launcher"
+msgstr "lanzagranadas forjado en depósito"
+
+#: data/mods/aftershock_exoplanet/items/gun/40mm_grenade.data.lua
 msgid "A crude grenade launcher that's been either ripped from a broken robot or built using a hacked template.  The remnants of a loading rack allow it to hold three 40mm grenades at once."
 msgstr "Un lanzagranadas rudimentario que ha sido arrancado de un robot averiado o construido a partir de una plantilla pirateada. Los restos de una plataforma de carga le permiten albergar tres granadas de 40 mm a la vez."
 
 #: data/mods/aftershock_exoplanet/items/gun/5x50.data.lua
+msgid "eidolon derringer"
+msgstr "derringer eidolon"
+
+#: data/mods/aftershock_exoplanet/items/gun/5x50.data.lua
 msgid "A slick, miniature derringer designed as a backup weapon for covert operations and close-range assassination.  It will fire up to four 5x50mm penetrators simultaneously, to devastating effect."
 msgstr "Una astuta derringer en miniatura diseñada como arma de apoyo para operaciones encubiertas y asesinatos a corta distancia. Dispara hasta cuatro penetradores de 5x50mm simultáneamente, con un efecto devastador."
+
+#: data/mods/aftershock_exoplanet/items/gun/7.50mm.data.lua
+msgid "MarSec. T72"
+msgstr "MarSec. T72s"
 
 #: data/mods/aftershock_exoplanet/items/gun/7.50mm.data.lua
 msgid ""
@@ -4476,6 +4574,10 @@ msgstr ""
 "Un revólver enorme y difícil de manejar que utiliza propulsión magnética y química combinadas para disparar proyectiles de 7.50mm a energías que rivalizan con las de una plataforma de francotirador. Además, cuenta con un cañón secundario para un único proyectil 00.\n"
 "\n"
 "El T72 sigue siendo una reliquia de los inicios de la era hiperespacial, destinado a ser utilizado por y contra los posthumanos. Quizás sea más conocido por su uso por parte de personajes rebeldes ficticios que por su eficacia real en combate."
+
+#: data/mods/aftershock_exoplanet/items/gun/7.50mm.data.lua
+msgid "landfall survival gun"
+msgstr "arma de supervivencia de aterrizaje"
 
 #: data/mods/aftershock_exoplanet/items/gun/7.50mm.data.lua
 msgid "A lightweight, bolt-action gun that is barely more than a 7.50mm barrel mounted within a flimsy metal assembly.  Cheaply made and outdated in all respects, it's only useful in the most extenuating of circumstances."
@@ -4498,8 +4600,24 @@ msgid "A rare version of the m90-UASTA PDW built to its original private market 
 msgstr "Una versión poco común del PDW m90-UASTA fabricada según sus especificaciones originales para el mercado privado, con un diseño ergonómico bullpup y un cargador de gran capacidad bajo un elegante acabado blanco y cromado. Su rendimiento real en combate es ligeramente superior al del modelo militar más común, gracias al uso de materiales de mayor calidad en el cañón y el sistema de ignición ETC."
 
 #: data/mods/aftershock_exoplanet/items/gun/8x40mm.data.lua
+msgid "RM99 revolver"
+msgstr "revólver RM99"
+
+#: data/mods/aftershock_exoplanet/items/gun/8x40mm.data.lua
 msgid "Considered overkill by some, the Rivtech M99 remains an exceedingly powerful addition to the arsenal of any gunslinger."
 msgstr "Aunque algunos lo consideran una exageración, el Rivtech M99 sigue siendo una adición extremadamente poderosa al arsenal de cualquier pistolero."
+
+#: data/mods/aftershock_exoplanet/items/gun/advanced.data.lua
+msgid "mounted 1kg plasma railgun"
+msgstr "cañón de riel de plasma de 1kg montado"
+
+#: data/mods/aftershock_exoplanet/items/gun/advanced.data.lua
+msgid "integral railgun"
+msgstr "arma de riel integral"
+
+#: data/mods/aftershock_exoplanet/items/gun/foam.data.lua
+msgid "foam gun"
+msgstr "arma de espuma"
 
 #: data/mods/aftershock_exoplanet/items/gun/foam.data.lua
 msgid "A stubby industrial tool used to shoot expanding foam.  Using it as a weapon might require some creative thinking."
@@ -4514,16 +4632,40 @@ msgid "3s."
 msgstr "3 disparos"
 
 #: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
+msgid "wrist-stunner"
+msgstr "aturdidor de muñeca"
+
+#: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
 msgid "A severed robotic hand from a Wraitheon Sentinel.  The powerful electro-laser stun gun embed on its wrist is still functional, and can be used when connected to an UPS."
 msgstr "Una mano robótica cortada de un Centinela Wraitheon. La potente pistola aturdidora electro-láser incrustada en su muñeca sigue funcionando, y puede ser usada cuando se conecta a un SEU."
+
+#: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
+msgid "wrist-trilaser"
+msgstr "trilaser de muñeca"
 
 #: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
 msgid "A powerful tri-barreled laser weapon, still mounted to the robotic hand of the Wraitheon drone it originally belonged to.  Can still be fired when connected to an UPS."
 msgstr "Una potente arma láser de tres cañones, todavía montada en la mano robótica del dron Wraitheon al que pertenecía originalmente. Todavía se puede disparar cuando está conectada a un SEU."
 
 #: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
+msgid "light cannon"
+msgstr "cañon de luz"
+
+#: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
+msgid "handheld x-ray cannon"
+msgstr "cañón de rayos x de mano"
+
+#: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
 msgid "This is an x-ray laser stripped from a TX-5LR Cerberus laser turret that has been modified to use UPS power for firing.  Single shot then requires reloading.  Nicknamed the 'Tin Can Killer' for its ability to destroy power armor."
 msgstr "Este es un láser de rayos-X despojado de una torreta láser TX-5LR Cerberus que ha sido modificado para usar energía de un SEU al disparar. Se necesita recargar tras de disparar. Apodado \"Asesino De Hojalata\" por su capacidad para destruir una armadura de energía."
+
+#: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
+msgid "mounted x-ray cannon"
+msgstr "cañón de rayos x montado"
+
+#: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
+msgid "shoddy laser rifle"
+msgstr "rifle láser de mala calidad"
 
 #: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
 msgid "This is a cheap laser rifle made from common components.  Weak, but can be powered with rechargeable batteries."
@@ -4559,16 +4701,40 @@ msgid "Straight from the bureaus of the old Soviet Union the PLC-75 is the crude
 msgstr "Directamente desde las oficinas de la antigua Unión Soviética, el PLC-75 es la respuesta cruda y brutal a las limitaciones que plantea el diseño de las municiones láser pesadas. Su uso de la anticuada tecnología láser bombeada por tubo de flash lo hace difícil de manejar y totalmente incompatible con los equipos modernos, y sigue siendo objeto de controversia si esto ofrece alguna ventaja para los objetivos a distancia."
 
 #: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
+msgid "Shikishma A-82 tactical laser"
+msgstr "Láser táctico Shikishma A-82"
+
+#: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
 msgid "Crown jewel of Shikishma armories, and possible product of unsanctioned data scavenging, the A-82 is the undisputed market leader when it comes to man portable laser weaponry.  Sustained fire is likely to cause secondary explosions as target layers are vaporized."
 msgstr "La joya de la corona de las armerías Shikishma, y posible producto de la recolección no autorizada de datos, el A-82 es el líder indiscutible del mercado en lo que respecta a armas láser portátiles. El fuego sostenido puede provocar explosiones secundarias al vaporizar las capas del objetivo."
+
+#: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
+msgid "V14 laser pistol"
+msgstr "pistola láser V14"
 
 #: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
 msgid "An incredibly ancient and outdated laser pistol design with origins traceable to Earth's early Space Age.  One of the few 'open-hardware' guns, its leaked and widely-circulated design specifications allow this weapon to retain some popularity within backwater worlds."
 msgstr "Un diseño de pistola láser increíblemente antiguo y anticuado cuyos orígenes se remontan a la primera Edad Espacial de la Tierra. Es una de las pocas pistolas de \"hardware abierto\", y sus especificaciones de diseño filtradas y ampliamente difundidas permiten que esta arma conserve cierta popularidad en los mundos atrasados."
 
 #: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
+msgid "mounted a7 laser rifle"
+msgstr "rifle láser montado a7"
+
+#: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
+msgid "Makeshift Scrambler Rifle"
+msgstr "Rifle De Interferencias Improvisado"
+
+#: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
 msgid "This 'energy weapon' appears to be haphazardly jury-rigged from commercially available electronics.  It has a radar dish placed where a barrel would be, and the frame of a weapon is covered in a mesh of wiring.  Despite its appearance, this weapon can temporarily stun robots if you manage to hit their sensors."
 msgstr "Esta \"arma de energía\" parece haber sido improvisada a partir de componentes electrónicos disponibles en el mercado. Tiene una antena parabólica colocada donde estaría un cañón, y el armazón del arma está cubierto por una malla de cables. A pesar de su apariencia, esta arma puede aturdir temporalmente a los robots si consigues alcanzar sus sensores."
+
+#: data/mods/aftershock_exoplanet/items/gun/laser.data.lua
+msgid "xm34 EMP projector"
+msgstr "proyector PEM xm34"
+
+#: data/mods/aftershock_exoplanet/items/gun/mining_rod.data.lua
+msgid "mining rod launcher"
+msgstr "lanzador de varas de minería"
 
 #: data/mods/aftershock_exoplanet/items/gun/mining_rod.data.lua
 msgid "Based on an old TsKBEM design, this is a rail launcher used in mining exploration.  The rod is fired into a rock face and a seismic mapper on the launcher displays ore veins.  Not being designed for combat, it is difficult to use without the augmented strength of an exosuit and the reloading process is quite slow.  The barrel is covered in warning labels indemnifying the manufacturer of any injuries caused by misuse."
@@ -4607,6 +4773,10 @@ msgstr[0] "377-UASTA (convertido en arma)"
 msgstr[1] "377-UASTA- (convertido en arma)"
 
 #: data/mods/aftershock_exoplanet/items/gun/projectile.data.lua
+msgid "bionic skullgun"
+msgstr "pistola cráneal biónica"
+
+#: data/mods/aftershock_exoplanet/items/gun/projectile.data.lua
 msgid "Bionic one-shot subdermal 10mm pistol integrated with your head."
 msgstr "Pistola biónica subdérmica de un solo disparo de 10mm integrada en tu cabeza."
 
@@ -4617,6 +4787,10 @@ msgstr "Una escopeta de combate muy popular que presenta pequeños retoques iter
 #: data/mods/aftershock_exoplanet/items/gun/shot.data.lua
 msgid "A crude but otherwise serviceable pump-action shotgun built from a hacked or scavenged template.  Frequently seen in the hands of frontier pirates, settlers or salvors.  Not that such groups are much different from one another."
 msgstr "Una escopeta de bombeo rudimentaria pero útil, construida a partir de un modelo pirateado o recuperado. Se ve con frecuencia en manos de piratas fronterizos, colonos o salvadores. No es que estos grupos sean muy diferentes entre sí."
+
+#: data/mods/aftershock_exoplanet/items/gun/shot.data.lua
+msgid "m2101-UASTA shotgun"
+msgstr "escopeta m2101-UASTA"
 
 #: data/mods/aftershock_exoplanet/items/gun/shot.data.lua
 msgid "The standard issue combat shotgun of UICA marine and colonial forces.  Shot shells have poor performance against modern combat armor, so the M2101 is more often used during policing and peacekeeping operations."
@@ -4725,6 +4899,10 @@ msgid "An unpowered military robot fitted with an integrated 7.62 firearm and el
 msgstr "Un robot militar sin motor equipado con un arma de fuego 7.62 integrada y una picana eléctrica. Activa este objeto, con munición en tu inventario, para cargar y desplegar el robot."
 
 #: data/mods/aftershock_exoplanet/items/items.data.lua
+msgid "clearcrete chunk"
+msgstr "pedazo de clarocreto"
+
+#: data/mods/aftershock_exoplanet/items/items.data.lua
 msgid "A broken chunk of clearcrete.  Basically a clear rock."
 msgstr "Un trozo de clarocreto roto. Básicamente, una piedra transparente."
 
@@ -4749,60 +4927,124 @@ msgid "A thick, masculine watch made out of titanium.  It is durable, light-weig
 msgstr "Un grueso y masculino reloj hecho de titanio. Es duradero, ligero y resistente al agua, un excelente reloj para tener en un ambiente hostil."
 
 #: data/mods/aftershock_exoplanet/items/items.data.lua
+msgid "titanium ring"
+msgstr "anillo de titanio"
+
+#: data/mods/aftershock_exoplanet/items/items.data.lua
 msgid "A thick, masculine ring made out of titanium.  Made in a variety of styles and finishes, they're valued for their durability."
 msgstr "Un anillo masculino y grueso hecho de titanio. Hechos en una variedad de estilos y acabados, son valorados por su durabilidad."
+
+#: data/mods/aftershock_exoplanet/items/magazine/10mm.data.lua
+msgid "84k 10mm 20-round magazine"
+msgstr "cargador de 20 balas 10mm 84k"
 
 #: data/mods/aftershock_exoplanet/items/magazine/10mm.data.lua
 msgid "A 20-round magazine for use with the Seyfert 84k."
 msgstr "Un cargador de 20 balas para usar en la Seyfert 84k."
 
 #: data/mods/aftershock_exoplanet/items/magazine/10mm.data.lua
+msgid "MarSec 14-round magazine"
+msgstr "cargador de 14 cartuchos MarSec"
+
+#: data/mods/aftershock_exoplanet/items/magazine/10mm.data.lua
 msgid "A magazine for the MarSec handguns.  It holds 14 rounds."
 msgstr "Un cargador para las pistolas MarSec. Capacidad 14 balas."
+
+#: data/mods/aftershock_exoplanet/items/magazine/10mm.data.lua
+msgid "Silvergram 22-round magazine"
+msgstr "cargador de 22 cartuchos Silvergram"
 
 #: data/mods/aftershock_exoplanet/items/magazine/10mm.data.lua
 msgid "A transparent polymer 22-round magazine for Silvergram pattern smart pistols."
 msgstr "Un cargador de 22 cartuchos de polímero transparente para las pistolas inteligentes de patrón Silvergram."
 
 #: data/mods/aftershock_exoplanet/items/magazine/25mm.data.lua
+msgid "25mm 40-round magazine"
+msgstr "cargador de 40 balas 25mm"
+
+#: data/mods/aftershock_exoplanet/items/magazine/25mm.data.lua
 msgid "A 40-round magazine for use with 25mm firearms."
 msgstr "Un cargador de 40 balas para usar con armas de 25mm."
+
+#: data/mods/aftershock_exoplanet/items/magazine/7.50mm.data.lua
+msgid "UICASTA 30-round magazine"
+msgstr "cargador de 30 balas UICASTA"
 
 #: data/mods/aftershock_exoplanet/items/magazine/7.50mm.data.lua
 msgid "A standardized 30-round magazine compatible with most UICA issue rifles."
 msgstr "Un cargador estándar de 30 balas compatible con la mayoría de los rifles UICA."
 
 #: data/mods/aftershock_exoplanet/items/magazine/7.50mm.data.lua
+msgid "UICASTA 100-round double drum magazine"
+msgstr "cargador de doble tambor de 100 balas UICASTA"
+
+#: data/mods/aftershock_exoplanet/items/magazine/7.50mm.data.lua
 msgid "A standardized 100-round double drum magazine compatible with most UICA issue rifles."
 msgstr "Un cargador estándar de 100 balas de doble tambor compatible con la mayoría de los rifles UICA."
+
+#: data/mods/aftershock_exoplanet/items/magazine/7.50mm.data.lua
+msgid "SR-77 45-round magazine"
+msgstr "cargador SR-77 de 45 cartuchos"
+
+#: data/mods/aftershock_exoplanet/items/magazine/8x40mm.data.lua
+msgid "RMGS5 8x40mm speedloader"
+msgstr "RMGS5 8x40mm cargador de velocidad"
 
 #: data/mods/aftershock_exoplanet/items/magazine/8x40mm.data.lua
 msgid "This speedloader, made by Rivtech for use with the RM99 revolver, can hold 5 rounds of 8x40mm caseless rounds and quickly reload a compatible revolver."
 msgstr "Este cargador de velocidad fabricado por Rivtech para usar con el revólver RM99, contiene 5 balas 8x40mm sin casquillo y rápidamente recargar el revólver compatible."
 
 #: data/mods/aftershock_exoplanet/items/magazine/alien.data.lua
+msgid "alien cell"
+msgstr "celula alienígena"
+
+#: data/mods/aftershock_exoplanet/items/magazine/alien.data.lua
 msgid "A conical device salvaged from an alien artifact.  Grooves etched on its circular face slowly pulse with purple light."
 msgstr "Un dispositivo cónico rescatado de un artefacto alienígena. Los surcos grabados en su cara circular pulsan lentamente con luz púrpura."
+
+#: data/mods/aftershock_exoplanet/items/magazine/energy_cell.data.lua
+msgid "power cartridge"
+msgstr "cartucho de energia"
 
 #: data/mods/aftershock_exoplanet/items/magazine/energy_cell.data.lua
 msgid "A standard-design power cell compatible with most common energy weapons.  Can be recharged by connecting to a power source."
 msgstr "Una célula de energía de diseño estándar compatible con las armas de energía más comunes. Se puede recargar conectándola a una fuente de energía."
 
 #: data/mods/aftershock_exoplanet/items/magazine/energy_cell.data.lua
+msgid "compact power cartridge"
+msgstr "cartucho de energia compacto"
+
+#: data/mods/aftershock_exoplanet/items/magazine/energy_cell.data.lua
 msgid "A compact power cell compatible with most common energy weapons.  Can be recharged by connecting to a power source."
 msgstr "Una célula de energía compacta compatible con las armas de energía más comunes. Se puede recargar conectándola a una fuente de energía."
+
+#: data/mods/aftershock_exoplanet/items/magazine/energy_cell.data.lua
+msgid "bootleg power cartridge"
+msgstr "réplica de cartucho de energia"
 
 #: data/mods/aftershock_exoplanet/items/magazine/energy_cell.data.lua
 msgid "A functional but poorly-built power cell compatible with most common energy weapons.  It cannot be recharged."
 msgstr "Una célula de energía funcional pero mal construida, compatible con las armas de energía más comunes. No se puede recargar."
 
 #: data/mods/aftershock_exoplanet/items/magazine/energy_cell.data.lua
+msgid "chromoelectric cartridge"
+msgstr "cartucho cromoeléctrico"
+
+#: data/mods/aftershock_exoplanet/items/magazine/energy_cell.data.lua
 msgid "A thin strip of transuranic metal, glowing a somber blue from within its shielded glass prison.  A rare and sought-after relic, it could be used to momentarily power all sorts of technology from the late Hyperspace Era."
 msgstr "Una fina tira de metal transuránico, brillando con un apagado azul desde su prisión de vidrio protector. Una reliquia rara y buscada, puede ser usada para alimentar momentáneamente toda clase de tecnología de finales de la Era Hiperespacial."
 
 #: data/mods/aftershock_exoplanet/items/magazine/foam.data.lua
+msgid "pressurized foam tank"
+msgstr "tanque de espuma presurizada"
+
+#: data/mods/aftershock_exoplanet/items/magazine/foam.data.lua
 msgid "A pressurized 5L canister designed to feed an industrial foam gun."
 msgstr "Un bidón presurizado de 5L diseñado para alimentar una pistola de espuma industrial."
+
+#: data/mods/aftershock_exoplanet/items/magazine/plasma.data.lua
+msgid "4g plasma cell"
+msgstr "célula de plasma 4g"
 
 #: data/mods/aftershock_exoplanet/items/magazine/plasma.data.lua
 msgid "A tiny canister that can safely store up to 4 grams of solid hydrogen in a cryo-pressurized state."
@@ -4819,12 +5061,20 @@ msgid "A yellow and red canister that can safely store up to 40 grams of solid h
 msgstr "Un contenedor amarillo y rojo que puede almacenar de forma segura hasta 40 gramos de hidrógeno sólido en estado crio-presurizado. Una boquilla compleja con mecanismos de seguridad digitales integrados lo hacen incompatible con los cañones de riel militares."
 
 #: data/mods/aftershock_exoplanet/items/magazine/shot.data.lua
+msgid "Raketa 30-round shotgun magazine"
+msgstr "cargador de escopeta de 30 cartuchos Raketa"
+
+#: data/mods/aftershock_exoplanet/items/magazine/shot.data.lua
 msgid "A removable 30-round horizontal magazine, for use with the Raketa shotgun."
 msgstr "Un cargador de caja extraíble horizontal de 30 cartuchos, para usar en escopetas Raketa."
 
 #: data/mods/aftershock_exoplanet/items/magazine/shot.data.lua
 msgid "This speedloader holds up to eight 12ga shotgun shells, intended for use with the Drotik."
 msgstr "Este recargador rápido puede contener hasta ocho cartuchos de escopeta calibre 12, destinado para su uso con el Drotik."
+
+#: data/mods/aftershock_exoplanet/items/magazine/voltaic.data.lua
+msgid "voltaic cell"
+msgstr "célula voltaica"
 
 #: data/mods/aftershock_exoplanet/items/magazine/voltaic.data.lua
 msgid "A high-density energy cell purposely made to power voltaic weaponry."
@@ -4950,8 +5200,16 @@ msgid "A compact jet injector from a first aid kit.  A light based assistive inj
 msgstr "Un inyector de chorro compacto de un botiquín de primeros auxilios. Un sistema inyector asistido por luz que permite su uso sin necesidad de formación médica."
 
 #: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "Alien lune"
+msgstr "luna Alien"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
 msgid "A delicate strand of light links the antipodes of this crescent-shaped device.  If the strand is interrupted, the device clanks and shudders before violently emitting a bolt of plasma from its apex."
 msgstr "Un delicado hilo de luz une las antípodas de este dispositivo en forma de media luna. Si el hilo se interrumpe, el dispositivo choca y se estremece antes de emitir violentamente un rayo de plasma desde su vértice."
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "hydraulic gauntlet"
+msgstr "guantelete hidráulico"
 
 #: data/mods/aftershock_exoplanet/items/weapons.data.lua
 msgid "A huge, heavy metal gauntlet lined with tubing and gauges.  Slow and unwieldy, it uses internal pressure to deliver devastating blows, but takes tremendous strength to use effectively.  Thanks to an internal microreactor, it doesn't require power of its own."
@@ -4972,6 +5230,10 @@ msgid "Aztlani bow (active)"
 msgid_plural "Aztlani bows (active)"
 msgstr[0] "arco Aztlani (activo)"
 msgstr[1] "arcos Aztlani (activos)"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "salvage crossbow"
+msgstr "ballesta recuperada"
 
 #: data/mods/aftershock_exoplanet/items/weapons.data.lua
 msgid "A crossbow constructed of readily available materials, and quickly and cheaply put together.  While it isn't very pretty, it gets the job done, and its drawing mechanism is motorized allowing quick reloading."
@@ -6454,6 +6716,10 @@ msgstr "Mastodonte"
 #: data/mods/aftershock_exoplanet/mutation_categories.lua
 msgid "You feel a desire to trumpet and toot."
 msgstr "Sientes el deseo de barritar."
+
+#: data/mods/aftershock_exoplanet/mutations/integrated.data.lua
+msgid "wooly fur"
+msgstr "piel lanuda"
 
 #: data/mods/aftershock_exoplanet/mutations/integrated.data.lua
 msgid "A course thick matt of fur, somewhere between a ballistic vest and attic insulation."

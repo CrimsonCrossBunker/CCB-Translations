@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:30\n"
+"PO-Revision-Date: 2026-12-23 16:24\n"
 "Last-Translator: None\n"
 "Language-Team: Turkish\n"
 "Language: tr\n"
@@ -1723,6 +1723,10 @@ msgstr "Güvenli bir şekilde şeyleri yakmak için yükseltilmiş metal bir kap
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A metal bucket with holes, in which you can safely start a fire.  It's too small to fit any fuel item larger than some splintered wood."
 msgstr "Delikleri olan bir metal kova, içinde güvenli bir şekilde ateş başlatabilirsiniz. Herhangi bir yakıt maddesinin sığabileceğinden daha küçük."
+
+#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
+msgid "hobo stove"
+msgstr "sokak ocakları"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A small improvised wood stove, made from a metal can.  It's too small to fit any fuel much larger than splintered wood."
@@ -4787,6 +4791,14 @@ msgstr "dikenler"
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "A wall of tangled roots blocks the path here, you'd have destroy it to get past."
 msgstr "Burada karmaşık köklerden oluşan bir duvar yolunuzu engelliyor, geçmek için bunu yok etmeniz gerekiyor."
+
+#: data/json/furniture_and_terrain/furniture-triffid.data.lua
+#: data/json/furniture_and_terrain/terrain-fungal.data.lua
+#: data/mods/Magiclysm/furniture_and_terrain/furniture.data.lua
+#: data/mods/XedraWood/furniture_and_terrain/furniture_plants.data.lua
+#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture-plants.data.lua
+msgid "smash"
+msgstr "tekme"
 
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "composting midden"
@@ -14595,6 +14607,11 @@ msgid "%1$s hits <npcname>'s %2$s with a shiv!"
 msgstr "%1$s, <npcname>'in %2$s'na bir bıçakla vuruyor!"
 
 #: data/json/monster_special_attacks/monster_ammo.data.lua
+#: data/mods/dda/ammunition_types.lua
+msgid "bone dart"
+msgstr "kemik dart"
+
+#: data/json/monster_special_attacks/monster_ammo.data.lua
 msgid "A naturally fletched projectile made of bone and cartilage.  It feels denser than you'd expect."
 msgstr "Kemik ve kıkırdaktan yapılmış doğal bir tüylenmiş mermi. Beklediğinizden daha yoğun hissediliyor."
 
@@ -20990,6 +21007,12 @@ msgstr[1] "sırtlanlar"
 #: data/json/monsters/mammal.data.lua
 msgid "The long-tailed weasel, a small but ubiquitous predator whose range extends across the continent.  It forms its den in small burrows, preferring to occupy the nesting holes of its prey."
 msgstr "Uzun kuyruklu sünger, küçük ama her yerde bulunan bir avcıdır ve menzili kıtanın her yerine yayılmıştır. Yuva yapmak için küçük yuvalar oluşturur, avının yuva deliklerini tercih eder."
+
+#: data/json/monsters/mammal.data.lua
+msgid "wolf"
+msgid_plural "wolves"
+msgstr[0] "kurt"
+msgstr[1] "kurtlar"
 
 #: data/json/monsters/mammal.data.lua
 msgid "A cunning pack predator, once extinct in the New England area, the wolf was successfully reintroduced and their numbers reached record highs in the decade before the Cataclysm.  Lucky you."
@@ -30919,13 +30942,25 @@ msgstr "beton mikseri tamburu"
 msgid "A plastic 100-liter drum of a portable concrete mixer."
 msgstr "Taşınabilir bir beton mikserinin plastik 100 litrelik tamburu."
 
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/science_items.lua
+msgid "mobile weather station"
+msgstr "mobil hava durumu istasyonu"
+
 #: data/json/vehicleparts/utilities.data.lua
 msgid "A mobile weather station.  Its instruments are deployed on its tall telescoping stand."
 msgstr "Mobil bir hava durumu istasyonu. Aletleri, yüksek teleskopik standında yerleştirilmiştir."
 
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/nre_recorder.lua
+msgid "mobile hazardous environment weather station"
+msgstr "mobil tehlikeli ortam hava durumu istasyonu"
+
 #: data/json/vehicleparts/utilities.data.lua
 msgid "A mobile hazardous environment weather station.  Its instruments are deployed on its tall telescoping stand."
 msgstr "Mobil tehlikeli ortam hava durumu istasyonu. Aletleri, yüksek teleskopik standında yerleştirilmiştir."
+
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/nre_recorder.lua
+msgid "mobile HEW-NRE station"
+msgstr "mobil HEW-NRE istasyonu"
 
 #: data/json/vehicleparts/vehicle_parts.data.lua
 msgid "cart handle"
@@ -31409,6 +31444,10 @@ msgstr "yarış kayak"
 #: data/json/vehicles/boats.data.lua
 msgid "raft"
 msgstr "sal"
+
+#: data/json/vehicles/boats.data.lua
+msgid "inflatable boat"
+msgstr "şişme bot"
 
 #: data/json/vehicles/boats.data.lua
 msgid "motor boat"

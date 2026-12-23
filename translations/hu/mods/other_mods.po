@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:30\n"
+"PO-Revision-Date: 2026-12-23 16:24\n"
 "Last-Translator: None\n"
 "Language-Team: Hungarian\n"
 "Language: hu\n"
@@ -43,6 +43,11 @@ msgstr "Mi ez a hely?  Úgy tűnik, nem találod a kiutat. De hé, legalább nem
 msgctxt "scen_desc_male"
 msgid "What is this place?  You can't seem to find your way back out.  But hey, at least you aren't alone.  Will you cannibalize them as a last resort?  Maybe get them to surgically implant bionics into you?  Just keep them around for company?  Maybe you two will protect each other?  The possibilities have just widened, my friend, for you are no longer one.  You are two, and that's better than what it used to be like."
 msgstr "Mi ez a hely?  Úgy tűnik, nem találod a kiutat. De hé, legalább nem vagy egyedül.  Utolsó lehetőségként fel fogod őket falni?  Talán ráveszed őket, hogy sebészi úton beültessenek neked bionikus alkatrészeket?  Csak társaságnak tartod őket?  Talán ti ketten meg fogjátok védeni egymást?  A lehetőségek csak bővültek, barátom, mert már nem vagy egyedül.  Ketten vagytok, és ez jobb, mint ahogy korábban volt."
+
+#: data/mods/CrazyCataclysm/bionics.lua
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "Ionic Overload Generator"
+msgstr "Ionos túlterhelés generátor"
 
 #: data/mods/CrazyCataclysm/bionics.lua
 #: data/mods/CrazyCataclysm/crazy_items.data.lua
@@ -239,28 +244,60 @@ msgid "A paper cartridge containing black powder and a lead ball.  Historically 
 msgstr "Egy fekete lőport és ólomgolyót tartalmazó papír kartus. Hadtörténeti relikvia, régebben az elöltöltős puskák gyorsabb betöltéséhez használták."
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "grenade cartridge"
+msgstr "gránát kartus"
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "HEDP grenade cartridge"
+msgstr "HEDP gránát kartus"
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A grenade cartridge with a high explosive dual purpose load, capable of producing good penetration and a high number of damaging fragments.  Good for armored or soft targets."
 msgstr "Robbanó, duális felhasználású tölténnyel megtöltött gránát kartus. amelynek jó az átütőképessége, és sok repeszt generál. Egyaránt jó páncélozott és páncélozatlan célpontok ellen."
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "beanbag grenade cartridge"
+msgstr "babzsák gránát kartus"
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A less-lethal beanbag grenade cartridge that delivers strong impact on target, causing major pain and disorientation.  May still injure or kill."
 msgstr "Egy kevésbé halálos babzsák gránát kartus. Erős becsapódásával fájdalmat és zavarodottságot okoz. Használata sérüléshez vagy akár halálhoz is vezethet."
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "flare grenade cartridge"
+msgstr "jelző fáklya gránát kartus"
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A signal flare grenade cartridge.  It will burn brightly for up to a minute, and will also leave a streak of smoke cover in its wake."
 msgstr "Jelzőgránátos gránát kartus. Eldobása után veszélytelen füstfelhőt hoz létre, robbanásakor fényesen világít."
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "buckshot grenade cartridge"
+msgstr "sörétes gránát kartus"
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A grenade cartridge with a powerful buckshot load, designed to provide some defensive options when carrying a grenade launcher."
 msgstr "Erőteljes sörétes gránát kartus. Gránátvetők védelmére tervezték."
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "smoke grenade cartridge"
+msgstr "füstgránát kartus"
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A grenade cartridge grenade designed to provide smoke cover."
 msgstr "Füstfedezéket biztosító gránát kartus."
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "teargas grenade cartridge"
+msgstr "könnygáz gránát kartus"
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A grenade cartridge with a teargas load.  It will disburse a cloud of highly incapacitating gas."
 msgstr "Könnygázgránát kartus, cselekvésképtelenné tevő gázzal töltve."
+
+#: data/mods/Generic_Guns/ammo/grenade.data.lua
+msgid "slug grenade cartridge"
+msgstr "dumdum gránát kartus"
 
 #: data/mods/Generic_Guns/ammo/grenade.data.lua
 msgid "A grenade cartridge loaded with a massive bullet.  Say goodbye to your shoulder, I guess."
@@ -574,6 +611,26 @@ msgid_plural "western holsters"
 msgstr[0] "western pisztolytok"
 msgstr[1] "western pisztolytok"
 
+#: data/mods/Generic_Guns/firearms/pistol.data.lua
+msgid "submachine gun"
+msgstr "gépfegyver"
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "assault rifle"
+msgstr "rohamkarabély"
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "light machine gun"
+msgstr "könnyű géppuska"
+
+#: data/mods/Generic_Guns/firearms/rifle.data.lua
+msgid "foreign assault rifle"
+msgstr "külföldi rohamkarabély"
+
+#: data/mods/Generic_Guns/firearms/rifle_huge.data.lua
+msgid "heavy machine gun"
+msgstr "nehéz géppuska"
+
 #: data/mods/Generic_Guns/generic_items/ammo/casings.lua
 msgid "tiny pistol casing"
 msgid_plural "tiny pistol casings"
@@ -673,64 +730,128 @@ msgstr[0] "elromlott karabélyos TALON UGV"
 msgstr[1] "elromlott karabélyos TALON UGV"
 
 #: data/mods/Generic_Guns/magazines/grenade.data.lua
+msgid "grenade machine gun belt"
+msgstr "gránátos gépfegyver heveder"
+
+#: data/mods/Generic_Guns/magazines/grenade.data.lua
 msgid "An ammo belt consisting of metal linkages which separate from the belt upon firing.  This one holds grenade cartridges and is too bulky to be worn like other ammo belts."
 msgstr "Fémkapcsokból álló lőszerheveder, amely lövés után szétesik. Ebben gránátok találhatók, de túl nagy ahhoz, hogy a többi lőszerhevederhez hasonlóan hordani lehessen."
+
+#: data/mods/Generic_Guns/magazines/pistol.data.lua
+msgid "pistol magazine"
+msgstr "pisztoly tár"
 
 #: data/mods/Generic_Guns/magazines/pistol.data.lua
 msgid "A flush fitting magazine for use with pistols and submachine guns.  Holds 15 rounds of standard pistol ammo."
 msgstr "Pisztolyokban és géppisztolyokban használható, passzentosan illeszkedő lőszertár. 15 darab sztenderd pisztolytöltényt tartalmaz."
 
 #: data/mods/Generic_Guns/magazines/pistol.data.lua
+msgid "SMG magazine"
+msgstr "SMG tár"
+
+#: data/mods/Generic_Guns/magazines/pistol.data.lua
 msgid "A long stick magazine for use with pistols and submachine guns.  Holds 30 rounds of standard pistol ammo."
 msgstr "Pisztolyokban és géppisztolyokban használható, passzentosan illeszkedő, hosszú lőszertár. 30 darab sztenderd pisztolytöltényt tartalmaz."
+
+#: data/mods/Generic_Guns/magazines/pistol.data.lua
+msgid "revolver speedloader"
+msgstr "revolver gyorstöltő"
 
 #: data/mods/Generic_Guns/magazines/pistol.data.lua
 msgid "A 'speedloader', a metal block capable of holding and releasing ammunition to aid in loading revolvers.  Accepts 6 standard or magnum pistol cartridges."
 msgstr "A gyorstöltő egy fémdarab, amelybe 6 darab sztenderd vagy magnum pisztolylőszert helyezve gyorsabban tölthető egy revolver."
 
 #: data/mods/Generic_Guns/magazines/pistol_magnum.data.lua
+msgid "magnum pistol magazine"
+msgstr "magnum pisztoly tár"
+
+#: data/mods/Generic_Guns/magazines/pistol_magnum.data.lua
 msgid "An 8 round magazine for use with semi-automatic magnum pistols."
 msgstr "A félautomata magnum pisztolyokhoz készített tárban 8 lövedék fér el."
+
+#: data/mods/Generic_Guns/magazines/pistol_tiny.data.lua
+msgid "target pistol magazine"
+msgstr "céllövő pisztoly tár"
 
 #: data/mods/Generic_Guns/magazines/pistol_tiny.data.lua
 msgid "A flush fitting magazine for use with target pistols, capable of feeding 10 tiny pistol cartridges."
 msgstr "Céllövő pisztolyokban használható, passzentosan illeszkedő lőszertár. 10 darab apró pisztolytöltényt tartalmaz."
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "ammo belt"
+msgstr "lőszerheveder"
+
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "An ammo belt consisting of metal linkages which separate from the belt upon firing.  Holds rifle ammunition."
 msgstr "Fémkapcsokból álló lőszerheveder, amely lövés után szétesik. Karabély lőszert tartalmaz."
+
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "standard rifle magazine"
+msgstr "sztenderd puska tár"
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "A 30 round standard capacity magazine for service rifles, cheaper than the cost of a meal due to its adoption by nearly every other common rifle.  They're made of aluminum and were originally meant to be disposable, so they're not the most durable; don't let them get damaged."
 msgstr "Szabványos 30 lövedékes tár szolgálati fegyverekhez. Olcsóbb, mint egy ebéd, mivel szinte minden második puskában használható.  "
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "compact rifle magazine"
+msgstr "kompakt puska tár"
+
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "A short 5 round steel magazine compatible with nearly every common rifle.  Although it has a low capacity it is easy to store and quick to reload."
 msgstr "Rövid, 5 lövedékes acél tár, szinte mindegyik puskában használható.  Bár alacsony a kapacitása, könnyen tárolható és gyorsan újratölthető."
+
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "foreign rifle magazine"
+msgstr "külföldi puska tár"
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "An unreasonably large magazine for the unusual Exodii rifles, custom designed and manufactured by the Exodii."
 msgstr "Indokolatlanul nagyméretű tár a szokatlan Exodii puskák számára. Az Exodii egyedi tervezése és gyártása."
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "foreign sniper rifle magazine"
+msgstr "külföldi mesterlövész puska tár"
+
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "A small, sleek magazine for the unusual Exodii sniper rifles."
 msgstr "Kicsi, karcsú tár a szokatlan Exodii mesterlövész puskákhoz."
+
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "railgun rifle magazine"
+msgstr "railgun puska tár"
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "A railgun rifle magazine which can hold up to 20 ferromagnetic projectiles."
 msgstr "Ez a railgun számára készült tölténytár 20 ferromágneses lövedéket tartalmaz."
 
 #: data/mods/Generic_Guns/magazines/rifle_huge.data.lua
+msgid "heavy machine gun belt"
+msgstr "nehéz gépfegyver heveder"
+
+#: data/mods/Generic_Guns/magazines/rifle_huge.data.lua
 msgid "An ammo belt consisting of metal linkages which separate from the belt upon firing.  Holds huge rifle ammunition."
 msgstr "Fémkapcsokból álló lőszerheveder, amelyek lövés után leválnak a hevederről.  Hatalmas mennyiségű puska lőszert tartalmaz."
+
+#: data/mods/Generic_Guns/magazines/rifle_huge.data.lua
+msgid "anti-materiel rifle magazine"
+msgstr "páncéltörő puska tár"
 
 #: data/mods/Generic_Guns/magazines/rifle_huge.data.lua
 msgid "A huge 10 round magazine for anti-materiel rifles."
 msgstr "Hatalmas, 10 lövedékes tár páncéltörő puskákhoz."
 
 #: data/mods/Generic_Guns/magazines/shot.data.lua
+msgid "shotgun box magazine"
+msgstr "sötétes puska doboztár"
+
+#: data/mods/Generic_Guns/magazines/shot.data.lua
 msgid "An 8 round box magazine for tactical shotguns.  Shotshells tend to not work well in box magazines due to their plastic hulls and the compression from the magazine spring."
 msgstr "8 lövedéket tartalmazó doboztár taktikai sörétes puskákhoz.  Műanyag héjuk és a tárrugó összenyomódása miatt a sörétes lövedékek általában nem működnek jól a doboztárakban."
+
+#: data/mods/Generic_Guns/magazines/shot.data.lua
+msgid "shotgun speedloader"
+msgstr "sörétes gyorstoltő"
 
 #: data/mods/Generic_Guns/magazines/shot.data.lua
 msgid "A shotshell 'speedloader', a long plastic tube with a prominent plastic follower.  You can feed 6 shotshells into an appropriately modified shotgun by pushing the follower against the shotgun's loading port.  Bulky, but sees use in competition occasionally."
@@ -1690,6 +1811,14 @@ msgstr "Bionikus tartóhelyek"
 msgid "Enables the bionic slots system, which limits the number of CBMs you can install in each bodypart."
 msgstr "Bekapcsolja a bionikus tartóhelyek rendszerét, amely korlátozza, hogy egy adott testrészbe mennyi KBM-et lehet beépíteni."
 
+#: data/mods/classic_zombies/items/guns.data.lua
+msgid "C7 assault rifle"
+msgstr "C7 rohamkarabély"
+
+#: data/mods/classic_zombies/items/guns.data.lua
+msgid "C8 carbine"
+msgstr "C8 karabély"
+
 #: data/mods/dda_tutorial/mod.lua
 msgid "Tutorial for Cataclysm-DDA"
 msgstr "Oktató a Cataclysm-DDA hoz"
@@ -1930,9 +2059,179 @@ msgstr ""
 "\n"
 "Az oktató folytatásához, kérlek tedd az <color_light_cyan>acéllándzsát</color> bele a <color_light_cyan>lándzsaszíjba</color> és haladj lefelé a folyosón. "
 
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid "You can also use the mouse to see things around you.  The <color_light_cyan>Mouse view</color> window will appear on the sidebar, and you'll be able to get information on the terrain, monsters, and items in the world around you.  Alternatively, you can press <keybind:look> to open the <color_light_cyan>Look Around</color> window."
+msgstr "Tudod használni az egeret is, hogy megnézd mi van körülötted. Az <color_light_cyan>Egér nézet</color> ablak jelenik meg az oldalsávon, és információt kaphatsz a körülötted lévő terepről, szörnyekről és tárgyakról. Alternatívaként megnyomhatod a(z) <keybind:look> hogy megnyisd a <color_light_cyan>Körbe Tekint</color> ablakot."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Most of the time your character will be walking when you move.  But sometimes it's useful to change your movement mode to something else.\n"
+"\n"
+"There are four movement modes:\n"
+"<color_light_cyan>Walking</color>: default mode, average movement speed, stamina draining speed, and noise\n"
+"<color_light_cyan>Running</color>: <color_light_green>move much faster</color>, but will <color_light_red>drain your stamina quickly</color>\n"
+"<color_light_cyan>Crouching</color>: will make your character <color_light_green>less visible to monsters</color> by allowing you to hide behind some obstacles, <color_light_red>decreased movement speed</color> and <color_light_green>noise</color>\n"
+"<color_light_cyan>Prone</color>: <color_light_green>even less visibility</color> to monsters, <color_light_red>even less movement speed</color> and <color_light_green>noise</color>\n"
+"\n"
+"Pressing <keybind:open_movement> will open the <color_light_cyan>Movement Mode</color> menu, which allows you to switch the mode at any time.  There are extra keybindings that can be set to switch to each mode individually for convenience.\n"
+"\n"
+"To continue the tutorial, please move to the end of the corridor."
+msgstr ""
+"Legtöbbször a karaktered gyalogol, amikor mozogsz. De néha hasznos lehet ha a mozgásmódot valami másra változtatod.\n"
+"\n"
+"Négy mozgásmód van:\n"
+"<color_light_cyan>Sétálás</color>: alapértelmezett mód, átlagos mozgási sebesség, állóképeség csökkenő sebesség és zaj\n"
+"<color_light_cyan>Futás</color>: <color_light_green>sokkal gyorsabb mozgás</color>, de<color_light_red> gyorsabban csökken az állóképességed</color>\n"
+"<color_light_cyan>Guggolás</color>: a karaktert <color_light_green>kevésbé észrevehetőbbé teszi a szörnyek számára</color> mivel lehetővé teszi, hogy bizonyos akadályok mögé bújj, <color_light_red>csökkent mozgási sebesség</color> és <color_light_green>zaj</color>\n"
+"<color_light_cyan>Fekvés</color>: <color_light_green>még kisebb észrevehetőség</color> a szörnyek számára, <color_light_red>még kisebb mozgási sebesség</color> és <color_light_green>zaj</color>\n"
+"\n"
+"A gomb megnyomásával <keybind:open_movement> megnyílik a <color_light_cyan>Mozgási Mód</color> menü, amely lehetővé teszi, hogy bármikor választhass másik üzemmódot. A kényelem érdekében vannak extra billentyű kombinációk, amelyekkel az egyes módok külön-külön is átkapcsolhatók.\n"
+"\n"
+"Az oktató folytatásához, kérlek menj a folyosó végére."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"There is a <color_light_cyan>dummy</color> standing before you.  Attack it by moving into it.\n"
+"You'll receive a message warning you that safe mode is on.  Safe mode prevents certain actions while hostiles are visible and within a certain configurable range as well as preventing you accidently attacking non-hostile creatures.  You can turn it off with <keybind:safemode>.\n"
+"\n"
+"After you've dealt with it, please move to the door behind it."
+msgstr ""
+"Itt egy <color_light_cyan>bábú</color> előtted. Támadd meg úgy hogy rásétálsz.\n"
+"Egy üzenet figyelmeztet majd, hogy a biztonságos mód be van kapcsolva. A biztonságos mód megakadályozza bizonyos cselekvések végrehajtását, ha ellenséges lények láthatók és egy bizonyos beállítható távolságon belül vannak, és megakadályoz téged abban hogy a nem ellenséges lényeket véletlenül megtámadd. Ezt ki tudod kapcsolni a(z)<keybind:safemode>.\n"
+"\n"
+"Miután elintézted, kérlek, menj az ajtóhoz mögötte."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"There is another <color_light_cyan>dummy</color> standing behind the counters.  Most melee weapons require standing directly adjacent to your target in order to hit it.\n"
+"\n"
+"Fortunately, some long weapons such as spears are able to perform reach attack with a range of 2 or 3, so if you have one, you don't need to climb onto the counters to stand next to the dummy.  The <color_light_cyan>steel spear</color> has a range of 2, so you can hit the dummy right over the counters.  To use the reach attack, press the <keybind:fire> key.  Once you select your target, press <keybind:CONFIRM> to confirm.\n"
+"\n"
+"After you've dealt with the dummy, please move to the corridor to the south."
+msgstr ""
+"Itt egy másik <color_light_cyan>bábú</color> a pultok mögött állva. A legtöbb közelharci fegyverrel közvetlenül a célpont mellett kell állni ahhoz, hogy eltaláld.\n"
+"\n"
+"Szerencsére egyes hosszú fegyverek, mint például a lándzsák képesek 2 vagy 3 hatótávolságú távolsági támadásra, így ha rendelkezel eggyel, nem kell felmásznod a pultokra vagy a bábu mellé állj. Az <color_light_cyan>acéllándzsa</color> hatótávolsága 2, így a pultok felett közvetlenül eltalálhatod a bábut. A támadási távolság használatához nyomd meg a(z) <keybind:fire> billentyűt. Miután kiválasztottad a célpontot, nyomd meg újra a(z) <keybind:CONFIRM> megerősítéshez.\n"
+"\n"
+"Miután elintézted a bábut, menj a folyosóra dél irányba."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Always wielding a <color_light_cyan>steel spear</color> in your hands might be inconvenient.  Fortunately, there is a <color_light_cyan>spear strap</color> lying on the rack nearby.  You can wear it by pressing <keybind:wear>.\n"
+"To take off any worn item, you can press <keybind:take_off>.\n"
+"\n"
+"To continue the tutorial, please wear the spear strap."
+msgstr ""
+"Az hogy mindig egy <color_light_cyan>acéllándzsát</color> tartasz a kezedben, kényelmetlen lehet. Szerencsére a közelben egy lándzsaszíj hever az állványon. Viselheted ha megnyomod a(z)<keybind:wear>\n"
+"Ha le akarod venni a viselt tárgyat, nyomd meg a(z) <keybind:take_off> .\n"
+"\n"
+"A oktató folytatásához vedd fel a lándzsaszíjat."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"In the next room you'll find a row of racks with a gun, a magazine for it, and ammo for it.  To be able to fire a gun, you'll need to insert a magazine with ammo in it.  Press <keybind:reload_item> to open the <color_light_cyan>Reload item</color> menu and put ammo in the magazine, and then press <keybind:reload_item> once again to insert a magazine into a gun.\n"
+"\n"
+"If you wish to unload your gun, possibly to change ammunition types, press <keybind:unload>."
+msgstr ""
+"A következő teremben találsz egy sor állványt egy fegyverrel, egy tárral és lőszerrel. Ahhoz, hogy el tudd sütni a fegyvert, bele kell helyezned egy tárat, amiben lőszer van. Nyomd meg a(z) <keybind:reload_item> gombot, hogy megnyíljon az <color_light_cyan>Újratöltés elem</color> menüje, és tegyél lőszert a tárba, majd nyomd meg még egyszer a gombot <keybind:reload_item>, hogy egy tárat helyezz be egy fegyverbe.\n"
+"\n"
+"Ha ki szeretnéd tárazni a fegyveredet, esetleg lőszertípust szeretnél váltani, nyomd meg a <keybind:unload> ."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Cataclysm uses a container-based inventory.  Putting something into your inventory requires wearing some clothing or container with pockets that are big enough to hold it.  The <color_light_cyan>spear strap</color> is one example of such containers.  Pockets have finite dimensions, so you can't put an item that has more volume or is longer than a pocket.\n"
+"\n"
+"To view your inventory, press <keybind:inventory>.  You'll see that you have only your worn clothes, of which only your jeans have 4 small pockets.  Select your jeans and press <keybind:CONFIRM> to see their description and amount of pockets.  To scroll through the description, press <keybind:PAGE_UP> and <keybind:PAGE_DOWN>.\n"
+"\n"
+"To continue the tutorial, move to the western rack and wear (<keybind:wear>) the <color_light_cyan>backpack</color> to increase the available capacity of your inventory."
+msgstr ""
+"A Cataclysma konténer-alapú leltárt használ. Ahhoz, hogy valamit a leltárba tegyél, valamilyen ruházatot vagy tárolót kell viselned, amelynek zsebei elég nagyok ahhoz, hogy elférjen. A <color_light_cyan>lándzsa szíj</color> az egyik példa az ilyen konténerekre. A zsebeknek véges méretei vannak, így nem tudsz olyan tárgyat beletenni, amelynek nagyobb a térfogata vagy hosszabb, mint a zseb maga.\n"
+"\n"
+"A leltár megtekintéséhez nyomd meg a <keybind:inventory> gombot. Látni fogod, hogy csak a viselt ruháid vannak,  amelyek közül csak a farmerednek van 4 kis zsebe. Válaszd ki a farmert, és nyomd meg a(z)<keybind:CONFIRM> gombot, hogy megnézd a leírást és a zsebek számát. A leírás lapozgatásához nyomd meg a(z) <keybind:PAGE_UP> és a(z) <keybind:PAGE_DOWN>.\n"
+"\n"
+"A bemutató folytatásához menj a nyugati állványhoz, és viseld a (<keybind:wear>)  <color_light_cyan>Hátizsák</color>-ot, hogy növeld a leltárod rendelkezésre álló kapacitását."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"There is a <color_light_cyan>flashlight</color> and a <color_light_cyan>medium battery</color> lying on the rack.  Flashlights are very useful tools as they allow you to see in the dark.\n"
+"\n"
+"To continue the tutorial, please reload the flashlight by pressing <keybind:reload_item>.  Take it with you and move to the stairs."
+msgstr ""
+"Az állványon egy <color_light_cyan>zseblámpa</color> és egy <color_light_cyan>közepes akkumulátor</color> hever. Az zseblámpák nagyon hasznos eszközök, mivel lehetővé teszik a látást a sötétben.\n"
+"\n"
+"A oktató folytatásához kérlek, töltsd újra a zseblámpát a <keybind:reload_item> megnyomásával. Ezután vedd magadhoz, és menj a lépcsőhöz."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid "There is a <color_light_cyan>water dispenser</color> around the corner.  Pick up the <color_light_cyan>plastic bottle</color> from the rack and proceed to the dispenser."
+msgstr "A sarkon egy <color_light_cyan>vízadagoló</color> van. Vedd fel a <color_light_cyan>műanyag palackot</color> az állványról, és menj az adagolóhoz."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"A <color_light_cyan>flashlight</color> is a good thing to have, but it drains its battery quickly, so it won't last very long.  A much better solution for long-lasting lighting is a <color_light_cyan>gasoline lantern</color>.  Reload the lantern with <color_light_cyan>gasoline</color> (<keybind:reload_item>) and then activate it (<keybind:apply>) while standing nearby.  A <color_light_cyan>lighter</color> will help you to fire the lantern.\n"
+"\n"
+"Some tools (such as lamps, dehydrators, bathroom scales etc) don't need to be picked up before activating and allow remote use.\n"
+"\n"
+"After you light the lantern, you can safely turn off your flashlight to conserve its energy; the lit lantern will give you enough light for any actions and will last much longer.\n"
+"\n"
+"To continue the tutorial, please light the lantern and then move to the corridor to the east."
+msgstr ""
+"A <color_light_cyan>zseblámpa</color> jó dolog, de gyorsan lemerül az akkumulátora, így nem tart sokáig. Sokkal jobb megoldás a tartós világításhoz egy <color_light_cyan>benzines lámpa</color>. Töltsd fel a lámpást <color_light_cyan>benzinnel</color>, (<keybind:reload_item>) majd aktiváld a(z) (<keybind:apply>), miközben a közelben állsz. Egy <color_light_cyan>öngyújtó</color> segít a lámpás meggyújtásában.\n"
+"\n"
+"Néhány eszközt (például lámpát, szárítót, fürdőszobai mérleget stb.) aktiválás előtt nem kell felvenni, és lehetővé teszik a távoli használatot.\n"
+"\n"
+"Miután meggyújtottad a lámpást, nyugodtan kikapcsolhatod a zseblámpát, hogy energiát takarítson meg; a meggyújtott lámpás elegendő fényt ad bármilyen művelethez, és sokkal tovább tart.\n"
+"\n"
+"A oktató folytatásához gyújtsd meg a lámpást, majd menj a keleti folyosóra."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"Looks like you're hungry!  The hunger status is indicated on the sidebar.  Let's make a <color_light_cyan>peanut butter sandwich</color> from <color_light_cyan>peanut butter</color> and <color_light_cyan>crackers</color> on the counter next to the wall.\n"
+"\n"
+"To make food, you need to use the <color_light_cyan>Crafting</color> menu.  Press <keybind:craft> to open the menu.  Press <keybind:NEXT_TAB> and <keybind:PREV_TAB> to toggle crafting categories and select the <color_light_cyan>FOOD</color> category.  From there, select peanut butter sandwich and press <keybind:CONFIRM> to start crafting.\n"
+"\n"
+"Note that you don't need to stand directly near the counter to be able to craft.  The <color_light_cyan>crafting radius</color> is 6 tiles, so while you're standing no farther than 6 tiles from any crafting components and tools, your character is able to still get them in order to use them.\n"
+"\n"
+"To continue the tutorial, please craft the peanut butter sandwich and then eat it by pressing <keybind:eat>."
+msgstr ""
+"Úgy látom, éhes vagy! Az éhségállapotot az oldalsávban jelzi. Készítsünk <color_light_cyan>mogyoróvajas szendvicset</color> a fal melletti pulton lévő <color_light_cyan>mogyoróvajból</color> és <color_light_cyan>kekszből</color>.\n"
+"\n"
+"Az ételek elkészítéséhez az<color_light_cyan>Elkészítés</color> menüpontot kell használnod. Nyomjuk meg a(z) <keybind:craft> gombot a menü megnyitásához. Nyomjuk meg a(z) <keybind:NEXT_TAB> és a(z) <keybind:PREV_TAB>gombot a készítési kategóriák váltásához, és válasszuk ki az <color_light_cyan>ÉTEL</color> kategóriát. Ott válaszd ki a mogyoróvajas szendvicset, és nyomd meg a(z) <keybind:CONFIRM> gombot a készítés megkezdéséhez.\n"
+"\n"
+"Vedd figyelembe, hogy nem kell közvetlenül a pult közelében állnod ahhoz, hogy el tudj készíteni bármit. Az <color_light_cyan>elkészítés hat csempe sugarú</color>, tehát amíg 6 csempe távolságnál nem állsz messzebb bármelyik készítési komponenstől és eszköztől, a karaktered még mindig képes elérni azokat, hogy használni tudja őket.\n"
+"\n"
+"Az oktató folytatásához készítsd el a mogyoróvajas szendvicset, majd edd meg a(z) <keybind:eat>megnyomásával ."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"In the next room, you can find a <color_light_cyan>paint brush</color> and several cans of <color_light_cyan>paint</color>.  You can use them to paint the wall in your preferred color.  To do this, open the <color_light_cyan>Construction</color> menu by pressing <keybind:construct> and toggling the categories with <keybind:LEFT> and <keybind:RIGHT>.  Find the <color_light_cyan>Decorative</color> category and select one of the options to paint the wall.\n"
+"\n"
+"To continue the tutorial, please paint some walls and move further south."
+msgstr ""
+"A következő szobában találsz egy <color_light_cyan>ecsetet</color> és több doboz <color_light_cyan>festéket</color>. Ezeket használhatod, hogy a falat az általad kívánt színre fesd. Ehhez nyisd meg az <color_light_cyan>Építkezés</color> menüt  és a(z) <keybind:construct> megnyomásával és a kategóriák váltogatásával<keybind:LEFT> vagy <keybind:RIGHT>. Keresd meg a <color_light_cyan>Dekoratív</color> kategóriát, és válaszd ki az egyik lehetőséget a fal festéséhez.\n"
+"\n"
+"A oktató folytatásához fess le néhány falat, és haladj tovább dél felé."
+
+#: data/mods/dda_tutorial/tutorial_lessons.lua
+msgid ""
+"There are 10 <color_light_cyan>baseballs</color> lying on the floor.  You might not need all 10, or you might not have enough space in your pockets.  To pick up a specific amount of items, press <keybind:pickup>, select the stack of items, and type a number on the keyboard (Multiple numbers can be used for large stacks).  Finish the selection with <keybind:INVENTORY:TOGGLE_ENTRY>.  The cursor should change to a <color_light_cyan>#</color> symbol.\n"
+"\n"
+"You can throw a baseball at the <color_light_cyan>dummy</color> in the end of the corridor by pressing <keybind:throw>.\n"
+"\n"
+"To complete the tutorial, throw some baseballs at the dummy and then move to the end of the corridor to the north."
+msgstr ""
+"A padlón 10 <color_light_cyan>baseball-labda</color> fekszik. Lehet, hogy nincs szükséged mind a 10-re, vagy nincs elég hely a zsebedben. Egy adott mennyiségű tárgy felvétele érdekében nyomd meg a(z) <keybind:pickup> , válaszd ki a tárgyak halmát, és írj be egy számot a billentyűzeten (nagy halom esetén több számot is használhatsz). Fejezze be a kiválasztást a(z) <keybind:INVENTORY:TOGGLE_ENTRY>. A kurzornak <color_light_cyan>#</color>  szimbólummá kell változnia.\n"
+"\n"
+"A folyosó végén lévő <color_light_cyan>bábut</color> a baseball-labdával dobhatod meg, ha megnyomod a(z) <keybind:throw> .\n"
+"\n"
+"Az oktató befejezéséhez dobj néhány baseball-labdát a bábura, majd menj a folyosó északi végére."
+
 #: data/mods/default/mod.lua
 msgid "contains all the mods recommended by the developers"
 msgstr "A fejlesztők által ajánlott modokat tartalmazza"
+
+#: data/mods/desert_region/logic/desert_weather.lua
+msgid "WIND"
+msgstr "FÚVÓS"
 
 #: data/mods/desert_region/mod.lua
 msgid "Desert Region"

@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:32\n"
+"PO-Revision-Date: 2026-12-23 16:25\n"
 "Last-Translator: None\n"
 "Language-Team: Czech\n"
 "Language: cs\n"
@@ -794,18 +794,344 @@ msgstr "Z"
 msgid "Ammo"
 msgstr "Střelivo"
 
+#. ~ Sound of a wood chopping tool at work!
+#: src/activities/chopping_activity.cpp
+msgid "CHK!"
+msgstr " sek!"
+
+#: src/activities/chopping_activity.cpp
+msgid "You finish chopping wood."
+msgstr "Dřevo bylo nasekáno."
+
+#: src/activities/chopping_activity.cpp
+msgid "You finish chopping down a tree."
+msgstr "Strom byl pokácen."
+
+#: src/activities/chopping_activity.cpp
+#: src/domains/crafting/construction_complete.cpp
+msgid "You cut the log into planks."
+msgstr "Nasekal jsi špalky na prkna."
+
+#: src/activities/chopping_activity.cpp
+#, c-format
+msgid "You produce %d plank."
+msgid_plural "You produce %d planks."
+msgstr[0] "vytvořil jsi %dprkno."
+msgstr[1] "Vytvořil jsi %dprkna."
+msgstr[2] "Vytvořil jsi %dprken."
+msgstr[3] "Vytvořil jsi %dprkna."
+
+#: src/activities/hacksaw_activity.cpp
+#: src/domains/crafting/construction_query.cpp
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Time to complete: "
+msgstr "Čas pro dokončení:"
+
+#: src/activities/p1_autodrive_bash_hack.cpp src/activities/travel_activity.cpp
+msgid "You have reached your destination."
+msgstr "Dorazil jsi do cíle."
+
+#: src/activities/p1_autodrive_bash_hack.cpp
+#: src/domains/iuse/iuse_books_binders.cpp
+msgid "It's too dark to write!"
+msgstr "Je moc tma na psaní!"
+
+#: src/activities/p1_autodrive_bash_hack.cpp
+#, c-format
+msgid "You copy the recipe for %1$s into your recipe book."
+msgstr "Kopíruješ recept pro %1$s do tvé knihy receptů."
+
+#: src/activities/p1_consume_sleep_unload.cpp
+msgid "You have trouble sleeping, keep trying?"
+msgstr "Máš problém usnout. Zkoušet dál?"
+
+#: src/activities/p1_drop_stash_farm.cpp
+#, c-format
+msgid "%1$s did not fit and fell to the %2$s."
+msgstr "Pro %1$suž není dost místa a spadl na %2$s."
+
+#: src/activities/p1_drop_stash_farm.cpp
+#, c-format
+msgid "%1$s is too heavy and fell to the %2$s."
+msgstr "%1$sváží příliš mnoho a spadl na %2$s."
+
+#: src/activities/p1_drop_stash_farm.cpp
+msgid "The pet has moved somewhere else."
+msgstr "Zvířátko se přesunulo jinam."
+
+#: src/activities/p1_efile.cpp
+msgid "copy"
+msgstr "kopírovat"
+
+#: src/activities/p1_efile.cpp
+msgid "read"
+msgstr "číst"
+
+#: src/activities/p1_fish_target.cpp
+msgid "You finish fishing"
+msgstr "Rybaření bylo dokončeno."
+
+#. ~ %1$s: item to put in the container, %2$s: container to put item in
+#: src/activities/p1_insert_item.cpp
+#, c-format
+msgid "You put your %1$s into the %2$s."
+msgstr "Umístil jsi %1$s do %2$s."
+
+#: src/activities/p1_locks_cutting.cpp
+msgid "The lock opens…"
+msgstr "Zámek se otevírá..."
+
+#: src/activities/p1_locks_cutting.cpp
+msgid "You can't open this lock."
+msgstr "Nemůžeš otevřít tento zámek."
+
+#: src/activities/p1_locks_cutting.cpp
+msgid "That door isn't locked."
+msgstr "Ty dveře nejsou zamčeny."
+
+#: src/activities/p1_read_study.cpp
+msgid "You no longer have the book!"
+msgstr "Už nemáš knihu!"
+
+#: src/activities/p1_read_study.cpp
+#: src/domains/character/character_knowledge.cpp
+#: src/domains/npc/npc_equipment.cpp
+msgid "It's too dark to read!"
+msgstr "Je moc tma na čtení!"
+
+#: src/activities/p1_read_study.cpp
+msgid "You no longer have the e-book!"
+msgstr "Už nemáš e-knihu!"
+
+#: src/activities/p1_read_study.cpp
+msgid "<npcname> no longer has the e-book!"
+msgstr "<npcname> už nemá e-knihu!"
+
+#: src/activities/p1_read_study.cpp
+#, c-format
+msgid "You can no longer learn from %s."
+msgstr "Už se nemůžeš učit z %s."
+
+#: src/activities/p1_read_study.cpp
+msgid "You train for a while."
+msgstr "Chvíli trénuješ."
+
+#: src/activities/p1_read_study.cpp
+msgid "You finish reading."
+msgstr "Čtení bylo dokončeno."
+
+#: src/activities/p1_reload.cpp
+#, c-format
+msgid "You insert %dx %s into the %s."
+msgstr "%d x %s umístěno do %s."
+
+#: src/activities/p1_reload.cpp
+#, c-format
+msgid "You refill the %s."
+msgstr "%s byl dolit."
+
+#: src/activities/p1_reload.cpp
+#, c-format
+msgid "You reload the %1$s with %2$s."
+msgstr "Přebil jsi %1$s pomocí %2$s."
+
+#: src/activities/p1_reload.cpp
+#, c-format
+msgid "The %s no longer fits in your inventory so you wield it instead."
+msgstr "%s se už nevleze do inventáře proto byl uchopen do rukou."
+
+#: src/activities/p1_reload.cpp
+#, c-format
+msgid "The %s no longer fits in your inventory so you drop it instead."
+msgstr "%s se už nevleze do inventáře, proto byl upuštěn na zem."
+
+#: src/activities/p1_robot_furn.cpp src/domains/character/char_mount.cpp
+msgid "You let go of the grabbed object."
+msgstr "Pustil jsi chycení objekt."
+
+#: src/activities/p1_vehicle_hack.cpp
+msgid "You cause a short circuit!"
+msgstr "Způsobil jsi zkrat!"
+
 #: src/activities/p1_vehicle_hack.cpp src/domains/combat/explosion_effects.cpp
 #: src/domains/map/gates.cpp
 msgid "Nothing happens."
 msgstr "Nic se nestalo."
 
+#: src/activities/p1_vehicle_hack.cpp
+msgid "You activate the panel!"
+msgstr "Aktivuješ panel!"
+
+#: src/activities/p1_vehicle_hack.cpp
+msgid "You cannot hack this."
+msgstr "Tohle nemůžeš hacknout."
+
+#: src/activities/p1_workout.cpp
+msgid "Choose training intensity:"
+msgstr "Zvolte intenzitu cvičení:"
+
+#: src/activities/p1_workout.cpp
+msgctxt "training intensity"
+msgid "Light"
+msgstr "Lehké"
+
+#: src/activities/p1_workout.cpp
+msgid "Light exercise comparable in intensity to walking, but more focused and methodical."
+msgstr "Lehké cvičení lze intenzitou připodobnit chůzi, ale je více metodické a zaměřené."
+
+#: src/activities/p1_workout.cpp
+msgctxt "training intensity"
+msgid "Moderate"
+msgstr "Přiměřené"
+
+#: src/activities/p1_workout.cpp
+msgid "Moderate exercise without excessive exertion, but with enough effort to break a sweat."
+msgstr "Přiměřené cvičení bez přehnaného zatěžování, ale s trochou snahy přijde i pot."
+
+#: src/activities/p1_workout.cpp
+msgctxt "training intensity"
+msgid "Active"
+msgstr "Aktivní"
+
+#: src/activities/p1_workout.cpp
+msgid "Active exercise with full involvement.  Strenuous, but in a controlled manner."
+msgstr "Aktivní cvičení, plná zátěž. Vysilující, ale kontrolované."
+
+#: src/activities/p1_workout.cpp
+msgctxt "training intensity"
+msgid "High"
+msgstr "Vysoké"
+
+#: src/activities/p1_workout.cpp
+msgid "High intensity exercise with maximum effort and full power.  Exhausting in the long run."
+msgstr "Vysoká intenzita s maximálním výkonem v plné síle. Dlouhodobě ubíjející."
+
+#: src/activities/p1_workout.cpp
+msgid "Train for how long (minutes): "
+msgstr "Jak dlouho cvičit (v minutách):"
+
+#: src/activities/p1_workout.cpp
+msgid "You start your workout session."
+msgstr "Započal jsi sérii cviků."
+
+#: src/activities/p1_workout.cpp
+msgid "You are exhausted so you finish your workout early."
+msgstr "Jsi vyčerpaný, takže jsi přerušil své posilování dříve."
+
+#: src/activities/p1_workout.cpp
+msgid "You are dehydrated so you finish your workout early."
+msgstr "Jsi dehydratovaný, takže jsi přerušil své posilování dříve."
+
+#. ~ heavy breathing when exercising
+#: src/activities/p1_workout.cpp
+msgid "yourself huffing and puffing!"
+msgstr "Hučíš a odfukuješ."
+
+#: src/activities/p1_workout.cpp
+msgid "You catch your breath for few moments."
+msgstr "Na pár momentů chytáš dech."
+
+#: src/activities/p1_workout.cpp
+msgid "You get back to your training."
+msgstr "A jsi zpátky v tom!"
+
+#: src/activities/p1_workout.cpp
+msgid "You finish your workout session."
+msgstr "Dokončil jsi svou sérii cvičení."
+
+#: src/activities/p1_workout.cpp
+msgid "You have finished your training cycle, keep training?"
+msgstr "Dokončil jsi svoji sadu cviků. Pokračovat v trénování?"
+
+#: src/activities/p1_workout.cpp
+msgid "Stop training."
+msgstr "Přestat trénovat."
+
+#: src/activities/p1_workout.cpp
+msgid "Continue training."
+msgstr "Pokračovat ve tréningu."
+
+#: src/activities/p1_workout.cpp
+msgid "Continue training and don't ask again."
+msgstr "Pokračovat v tréninku a znovu se neptat."
+
+#: src/activities/p2_butcher_pulp.cpp
+msgid "<npcname> finished pulping the corpse."
+msgid_plural "<npcname> finished pulping the corpses."
+msgstr[0] "<npcname> dokončil drcení mrtvoly."
+msgstr[1] "<npcname> dokončil drcení mrtvol."
+msgstr[2] "<npcname> dokončil drcení mrtvol."
+msgstr[3] "<npcname> dokončil drcení mrtvol."
+
+#: src/activities/p2_construction_mine.cpp
+msgid "You finish digging."
+msgstr "Kopání bylo dokončeno."
+
+#: src/activities/p2_construction_mine.cpp
+msgid "<npcname> finishes digging."
+msgstr "<npcname>dokončil kopání."
+
+#: src/activities/p2_disassemble_salvage.cpp
+msgid "You finish salvaging."
+msgstr "Rozebrání bylo dokončeno."
+
+#: src/activities/p2_milk_shear_churn.cpp
+#, c-format
+msgid "The %s's udders run dry."
+msgstr "Vemeno %s je prázdné."
+
+#: src/activities/p2_milk_shear_churn.cpp
+msgid "You finish churning up the earth here."
+msgstr "Země byla udusána."
+
 #: src/activities/p2_shatter_frozen.cpp src/activities/p2_tools_breach.cpp
 msgid "crunch!"
 msgstr "křach!"
 
+#: src/activities/p2_social_leisure_wait.cpp
+#, c-format
+msgid "%s finishes chatting with you."
+msgstr "%sdokončil čekání s tebou."
+
+#: src/activities/p2_social_leisure_wait.cpp
+#, c-format
+msgid "You finish training %s to level %d."
+msgstr "%sbylo vytrénováno na úroveň %d."
+
+#: src/activities/p2_social_leisure_wait.cpp
+#, c-format
+msgid "You finish teaching %s."
+msgstr "Učení %s bylo dokončeno."
+
+#: src/activities/p2_social_leisure_wait.cpp
+#, c-format
+msgid "%s finishes teaching %s."
+msgstr "%sdokončil výuku %s."
+
+#: src/activities/p2_social_leisure_wait.cpp
+msgid "You finish waiting."
+msgstr "Čekání bylo ukončeno."
+
+#: src/activities/p2_social_leisure_wait.cpp
+msgid "You finish waiting and feel refreshed."
+msgstr " Čekání bylo ukončeno. Výdrž obnovena."
+
+#: src/activities/p2_social_leisure_wait.cpp
+#, c-format
+msgid "%s finishes with you…"
+msgstr "%sskončil s tebou..."
+
+#: src/activities/p2_tools_breach.cpp
+msgid "hissssssssss!"
+msgstr "ssssssssssss!"
+
 #: src/activities/player_activity.cpp
 msgid "Maybe later."
 msgstr "Možná později."
+
+#: src/activities/player_activity.cpp
+msgid "Finish it."
+msgstr "Dokonči to."
 
 #: src/activities/repair_activity.cpp
 msgid "battery"
@@ -847,6 +1173,70 @@ msgstr[3] "baterie"
 msgid "Never mind."
 msgstr "Nevadí."
 
+#: src/domains/camp/faction_camp_overmap_missions.cpp
+#, c-format
+msgid "Select a forest (or road/trail) from %d to %d tiles away."
+msgstr "Vyber les (nebo silnici/cestu) od %ddo%dpolíček daleko."
+
+#: src/domains/camp/faction_camp_overmap_missions.cpp
+msgid "Construction line must be straight!"
+msgstr "Linie stavby musí být rovná!"
+
+#: src/domains/camp/faction_camp_overmap_missions.cpp
+msgid "Invalid terrain in construction path."
+msgstr "V cestě stavby je neplatný terén."
+
+#: src/domains/character/bionic_activation.cpp
+#: src/domains/character/char_inv_wield_store.cpp
+#: src/domains/systems/bionics_activation.cpp
+#, c-format
+msgid "Stop wielding %s?"
+msgstr "Přestat být vybaven %s?"
+
+#: src/domains/character/char_combat_dodge.cpp
+msgid "spines"
+msgstr "ostny"
+
+#: src/domains/character/char_health_needs.cpp
+msgid "You are THIRSTY!"
+msgstr "Máš ŽÍZEŇ!"
+
+#: src/domains/character/char_health_needs.cpp
+msgid "Anywhere would be a good place to sleep…"
+msgstr "Usnul bys kdekoliv."
+
+#: src/domains/character/char_inv_wield_store.cpp
+msgid "You can't wield spilt liquids."
+msgstr "Nelze se vybavit rozlitými tekutinami."
+
+#: src/domains/character/char_inv_wield_store.cpp
+msgid "You can't wield loose gases."
+msgstr "Nelze se vybavit volnými plyny."
+
+#: src/domains/character/char_items_use.cpp src/domains/combat/bonuses.cpp
+#: src/domains/items/item_info.cpp
+#: src/legacy_frontends/menus/crafting_gui_info.cpp
+msgid "strength"
+msgstr "síla"
+
+#: src/domains/character/char_items_use.cpp src/domains/combat/bonuses.cpp
+#: src/domains/items/item_info.cpp
+#: src/legacy_frontends/menus/crafting_gui_info.cpp
+msgid "dexterity"
+msgstr "obratnost"
+
+#: src/domains/character/char_lifecycle.cpp
+msgid "Your webbed hands get in the way."
+msgstr "Tvé mezi prstové blány ti ztěžují práci."
+
+#: src/domains/character/char_lifecycle.cpp
+msgid "You're weak from hunger."
+msgstr "Cítíš se zesláblý hladem."
+
+#: src/domains/character/char_lifecycle.cpp
+msgid "You're weak from thirst."
+msgstr "Cítíš se zesláblý žízní."
+
 #: src/domains/character/char_movement.cpp
 msgid "Roots"
 msgstr "Kořeny"
@@ -864,6 +1254,27 @@ msgstr "Snow"
 #: src/domains/iuse/iuse_actor_repair.cpp
 msgid "Nothing"
 msgstr "Nicota"
+
+#: src/domains/character/char_social_desc.cpp
+#: src/legacy_frontends/menus/faction_ui.cpp
+#, c-format
+msgid "Wielding: %s"
+msgstr "Vybaveno: %s"
+
+#: src/domains/character/char_social_desc.cpp
+#: src/legacy_frontends/menus/game_inventory_panels.cpp
+msgid "Wielding: "
+msgstr "Vybaveno:"
+
+#: src/domains/character/char_stats_encumb.cpp
+msgctxt "strength stat"
+msgid "STR"
+msgstr "SIL"
+
+#: src/domains/character/char_stats_encumb.cpp
+msgctxt "dexterity stat"
+msgid "DEX"
+msgstr "OBR"
 
 #: src/domains/character/char_stats_encumb.cpp
 msgid "Weight Carried"
@@ -898,6 +1309,11 @@ msgstr "zničeno"
 
 #: src/domains/character/character_body_stomach.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
+msgid "Okay"
+msgstr "Oukej"
+
+#: src/domains/character/character_body_stomach.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
 msgid "Good"
 msgstr "Good"
 
@@ -922,6 +1338,125 @@ msgstr "Good"
 msgid "Cancel"
 msgstr "Zrušit"
 
+#: src/domains/character/character_body_temp.cpp
+msgid "Your shivering prevents you from sleeping."
+msgstr "Třes ti zabraňuje ve spánku."
+
+#: src/domains/character/character_body_temp.cpp
+msgid "You are too cold.  Your frostbite prevents you from sleeping."
+msgstr "Je ti příliš velká zima. Tvé omrzliny ti brání ve spánku."
+
+#: src/domains/character/character_escape.cpp
+msgid "You struggle to stand."
+msgstr "Máš problémy vstát."
+
+#: src/domains/character/character_inventory.cpp
+msgid "<npcname> can't place items here!"
+msgstr "<npcname> sem nemůže nic položit."
+
+#: src/domains/character/character_inventory.cpp
+msgid "You can't place items here!"
+msgstr "Nemůžeš sem nic položit."
+
+#: src/domains/character/consumption_eat.cpp
+#, c-format
+msgid "You drink your %s."
+msgstr "Vypil jsi: %s."
+
+#: src/domains/character/consumption_eat.cpp
+#, c-format
+msgid "You eat your %s (rotten)."
+msgstr "Snědl jsi: %s (shnilé)."
+
+#: src/domains/character/consumption_eat.cpp
+msgid "You try to ignore its mushy texture, but it leaves you with an awful aftertaste."
+msgstr "Snažíš se tu rozplizlou konzistenci ignorovat, ale nechá ti v puse odpornou pachuť."
+
+#: src/domains/character/consumption_eat.cpp
+msgid "You can't taste much of anything with this cold."
+msgstr "S takovým nachlazením necítíš vůbec žádnou chuť."
+
+#: src/domains/character/consumption_eat.cpp
+msgid "You can't taste much of anything with this flu."
+msgstr "S takovou chřipkou necítíš vůbec žádnou chuť."
+
+#: src/domains/character/consumption_eat.cpp
+#, c-format
+msgid "Ick, this %s doesn't taste so good…"
+msgstr "Ble, tohle %s chutnalo pěkně hnusně."
+
+#: src/domains/character/consumption_eat.cpp
+#, c-format
+msgid "Mmm, this %s tastes delicious…"
+msgstr "Hmmm, tohle %s chutná skvěle."
+
+#: src/domains/character/consumption_morale_metabolism.cpp
+msgid "You indulge your shameful hunger."
+msgstr "Ukojil jsi svůj ostudný hlad."
+
+#: src/domains/character/consumption_morale_metabolism.cpp
+msgid "Meh.  You've eaten worse."
+msgstr "Hm. Už jsi jedl horší."
+
+#: src/domains/character/consumption_morale_metabolism.cpp
+msgid "This is probably going to count against you if there's still an afterlife."
+msgstr "Pokud existuje život po životě, tohle ti tam zřejmě k dobru nepřičtou."
+
+#: src/domains/character/consumption_morale_metabolism.cpp
+msgid "You feel horrible for eating a person."
+msgstr "Cítíš se hrozně, že jsi snědl člověka."
+
+#: src/domains/character/consumption_morale_metabolism.cpp
+msgid "They may do what they must… you've already won."
+msgstr "Ať si zkouší, co musí... ty už jsi zvítězil."
+
+#: src/domains/character/diary.cpp
+#, c-format
+msgid "Strength: %d"
+msgstr "Síla: %d"
+
+#: src/domains/character/diary.cpp
+#, c-format
+msgid "Strength: %d -> %d"
+msgstr "Síla %d  -> %d"
+
+#: src/domains/character/diary.cpp
+#, c-format
+msgid "Dexterity: %d"
+msgstr "Obratnost: %d"
+
+#: src/domains/character/diary.cpp
+#, c-format
+msgid "Dexterity: %d -> %d"
+msgstr "Obratnost%d->%d"
+
+#: src/domains/character/diary.cpp
+#, c-format
+msgid "Intelligence: %d"
+msgstr "Inteligence: %d"
+
+#: src/domains/character/diary.cpp
+#, c-format
+msgid "Intelligence: %d -> %d"
+msgstr "Inteligence: %d-> %d"
+
+#: src/domains/character/diary.cpp
+#, c-format
+msgid "Perception: %d"
+msgstr "Vnímavost: %d"
+
+#: src/domains/character/diary.cpp
+#, c-format
+msgid "Perception: %d -> %d"
+msgstr "Vnímavost %d-> %d"
+
+#. ~This is a description for a rating category when creating a new custom
+#. character.
+#: src/domains/character/effect_modifiers.cpp
+#: src/domains/character/player_difficulty.cpp
+msgid "average"
+msgstr "průměr"
+
 #: src/domains/character/effect_modifiers.cpp src/domains/combat/bonuses.cpp
 #: src/domains/combat/melee_defense_effects.cpp
 #: src/domains/crafting/recipe_proficiencies.cpp
@@ -935,15 +1470,116 @@ msgstr[1] "nic"
 msgstr[2] "nic"
 msgstr[3] "nic"
 
+#: src/domains/character/effect_query.cpp
+#, c-format
+msgid "Strength <color_white>%d</color>; "
+msgstr "Síla<color_white>%d</color>;"
+
+#: src/domains/character/effect_query.cpp
+#, c-format
+msgid "Strength <color_white>+%d</color>; "
+msgstr "Síla <color_white>+%d</color>;"
+
+#: src/domains/character/effect_query.cpp
+#, c-format
+msgid "Dexterity <color_white>%d</color>; "
+msgstr "Obratnost <color_white>%d</color>;"
+
+#: src/domains/character/effect_query.cpp
+#, c-format
+msgid "Dexterity <color_white>+%d</color>; "
+msgstr "Obratnost<color_white>+%d</color>;"
+
+#: src/domains/character/effect_query.cpp
+#, c-format
+msgid "Perception <color_white>%d</color>; "
+msgstr "Vnímavost <color_white>%d</color>;"
+
+#: src/domains/character/effect_query.cpp
+#, c-format
+msgid "Perception <color_white>+%d</color>; "
+msgstr "Vnímavost <color_white>+%d</color>;"
+
+#: src/domains/character/effect_query.cpp
+#, c-format
+msgid "Intelligence <color_white>%d</color>; "
+msgstr "Inteligence <color_white>%d</color>;"
+
+#: src/domains/character/effect_query.cpp
+#, c-format
+msgid "Intelligence <color_white>+%d</color>; "
+msgstr "Inteligence <color_white>+%d</color>;"
+
+#: src/domains/character/effect_query.cpp src/domains/combat/bonuses.cpp
+msgid "damage"
+msgstr "poškození"
+
+#: src/domains/character/effect_query.cpp
+msgid "thirst"
+msgstr "žízeň"
+
+#: src/domains/character/effect_query.cpp
+msgid "vomiting"
+msgstr "zvracení"
+
+#: src/domains/character/effect_query.cpp
+msgid "blackouts"
+msgstr "výpadky"
+
+#. ~This is a rating category when creating a new custom character.
+#: src/domains/character/player_difficulty.cpp
+msgid "Defense"
+msgstr "Obrana"
+
+#. ~This is a rating category when creating a new custom character.
+#: src/domains/character/player_difficulty.cpp
+msgid "Offense"
+msgstr "Útok"
+
 #. ~This is a rating category when creating a new custom character.
 #: src/domains/character/player_difficulty.cpp
 msgid "Knowledge"
 msgstr "Znalosti"
 
+#. ~This is a rating category when creating a new custom character.
+#: src/domains/character/player_difficulty.cpp
+msgid "Social"
+msgstr "Společenskost"
+
+#. ~This is a description for a rating category when creating a new custom
+#. character.
+#: src/domains/character/player_difficulty.cpp
+msgid "underpowered"
+msgstr "velmi slabý"
+
+#. ~This is a description for a rating category when creating a new custom
+#. character.
+#: src/domains/character/player_difficulty.cpp
+msgid "weak"
+msgstr "slabý"
+
+#. ~This is a description for a rating category when creating a new custom
+#. character.
+#: src/domains/character/player_difficulty.cpp
+msgid "strong"
+msgstr "silný"
+
 #: src/domains/character/skill.cpp src/domains/map/mapdata_props.cpp
 #: src/domains/npc/npc.cpp
 msgid "nothing"
 msgstr "nic"
+
+#: src/domains/character/sleep.cpp
+msgid "This is a comfortable place to sleep."
+msgstr "Tady by se dobře spalo."
+
+#: src/domains/character/suffer.cpp
+msgid "You suddenly feel thirsty."
+msgstr "Náhle se cítíš žíznivý."
+
+#: src/domains/character/suffer_mutations.cpp
+msgid "You shed a tooth!"
+msgstr "Odpadl ti zub!"
 
 #: src/domains/combat/bonuses.cpp
 msgid "Dodge"
@@ -998,6 +1634,12 @@ msgstr "řízení"
 msgid "health care"
 msgstr "zdravotnictví"
 
+#: src/domains/combat/combat_helpers.cpp
+#: src/domains/creatures/creature_combat_ranged.cpp
+#: src/domains/iuse/iuse_leisure.cpp
+msgid "Critical!"
+msgstr "Kritický zásah!"
+
 #. ~ translation should not exceed 3 console cells
 #. ~ Key binding name
 #: src/domains/combat/melee_attack.cpp
@@ -1029,6 +1671,15 @@ msgstr "Ne"
 msgid "whack!"
 msgstr "bum!"
 
+#: src/domains/combat/melee_defense_effects.cpp
+msgid "most"
+msgstr "většinu"
+
+#: src/domains/combat/melee_defense_effects.cpp
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+msgid "some"
+msgstr "část"
+
 #: src/domains/combat/melee_reach_smash.cpp
 msgid "thing"
 msgid_plural "things"
@@ -1037,9 +1688,97 @@ msgstr[1] "věci"
 msgstr[2] "věcí"
 msgstr[3] "věci"
 
+#: src/domains/combat/teleport.cpp
+msgid "You die after teleporting into a solid."
+msgstr "Umíráš poté, co jsi byl teleportován do pevného terénu."
+
+#: src/domains/combat/teleport.cpp
+msgid "You feel disjointed."
+msgstr "Cítíš se rozspojeně."
+
+#: src/domains/computer/computer_session.cpp
+msgid "Please contact the system administrator."
+msgstr "Prosím kontaktujte správce systému."
+
+#: src/domains/crafting/butchery_harvest.cpp
+#, c-format
+msgid "You discover a %s!"
+msgstr "Objevil jsi %s!"
+
+#: src/domains/crafting/construction_checks.cpp
+#: src/domains/crafting/construction_selection.cpp
+#, c-format
+msgid ""
+"%s\n"
+"Confirm deconstruct?"
+msgstr ""
+"%s\n"
+"Potvrdit dekonstrukci?"
+
+#: src/domains/crafting/construction_checks.cpp
+msgid "You cannot deconstruct this!"
+msgstr "Toto nelze rozmontovat!"
+
+#: src/domains/crafting/construction_complete.cpp
+msgid "You gather some sand."
+msgstr "Sesbíral jsi trochu písku."
+
+#: src/domains/crafting/construction_selection.cpp
+#, c-format
+msgid "%s finished construction: %s."
+msgstr "%sdokončil konstrukci: %s."
+
+#: src/domains/crafting/craft_command.cpp
+msgid "Tool(s): "
+msgstr "Nástroje:"
+
+#: src/domains/crafting/craft_completion.cpp
+#, c-format
+msgid "You finish practicing %s."
+msgstr "Procvičování %s bylo dokončeno."
+
 #: src/domains/crafting/craft_npc.cpp
 msgid "Work on craft"
 msgstr "Pracovat na výrobku"
+
+#: src/domains/crafting/craft_skill_failure.cpp
+#, c-format
+msgid "You mess up and destroy the %s."
+msgstr "Pokazil jsi to a zničil %s."
+
+#: src/domains/crafting/craft_skill_failure.cpp
+#, c-format
+msgid "<npcname> messes up and destroys the %s"
+msgstr "<npcname> to pokazil a zničil %s"
+
+#: src/domains/crafting/crafting.cpp
+msgid "<npcname> refuses to violate road safety guidelines by crafting while driving!"
+msgstr "<npcname>odmítá porušit zásady bezpečnosti za volantem tím, že by řídit a zároveň vyráběl."
+
+#: src/domains/creatures/creature_combat_melee.cpp
+#, c-format
+msgid "%s weight makes it difficult to pull towards you."
+msgstr "Hmotnost %s neznadňuje tvé snahy o přitáhnutí. "
+
+#: src/domains/creatures/creature_combat_ranged.cpp
+msgid "You feel poison coursing through your body!"
+msgstr "Cítíš, jak ti v těle obíhá jed!"
+
+#: src/domains/creatures/creature_combat_ranged.cpp
+msgid "Good hit!"
+msgstr "Dobrá trefa!"
+
+#: src/domains/creatures/creature_combat_ranged.cpp
+msgid "Grazing hit."
+msgstr "Škrábnutí."
+
+#: src/domains/creatures/creature_combat_ranged.cpp
+msgid "The shot misses!"
+msgstr "Střela jde mimo!"
+
+#: src/domains/creatures/creature_combat_ranged.cpp
+msgid "You miss!"
+msgstr "Minul jsi!"
 
 #: src/domains/creatures/monattack_bots_security.cpp
 msgid "weapon"
@@ -1048,6 +1787,45 @@ msgstr "zbraně"
 #: src/domains/creatures/monattack_consume_sonic.cpp
 msgid "FWEEEET!"
 msgstr "PÍÍÍÍSK!"
+
+#: src/domains/creatures/monattack_plants_fungus.cpp
+msgid "You feel thousands of live spores pumping into you…"
+msgstr "Cítíš jak tisíce živých spor proudí do tvého těla."
+
+#: src/domains/creatures/monexamine.cpp src/domains/game/game_menus_info.cpp
+msgid "Swap positions"
+msgstr "Vyměnit místa"
+
+#: src/domains/creatures/monexamine.cpp
+#, c-format
+msgid "The %s is too small to carry your weight"
+msgstr "%sje příliš malý a neunese tě."
+
+#: src/domains/creatures/monexamine.cpp src/domains/game/game_menus_info.cpp
+#: src/legacy_frontends/menus/dialogue_win.cpp
+#: src/session/multiplayer/mp_inventory_activity.cpp
+msgid "You may be attacked!  Proceed?"
+msgstr "Budeš napaden! Pokračovat?"
+
+#: src/domains/creatures/monexamine.cpp src/domains/dialogue/dialogue_chat.cpp
+#, c-format
+msgid "Talk to %s"
+msgstr "Mluvit s %s"
+
+#: src/domains/creatures/monmove.cpp src/domains/game/game_events_effects.cpp
+#, c-format
+msgid "The %s drowns!"
+msgstr "%sse utopil!"
+
+#: src/domains/creatures/monmove_combat.cpp
+#: src/domains/game/game_events_effects.cpp
+#, c-format
+msgid "The %s flops around and dies!"
+msgstr "%sse zatřepotal a zemřel!"
+
+#: src/domains/creatures/monster.cpp
+msgid "Passive."
+msgstr "Pasivní."
 
 #: src/domains/creatures/mtype.cpp
 msgid "Large"
@@ -1062,14 +1840,355 @@ msgstr "Ohromný"
 msgid "Style"
 msgstr "Styl"
 
+#: src/domains/dialogue/dialogue_chat.cpp
+msgid "Go back to your usual sleeping habits"
+msgstr "Navrať se zpět ke svým spánkovým návykům."
+
+#: src/domains/dialogue/dialogue_chat.cpp
+msgid "Chopping logs into planks"
+msgstr "Sekání klád na prkna"
+
+#: src/domains/dialogue/dialogue_chat.cpp
+msgid "Constructing blueprints"
+msgstr "Stavební plány"
+
+#: src/domains/dialogue/dialogue_chat.cpp
+msgid "Talk to…"
+msgstr "Mluvit k..."
+
+#: src/domains/dialogue/dialogue_chat.cpp
+msgid "Yell a sentence"
+msgstr "Zakřičet větu"
+
+#: src/domains/dialogue/dialogue_chat.cpp
+#: src/session/multiplayer/mp_inv_host_dialogue.cpp
+msgid "You can't speak without your face!"
+msgstr "Nemůžeš mluvit bez obličeje!"
+
+#: src/domains/dialogue/dialogue_responses.cpp
+msgid "  If you are interested, I have another job for you."
+msgstr "Pokud máš zájem, mám pro tebe další prácičku."
+
+#: src/domains/dialogue/dialogue_responses.cpp
+msgid "Here's what I can teach you…"
+msgstr "Tohle tě mohu naučit..."
+
+#: src/domains/dialogue/dialogue_tags_npc.cpp
+msgctxt "npc"
+msgid "She"
+msgstr "Ona"
+
+#: src/domains/dialogue/dialogue_trials.cpp
+msgid "INTIMIDATE"
+msgstr "ZASTRAŠIT"
+
+#: src/domains/dialogue/npctalk_funcs_missions.cpp
+msgid "Reward"
+msgstr "Odměna"
+
+#: src/domains/dialogue/npctalk_funcs_services.cpp
+#: src/domains/game/game_menus_info.cpp src/legacy_frontends/menus/trade_ui.h
+msgid "Trade"
+msgstr "Obchodovat"
+
+#: src/domains/dialogue/talker_npc.cpp
+#, c-format
+msgid "  Int %d - %d"
+msgstr "Int%d-%d"
+
+#: src/domains/dialogue/talker_npc.cpp
+#, c-format
+msgid "  Per %d - %d"
+msgstr "Vní %d-%d"
+
+#: src/domains/dialogue/talker_npc.cpp
+msgid ""
+"\n"
+"Thirsty"
+msgstr ""
+"\n"
+"Žízeň"
+
+#: src/domains/dialogue/talker_npc_trade.cpp
+msgid "How?"
+msgstr "Jak?"
+
+#: src/domains/game/action.cpp
+#: src/legacy_frontends/input/input_context_coords.cpp
+msgid "Press "
+msgstr "Stiskni"
+
+#: src/domains/game/action.cpp
+#: src/legacy_frontends/input/input_context_coords.cpp
+msgid "Try"
+msgstr "Zkus"
+
+#: src/domains/game/game_contextual_action.cpp
+#: src/domains/game/game_monsters_info.cpp
+msgid "Safe mode ON!"
+msgstr "Bezpečný režim ZAPNUT!"
+
+#: src/domains/game/game_contextual_action.cpp
+msgid "Safe mode OFF!"
+msgstr "Bezpečný režim VYPNUT!"
+
+#: src/domains/game/game_creatures.cpp
+msgid "The body is damaged."
+msgstr "Tělo bylo poškozeno."
+
+#: src/domains/game/game_creatures.cpp
+msgid "The body is badly damaged!"
+msgstr "Tělo bylo silně poškozeno!"
+
+#: src/domains/game/game_creatures.cpp
+msgid "The body is destroyed!"
+msgstr "Tělo bylo zničeno!"
+
+#: src/domains/game/game_events_effects.cpp
+#, c-format
+msgid "%s was stunned!"
+msgstr "%sbyl omráčen!"
+
+#: src/domains/game/game_events_effects.cpp
+#, c-format
+msgid "%s slammed into an obstacle!"
+msgstr "%spráskl do překážky!"
+
+#: src/domains/game/game_events_effects.cpp
+#, c-format
+msgid "%s collided with something else and sent it flying!"
+msgstr "%sdo něčeho vratil, až to odmrštil!"
+
+#: src/domains/game/game_events_effects.cpp
+#, c-format
+msgid "%s collided with someone else and sent him flying!"
+msgstr "%sdo někoho vrazil, až jej odmrštil!"
+
+#: src/domains/game/game_events_effects.cpp
+#, c-format
+msgid "%s collided with someone else and sent her flying!"
+msgstr "%sdo někoho vrazil, až ji odmrštil!"
+
+#: src/domains/game/game_events_effects.cpp
+#, c-format
+msgid "%s collided with you and sent you flying!"
+msgstr "%sdo tebe vrazil, až tě odmrštil!"
+
+#: src/domains/game/game_events_effects.cpp
+msgid "You collided with something and sent it flying!"
+msgstr "S něčím jsi se srazil, až to bylo odmrštěno!"
+
+#: src/domains/game/game_events_effects.cpp
+msgid "You collided with someone and sent him flying!"
+msgstr "S někým jsi se srazil, až jej to odmrštilo!"
+
+#: src/domains/game/game_events_effects.cpp
+msgid "You collided with someone and sent her flying!"
+msgstr "S někým jsi se srazil, až ji to odmrštilo!"
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "You can not read a computer screen!"
+msgstr "Nedokážeš přečíst co je na monitoru!"
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "You can not see a computer screen!"
+msgstr "Nevidíš na monitor!"
+
+#: src/domains/game/game_interact_doors.cpp
+#, c-format
+msgid "This is your %s"
+msgstr "Tohle je tvé %s"
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "There is nothing that can be examined nearby."
+msgstr "Poblíž není nic k prozkoumání."
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "Examine terrain, furniture, or items where?"
+msgstr "Kde prozkoumat terén, nábytek nebo předměty?"
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "Examine terrain or furniture where?"
+msgstr "Kde prozkoumat terén nebo nábytek?"
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "There is a fire here."
+msgstr "Hoří tu."
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "It's too big and unpredictable to evaluate how long it will last."
+msgstr "Je příliš mohutný a divoký než aby se dalo odhadnout, jak dlouho bude hořet."
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "It's going to go out soon without extra fuel."
+msgstr "Bez paliva za chvíli uhasne."
+
+#: src/domains/game/game_interact_doors.cpp
+#, c-format
+msgid "Without extra fuel it might burn yet for maybe %s, but might also go out sooner."
+msgstr "Bez dalšího paliva bude hořet snad %s, ale mohl by vyhasnout i dřív."
+
+#: src/domains/game/game_interact_doors.cpp
+#, c-format
+msgid "Without extra fuel it might burn yet for between %s to %s, but might also go out sooner."
+msgstr "Bez dalšího paliva by měl hořet %saž%s. Může ale vyhasnout dříve."
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "It's quite decent and looks like it'll burn for a bit without extra fuel."
+msgstr "Přijatelné, bez dalšího paliva by měl ještě chvíli vydržet."
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "It looks solid, and will burn for a few hours without extra fuel."
+msgstr "Vypadá to dobře, bez dalšího paliva by měl hořet ještě pár hodin."
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "It's very well supplied and even without extra fuel might burn for at least a part of a day."
+msgstr "Má pěkně naloženo a bez dalšího paliva by měl hořet ještě část dne."
+
+#: src/domains/game/game_interact_doors.cpp
+#, c-format
+msgid "Without extra fuel it will burn for %s."
+msgstr "Bez dalšího paliva bude hořet %s."
+
+#: src/domains/game/game_interact_doors.cpp
+#, c-format
+msgid "Without extra fuel it will burn for between %s to %s."
+msgstr "Bez dalšího paliva uhasne za %saž%s."
+
+#: src/domains/game/game_interact_doors.cpp
+#, c-format
+msgid "There is a %s."
+msgstr "Tohle je %s."
+
+#: src/domains/game/game_interact_doors.cpp
+#, c-format
+msgid "The %s is too unstable to remove anything."
+msgstr "%sje příliš nestabilní pro manipulaci."
+
+#: src/domains/game/game_interact_doors.cpp
+#, c-format
+msgid "The %s is firmly sealed."
+msgstr "%sje pevně zapečetěn."
+
+#: src/domains/game/game_interact_doors.cpp
+msgid "It is empty."
+msgstr "Prázdné."
+
+#: src/domains/game/game_menus_info.cpp
+msgid "Talk"
+msgstr "Mluvit"
+
+#: src/domains/game/game_menus_info.cpp
+msgid "Push away"
+msgstr "Odžduchnout."
+
+#: src/domains/game/game_menus_info.cpp
+msgid "Examine wounds"
+msgstr "Zjistit poranění"
+
+#: src/domains/game/game_menus_info.cpp
+msgid "Examine status"
+msgstr "Zjistit kondici"
+
+#: src/domains/game/game_menus_info.cpp
+msgid "Use item on"
+msgstr "Použít předmět na"
+
+#: src/domains/game/game_menus_info.cpp
+msgid "Steal"
+msgstr "Krást"
+
+#: src/domains/game/game_menus_info.cpp
+msgid "You cannot swap places while grabbing something."
+msgstr "Nemůžeš si vyměnit místa, zatímco se něčeho držíš."
+
+#: src/domains/game/game_menus_info.cpp
+#, c-format
+msgid "You swap places with %s."
+msgstr "Vyměnil sis místo s %s."
+
+#: src/domains/game/game_menus_info.cpp
+#, c-format
+msgid "%s moves out of the way."
+msgstr "%suhnul z cesty."
+
+#: src/domains/game/game_menus_info.cpp
+#, c-format
+msgid "%s has nowhere to go!"
+msgstr "%snemá kudy jít!"
+
+#: src/domains/game/game_menus_info.cpp
+#: src/domains/iexamine/iexamine_actors.cpp
+msgid "Use which item?"
+msgstr "Použít který předmět?"
+
 #: src/domains/game/game_menus_info.cpp
 #: src/domains/iuse/iuse_robots_capture.cpp
 msgid "Never mind"
 msgstr "To nic"
 
+#: src/domains/game/game_menus_info.cpp
+msgid "Limbs of: "
+msgstr "končetiny:"
+
+#: src/domains/game/game_menus_info.cpp
+#, c-format
+msgid "What to do with %s?"
+msgstr "Co udělat s %s?"
+
+#: src/domains/game/game_monsters_info.cpp
+msgid "Hostile survivor spotted!"
+msgstr "Nepřátelští přeživší spatřeni!"
+
+#: src/domains/game/game_monsters_info.cpp
+msgid "Monsters spotted!"
+msgstr "Nestvůry spatřeny!"
+
+#: src/domains/game/game_reload_pickup.cpp
+#: src/legacy_frontends/menus/game_inventory_vehicle.cpp
+#: src/legacy_frontends/menus/inventory_action_ui.cpp
+msgid "There is nothing to pick up nearby."
+msgstr "Poblíž není nic k sebrání."
+
+#: src/domains/game/game_reload_pickup.cpp
+#: src/legacy_frontends/menus/inventory_action_ui.cpp
+msgid "Pick up items where?"
+msgstr "Odkud sebrat předměty?"
+
+#: src/domains/game/game_reload_pickup.cpp
+#: src/legacy_frontends/input/action_combat.cpp
+#, c-format
+msgid "Selected %s as default ammo for %s."
+msgstr " %s nastaveno jako výchozí munice pro %s."
+
+#: src/domains/game/game_vision_fov.cpp
+#: src/domains/movement/vertical_movement_ledge_peek.cpp
+msgid "Peek where?"
+msgstr "Kam nakouknout?"
+
 #: src/domains/game/init_finalize.cpp
 msgid "Furniture"
 msgstr "Nábytek"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Cities"
+msgstr "Města"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Mapgen weights"
+msgstr "Váhy generátoru mapy"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Scenarios"
+msgstr "Scénáře"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Ammo effects"
+msgstr "Účinky střeliva"
+
+#: src/domains/game/init_finalize.cpp
+msgid "Emissions"
+msgstr "Emise"
 
 #: src/domains/iexamine/iexamine_gas.cpp
 msgid "gasoline"
@@ -1091,10 +2210,244 @@ msgstr[3] "diesel"
 msgid "the intercom"
 msgstr "Intercom"
 
+#: src/domains/iexamine/terrain_examine.cpp
+msgid "You place a plank of wood over the pit."
+msgstr "Položil jsi dřevěné prkno přes jámu."
+
+#: src/domains/iexamine/terrain_examine.cpp
+msgid "You remove the plank."
+msgstr "Odstranil jsi prkno."
+
+#: src/domains/items/advanced_inv_area.cpp
+msgid " DANGER"
+msgstr "NEBEZPEČÍ"
+
+#: src/domains/items/advanced_inv_area.cpp
+msgid " TRAP"
+msgstr "PAST"
+
+#: src/domains/items/item_consumption.cpp
+msgid "This grass is too short to graze."
+msgstr "Tahle tráva je na pastvu příliš krátká."
+
+#: src/domains/items/item_consumption.cpp
+msgid "This grass is dead and too mangled for you to graze."
+msgstr "Tahle tráva je na pastvu příliš mrtvá a zlámaná."
+
+#: src/domains/items/item_consumption.cpp
+msgid "This grass is tainted with paint and thus inedible."
+msgstr "Tahle tráva byla obarvena na bílo a je tedy nepoživatelná."
+
+#: src/domains/items/item_contents_state_info.cpp
+#: src/domains/items/item_pocket_info.cpp
+msgid "  Weight: "
+msgstr "  Hmotnost:"
+
+#: src/domains/items/item_degrade_repair_and_burn.cpp
+msgctxt "damage adjective"
+msgid "bruised "
+msgstr "pohmožděný"
+
 #: src/domains/items/item_gun_ammo_firing_reqs.cpp
 msgctxt "gun_type_type"
 msgid "pistol"
 msgstr "pistole"
+
+#: src/domains/items/item_info.cpp src/domains/items/item_pocket_info.cpp
+msgid "Weight: "
+msgstr "Hmotnost:"
+
+#: src/domains/items/item_info.cpp
+msgid "Category: "
+msgstr "Kategorie:"
+
+#: src/domains/items/item_info_armor_protection.cpp
+#: src/legacy_frontends/menus/armor_layers.cpp
+#: src/legacy_frontends/menus/bodygraph.cpp
+msgid "Protection"
+msgstr "Ochrana"
+
+#: src/domains/items/item_info_combat_traits.cpp
+msgid "<bold>Average melee damage</bold>:"
+msgstr "<bold>Průměrné poškození boje zblízka</bold>:"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Consume time: "
+msgstr "Čas konzumace:"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "<bold>Compatible guns</bold>: "
+msgstr "<bold>Kompatibilní zbraně</bold>:"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/domains/items/item_info_ranged.cpp
+#: src/domains/items/item_pocket_info.cpp
+#, c-format
+msgid "<num> round of %s"
+msgid_plural "<num> rounds of %s"
+msgstr[0] "<num> náboj %s"
+msgstr[1] "<num> náboje %s"
+msgstr[2] "<num> nábojů %s"
+msgstr[3] "<num> náboje %s"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/domains/items/item_info_ranged.cpp
+msgid "Capacity: "
+msgstr "Kapacita:"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/domains/items/item_info_ranged.cpp
+msgid "Variants: "
+msgstr "Varianty:"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "<num> moves per round"
+msgstr "<num>pohybů za kolo"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/domains/items/item_info_ranged.cpp
+msgid "Reload time: "
+msgstr "Čas pro přebití:"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "This ammo has been loaded with <bad>matchhead powder</bad>, and will quickly clog and rust most guns like blackpowder, but will also rarely cause the gun damage from pressure spikes."
+msgstr "Tahle munice byla naládována <bad>zápalkovým práškem</bad>a rychle způsobí zadření a reznutí většiny zbraní stejně jako černý střelný prach, ale také vzácně může způsobit poškození zbraně v důsledku tlakových píků."
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "This ammo has been loaded with <bad>blackpowder</bad>, and will quickly clog up most guns, and cause rust if the gun is not cleaned."
+msgstr "Tahle munice byla naládována <bad>černým střelným prachem</bad> a velmi rychle způsobí zadření většiny hlavní a reznutí, pokud není zbraň pravidelně čištěna."
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Stands a <bad>very low</bad> chance of remaining intact once fired."
+msgstr "Má <good>velmi nizkou</good> šanci, že po vystřelení zůstane netknuté."
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Stands a <bad>low</bad> chance of remaining intact once fired."
+msgstr "Má <good>nizkou</good> šanci, že po vystřelení zůstane netknuté."
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Stands a <bad>somewhat low</bad> chance of remaining intact once fired."
+msgstr "Má <good>jakžtakž</good> šanci, že po vystřelení zůstane netknuté."
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Stands a <good>decent</good> chance of remaining intact once fired."
+msgstr "Má <good>decentní</good> šanci, že po vystřelení zůstane netknuté."
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "This ammo <neutral>may start fires</neutral>."
+msgstr "Tahle munice <neutral> může způsobit vzplanutí</neutral>."
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "<bold>Ammunition type</bold>: "
+msgstr "<bold>Typ Munice</bold>:"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "<bold>Ammunition</bold>: "
+msgstr "<bold>Munice</bold>:"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Damage multiplier: "
+msgstr "Násobič poškození:"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/domains/items/item_info_ranged.cpp
+msgid "Armor-pierce: "
+msgstr "Průraznost zbroje:"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/domains/items/item_info_ranged.cpp
+msgid "Range: "
+msgstr "Dostřel:"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/domains/items/item_info_ranged.cpp
+msgid "Range Multiplier: "
+msgstr "Vzdálenostní Násobič:"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/domains/items/item_info_ranged.cpp
+msgid "Dispersion: "
+msgstr "Rozptyl:"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Recoil: "
+msgstr "Zpětná vazba:"
+
+#: src/domains/items/item_info_consumables.cpp
+#: src/domains/items/item_info_ranged.cpp
+msgid "Critical multiplier: "
+msgstr "Critický násobič:"
+
+#: src/domains/items/item_info_consumables.cpp
+msgid "Damage and dispersion by barrel length: "
+msgstr "Poškození a rozptyl podle délky hlavně:"
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Weapon is <bad>not loaded</bad>, so stats below assume the default ammo: "
+msgstr "Zbraň <bad>není nabita</bad>, takže čísla níže předpokládají výchozí munici:"
+
+#: src/domains/items/item_info_ranged.cpp
+#, c-format
+msgid "Barrel Length: <info>%d %s</info>"
+msgstr "Délka Hlavně: <info>%d %s</info>"
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Maximum range: "
+msgstr "Maximální dostřel:"
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Sight dispersion: "
+msgstr "Rozptyl zaměřování:"
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Effective recoil: "
+msgstr "Efektivní zpětná vazba:"
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Theoretical minimum recoil: "
+msgstr "Teoretická minimální zpětná vazba:"
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "<num> moves"
+msgstr "<num>pohybů"
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Loudness with current fire mode: "
+msgstr "Hlučnost v aktuální modu střelby:"
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Skill used: "
+msgstr "Uplatněná dovednost:"
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Time to reach aim level: "
+msgstr "Čas k dosáhnutí úrovně přesnosti:"
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Damage: "
+msgstr "Poškození:"
+
+#: src/domains/items/item_info_ranged.cpp
+#, c-format
+msgid "Ammo: <stat>%s</stat>"
+msgstr "Střelivo: <stat>%s</stat>"
+
+#: src/domains/items/item_pocket_contain.cpp
+msgid "pocket is holding too much weight"
+msgstr "Kapsa nese příliš velkou hmotnost"
+
+#: src/domains/items/item_pocket_presets_favorites.cpp
+#, c-format
+msgid "Preset Name: %s"
+msgstr "Název Předlohy: %s"
+
+#: src/domains/items/item_tname.cpp
+msgid " (used)"
+msgstr "(použité)"
+
+#: src/domains/items/item_tname_segments.cpp
+msgid " (fresh)"
+msgstr "(čerstvé)"
 
 #: src/domains/items/item_unload.cpp
 #: src/domains/systems/options_reg_general.cpp
@@ -1123,9 +2476,167 @@ msgstr "Vždy"
 msgid "Activate"
 msgstr "Aktivovat"
 
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "You can't use filthy items for healing."
+msgstr "Nemůžeš použít zašpiněné předměty pro léčení."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "The bleeding is stopped."
+msgstr "Krvácení ustalo."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "You stop the bleeding."
+msgstr "Zastavils krvácení."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "You reduce the bleeding, but it's not stopped yet."
+msgstr "Zmírnil jsi krvácení, ale ještě není zastaveno."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "The bleeding is reduced, but not stopped."
+msgstr "Krvácení je zmírněno, ale ne zastaveno."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "Your dressing is too ineffective for a bleeding of this extent, and you fail to stop it."
+msgstr "Tvá snaha není dost dobrá na to, aby zastavila takto rozsáhlé krvácení. Selhal jsi v jeho zastavení."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "The wound still bleeds."
+msgstr "Rána stále krvácí."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "The wound is cleaned."
+msgstr "Rána je vyčištěná."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "You clean the wound."
+msgstr "Vyčistil jsi ránu."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "The wound still looks bad."
+msgstr "Rána stále vypadá vážně."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "Your wound still aches."
+msgstr "Tvá rána stále svědí."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "The wound is disinfected."
+msgstr "Rána byla vydesinfikována. "
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "You disinfect the wound."
+msgstr "Vydesinfikoval jsi ránu."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "The wound still looks nasty."
+msgstr "Rána stále vypadá ošklivě."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "Your wound still hurts."
+msgstr "Tvé zranění stále bolí."
+
+#: src/domains/iuse/iuse_actor_heal.cpp
+msgid "Head: "
+msgstr "Hlava:"
+
 #: src/domains/iuse/iuse_actor_link_up.cpp
 msgid "Cable Charger System"
 msgstr "Kabelový Nabíjecí Systém"
+
+#: src/domains/iuse/iuse_actor_misc.cpp
+msgid "You are already listening to music!"
+msgstr "Už posloucháš hudbu!"
+
+#: src/domains/iuse/iuse_actor_sew.cpp
+msgid "Are you sure?  You will not gain any materials back."
+msgstr "Jste si jistí? Nedostanete zpět žádný materiál."
+
+#: src/domains/iuse/iuse_camera.cpp src/domains/systems/memorial_logger.cpp
+msgid "She"
+msgstr "Ona"
+
+#: src/domains/iuse/iuse_explosives.cpp
+msgid "Fire…  Good…"
+msgstr "Oheň... Dobré..."
+
+#: src/domains/iuse/iuse_explosives.cpp
+msgid "Umm.  No."
+msgstr "Umm. Ne."
+
+#: src/domains/iuse/iuse_helpers.cpp
+msgid "exceptional"
+msgstr "výjimečný"
+
+#: src/domains/iuse/iuse_leisure.cpp
+msgid "a sweet guitar solo!"
+msgstr "krásné kytarové sólo!"
+
+#: src/domains/iuse/iuse_leisure.cpp
+msgid "some amazing vocals."
+msgstr "nádherný hlas."
+
+#: src/domains/iuse/iuse_leisure.cpp
+msgid "dramatic classical music."
+msgstr "dramatická klasická hudba."
+
+#: src/domains/iuse/iuse_leisure.cpp
+#, c-format
+msgid "You listen to %s"
+msgstr "Posloucháš %s"
+
+#. ~ %1$d: roll number, %2$d: side number of a die, %3$s: die item name
+#: src/domains/iuse/iuse_leisure.cpp
+#, c-format
+msgctxt "dice"
+msgid "You roll a %1$d on your %2$d sided %3$s"
+msgstr "Hodil jsi %1$d na %2$dstěnné %3$s"
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "Your head pounds like a sore tooth as something inside of it dies."
+msgstr "Tvá hlava bolí jak podebraná pata, jakoby uvnitř něco umíralo."
+
+#: src/domains/iuse/iuse_medical.cpp
+msgid "You no longer need to fear the flu, at least for some time."
+msgstr "Prozatím se nemusíš bát chřipky."
+
+#: src/domains/iuse/iuse_tools_dig.cpp
+msgid "You try to hit yourself with the hammer."
+msgstr "Snažíš se sám sebe udeřit kladivem"
+
+#: src/domains/iuse/iuse_tools_dig.cpp
+#: src/legacy_frontends/menus/construction_ui.cpp
+msgid "Construct where?"
+msgstr "Kde postavit?"
+
+#: src/domains/map/clzones_options.cpp
+#: src/legacy_frontends/input/action_world.cpp
+#: src/legacy_frontends/menus/debug_menu_magic.cpp
+msgid "Filter:"
+msgstr "Filtr:"
+
+#: src/domains/map/clzones_options.cpp
+msgid "No construction"
+msgstr "Žádná stavba"
+
+#: src/domains/map/gates.cpp
+#, c-format
+msgid "The %1$s hits the %2$s."
+msgstr "%1$szasáhl %2$s."
+
+#: src/domains/map/gates.cpp
+#, c-format
+msgid "A %s shatters!"
+msgstr "%sse tříští."
+
+#: src/domains/map/gates.cpp
+msgid "Something shatters!"
+msgstr "Něco se tříští."
+
+#: src/domains/map/gates.cpp
+#, c-format
+msgid "The %s hits you."
+msgstr "%stě zasáhl."
 
 #: src/domains/map/line_directions.cpp
 msgid "northeast"
@@ -1140,6 +2651,14 @@ msgstr "jihozápad"
 msgid "west"
 msgstr "západ"
 
+#: src/domains/map/line_directions.cpp
+msgid "above"
+msgstr "nad"
+
+#: src/domains/map/line_directions.cpp
+msgid "below"
+msgstr "pod"
+
 #: src/domains/map/map_entity_stack.cpp
 #: src/legacy_frontends/menus/game_inventory_compare.cpp
 #: src/legacy_frontends/menus/surroundings_menu_draw.cpp
@@ -1147,9 +2666,98 @@ msgstr "západ"
 msgid "Unknown"
 msgstr "Neznámý"
 
+#: src/domains/map/map_vehicles_move.cpp
+#, c-format
+msgid "weight of %1$s"
+msgstr "váha %1$s"
+
+#: src/domains/missions/mission_start.cpp
+msgid "You mark the refugee center and the road that leads to it…"
+msgstr "Poznačil jsi si místo uprchlického centra a cestu, která k němu vede..."
+
+#: src/domains/missions/mission_start.cpp
+msgid "You mark the refugee center, but you have no idea how to get there by road…"
+msgstr "Ponačl jsi si místo uprchlického centra, ale netušíš jak se k němu dostat po silnici..."
+
+#: src/domains/missions/mission_util.cpp
+#, c-format
+msgid "%s also marks the road that leads to it…"
+msgstr "%staké značí cestu, která tam vede..."
+
 #: src/domains/npc/faction.cpp
 msgid "Hero"
 msgstr "Hrdina"
+
+#: src/domains/npc/faction.cpp
+msgctxt "Faction food"
+msgid "Malnourished"
+msgstr "Podvyživený"
+
+#: src/domains/npc/npc.cpp
+msgid "Sleeping"
+msgstr "Spánek"
+
+#: src/domains/npc/npc_factions_status.cpp
+msgid "Ignoring"
+msgstr "Ignorující"
+
+#: src/domains/npc/npc_opinion.cpp
+msgid "Unafraid"
+msgstr "Nebojácný"
+
+#: src/domains/npc/npctalk.cpp
+msgid "What do you want to do?"
+msgstr "Co chceš dělat?"
+
+#: src/domains/systems/achievement.cpp
+msgid "time of cataclysm"
+msgstr "čas kataklysmu"
+
+#: src/domains/systems/achievement.cpp
+msgid "start of game"
+msgstr "začátek hry"
+
+#: src/domains/systems/achievement.cpp
+#, c-format
+msgid "At least %s from %s (%s remaining)"
+msgstr "Minimálně %s z %s (%s zbývá)"
+
+#: src/domains/systems/achievement.cpp
+#, c-format
+msgid "Exactly %s from %s"
+msgstr "Přesně %s z %s"
+
+#: src/domains/systems/achievement.cpp
+#, c-format
+msgid "Within %s of %s (%s remaining)"
+msgstr "Do %s z %s (%s zbývá)"
+
+#: src/domains/systems/achievement.cpp
+#, c-format
+msgid "At least %s from %s (passed)"
+msgstr "Minimálně %s z %s (uplynulo)"
+
+#: src/domains/systems/achievement.cpp
+#, c-format
+msgid "Within %s of %s (passed)"
+msgstr "Do %s z %s (uplynulo)"
+
+#: src/domains/systems/achievement_tracker.cpp
+msgid "  (further requirements hidden)"
+msgstr "(další požadavky jsou skryté)"
+
+#: src/domains/systems/achievement_tracker.cpp
+#, c-format
+msgid "Completed %s"
+msgstr "Dokončeno %s"
+
+#: src/domains/systems/bionics_activation.cpp
+msgid "You unleash a powerful shockwave!"
+msgstr "Uvolnil jsi mocnou tlakovou vlnu."
+
+#: src/domains/systems/color.cpp
+msgid "brown"
+msgstr "hnědá"
 
 #: src/domains/systems/display.cpp
 msgid "Warm"
@@ -1158,6 +2766,21 @@ msgstr "Teplý"
 #: src/domains/systems/display.cpp
 msgid "Chilly"
 msgstr "Chladný"
+
+#: src/domains/systems/display.cpp
+msgctxt "weariness description"
+msgid "Light"
+msgstr "Lehké"
+
+#: src/domains/systems/display.cpp
+msgctxt "weariness description"
+msgid "Moderate"
+msgstr "Přiměřené"
+
+#: src/domains/systems/display.cpp
+msgctxt "weariness description"
+msgid "Weary"
+msgstr "Unavený"
 
 #: src/domains/systems/display.cpp
 msgctxt "activity description"
@@ -1195,33 +2818,216 @@ msgstr "Sytý"
 msgid "Overweight"
 msgstr "Nadváha"
 
+#: src/domains/systems/display_body.cpp
+msgid "You are very unhealthily underweight, nearing starvation."
+msgstr "Jsi velmi nezdravě podvyživený a blízko hladovění."
+
+#: src/domains/systems/display_body.cpp
+msgid "Distressing pain"
+msgstr "Zneklidňující bolest"
+
+#: src/domains/systems/display_body.cpp
+msgid "Distracting pain"
+msgstr "Rozptylující bolest"
+
+#: src/domains/systems/display_body.cpp
+#: src/domains/systems/options_reg_interface.cpp
+#: src/legacy_frontends/menus/bionics_ui.cpp
+#: src/legacy_frontends/menus/inventory_ui_stats.cpp
+#: src/legacy_frontends/menus/mutation_ui.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "None"
+msgstr "Žádná"
+
+#: src/domains/systems/display_overmap.cpp
+msgid "Underground"
+msgstr "Podzemí"
+
+#: src/domains/systems/magic_data.cpp
+msgctxt "Valid spell target"
+msgid "none"
+msgstr "nic"
+
+#: src/domains/systems/memorial_logger.cpp
+msgid "an unemployed female"
+msgstr "nezaměstnaná žena"
+
+#: src/domains/systems/memorial_logger.cpp
+#, c-format
+msgid "Dex %d"
+msgstr "Obr %d"
+
+#: src/domains/systems/memorial_logger.cpp
+msgid "Kills:"
+msgstr "Zabití:"
+
+#: src/domains/systems/memorial_logger.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "Skills:"
+msgstr "Dovednosti:"
+
+#: src/domains/systems/memorial_logger.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+msgid "Traits:"
+msgstr "Vlastnosti:"
+
+#: src/domains/systems/memorial_logger_events.cpp
+msgctxt "memorial_male"
+msgid "Died of thirst."
+msgstr "Zemřel na dehydrataci."
+
+#: src/domains/systems/memorial_logger_events.cpp
+msgctxt "memorial_female"
+msgid "Died of thirst."
+msgstr "Zemřel na dehydrataci."
+
+#: src/domains/systems/mod_manager_lua_io.cpp
+msgid "Balance"
+msgstr "Rovnováha"
+
 #: src/domains/systems/options_data.cpp
 #: src/legacy_frontends/menus/overmap_ui_sidebar.cpp
 #: src/legacy_frontends/menus/surroundings_menu_actions.cpp
 msgid "Debug"
 msgstr "Ladění"
 
+#: src/domains/systems/options_reg_general.cpp
+msgid "Auto pickup safe mode"
+msgstr "Bezpečný režim automatického sbírání"
+
 #. ~ Key binding name
 #: src/domains/systems/options_reg_general.cpp data/raw/keybindings.json
 msgid "Butcher"
 msgstr "Butcher"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "If true, enables automatic use of wielded pickaxes and jackhammers whenever trying to move into mineable terrain."
+msgstr "Pokud povoleno, umožňuje automatické použití drženého krumpáče nebo pneumatického kladiva kdykoli se pokusíš přesunout na vytěžitelný terén."
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Safe mode when driving"
+msgstr "Bezpečný režim během řízení"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Autosave"
+msgstr "Automatické uložení"
+
+#: src/domains/systems/options_reg_general.cpp
+msgid "Safe mode options"
+msgstr "Možnosti bezpečného režimu"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Cup"
+msgstr "Hrnek"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Horizontal"
+msgstr "vodorovný"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Move view offset"
+msgstr "Pohyb pohledu - offset"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Move view by how many squares per keypress."
+msgstr "Pohyb pohledu o kolik polí na stisk tlačítka"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Centered"
+msgstr "Vycentrovaný"
+
+#: src/domains/systems/options_reg_interface.cpp
+msgid "Show"
+msgstr "Ukázat"
 
 #: src/domains/systems/options_reg_world.cpp
 #: src/legacy_frontends/newcharacter.cpp
 msgid "Survivor"
 msgstr "Přeživší"
 
+#: src/domains/systems/options_reg_world.cpp
+msgid "Query"
+msgstr "Dotaz"
+
+#: src/domains/systems/output_bars_sct.cpp
+msgid "orange"
+msgstr "pomeranč"
+
 #: src/domains/systems/output_text.cpp
 msgid "hammering"
 msgstr "zatloukání"
 
 #: src/domains/systems/output_text.cpp
+msgid "freezerburn"
+msgstr "omrzlina"
+
+#: src/domains/systems/output_text.cpp
 msgid "devices"
 msgstr "zařízení"
+
+#: src/domains/systems/player_hardcoded_effects_environmental.cpp
+msgid "You vomit thousands of live spores!"
+msgstr "Vyzvracel jsi tisíce živých spor."
+
+#: src/domains/systems/player_hardcoded_effects_environmental.cpp
+msgid "<npcname> vomits thousands of live spores!"
+msgstr "<npcname> zvrací tisíce živých spor."
+
+#: src/domains/systems/player_hardcoded_effects_systemic.cpp
+msgid "Your skin looks pale and you feel anxious and thirsty.  Blood loss?"
+msgstr "Tvá kůže je bledá a cítíš se neklidný a žíznivý. Ztráta krve?"
+
+#: src/domains/systems/player_hardcoded_effects_systemic.cpp
+msgid "You feel physically rested, but you haven't been able to catch up on your missed sleep yet."
+msgstr "Cítíš se fyzicky odpočinutý, ale ještě jsi nedohnal všechnu tu probděnou dobu."
+
+#: src/domains/systems/profession_queries.cpp
+#: src/domains/systems/scenario_checks_and_queries.cpp
+msgid "You don't have enough points"
+msgstr "Nemáš dostatek bodů"
 
 #: src/domains/systems/trapfunc.cpp
 msgid "Pop!"
 msgstr " Puk!"
+
+#: src/domains/systems/trapfunc_pit_callbacks.cpp
+#, c-format
+msgid "Your %s falls into a pit!"
+msgstr "Tvoje %s padá do díry!"
+
+#: src/domains/systems/units.cpp
+msgctxt "energy unit: watt"
+msgid "W"
+msgstr "Z"
+
+#: src/domains/systems/units_utility.cpp
+msgctxt "Volume unit"
+msgid "L"
+msgstr "Os"
+
+#: src/domains/systems/units_utility.cpp
+msgid "cup"
+msgstr "pohár"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "fridge"
+msgstr "Lednice"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "freezer"
+msgstr "mrazák"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "reaper"
+msgstr "sekáč"
+
+#: src/domains/vehicles/vehicle_electronics.cpp
+msgctxt "electronics menu option"
+msgid "water purifier"
+msgstr "čistič vody"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 msgid "Sunday"
@@ -1230,6 +3036,10 @@ msgstr "Sunday"
 #: src/domains/worldgen/weather_display_wind.cpp
 msgid "Saturday"
 msgstr "Sobota"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+msgid "Tonight"
+msgstr "Dnes v noci"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
@@ -1265,12 +3075,84 @@ msgstr "JZ"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+msgid "W"
+msgstr "Z"
+
+#: src/domains/worldgen/weather_display_wind.cpp
+#: src/legacy_frontends/advanced_inv.cpp
 msgid "NW"
 msgstr "SZ"
+
+#: src/domains/worldgen/worldfactory_ops.cpp
+msgid "World name cannot be empty!"
+msgstr "Název světa nemůže zůstat prázdný!"
+
+#: src/domains/worldgen/worldfactory_ops.cpp
+#, c-format
+msgid "A world named %s already exists!"
+msgstr "Svět %s již existuje."
+
+#: src/domains/worldgen/worldfactory_ops.cpp
+#, c-format
+msgid "World name contains invalid character: '%c'"
+msgstr "Název světa obsahuje neplatný symbol: '%c'"
+
+#: src/domains/worldgen/worldfactory_ops.cpp
+#, c-format
+msgid "World name contains invalid character: 0x%x"
+msgstr "Název světa obsahuje neplatný symbol: 0x%x"
+
+#: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/game_inventory.cpp
+#: src/legacy_frontends/menus/inventory_ui_input.cpp
+#: src/legacy_frontends/menus/surroundings_menu_actions.cpp
+msgid "Inventory"
+msgstr "Inventář"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "weight"
+msgstr "Hmotnost"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "ammo/charge type"
+msgstr "typ střeliva/náboje"
+
+#: src/legacy_frontends/advanced_inv.cpp
+msgid "spoilage"
+msgstr "zkažení"
+
+#: src/legacy_frontends/crafting_gui.cpp
+msgctxt "crafting gui"
+msgid "Filter"
+msgstr "Filtr"
+
+#: src/legacy_frontends/debug_menu.cpp
+msgid "Enter benchmark length (in milliseconds):"
+msgstr "Zadej délku benchmarku (v milisekundách):"
+
+#: src/legacy_frontends/debug_menu.cpp
+msgid "Achievements are already enabled"
+msgstr "Achievementy už jsou zapnuté"
+
+#: src/legacy_frontends/debug_menu.cpp
+msgid "Achievements enabled"
+msgstr "Achievementy zapnuté"
+
+#: src/legacy_frontends/editmap.cpp src/legacy_frontends/menus/bionics_ui.cpp
+#: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
+msgid "OFF"
+msgstr "VYP"
 
 #: src/legacy_frontends/imgui/adaptive_character_creator.cpp
 msgid "Location"
 msgstr "Místo"
+
+#: src/legacy_frontends/imgui/adaptive_character_creator.cpp
+#: src/legacy_frontends/menus/newcharacter_actions.cpp
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "Finish"
+msgstr "Dokončit."
 
 #: src/legacy_frontends/imgui/adaptive_imgui_dialog.cpp
 #: src/legacy_frontends/imgui/color_ui.cpp
@@ -1343,6 +3225,16 @@ msgid "Strength"
 msgstr "Síla"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/player_display.cpp
+msgid "Dexterity"
+msgstr "Obratnost"
+
+#: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/player_display.cpp
+msgid "Intelligence"
+msgstr "Inteligence"
+
+#: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
@@ -1367,6 +3259,15 @@ msgstr "Vyčerpanost"
 msgid "Food"
 msgstr "Jídlo"
 
+#: src/legacy_frontends/input/action_mp.cpp
+#: src/legacy_frontends/menus/legacy_prompt_ports_session.cpp
+msgid "Confirm:"
+msgstr "Potvrď:"
+
+#: src/legacy_frontends/input/action_rest.cpp
+msgid "Yes, and save game before sleeping."
+msgstr "Ano a před spánkem uložit."
+
 #: src/legacy_frontends/input/action_rest.cpp
 msgid "No."
 msgstr "Ne."
@@ -1378,10 +3279,64 @@ msgstr "Ne."
 msgid "Search"
 msgstr "Hledat"
 
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid "Clear"
+msgstr "Jasno"
+
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "Encumbrance:"
+msgstr "Zátěž:"
+
+#. ~ Hint: Letter to show which piece of armor is Hidden in the layering menu
+#: src/legacy_frontends/menus/armor_layers.cpp
+msgid "H"
+msgstr "T"
+
 #: src/legacy_frontends/menus/bodygraph.cpp
 #: src/legacy_frontends/menus/debug_menu_character_edit.cpp
 msgid "Health"
 msgstr "Zdravý"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
+msgid "year"
+msgstr "rok"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
+msgid "day"
+msgstr "den"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
+msgid "hour"
+msgstr "hodina"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
+msgid "minute"
+msgstr "minuta"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
+msgid "turn"
+msgstr "tah"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
+msgid "Set year to?"
+msgstr "Jaký rok nastavit?"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
+msgid "Set hour to?"
+msgstr "Jakou hodinu nastavit?"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
+msgid "Set minute to?"
+msgstr "Jakou minutu nastavit?"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
+#, c-format
+msgid "Set turn to?  (One day is %i turns)"
+msgstr "Jaký tah nastavit? (Den je %i tahů)"
+
+#: src/legacy_frontends/menus/construction_ui.cpp
+msgid "You can not construct anything here."
+msgstr "Zde nelze nic postavit."
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
@@ -1390,6 +3345,10 @@ msgstr "Zdravý"
 #: data/raw/keybindings.json
 msgid "Filter"
 msgstr "Filtr"
+
+#: src/legacy_frontends/menus/crafting_gui_helpers.cpp
+msgid "Easy"
+msgstr "Snadno"
 
 #: src/legacy_frontends/menus/crafting_gui_helpers.cpp
 msgid "Hard"
@@ -1419,6 +3378,16 @@ msgstr "zacházení s jídlem"
 msgid "head"
 msgstr "hlava"
 
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
+msgid "COMPONENTS"
+msgstr "KOMPONENTY"
+
+#: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+#: src/legacy_frontends/menus/player_display_input.cpp
+msgid "Female"
+msgstr "Žena."
+
 #: src/legacy_frontends/menus/debug_menu_character_edit.cpp
 msgid "Radiation"
 msgstr "Radiace"
@@ -1426,6 +3395,15 @@ msgstr "Radiace"
 #: src/legacy_frontends/menus/debug_menu_missions.cpp
 msgid "Failure"
 msgstr "Selhání"
+
+#: src/legacy_frontends/menus/debug_menu_missions.cpp
+#, c-format
+msgid "Player activity level: %s"
+msgstr "Úroveň aktivnosti hráče: %s"
+
+#: src/legacy_frontends/menus/debug_menu_uilists.cpp
+msgid "Modify ammo"
+msgstr "Upravit munici"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
 msgid "Torso"
@@ -1435,10 +3413,54 @@ msgstr "Trup"
 msgid "Head"
 msgstr "Hlava"
 
+#: src/legacy_frontends/menus/faction_camp_ui.cpp
+#, c-format
+msgid "Dexterity:       %10d\n"
+msgstr "Obratnost:       %10d\n"
+
+#: src/legacy_frontends/menus/faction_camp_ui.cpp
+#, c-format
+msgid "Intelligence:    %10d\n"
+msgstr "Inteligence:       %10d\n"
+
+#: src/legacy_frontends/menus/faction_camp_ui.cpp
+#, c-format
+msgid ""
+"Perception:      %10d\n"
+"\n"
+msgstr ""
+"Vnímavost:       %10d\n"
+"\n"
+
+#: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid "Difficulty"
+msgstr "Obtížnost"
+
+#: src/legacy_frontends/menus/game_inventory_actions.cpp
+msgid "Weight (kg)"
+msgstr "Hmotnost (kg)"
+
+#: src/legacy_frontends/menus/game_inventory_autopickup.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup_imgui.cpp
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "Rules"
+msgstr "Pravidla"
+
+#: src/legacy_frontends/menus/game_inventory_autopickup.cpp
+#: src/legacy_frontends/menus/game_inventory_autopickup_imgui.cpp
+msgid "Exclude"
+msgstr "Vyloučit"
+
 #: src/legacy_frontends/menus/game_inventory_autopickup_imgui.cpp
 #: src/legacy_frontends/safemode_ui.cpp
 msgid "Move"
 msgstr "Přesunout"
+
+#: src/legacy_frontends/menus/game_inventory_consume.cpp
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Weight:"
+msgstr "Hmotnost:"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/game_inventory_ereader.cpp
@@ -1446,20 +3468,235 @@ msgstr "Přesunout"
 msgid "Read"
 msgstr "Přečíst"
 
+#: src/legacy_frontends/menus/game_inventory_item_menu.cpp
+msgctxt "action"
+msgid "activate"
+msgstr "aktivovat"
+
+#: src/legacy_frontends/menus/game_inventory_item_menu.cpp
+msgctxt "action"
+msgid "throw"
+msgstr "vrhací zbraně"
+
+#: src/legacy_frontends/menus/game_inventory_pockets_actions.cpp
+msgid "Enter a preset name:"
+msgstr "Vložit jméno předlohy:"
+
+#: src/legacy_frontends/menus/game_inventory_pockets_actions.cpp
+msgid "Preset already exists, overwrite?"
+msgstr "Předloha již existuje, nahradit?"
+
+#: src/legacy_frontends/menus/game_inventory_pockets_actions.cpp
+msgid "Select a preset"
+msgstr "Vybrat předlohu"
+
+#: src/legacy_frontends/menus/game_inventory_pockets_actions.cpp
+#, c-format
+msgid "Are you sure you wish to delete preset %s?"
+msgstr "Opravdu si přejete smazat předlohu %s?"
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "Clearly visible."
+msgstr "Jasně viditelné."
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "A bright pink blur."
+msgstr "Jasná růžová rozmázlina."
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "A pink blur."
+msgstr "růžová rozmázlina."
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "Darkness."
+msgstr "Temnota."
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "Bright light."
+msgstr "Jasné světlo."
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "Unseen."
+msgstr "Neviděno."
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "Impassable"
+msgstr "Neprůchodné."
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "You cannot see what is inside of it."
+msgstr "Nevidíš, co je uvnitř."
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "There's something there, but you can't see what it is."
+msgstr "Něco tam je, ale nedokážeš říct co."
+
+#: src/legacy_frontends/menus/game_ui_tile_info.cpp
+msgid "More items here…"
+msgstr "Více předmětů zde..."
+
+#: src/legacy_frontends/menus/game_ui_tile_info_subtile.cpp
+#, c-format
+msgid "From here you heard %s"
+msgstr "Odsud slyšíš %s"
+
+#: src/legacy_frontends/menus/game_ui_tile_info_subtile.cpp
+#, c-format
+msgid "From above you heard %s"
+msgstr "Nad sebou slyšíš %s"
+
+#: src/legacy_frontends/menus/game_ui_tile_info_subtile.cpp
+#, c-format
+msgid "From below you heard %s"
+msgstr "Z pod sebou slyšíš %s"
+
 #: src/legacy_frontends/menus/gunmod_ui.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
 msgid "Weight"
 msgstr "Hmotnost"
 
+#: src/legacy_frontends/menus/iuse_software_minesweeper.cpp
+msgid "Boom, you're dead!  Better luck next time."
+msgstr "Bum! Jsi mrtvý. Hodně štěstí příště."
+
+#: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
+msgid "Will be destroyed:"
+msgstr "Bude zničeno:"
+
+#: src/legacy_frontends/menus/main_menu_init.cpp
+#: src/legacy_frontends/menus/main_menu_screen.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "Create World"
+msgstr "Vytvořit Svět"
+
+#: src/legacy_frontends/menus/main_menu_init.cpp
+msgctxt "Main Menu"
+msgid "<W|w>orld"
+msgstr "<S|s>vět"
+
+#: src/legacy_frontends/menus/main_menu_init.cpp
+msgctxt "Main Menu|New Game"
+msgid "Play Now!  (<D|d>efault Scenario)"
+msgstr "Hrát Teď! (<V|d>ýchozí Scénář)"
+
+#: src/legacy_frontends/menus/main_menu_tabs.cpp
+msgid "Choose a preset character template"
+msgstr "Vyberte předlohu postavy"
+
+#: src/legacy_frontends/menus/main_menu_tabs.cpp
+#, c-format
+msgid "Are you sure you want to delete %s?"
+msgstr "Opravdu chcete smazat %s?"
+
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Strength: %s"
+msgstr "Síla: %s"
+
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Dexterity: %s"
+msgstr "Obratnost: %s"
+
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Intelligence: %s"
+msgstr "Inteligence: %s"
+
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Perception: %s"
+msgstr "Vnímavost: %s"
+
 #: src/legacy_frontends/menus/medical_ui.cpp
 msgid "Limbs"
 msgstr "Končetiny"
+
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Time required: <color_cyan>%s</color>\n"
+msgstr "Potřebný čas: <color_cyan>%s</color>\n"
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid "Passive:"
+msgstr "Pasivní:"
+
+#: src/legacy_frontends/menus/newcharacter_actions.cpp
+#, c-format
+msgid "Your scenario of %s prevents you from removing this trait."
+msgstr "Scénář %s ti zabraňuje odstranit tuto vlastnost."
+
+#: src/legacy_frontends/menus/newcharacter_actions.cpp
+msgid "The scenario you picked prevents you from taking this trait!"
+msgstr "Tento scénář ti zabraňuje přidat tuto vlastnost."
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgctxt "set_profession_item"
+msgid "None"
+msgstr "Žádná"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Scenario Story:"
+msgstr "Příběh Scénáře:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Scenario Requirements:"
+msgstr "Podmínky Scénáře:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "This scenario is not available in this world due to city size settings."
+msgstr "Pro tento svět není scénář dovolen z důvodu nastavení velikosti měst."
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Scenario Professions:"
+msgstr "Profese Scénáře:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Scenario Location:"
+msgstr "Lokace Scénáře:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Scenario Vehicle:"
+msgstr "Vozidla Scénáře:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Scenario missions:"
+msgstr "Mise Scénáře:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Scenario Flags:"
+msgstr "Označení Scénáře:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_details.cpp
+msgid "Name:"
+msgstr "Název:"
+
+#: src/legacy_frontends/menus/newcharacter_draw_stats.cpp
+#, c-format
+msgid ""
+"\n"
+"Carry weight: %.1f %s"
+msgstr ""
+"\n"
+"Nosná váha: %.1f%s"
+
+#: src/legacy_frontends/menus/newcharacter_uilist.cpp
+msgid "SCENARIO"
+msgstr "SCÉNÁŘ"
 
 #: src/legacy_frontends/menus/newcharacter_uilist.cpp
 #: src/legacy_frontends/menus/player_display_internal.h
 msgid "SKILLS"
 msgstr "DOVEDNOSTI"
+
+#: src/legacy_frontends/menus/newcharacter_uilist.cpp
+msgid "SUMMARY"
+msgstr "SOUHRN"
+
+#: src/legacy_frontends/menus/options_android.cpp
+msgid "Trap Back button"
+msgstr "Uzamknout tlačítko Zpět"
 
 #: src/legacy_frontends/menus/options_graphics.cpp
 msgid "Lighting"
@@ -1469,9 +3706,206 @@ msgstr "Osvětlení"
 msgid "Black"
 msgstr "Black"
 
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Software rendering"
+msgstr "Softwarové vykreslování"
+
+#: src/legacy_frontends/menus/overmap_ui_draw.cpp
+msgid "Zone:"
+msgstr "Zóna:"
+
+#: src/legacy_frontends/menus/overmap_ui_nav.cpp
+msgid "Drive to this point?"
+msgstr "Jet na toto místo?"
+
+#: src/legacy_frontends/menus/overmap_ui_nav.cpp
+msgid "Travel to this point?"
+msgstr "Cestovat na toto místo?"
+
+#: src/legacy_frontends/menus/player_display_input.cpp
+msgid "Customize Character"
+msgstr "Vlastní Postava"
+
 #: src/legacy_frontends/menus/player_display_internal.h
 msgid "PROFICIENCIES"
 msgstr "ODBORNOSTI"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Strength:"
+msgstr "Síla:"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Dexterity:"
+msgstr "Obratnost:"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Intelligence:"
+msgstr "Inteligence:"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Perception:"
+msgstr "Vnímavost:"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Lifestyle:"
+msgstr "Životní styl:"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Dexterity affects your chance to hit in melee combat, helps you steady your gun for ranged combat, and enhances many actions that require finesse."
+msgstr "Obratnost zvyšuje tvou šanci na zásah při boji na blízko, pomáhá stabilizovat zbraně při střelbě a zlepšuje mnoho činností které vyžadují precizností."
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Intelligence is less important in most situations, but it is vital for more complex tasks like electronics crafting.  It also affects how much skill you can pick up from reading a book."
+msgstr "Inteligence je méně důležitá ve většině situacích, ale je esenciální pro komplexnější úkoly jako je výroba elektroniky. Také ovlivňuje kolik dovedností získáš ze čtení knih."
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+#, c-format
+msgid "Read times: <color_white>%d%%</color>"
+msgstr "Čas pro přečtení: <color_white>%d%%</color>"
+
+#: src/legacy_frontends/menus/player_display_stats_tabs.cpp
+msgid "Perception is the most important stat for ranged combat.  It's also used for detecting traps and other things of interest."
+msgstr "Vnímavost je nejdůležitější atribut pro boj na dálku. Používá se také pro odhalování pastí a jiných zajímavostí."
+
+#: src/legacy_frontends/menus/ranged_target_ui_draw.cpp
+msgid "Vehicle: "
+msgstr "Vozidlo:"
+
+#: src/legacy_frontends/menus/ranged_target_ui_draw.cpp
+#, c-format
+msgid "Ammo: %s%s"
+msgstr "Střelivo: %s%s"
+
+#: src/legacy_frontends/menus/surroundings_menu_actions.cpp
+msgid "Craft"
+msgstr "Vyrobit"
+
+#: src/legacy_frontends/menus/surroundings_menu_actions.cpp
+msgid "Actions"
+msgstr "Akce"
+
+#: src/legacy_frontends/menus/surroundings_menu_actions.cpp
+msgid "Export save archive for github bug report"
+msgstr "Exportuj archiv uložených her pro hlášení chyby na Github"
+
+#: src/legacy_frontends/menus/surroundings_menu_actions.cpp
+msgid "MAIN MENU"
+msgstr "HLAVNÍ MENU"
+
+#: src/legacy_frontends/menus/surroundings_menu_prompts.cpp
+#, c-format
+msgid "%s (Direction button or mouse)"
+msgstr "%s (směrové tlačítko nebo myš)"
+
+#: src/legacy_frontends/menus/surroundings_menu_prompts.cpp
+#, c-format
+msgid "%s (Direction button)"
+msgstr "%s(směrové tlačítko)"
+
+#: src/legacy_frontends/menus/veh_interact_display.cpp
+msgid "<color_light_red>lack</color>"
+msgstr "<color_light_red>chybí</color>"
+
+#: src/legacy_frontends/menus/veh_interact_install.cpp
+#, c-format
+msgid "strength %d %s"
+msgstr "síla %d %s"
+
+#: src/legacy_frontends/menus/veh_interact_overview.cpp
+msgid "Ammo     Qty"
+msgstr "Střelivo     Qty"
+
+#: src/legacy_frontends/menus/veh_interact_overview.cpp
+msgid "Seats"
+msgstr "Sedadla"
+
+#. ~ indicates that a vehicle part is inside
+#: src/legacy_frontends/menus/vehicle_display.cpp
+msgid "Interior"
+msgstr "Vnitřní"
+
+#: src/legacy_frontends/menus/wish_effects_monsters.cpp
+msgid "Permanent?"
+msgstr "Pernamentní?"
+
+#: src/legacy_frontends/menus/wish_effects_monsters.cpp
+msgid " PERMANENT"
+msgstr "PERNAMENTNÍ"
+
+#. ~ Title text for the world creation menu.  The < and > characters decorate
+#. the border.
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+msgid "< Create World >"
+msgstr "< Vytvořit Svět >"
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "World name:"
+msgstr "Název světa:"
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+msgid "Are you SURE you're finished?  World name will be randomly generated."
+msgstr "Jste OPRAVDU hotovi? Název světa bude vybrán náhodně."
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "Are you SURE you're finished?"
+msgstr "Jste OPRAVDU hotovi?"
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "Are you sure you want to reset this world?"
+msgstr "Opravdu chcete resetovat tento svět?"
+
+#: src/legacy_frontends/menus/worldfactory_basic.cpp
+#: src/legacy_frontends/menus/worldfactory_basic_android.cpp
+msgid "Do you want to abort World Generation?"
+msgstr "Chcete opustit generování světa?"
+
+#: src/legacy_frontends/player_display.cpp
+#, c-format
+msgid "Strength -%d"
+msgstr "Síla - %d"
+
+#: src/legacy_frontends/player_display.cpp
+#, c-format
+msgid "Dexterity -%d"
+msgstr "Obratnost - %d"
+
+#: src/legacy_frontends/player_display.cpp
+#, c-format
+msgid "Intelligence -%d"
+msgstr "Inteligence - %d"
+
+#: src/legacy_frontends/player_display.cpp
+#, c-format
+msgid "Perception -%d"
+msgstr "Vnímavost - %d"
+
+#: src/legacy_frontends/player_display.cpp
+msgid "Malnourished"
+msgstr "Podvyživený"
+
+#: src/legacy_frontends/safemode_ui.cpp
+msgid "Option: "
+msgstr "Volba:"
+
+#: src/legacy_frontends/worldfactory.cpp
+#, c-format
+msgid "Press [<color_c_yellow>%s</color>] to randomize the world name."
+msgstr "Stiskni [<color_c_yellow>%s</color>] pro náhodný název pro svět."
+
+#: src/legacy_frontends/worldfactory.cpp
+msgid "Choose a new name for this world."
+msgstr "Vybrat název pro tento svět."
+
+#: src/legacy_frontends/worldfactory.cpp
+msgid "World name is empty.  Randomize the name?"
+msgstr "Název světa je prázdný? Vybrat náhodně?"
+
+#: src/legacy_frontends/zone_manager_ui.cpp
+msgid "Chop planks"
+msgstr "Nasekej prkna"
 
 #. ~ Key binding name
 #: src/legacy_frontends/zone_manager_ui.cpp data/raw/keybindings.json

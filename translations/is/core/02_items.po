@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-23 04:59+0000\n"
-"PO-Revision-Date: 2026-12-23 13:30\n"
+"PO-Revision-Date: 2026-12-23 16:24\n"
 "Last-Translator: None\n"
 "Language-Team: Icelandic\n"
 "Language: is\n"
@@ -47,6 +47,24 @@ msgid "band saw"
 msgid_plural "band saws"
 msgstr[0] "bandsög"
 msgstr[1] "bandsagir"
+
+#: data/json/furniture_and_terrain/appliances.data.lua
+#: data/json/furniture_and_terrain/furniture-appliances.data.lua
+#: data/mods/dda/generic_items/items/appliances.lua
+#: data/mods/dda/inherited_items/items/fake.lua
+msgid "oxygen concentrator"
+msgid_plural "oxygen concentrator"
+msgstr[0] "súrefnisþéttari"
+msgstr[1] "súrefnisþéttarar"
+
+#: data/json/furniture_and_terrain/appliances.data.lua
+#: data/json/furniture_and_terrain/furniture-appliances.data.lua
+#: data/mods/dda/generic_items/items/appliances.lua
+#: data/mods/dda/inherited_items/items/fake.lua
+msgid "high pressure compressor unit"
+msgid_plural "high pressure compressor unit"
+msgstr[0] "háþrýstiþjöppueining"
+msgstr[1] "háþrýstiþjöppueiningar"
 
 #: data/json/furniture_and_terrain/furniture-decorative.data.lua
 #: data/json/monsters/misc.data.lua
@@ -249,6 +267,10 @@ msgid_plural "messenger bags"
 msgstr[0] "hliðartaska"
 msgstr[1] "hliðartöskur"
 
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "long-sleeved shirt"
+msgstr "langerma bolur"
+
 #: data/json/items/armor/undergarment.data.lua
 msgid "boxer shorts"
 msgid_plural "boxer shorts"
@@ -317,6 +339,10 @@ msgid "pesto"
 msgid_plural "pesto"
 msgstr[0] "pestó"
 msgstr[1] "pestó"
+
+#: data/json/items/comestibles/veggy_dishes.data.lua
+msgid "pickle"
+msgstr "súr gúrka"
 
 #: data/json/items/comestibles/veggy_dishes.data.lua
 msgid "sauerkraut"
@@ -881,76 +907,221 @@ msgid "Guns"
 msgstr "Byssur"
 
 #: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "gun"
+msgstr "byssa"
+
+#: data/mods/dda/item_categories.lua
 msgid "Magazines"
 msgstr "Hylki"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "magazine"
+msgstr "hylki"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "ammo"
+msgstr "skot"
 
 #: data/mods/dda/item_categories.lua
 msgid "Weapons"
 msgstr "Vopn"
 
 #: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "weapon"
+msgstr "vopn"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "tool"
+msgstr "verkfæri"
+
+#: data/mods/dda/item_categories.lua
 msgid "Clothing"
 msgstr "Fatnaður"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "clothing"
+msgstr "fatnaður"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "food"
+msgstr "matur"
 
 #: data/mods/dda/item_categories.lua
 msgid "Drugs"
 msgstr "Lyf"
 
 #: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "drug"
+msgstr "lyf"
+
+#: data/mods/dda/item_categories.lua
 msgid "Manuals"
 msgstr "Handbækur"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "manual"
+msgstr "handbók"
 
 #: data/mods/dda/item_categories.lua
 msgid "Books"
 msgstr "Bækur"
 
 #: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "book"
+msgstr "bók"
+
+#: data/mods/dda/item_categories.lua
 msgid "Maps"
 msgstr "Kort"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "map"
+msgstr "kort"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "mod"
+msgstr "viðbót"
 
 #: data/mods/dda/item_categories.lua
 msgid "Mutagens"
 msgstr "Breytar"
 
 #: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "mutagen"
+msgstr "breytir"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "bionic"
+msgstr "bíóník"
+
+#: data/mods/dda/item_categories.lua
 msgid "Currency"
 msgstr "Gjaldmiðlar"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "currency"
+msgstr "gjaldmiðill"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "vehicle part"
+msgstr "farartækjahlutur"
 
 #: data/mods/dda/item_categories.lua
 msgid "Other"
 msgstr "Annað"
 
 #: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "other"
+msgstr "annað"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "fuel"
+msgstr "eldsneyti"
+
+#: data/mods/dda/item_categories.lua
 msgid "Seeds"
 msgstr "Fræ"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "seed"
+msgstr "fræ"
 
 #: data/mods/dda/item_categories.lua
 msgid "Martial arts manuals"
 msgstr "Bardagaíþróttahandbækur"
 
 #: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "martial arts manual"
+msgstr "bardagaíþróttahandbók"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "trap"
+msgstr "gildra"
+
+#: data/mods/dda/item_categories.lua
 msgid "Chemical stuff"
 msgstr "Efnafræðileg efni"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "chemical"
+msgstr "efnafræðilegt efni"
 
 #: data/mods/dda/item_categories.lua
 msgid "Spare parts"
 msgstr "Varahlutir"
 
 #: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "spare part"
+msgstr "varahlutur"
+
+#: data/mods/dda/item_categories.lua
 msgid "Containers"
 msgstr "Ílát"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "container"
+msgstr "ílát"
 
 #: data/mods/dda/item_categories.lua
 msgid "Artifacts"
 msgstr "Gripir"
 
 #: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "artifact"
+msgstr "gripur"
+
+#: data/mods/dda/item_categories.lua
 msgid "Keys"
 msgstr "Lyklar"
 
 #: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "key"
+msgstr "lykill"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "corpse"
+msgstr "lík"
+
+#: data/mods/dda/item_categories.lua
 msgid "Tool magazines"
 msgstr "Verkfærahylki"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "tool magazine"
+msgstr "verkfærahylki"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "armor"
+msgstr "vörn"
 
 #: data/mods/dda/item_categories.lua
 msgid "Exosuit"
@@ -961,13 +1132,33 @@ msgid "Items worn"
 msgstr "Klæðnaður"
 
 #: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "item worn"
+msgstr "klæðnaður"
+
+#: data/mods/dda/item_categories.lua
 msgid "Integrated"
 msgstr "Samþætt"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "integrated"
+msgstr "samþætt"
 
 #: data/mods/dda/item_categories.lua
 msgid "Bionic fuel source"
 msgstr "Bíóník orkugjafi"
 
 #: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "bionic fuel source"
+msgstr "bíóník orkugjafi"
+
+#: data/mods/dda/item_categories.lua
 msgid "Weapon held"
 msgstr "Vopn í höndum"
+
+#: data/mods/dda/item_categories.lua
+msgctxt "item_category"
+msgid "weapon held"
+msgstr "vopn í höndum"
