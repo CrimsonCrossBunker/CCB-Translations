@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-21 13:24+0800\n"
-"PO-Revision-Date: 2026-12-22 03:35\n"
+"POT-Creation-Date: 2026-12-23 04:59+0000\n"
+"PO-Revision-Date: 2026-12-23 13:32\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -13,8 +13,8 @@ msgstr ""
 "X-Crowdin-Project: cataclysm-cleanwater-bomb\n"
 "X-Crowdin-Project-ID: 962213\n"
 "X-Crowdin-Language: ja\n"
-"X-Crowdin-File: /lang/po/cataclysm-dda.pot\n"
-"X-Crowdin-File-ID: 6\n"
+"X-Crowdin-File: /sources/core/03_world_and_creatures.pot\n"
+"X-Crowdin-File-ID: 18\n"
 
 #: data/json/artifact/altered_object_active.data.lua
 #: data/json/monsters/zed_fusion.data.lua
@@ -482,6 +482,7 @@ msgstr "食品の加熱調理によく使われる、一般的な対流式電気
 #: data/json/vehicleparts/vehicle_parts.data.lua
 #: data/json/vehicleparts/wheel.data.lua
 #: data/json/vehicleparts/window.data.lua
+#: data/json/vehicleparts/wood_gasifier.data.lua
 #: data/mods/FuturismCataclysmLegacy/furniture_and_terrain/appliances.data.lua
 #: data/mods/FuturismCataclysmLegacy/vehicleparts/hover.data.lua
 #: data/mods/FuturismCataclysmLegacy/vehicleparts/lights.data.lua
@@ -860,6 +861,23 @@ msgstr "ナッツや種子から植物油を作る際に使う、大型のプレ
 #: data/json/furniture_and_terrain/netherum/furniture_labyrinth_safehouse.data.lua
 msgid "otherworldly boiler"
 msgstr "異界のボイラー"
+
+#: data/json/furniture_and_terrain/appliances.data.lua
+#: data/json/furniture_and_terrain/furniture-appliances.data.lua
+msgid "electric cooker"
+msgstr ""
+
+#: data/json/furniture_and_terrain/appliances.data.lua
+msgid "An electric cooker connected to a power grid.  Place raw food inside and activate it to automatically cook meals."
+msgstr ""
+
+#: data/json/furniture_and_terrain/appliances.data.lua
+msgid "bulk liquid tank"
+msgstr ""
+
+#: data/json/furniture_and_terrain/appliances.data.lua
+msgid "A stationary bank of interconnected steel tanks holding up to 600 liters of liquid.  Its electric heater can be switched on to keep the contents from freezing, while attached plumbing equipment can provide convenient access or purification."
+msgstr ""
 
 #: data/json/furniture_and_terrain/appliances_generators.data.lua
 msgid "A small, portable generator, one that people buy for a camp.  It just needs to be fueled up, and then turned on."
@@ -1387,6 +1405,10 @@ msgstr "衣類を洗濯する家電製品です。電気と大量の水を供給
 #: data/json/furniture_and_terrain/furniture-appliances.data.lua
 msgid "A standard electric convection-based oven, commonly used for heating and cooking food.  You could disconnect it and plug it into a working power grid."
 msgstr "食品の加熱や調理に使われる、一般的な電気式コンベクションオーブンです。取り外してから電力が供給されている電気配線と接続できます。"
+
+#: data/json/furniture_and_terrain/furniture-appliances.data.lua
+msgid "An electric cooker designed to automatically heat and cook food placed inside.  You could disconnect it and plug it into a working power grid."
+msgstr ""
 
 #: data/json/furniture_and_terrain/furniture-appliances.data.lua
 msgid "gas oven"
@@ -2008,6 +2030,10 @@ msgid "A metal bucket with holes, in which you can safely start a fire.  It's to
 msgstr "安全に火を焚ける、穴を開けた金属製のバケツです。裂けた木材より大きい焚き木は入りそうにありません。"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
+msgid "hobo stove"
+msgstr ""
+
+#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A small improvised wood stove, made from a metal can.  It's too small to fit any fuel much larger than splintered wood."
 msgstr "金属の缶等から作った、即席の薪ストーブです。あまり大きくないため、裂けた木材程度のサイズの燃料しか入りません。"
 
@@ -2407,6 +2433,22 @@ msgid "A large stone coffin, adorned with reliefs depicting figures in various p
 msgstr "哀悼を表す様々な人物のレリーフが刻まれた、大きな石棺です。暴かれて略奪された後のようです。"
 
 #: data/json/furniture_and_terrain/furniture-graves.data.lua
+msgid "royal sarcophagus"
+msgstr ""
+
+#: data/json/furniture_and_terrain/furniture-graves.data.lua
+msgid "An army of ossified figures marches across the four sides of this massive stone coffin, their procession led by a regal figure whose features are obscured by a veil.  The lid is firmly sealed, and whatever lies within is inaccessible."
+msgstr ""
+
+#: data/json/furniture_and_terrain/furniture-graves.data.lua
+msgid "broken royal sarcophagus"
+msgstr ""
+
+#: data/json/furniture_and_terrain/furniture-graves.data.lua
+msgid "Pieces of the stone reliefs are scattered across the floor, and the lid has been shattered to allow access to the interior."
+msgstr ""
+
+#: data/json/furniture_and_terrain/furniture-graves.data.lua
 msgid "headstone"
 msgstr "墓石"
 
@@ -2662,6 +2704,10 @@ msgstr "実験台"
 #: data/json/furniture_and_terrain/furniture-medical.data.lua
 msgid "A metal storage cabinet topped with a durable resin countertop resistant to most chemical spills and burns.  It has wired-in electrical and gas fittings."
 msgstr "大抵の化学物質や火に強い、頑丈な樹脂で表面をコーティングされた金属製の収納棚です。電気とガスの配線が付属しています。"
+
+#: data/json/furniture_and_terrain/furniture-medical.data.lua
+msgid "A padded surgical table mounted to a sturdy base."
+msgstr ""
 
 #: data/json/furniture_and_terrain/furniture-medical.data.lua
 msgid "A metal hood atop a lab workspace, with durable glass shutters.  A fan in the hood draws fumes and smoke from dangerous chemicals up into a ventilation duct."
@@ -2937,8 +2983,16 @@ msgid "water heater"
 msgstr "給湯器"
 
 #: data/json/furniture_and_terrain/furniture-plumbing.data.lua
+msgid "An insulated electric water heater with a 100-litre tank.  It can store liquids without power, or it can be connected to a power grid to boil water and supply radiators."
+msgstr ""
+
+#: data/json/furniture_and_terrain/furniture-plumbing.data.lua
 msgid "family–sized water heater"
 msgstr "家庭用給湯器"
+
+#: data/json/furniture_and_terrain/furniture-plumbing.data.lua
+msgid "An insulated electric water heater with a 200-litre tank.  It can store liquids without power, or it can be connected to a power grid to boil water and supply radiators."
+msgstr ""
 
 #: data/json/furniture_and_terrain/furniture-plumbing.data.lua
 msgid "This device effectively sterilizes water.  You can plug it into a power grid to use it."
@@ -3826,6 +3880,10 @@ msgstr "灯油を満載した壊れたタンクです。"
 #: data/json/furniture_and_terrain/furniture-storage.data.lua
 msgid "dumpster"
 msgstr "大型ゴミ箱"
+
+#: data/json/furniture_and_terrain/furniture-storage.data.lua
+msgid "A large metal dumpster that will likely not be getting picked up by the city's waste management any time soon.  Despite the unpleasant nature of climbing inside, it could make for a viable hiding spot."
+msgstr ""
 
 #: data/json/furniture_and_terrain/furniture-storage.data.lua
 msgid "butter churn"
@@ -5198,6 +5256,14 @@ msgid "A wall of tangled roots blocks the path here, you'd have destroy it to ge
 msgstr "絡み合った根の壁が道を塞いでいます。破壊しなければ通り抜けられません。"
 
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
+#: data/json/furniture_and_terrain/terrain-fungal.data.lua
+#: data/mods/Magiclysm/furniture_and_terrain/furniture.data.lua
+#: data/mods/XedraWood/furniture_and_terrain/furniture_plants.data.lua
+#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture-plants.data.lua
+msgid "smash"
+msgstr ""
+
+#: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "composting midden"
 msgstr "堆肥"
 
@@ -5251,7 +5317,7 @@ msgstr "持ち運ぶことができる強力な大型発電機です。"
 
 #: data/json/furniture_and_terrain/furniture_misc.data.lua
 msgid "ATM"
-msgstr "ATM"
+msgstr ""
 
 #: data/json/furniture_and_terrain/furniture_misc.data.lua
 msgid "For your banking convenience, this Automated Teller Machine is fully capable of operating autonomously in the event of complete network failure.  You can deposit funds from cash cards and migrate all of your inflation-adjusted earnings to a single card.  This thing has seen better days; there's been a run on the bank, and this machine has the dents and cracks to prove it."
@@ -5435,6 +5501,22 @@ msgid "A black glass figure of someone in a fighting stance, their face twisted 
 msgstr "怒りと激情に顔を歪ませて叫び戦闘態勢をとる、黒いガラスでできた像です。武器を構えているかのように虚空を握っています。"
 
 #: data/json/furniture_and_terrain/furniture_vitrified.data.lua
+msgid "A black glass figure of someone crouched over as though trying to move steathily.  Both hands are braced against a surface that isn't there."
+msgstr ""
+
+#: data/json/furniture_and_terrain/furniture_vitrified.data.lua
+msgid "A black glass figure of someone falling forward.  When you look more closely, it's just the upper body that's falling forward, separated from the legs."
+msgstr ""
+
+#: data/json/furniture_and_terrain/furniture_vitrified.data.lua
+msgid "A black glass figure of a person, their face frozen in an eternal scream."
+msgstr ""
+
+#: data/json/furniture_and_terrain/furniture_vitrified.data.lua
+msgid "A black glass figure of a…person?  One arm is visibly longer than the other and the eyes are offset from a horizontal line.  They are frozen hunched over, with their longer arm trailing on the ground."
+msgstr ""
+
+#: data/json/furniture_and_terrain/furniture_vitrified.data.lua
 msgid "black glass bed"
 msgstr "黒ガラスのベッド"
 
@@ -5548,6 +5630,10 @@ msgstr "ガラスでできた棚です。歪んだ棚板の上には雑多な物
 #: data/json/furniture_and_terrain/furniture_vitrified.data.lua
 msgid "black glass sink"
 msgstr "黒ガラスの流し台"
+
+#: data/json/furniture_and_terrain/furniture_vitrified.data.lua
+msgid "A glass basin and tap.  The inside stops halfway down in sheet of concentric ripples, with the tiny spire of a splashing droplet at the center."
+msgstr ""
 
 #: data/json/furniture_and_terrain/furniture_vitrified.data.lua
 msgid "black glass toilet"
@@ -5746,6 +5832,22 @@ msgstr "蔓植物"
 #: data/json/furniture_and_terrain/netherum/furniture_labyrinth_overgrown.data.lua
 msgid "This floor-to-ceiling collection of vines is twisted and gnarled, like fraying, loose wires.  Its surface has a plastic sheen."
 msgstr "床から天井まで伸びる、群生した蔓植物です。ほつれて垂れ下がるワイヤーのようにあちこちで捻じれて節ができており、表面はプラスチックのような光沢を帯びています。"
+
+#: data/json/furniture_and_terrain/netherum/furniture_labyrinth_overgrown.data.lua
+msgid "utility box"
+msgstr ""
+
+#: data/json/furniture_and_terrain/netherum/furniture_labyrinth_overgrown.data.lua
+msgid "This looks like a rusted metal utility box, painted dark green.  It's made up of two rectangular metal pieces, welded together in the center.  The weld itself has an organic, twisting pattern.  You cannot see what is inside, if anything."
+msgstr ""
+
+#: data/json/furniture_and_terrain/netherum/furniture_labyrinth_overgrown.data.lua
+msgid "open utility box"
+msgstr ""
+
+#: data/json/furniture_and_terrain/netherum/furniture_labyrinth_overgrown.data.lua
+msgid "This looks like a rusted metal utility box, painted dark green.  Its two rectangular metal pieces have been opened up.  The interior is made up of oily, fleshy meat, with interspersed wires.  Nestled in the center is a rectangular depression, with connections for some sort of electronics."
+msgstr ""
 
 #: data/json/furniture_and_terrain/netherum/furniture_labyrinth_safehouse.data.lua
 msgid "bulbous water dispenser"
@@ -6039,6 +6141,23 @@ msgstr "上層へと続く、カーブが急な螺旋階段です。天井とぶ
 msgid "A tightly wound spiral staircase vanishing into the depths below."
 msgstr "下層へと長く続く、カーブが急な螺旋階段です。"
 
+#: data/json/furniture_and_terrain/netherum/terrain_labyrinth_cybernetic.data.lua
+msgid "Strange Obelisk"
+msgstr ""
+
+#: data/json/furniture_and_terrain/netherum/terrain_labyrinth_cybernetic.data.lua
+#: data/json/furniture_and_terrain/netherum/terrain_labyrinth_earth.data.lua
+msgid "A dark gray obelisk.  Despite its solid appearance, the face of it seems to slightly ripple, as if it were sand, loosely suspended in space.  The depths of the ripples scream with an eerie, green fluorescence."
+msgstr ""
+
+#: data/json/furniture_and_terrain/netherum/terrain_labyrinth_earth.data.lua
+msgid "Alien Obelisk"
+msgstr ""
+
+#: data/json/furniture_and_terrain/netherum/terrain_labyrinth_earth.data.lua
+msgid "A dark gray obelisk with a massive crack down the middle."
+msgstr ""
+
 #: data/json/furniture_and_terrain/netherum/terrain_labyrinth_flooded.data.lua
 #: data/mods/MindOverMatter/furniture_and_terrain/terrain_alien.data.lua
 msgid "black water"
@@ -6047,6 +6166,14 @@ msgstr "黒い水"
 #: data/json/furniture_and_terrain/netherum/terrain_labyrinth_flooded.data.lua
 msgid "A very deep pool full of salty water.  Gentle waves lap against each other in vaguely musical melodies."
 msgstr "塩水で満たされた、非常に深い水溜まりです。穏やかな波が打ち寄せ合い、心地よい旋律を奏でています。"
+
+#: data/json/furniture_and_terrain/netherum/terrain_labyrinth_flooded.data.lua
+msgid "shallow black water"
+msgstr ""
+
+#: data/json/furniture_and_terrain/netherum/terrain_labyrinth_flooded.data.lua
+msgid "Only a shallow layer remains in this pool of salty black water.  Gentle ripples make vaguely musical sounds."
+msgstr ""
 
 #: data/json/furniture_and_terrain/netherum/terrain_labyrinth_flooded.data.lua
 #: data/json/furniture_and_terrain/terrain-bridges-docks.data.lua
@@ -6065,6 +6192,10 @@ msgstr "高圧パイプ"
 #: data/json/furniture_and_terrain/netherum/terrain_labyrinth_flooded.data.lua
 msgid "A section of high gauge pipe, but covered in holes.  It would clearly be useless to carry liquids."
 msgstr "太いパイプです。そこかしこに穴が開いており、液体は流せそうにありません。"
+
+#: data/json/furniture_and_terrain/netherum/terrain_labyrinth_flooded.data.lua
+msgid "A massive section of high gauge pipe.  Every few meters the pipe-fittings holding it together rotate in jittery motion."
+msgstr ""
 
 #: data/json/furniture_and_terrain/netherum/terrain_labyrinth_overgrown.data.lua
 msgid "overgrown metal wall"
@@ -6353,6 +6484,14 @@ msgstr "浸水した軍用強化ローター(ブラックホーク)"
 #: data/json/furniture_and_terrain/special_use/sunken_helicopter_furniture.data.lua
 msgid "A set of four military-grade helicopter rotor blades, used to provide lift by rotation.  It has started to degrade after some time spent underwater.  Absolutely unrecoverable."
 msgstr "4つセットになった、軍用ヘリコプターのローターと回転翼です。回転することで揚力が生じます。しばらく水没していたため劣化が始まっており、修復は不可能です。"
+
+#: data/json/furniture_and_terrain/terrain-atlas-road-markings.data.lua
+msgid "lane marking"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-atlas-road-markings.data.lua
+msgid "A white lane marking painted on asphalt."
+msgstr ""
 
 #: data/json/furniture_and_terrain/terrain-beach.data.lua
 msgid "rocky coastline"
@@ -7438,14 +7577,246 @@ msgid "A section of tall steel with a solid base and feed spaces above to allow 
 msgstr "頑丈な土台の上に背の高いスチール製の箱が乗っており、供給した餌を家畜が食べられる仕組みになっています。"
 
 #: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "pond water"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The shallow water of a small pond.  This closed body of water can be drained."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "deep pond water"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The deep water of a small pond.  This closed body of water can be drained."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "low water in a deep pond"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "Only shallow water remains over the deep bottom of this pond."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "shallow salt water basin"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The shallow salt water of a closed basin.  It can be drained."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "deep salt water basin"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The deep salt water of a closed basin.  It can be drained."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "low water in a deep salt basin"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "Only shallow salt water remains over the deep bottom of this basin."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "dry shallow salt basin"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The muddy, salty bottom of a drained shallow basin."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "dry deep salt basin"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The muddy, salty bottom of a drained deep basin."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "dry shallow pond bottom"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The muddy bottom of a drained shallow pond."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "dry deep pond bottom"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The muddy bottom of a drained deep pond."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
 #: data/json/furniture_and_terrain/terrain-liquids.data.lua
 msgid "pool water"
 msgstr "プールの水"
 
 #: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "A deep swimming pool with a finite amount of water."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "low pool water"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "Only shallow water remains over the deep bottom of this indoor pool."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
 #: data/json/furniture_and_terrain/terrain-liquids.data.lua
 msgid "shallow pool water"
 msgstr "浅いプールの水"
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "A shallow swimming pool with a finite amount of water."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "A deep outdoor swimming pool with a finite amount of water."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "Only shallow water remains over the deep bottom of this outdoor pool."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "A shallow outdoor swimming pool with a finite amount of water."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "dry deep pool bottom"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The concrete bottom of a drained deep indoor swimming pool."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "dry shallow pool bottom"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The concrete bottom of a drained shallow indoor swimming pool."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The concrete bottom of a drained deep outdoor swimming pool."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The concrete bottom of a drained shallow outdoor swimming pool."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "dry murky water bottom"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The muddy bottom left after a patch of murky water was drained."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "dry underground water bottom"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The muddy stone bottom left after underground murky water was drained."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "drained sewage channel"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "A foul, muddy channel left after the sewage was drained."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "dry hot spring bottom"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The warm rocky bottom of a drained hot spring."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "drained flooded floor"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "A damp floor left after pooled flood water was drained."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "dry black pool bottom"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The dark bottom of a drained black-water pool."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "dry interstice pool bottom"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "The bare bottom of a drained pool of unnaturally clear liquid."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "dry interstice swimming pool"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "dry water channel"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "A hand-dug channel with no water in it."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "water channel"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "A hand-dug channel holding fresh water.  An unbroken route to a river, stream or large lake keeps it supplied."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "salt water channel"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "A hand-dug channel holding salt water.  An unbroken route to the sea keeps it supplied."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "flowing water channel"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "A hand-dug channel supplied by a river, stream or large lake."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "flowing salt water channel"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-finite-water.data.lua
+msgid "A hand-dug channel supplied by the sea."
+msgstr ""
 
 #: data/json/furniture_and_terrain/terrain-flesh.data.lua
 msgid "overgrown floor"
@@ -8071,6 +8442,10 @@ msgstr "温室の耕地"
 #: data/json/furniture_and_terrain/terrain-floors-indoor.data.lua
 msgid "A greenhouse that allows planting year round.  It has been prepared for planting crops inside."
 msgstr "植物を一年中育てられる温室です。植物を植える準備が整っています。"
+
+#: data/json/furniture_and_terrain/terrain-floors-indoor.data.lua
+msgid "Soft red carpet laying directly on the dirt."
+msgstr ""
 
 #: data/json/furniture_and_terrain/terrain-floors-outdoors.data.lua
 #: data/mods/Xedra_Evolved/furniture_and_terrain/furniture-plants.data.lua
@@ -9266,6 +9641,14 @@ msgstr "マーロスの木"
 msgid "This tree stands as a stark outlier to the landscape around it.  Despite its infestation, its leaves wave proudly in the wind, colored pinkish-white.  Its branches are heavy with pink fruit that looks both mutated and delicious."
 msgstr "周囲の木々と比べて明らかに異常な姿をしています。真菌感染にもかかわらず、ピンクがかった白色の葉が誇らしげに揺れています。突然変異した美味しそうなピンク色の果実がたわわに実っています。"
 
+#: data/json/furniture_and_terrain/terrain-highways.data.lua
+msgid "bridge lane marking"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-highways.data.lua
+msgid "White paint marking a lane on a concrete bridge deck."
+msgstr ""
+
 #: data/json/furniture_and_terrain/terrain-ice.data.lua
 #: data/json/traps.data.lua data/mods/Xedra_Evolved/field_type.data.lua
 msgid "thin ice"
@@ -9670,6 +10053,22 @@ msgid "An extremely resistant length of mechanical tubing used to reach deep und
 msgstr "水中深くまでドリルビットを伸ばして貯留岩まで到達するために使われる、非常に耐久性が高く長いチューブ状の機械です。"
 
 #: data/json/furniture_and_terrain/terrain-manufactured.data.lua
+msgid "CVD machine"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-manufactured.data.lua
+msgid "The bulk of a highly technical-looking apparatus controlled by a nearby console."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-manufactured.data.lua
+msgid "CVD control panel"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-manufactured.data.lua
+msgid "A VERY expensive-looking apparatus that's labeled 'Chemical Vapor Deposition Machine'.  With the input of certain exceptionally rare chemicals and elements, one could conceivably coat one's weapon with diamond.  While the process is extremely complicated, a previous user has helpfully sketched: Hydrogen + charcoal = smiley face."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-manufactured.data.lua
 msgid "nanofabricator"
 msgstr "ナノ加工装置"
 
@@ -9694,6 +10093,22 @@ msgstr "ナノ加工装置操作パネル"
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/terrain_manufactured.data.lua
 msgid "A small computer panel attached to a nanofabricator.  It has a single slot for reading templates."
 msgstr "ナノ加工装置と接続された小さなコンピューター端末です。テンプレートを読み込むスロットがついています。"
+
+#: data/json/furniture_and_terrain/terrain-manufactured.data.lua
+msgid "superalloy forge"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-manufactured.data.lua
+msgid "A great column of advanced machinery.  Within this self-contained, miniaturized factory, several specialized 3d printers work in tandem with robotic forge units to efficiently manufacture superalloy sheets from steel sheets and nanomaterial."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-manufactured.data.lua
+msgid "superalloy forge control panel"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-manufactured.data.lua
+msgid "A small computer panel attached to a superalloy forge."
+msgstr ""
 
 #: data/json/furniture_and_terrain/terrain-manufactured.data.lua
 msgid "cloning vat"
@@ -10346,6 +10761,10 @@ msgid "distorted image"
 msgstr "歪んだ地形"
 
 #: data/json/furniture_and_terrain/terrain-nether.data.lua
+msgid "The landscape looks warped and distorted here, as if had been unnaturally stretched above a thin membrane."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-nether.data.lua
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/terrain_groundxeno.data.lua
 msgid "basalt floor"
 msgstr "床(玄武岩)"
@@ -10361,6 +10780,962 @@ msgstr "壁(玄武岩)"
 #: data/json/furniture_and_terrain/terrain-nether.data.lua
 msgid "Hexagonal columns of basalt spring from the dark floor, each an exact copy of the next."
 msgstr "暗い色の床から、六角形の玄武岩の柱が伸びています。一つ一つの柱が全く同じ形状です。"
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "quaking aspen"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "A pale-barked Populus tremuloides with flattened leaf stalks that let its leaves tremble in a light breeze.  Aspens often form groves of connected stems."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "western larch"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "Larix occidentalis, a tall inland mountain conifer with thick furrowed bark.  Its soft needles turn golden and fall each autumn."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "alligator juniper"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "Juniperus deppeana, an evergreen of the southwestern and Mexican highlands.  Its bark is divided into rough rectangular plates."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "wiregrass tussock"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "A dense tuft of wiry Aristida grass beneath the open pine canopy.  Frequent surface fires help maintain this grassy savanna."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "Saskatoon serviceberry"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "Amelanchier alnifolia, a shrub with rounded leaves and clusters of purple fruit in early summer."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "pawpaw tree"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "Asimina triloba, a small understory tree with large drooping leaves.  Its green fruits hold custard-like pulp around large dark seeds."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "American persimmon tree"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ecotones.data.lua
+msgid "Diospyros virginiana, an eastern tree with dark blocky bark.  Its small orange fruits become sweet when fully soft and ripe."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grass on loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "long grass on loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "tall grass on loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "dead grass on loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grazed grass on loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "forest floor on loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "moss on loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grass on sandy soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "long grass on sandy soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "tall grass on sandy soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "dead grass on sandy soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grazed grass on sandy soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "forest floor on sandy soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "moss on sandy soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grass on silt-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "long grass on silt-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "tall grass on silt-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "dead grass on silt-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grazed grass on silt-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "forest floor on silt-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "moss on silt-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grass on clay loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "long grass on clay loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "tall grass on clay loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "dead grass on clay loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grazed grass on clay loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "forest floor on clay loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "moss on clay loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grass on heavy clay soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "long grass on heavy clay soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "tall grass on heavy clay soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "dead grass on heavy clay soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grazed grass on heavy clay soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "forest floor on heavy clay soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "moss on heavy clay soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grass on organic-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "long grass on organic-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "tall grass on organic-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "dead grass on organic-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grazed grass on organic-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "forest floor on organic-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "moss on organic-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grass on gravelly soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "long grass on gravelly soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "tall grass on gravelly soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "dead grass on gravelly soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grazed grass on gravelly soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "forest floor on gravelly soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "moss on gravelly soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grass on calcareous soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "long grass on calcareous soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "tall grass on calcareous soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "dead grass on calcareous soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grazed grass on calcareous soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "forest floor on calcareous soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "moss on calcareous soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grass on dark prairie soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "long grass on dark prairie soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "tall grass on dark prairie soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "dead grass on dark prairie soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grazed grass on dark prairie soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "forest floor on dark prairie soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "moss on dark prairie soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grass on volcanic soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "long grass on volcanic soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "tall grass on volcanic soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "dead grass on volcanic soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grazed grass on volcanic soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "forest floor on volcanic soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "moss on volcanic soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grass on leached forest soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "long grass on leached forest soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "tall grass on leached forest soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "dead grass on leached forest soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "grazed grass on leached forest soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "forest floor on leached forest soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-ground-cover.data.lua
+msgid "moss on leached forest soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "giant sequoia"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "A massive Sierra Nevada conifer with thick reddish bark."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "coast redwood"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "A tall redwood with a straight trunk and fern-covered ground around it."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "Atlantic white cedar"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "An evergreen with scaly foliage, growing in wet coastal peat."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "red maple"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "A red maple growing in the waterlogged soil of an eastern swamp."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "Joshua tree"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "A branching yucca with tufts of spiny leaves."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "pond pine"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "An irregular pine with persistent cones, rooted in acidic wet soil."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "oyamel fir"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "A tall Mexican fir with flat needles and upright cones."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "Hartweg's pine"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "A high mountain pine with needles bundled on its rough branches."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "Mexican sweetgum"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "A tall broadleaf tree with star-shaped leaves in the mountain mist."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "Arctic bell-heather"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "A low mat of evergreen foliage and tiny bell-shaped flowers."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "zacaton tussock"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "A dense tuft of wiry grass growing near the mountain treeline."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "sawgrass clump"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "A tall sedge with rough-edged leaves in shallow marshes."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "cloudberry patch"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "A low patch of cloudberry plants."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "lingonberry patch"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-habitats.data.lua
+msgid "A low patch of lingonberry plants."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "A crumbly mixture of sand, silt, and clay."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "tilled loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "The upper layer of this loam has been loosened for planting."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "sandy soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "Pale, gritty topsoil with a large proportion of sand."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "tilled sandy soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "The upper layer of this sandy soil has been loosened for planting."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "silt-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "Fine, powdery earth that packs smoothly when it is wet."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "tilled silt-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "The upper layer of this silt-rich soil has been loosened for planting."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "clay loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "Loamy topsoil with enough clay to hold together when damp."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "tilled clay loam"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "The upper layer of this clay loam has been loosened for planting."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "heavy clay soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "Dense, clay-rich soil that forms hard clods as it dries."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "tilled heavy clay soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "The upper layer of this heavy clay soil has been loosened for planting."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "organic-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "Dark soil mixed with a great deal of decomposed plant material."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "tilled organic-rich soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "The upper layer of this organic-rich soil has been loosened for planting."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "gravelly soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "Loose topsoil interspersed with small stones and gravel."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "tilled gravelly soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "The upper layer of this gravelly soil has been loosened for planting."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "calcareous soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "Pale soil mixed with chalky particles of calcium carbonate."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "tilled calcareous soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "The upper layer of this calcareous soil has been loosened for planting."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "dark prairie soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "Deep, dark topsoil rich in organic material from grass roots."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "tilled dark prairie soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "The upper layer of this dark prairie soil has been loosened for planting."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "volcanic soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "Loose, porous earth formed from volcanic material."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "tilled volcanic soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "The upper layer of this volcanic soil has been loosened for planting."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "leached forest soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "Acidic forest soil with a light layer of leached material."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "tilled leached forest soil"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america-soils.data.lua
+msgid "The upper layer of this leached forest soil has been loosened for planting."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "white spruce"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Picea glauca."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "black spruce"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Picea mariana."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "tamarack"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Larix laricina."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "jack pine"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Pinus banksiana."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "paper birch"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Betula papyrifera."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "Douglas-fir"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Pseudotsuga menziesii."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "western redcedar"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Thuja plicata."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "western hemlock"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Tsuga heterophylla."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "Sitka spruce"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Picea sitchensis."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "ponderosa pine"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Pinus ponderosa."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "lodgepole pine"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Pinus contorta."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "Oregon white oak"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Quercus garryana."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "blue oak"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Quercus douglasii."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "southern live oak"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Quercus virginiana."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "shagbark hickory"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Carya ovata."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "bur oak"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Quercus macrocarpa."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "eastern cottonwood"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Populus deltoides."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "Pacific madrone"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Arbutus menziesii."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "subalpine fir"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Abies lasiocarpa."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "Colorado pinyon"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Pinus edulis."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "Mexican pinyon"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Pinus cembroides."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "Montezuma pine"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Pinus montezumae."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "big sagebrush"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American plant of the species Artemisia tridentata."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "dwarf birch"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American plant of the species Betula glandulosa."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "creosote bush"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American plant of the species Larrea tridentata."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "saguaro"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American plant of the species Carnegiea gigantea."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "chamise"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American plant of the species Adenostoma fasciculatum."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "common snowberry"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A common snowberry shrub.  Its pale fruit is food for wildlife and is poisonous to people."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "bald cypress"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Taxodium distichum."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "longleaf pine"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Pinus palustris."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "southern wax myrtle"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American plant of the species Morella cerifera."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "gumbo-limbo"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Bursera simaruba."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "Spanish cedar"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Cedrela odorata."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "netleaf oak"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Quercus rugosa."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "honey mesquite"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American tree of the species Prosopis glandulosa."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "Engelmann's prickly pear"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-north-america.data.lua
+msgid "A North American plant of the species Opuntia engelmannii."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-permafrost.data.lua
+msgid "permafrost"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-permafrost.data.lua
+msgid "A solid mass of permanently frozen earth, gravel, and ground ice."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-permafrost.data.lua
+msgid "frozen bedrock"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-permafrost.data.lua
+msgid "Solid bedrock within permanently frozen ground. Ice fills its cracks, but the underlying material is rock rather than frozen soil."
+msgstr ""
 
 #: data/json/furniture_and_terrain/terrain-railroads.data.lua
 msgid "gravel"
@@ -10529,6 +11904,10 @@ msgstr "屋根から地面に向かって水を流す、縦に伸びた脆弱そ
 #: data/json/furniture_and_terrain/terrain-roofs.data.lua
 msgid "downspout"
 msgstr "縦樋"
+
+#: data/json/furniture_and_terrain/terrain-roofs.data.lua
+msgid "A length of gutter running from the roof to the ground, you could place a container underneath it to collect rainwater.  It looks flimsy.  You may be able to climb up here."
+msgstr ""
 
 #: data/json/furniture_and_terrain/terrain-roofs.data.lua
 msgid "flat roof"
@@ -10767,6 +12146,14 @@ msgstr "屑鉄の足場"
 msgid "A mass of jagged metal, climbing into the sky.  It looks sharp, but also sturdy enough to climb."
 msgstr "ごつごつした金属塊が空に向かって伸びています。角度は急ですが、昇降しても十分耐えられそうです。"
 
+#: data/json/furniture_and_terrain/terrain-shield.data.lua
+msgid "lichen-covered bedrock"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-shield.data.lua
+msgid "Exposed bedrock with a thin crust of lichens. There is little soil between its cracks."
+msgstr ""
+
 #: data/json/furniture_and_terrain/terrain-shore.data.lua
 msgid "smooth rocky outcropping"
 msgstr "滑らかな岩場"
@@ -10931,6 +12318,10 @@ msgstr "底へと続く梯子を備えた、深く暗い水で満たされてい
 #: data/json/furniture_and_terrain/terrain-traps.data.lua
 msgid "shallow pit"
 msgstr "浅い穴"
+
+#: data/json/furniture_and_terrain/terrain-traps.data.lua
+msgid "A pit that could be dug even deeper or filled up.  Also useful as a starting foundation for some constructions.  You can also use it to contain a fire."
+msgstr ""
 
 #: data/json/furniture_and_terrain/terrain-traps.data.lua
 #: data/json/traps.data.lua
@@ -12139,6 +13530,18 @@ msgstr "鉱山の天井と壁が崩落するのを防ぐ、コンクリート製
 #: data/json/furniture_and_terrain/terrain-walls.data.lua
 msgid "hardened resin mass"
 msgstr "硬化樹脂塊"
+
+#: data/json/furniture_and_terrain/terrain-walls.data.lua
+msgid "A mass of expansive foam that has hardened like a rock, tough enough to stop most zombies from breaking through.  It's big enough to walk on top of."
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-walls.data.lua
+msgid "wooden pole"
+msgstr ""
+
+#: data/json/furniture_and_terrain/terrain-walls.data.lua
+msgid "A wooden pole supporting a canvas sunshade."
+msgstr ""
 
 #: data/json/furniture_and_terrain/terrain-windows.data.lua
 msgid "window"
@@ -13694,7 +15097,7 @@ msgstr "「ディスカウントタイヤ」"
 
 #: data/json/mapgen/debug.data.lua
 msgid "debug_item_group_test"
-msgstr "debug_item_group_test"
+msgstr ""
 
 #: data/json/mapgen/dollar_store.data.lua
 msgid "Dollar Store"
@@ -13715,6 +15118,10 @@ msgstr "ごみ集積所"
 #: data/json/mapgen/dump.data.lua
 msgid "<city> Area Dump"
 msgstr "<city>地区ごみ集積所"
+
+#: data/json/mapgen/exodii/exodii_base.data.lua
+msgid "<- Traders Hither"
+msgstr ""
 
 #: data/json/mapgen/farm_dairy_2.data.lua
 msgid "Brenda"
@@ -14524,11 +15931,11 @@ msgstr "売約済！"
 
 #: data/json/mapgen/map_extras/grave.data.lua
 msgid "R."
-msgstr "R."
+msgstr ""
 
 #: data/json/mapgen/map_extras/grave.data.lua
 msgid "M."
-msgstr "M."
+msgstr ""
 
 #: data/json/mapgen/map_extras/grave.data.lua
 msgid "- Man of few words, aren't you?\n"
@@ -14558,6 +15965,10 @@ msgid "Wiggle your big toe."
 msgstr "動け、でっかいつま先。"
 
 #: data/json/mapgen/microlab/microlab_connector.data.lua
+msgid "Metro computer"
+msgstr ""
+
+#: data/json/mapgen/microlab/microlab_connector.data.lua
 #: data/json/mapgen_palettes/bank.data.lua
 #: data/mods/DinoMod/mapgen/microlab_DinoLab.data.lua
 #: data/mods/FuturismCataclysmLegacy/mapgen/microlab/microlab_distorted_special_tiles.data.lua
@@ -14566,6 +15977,10 @@ msgstr "動け、でっかいつま先。"
 #: data/mods/No_Hope/Mapgen/nested/microlab_special_tiles.data.lua
 msgid "ERROR!  Access denied!  Unauthorized access will be met with lethal force!"
 msgstr "エラー！アクセスが拒否されました！不正アクセスが検知されたため殺傷兵器を呼び出しています！"
+
+#: data/json/mapgen/microlab/microlab_connector.data.lua
+msgid "Check Subway Status"
+msgstr ""
 
 #: data/json/mapgen/microlab/microlab_firebreak.data.lua
 msgid "Security Terminal"
@@ -14993,6 +16408,10 @@ msgid "Shady Hills of <city>, Retirement Community\n\n"
 msgstr "<city> シェイディヒルズ高齢者居住地区\n\n"
 "～人生をより豊かに～"
 
+#: data/json/mapgen/reverberations/cabins.data.lua
+msgid "IT HAPPENED HERE"
+msgstr ""
+
 #: data/json/mapgen/reverberations/radiosphere.data.lua
 msgid "vanishing floor"
 msgstr "消失平面"
@@ -15109,6 +16528,18 @@ msgid "No trespassing\n"
 msgstr "立ち入り禁止\n"
 "ゴミ投棄禁止"
 
+#: data/json/mapgen/school_1.data.lua
+msgid "School Bell Software 1.1"
+msgstr ""
+
+#: data/json/mapgen/school_1.data.lua
+msgid "School Bell"
+msgstr ""
+
+#: data/json/mapgen/school_1.data.lua
+msgid "Emergency Alarm"
+msgstr ""
+
 #: data/json/mapgen/sewage_treatment.data.lua
 msgid "Authorized personnel only"
 msgstr "関係者以外立入禁止"
@@ -15127,7 +16558,7 @@ msgstr "階段ロック解除"
 
 #: data/json/mapgen/sewage_treatment.data.lua
 msgid "EnviroCom OS v2.03"
-msgstr "EnviroCom OS v2.03"
+msgstr ""
 
 #: data/json/mapgen/sewage_treatment.data.lua
 msgid "Download Sewer Maps"
@@ -15229,6 +16660,23 @@ msgstr "関係者以外立入禁止"
 #: data/json/mapgen/zoo.data.lua data/mods/DinoMod/mapgen/zoo.data.lua
 msgid "<city> Zoo"
 msgstr "<city>動物園"
+
+#: data/json/mapgen_palettes/bank.data.lua
+msgid "High Security Consolidated Computerized Bank of the Treasury"
+msgstr ""
+
+#: data/json/mapgen_palettes/bank.data.lua
+msgid "Open Vault"
+msgstr ""
+
+#: data/json/mapgen_palettes/church.data.lua
+msgid "Church Bells 1.2"
+msgstr ""
+
+#: data/json/mapgen_palettes/road.data.lua
+#: data/mods/hunvre/json/mapgen_palettes/tramway_palette.data.lua
+msgid "<statue_plaque>"
+msgstr ""
 
 #: data/json/mapgen_palettes/subway.data.lua
 msgid "Subway Map: <city> stop"
@@ -15422,13 +16870,13 @@ msgstr "%1$sが%2$sに突きつけた槍は装甲に弾かれました！"
 msgid "%1$s thrusts a spear at <npcname>'s %2$s, but glances off armor!"
 msgstr "%1$sが<npcname>の%2$sに突きつけた槍は装甲に弾かれました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/feral_weapon_attacks.data.lua
+#, lua-format
 msgid "%s thrusts a spear at you, but you evade!"
 msgstr "%sの槍による突きを避けました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/feral_weapon_attacks.data.lua
+#, lua-format
 msgid "%s thrusts a spear at <npcname>, but they evade!"
 msgstr "%sの槍による突きを<npcname>は避けました！"
 
@@ -15504,13 +16952,13 @@ msgstr "%1$sが%2$sに突きつけた銃剣は装甲に弾かれました！"
 msgid "%1$s thrusts their bayonet at <npcname>'s %2$s, but glances off armor!"
 msgstr "%1$sが<npcname>の%2$sに突きつけた銃剣は装甲に弾かれました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/feral_weapon_attacks.data.lua
+#, lua-format
 msgid "%s thrusts their bayonet at you, but you evade!"
 msgstr "%sの銃剣による突きを避けました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/feral_weapon_attacks.data.lua
+#, lua-format
 msgid "%s thrusts their bayonet at <npcname>, but they evade!"
 msgstr "%sの銃剣による突きを<npcname>は避けました！"
 
@@ -15522,12 +16970,25 @@ msgstr "%1$sは細い刃で%2$sを攻撃しました！"
 msgid "%1$s hits <npcname>'s %2$s with a shiv!"
 msgstr "%1$sは細い刃で<npcname>の%2$sを攻撃しました！"
 
+#: data/json/monster_special_attacks/feral_weapon_attacks.data.lua
+msgid "%1$s hits your %2$s with a crossbow!"
+msgstr ""
+
+#: data/json/monster_special_attacks/feral_weapon_attacks.data.lua
+msgid "%1$s hits <npcname>'s %2$s with a crossbow!"
+msgstr ""
+
+#: data/json/monster_special_attacks/monster_ammo.data.lua
+#: data/mods/dda/ammunition_types.lua
+msgid "bone dart"
+msgstr ""
+
 #: data/json/monster_special_attacks/monster_ammo.data.lua
 msgid "A naturally fletched projectile made of bone and cartilage.  It feels denser than you'd expect."
 msgstr "骨と軟骨でできた矢柄の端から矢羽が生えている、思った以上に重厚な天然の矢です。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s strains for a moment, and its claws are covered in a thick film of acid!"
 msgstr "%sは一瞬肉体を緊張させ、粘つく酸で覆われた爪を振り下ろしました！"
 
@@ -15555,8 +17016,8 @@ msgstr "%1$sは%2$sを攻撃し、防具を酸まみれにしました！"
 msgid "%1$s slashes at <npcname>, covering their armor in acid!"
 msgstr "%1$sは<npcname>を攻撃し、防具を酸まみれにしました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s pauses, and the swollen organ on its back starts glowing brighter!"
 msgstr "立ち止まった%sの背中の器官が膨らみ、明るく光り始めました！"
 
@@ -15568,15 +17029,15 @@ msgstr "%1$sは%2$sを拘束しました！"
 msgid "%1$s grabs <npcname>'s %2$s!"
 msgstr "%1$sは<npcname>の%2$sを拘束しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
 #: data/mods/aftershock_exoplanet/monster_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s tries to grab you, but you dodge!"
 msgstr "拘束を狙った%sの動きを回避しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
 #: data/mods/aftershock_exoplanet/monster_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s tries to grab <npcname>, but they dodge!"
 msgstr "拘束を狙った%sの動きを、<npcname>は回避しました！"
 
@@ -15596,13 +17057,13 @@ msgstr "%1$sはもう一方の手で%2$sを掴みました！"
 msgid "%1$s grabs <npcname>'s %2$s with its other hand!"
 msgstr "%1$sはもう一方の手で<npcname>の%2$sを掴みました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s's arms fly out at you, but you dodge!"
 msgstr "両腕を伸ばし飛び掛かってきた%sを回避しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s's arms fly out at <npcname>, but they dodge!"
 msgstr "両腕を伸ばし飛び掛かってきた%sを<npcname>は回避しました！"
 
@@ -15777,13 +17238,13 @@ msgstr "%1$sが触手を叩きつけましたが、ダメージはありませ�
 msgid "%1$s's tentacle lashes out at <npcname> without doing any damage."
 msgstr "%1$sが触手を<npcname>に叩きつけましたが、ダメージはありませんでした。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s's tentacle snaps at you, but you dodge!"
 msgstr "%sの振るう触手を回避しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s's tentacle snaps at <npcname>, but they dodge!"
 msgstr "%sの振るう触手を、<npcname>は回避しました！"
 
@@ -15803,13 +17264,13 @@ msgstr "%1$sが棘付き触手を叩きつけましたが、ダメージはあ�
 msgid "%1$s's barbed tentacle lashes out at <npcname> without doing any damage."
 msgstr "%1$sが棘付き触手を<npcname>に叩きつけましたが、ダメージはありませんでした。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s's barbed tentacle snaps at you, but you dodge!"
 msgstr "%sの振るう棘付き触手を回避しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s's barbed tentacle snaps at <npcname>, but they dodge!"
 msgstr "%sの振るう棘付き触手を、<npcname>は回避しました！"
 
@@ -15829,13 +17290,13 @@ msgstr "%1$sが長い棘付き触手を叩きつけましたが、ダメージ�
 msgid "%1$s's long barbed tentacle lashes out at <npcname> without doing any damage."
 msgstr "%1$sが長い棘付き触手を<npcname>に叩きつけましたが、ダメージはありませんでした。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s's long barbed tentacle snaps at you, but you dodge!"
 msgstr "%sの振るう長い棘付き触手を回避しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s's long barbed tentacle snaps at <npcname>, but they dodge!"
 msgstr "%sの振るう長い棘付き触手を、<npcname>は回避しました！"
 
@@ -15855,13 +17316,13 @@ msgstr "%1$sの頭部が%2$sに当たり、装甲に弾かれました。"
 msgid "%1$s's head hits <npcname>, but glances off their armor."
 msgstr "%1$sの頭部が<npcname>に当たり、装甲に弾かれました。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s's head extends to bite you, but you dodge and the head sails past!"
 msgstr "伸びてきた%sの頭部を回避しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s's head extends to bite <npcname>, but they dodge and the head sails past!"
 msgstr "首を伸ばし噛み付こうとする%sを、<npcname>は回避しました！"
 
@@ -15881,13 +17342,13 @@ msgstr "%1$sの腕が%2$sに当たって装甲に弾かれました。"
 msgid "%1$s's arms hit <npcname>, but they glance off their armor."
 msgstr "%1$sの腕が<npcname>に当たって装甲に弾かれました。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s thrusts its arms at you, but you evade the stretched arm!"
 msgstr "%sの伸ばした腕を回避しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s's thrusts its arms at <npcname>, but they dodge!"
 msgstr "腕を伸ばして襲い掛かる%sを、<npcname>は回避しました！"
 
@@ -15899,13 +17360,13 @@ msgstr "%1$sは腕を振り回して%2$sを殴りました！"
 msgid "%1$s lashes its arms at <npcname>!"
 msgstr "%1$sは<npcname>めがけて腕を振り回しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s lashes its arms at you, but you evade them!"
 msgstr "%sの振り回す腕を回避しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s's lashes its arms at <npcname>, but they dodge!"
 msgstr "腕を振り回して襲い掛かる%sを、<npcname>は回避しました！"
 
@@ -15937,15 +17398,15 @@ msgstr "%1$sが%2$sめがけて風を巻き起こしましたが、上手く当�
 msgid "%1$s's winds hit <npcname>, but it doesn't catch hold."
 msgstr "%1$sが<npcname>めがけて風を巻き起こしましたが、上手く当たりませんでした。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
 #: data/mods/MindOverMatter/monsters/rodentkin.data.lua
+#, lua-format
 msgid "%s stares at you, but the wind blows past you!"
 msgstr "%sと目が合いましたが、突風は脇をすり抜けていきました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
 #: data/mods/MindOverMatter/monsters/rodentkin.data.lua
+#, lua-format
 msgid "%s's stares at <npcname>, but the wind blows past them!"
 msgstr "%sが<npcname>をじっと見つめましたが、突風は脇をすり抜けていきました！"
 
@@ -15965,13 +17426,13 @@ msgstr "%1$sが%2$sに突き刺そうとした爪は装甲に弾かれました�
 msgid "%1$s thrusts a claw at <npcname>, but glances off their armor."
 msgstr "%1$sが<npcname>に突き刺そうとした爪は装甲に弾かれました。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s thrusts a claw at you, but you evade it!"
 msgstr "%sの爪による切り裂き攻撃を回避しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s thrusts a claw at <npcname>, but they evade it!"
 msgstr "爪を振り回し襲い掛かる%sを、<npcname>は回避しました！"
 
@@ -15991,13 +17452,13 @@ msgstr "%1$sが首を切り刻もうとして装甲に弾かれました。"
 msgid "%1$s slashes at <npcname>, but glances off armor."
 msgstr "%1$sが<npcname>を切り刻もうとして、装甲に弾かれました。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s slashes at your neck!  You duck!"
 msgstr "%sによる首筋を狙った攻撃を避けました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s slashes at <npcname>, but they duck!"
 msgstr "首筋を狙って襲い掛かる%sを、<npcname>は避けました！"
 
@@ -16009,23 +17470,23 @@ msgstr "%1$sは力強い一撃を繰り出し、%2$sを粉砕しました！"
 msgid "%1$s takes a powerful swing at <npcname>!"
 msgstr "%1$sは<npcname>めがけて力強い一撃を繰り出しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s takes a swing at you, but it's blunted by your armor."
 msgstr "%sの力強い一撃が装甲に阻まれました。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s takes a swing at <npcname>, but they appear unharmed."
 msgstr "%sの<npcname>を狙った力強い一撃が装甲に阻まれました。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s takes a powerful swing at you, but you dodge it!"
 msgstr "%sの力強い一撃を回避しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s takes a powerful swing at <npcname>, who dodges it!"
 msgstr "%sの力強い一撃を、<npcname>は回避しました！"
 
@@ -16045,13 +17506,13 @@ msgstr "%1$sが%2$sめがけて突進しましたが、効果はありません�
 msgid "%1$s rams <npcname>, but they hold steady."
 msgstr "%1$sが<npcname>めがけて突進しましたが、効果はありませんでした。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s flicks its horns at you, but you dodge!"
 msgstr "%sの角による突きを回避しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s flicks its horns at <npcname>, but they dodge!"
 msgstr "%sの角による突きを、<npcname>は回避しました！"
 
@@ -16191,15 +17652,15 @@ msgstr "%1$sの蹴りは%2$sに当たって装甲に阻まれました。"
 msgid "%1$s kicks <npcname>, but fails to penetrate their armor."
 msgstr "%1$sの蹴りは<npcname>に当たって装甲に阻まれました。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
 #: data/mods/aftershock_exoplanet/monster_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s grasps at you with silk-covered legs, engulfing you in sticky webs!"
 msgstr "%sは毛の生えた肢で掴み、粘着質の糸を巻き付けました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
 #: data/mods/aftershock_exoplanet/monster_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s grabs <npcname> and covers them in sticky webs!"
 msgstr "%sは<npcname>を掴み、粘着質の糸で包み込みました！"
 
@@ -16219,13 +17680,13 @@ msgstr "%1$sの突進は装甲に阻まれました。"
 msgid "%1$s tries to knock <npcname> down, but their armor protects them."
 msgstr "%1$sの突進は<npcname>に当たって装甲に阻まれました。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s goes for your legs!  You duck!"
 msgstr "脚を狙った%sの攻撃を避けました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s goes <npcname>'s legs, but they duck!"
 msgstr "肢を狙って襲い掛かる%sを、<npcname>は避けました！"
 
@@ -16273,8 +17734,8 @@ msgstr "%1$sの猛烈な蹴りは<npcname>に当たって装甲に阻まれま�
 msgid "%1$s tries to kick your %2$s but you dodge!"
 msgstr "%1$sによる%2$sを狙った蹴りを回避しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s tries to kick and knock down <npcname>, but they dodge!"
 msgstr "%sの猛烈な蹴りを<npcname>は回避しました！"
 
@@ -16306,13 +17767,13 @@ msgstr "%1$sは産卵管を%2$sに深々と突き刺しました！"
 msgid "%1$s sinks its ovipositor into <npcname>'s %2$s!"
 msgstr "%1$sは産卵管を<npcname>の%2$sに深々と突き刺しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s tries to land on you, but you dodge!"
 msgstr "集ろうとする%sを回避しました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s tries to land on <npcname>, but they dodge!"
 msgstr "集ろうとする%sを<npcname>は回避しました！"
 
@@ -16324,33 +17785,33 @@ msgstr "%1$sが%2$sに集ろうとして装甲に阻まれました！"
 msgid "%1$s lands on <npcname>'s %2$s, but can't penetrate their armor!"
 msgstr "%1$sが<npcname>の%2$sに集ろうとして装甲に阻まれました！"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s pulls you close using its filaments."
 msgstr "%sは鞭毛を絡みつかせて引っ張りました。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s pulls <npcname> close using its filaments."
 msgstr "%sは<npcname>に鞭毛を絡みつかせて引っ張りました。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s spews filaments at you but misses."
 msgstr "%sが伸ばした鞭毛はこちらに届かず空を切りました。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s spews filaments at <npcname> but misses."
 msgstr "%sが伸ばした鞭毛は<npcname>に届かず空を切りました。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s pulls you close using its filaments, but can't penetrate your armor."
 msgstr "%sの鞭毛は装甲に阻まれました。"
 
-#, lua-format
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#, lua-format
 msgid "%s pulls <npcname> close using its filaments, but can't penetrate their armor."
 msgstr "%sの鞭毛は<npcname>の装甲に阻まれました。"
 
@@ -16484,6 +17945,14 @@ msgstr "%1$sが%2$sに強烈な電撃を流し込みましたが、何の影響�
 msgid "%1$s touches <npcname>'s %2$s and unleashes a massive burst of electricity, but they are unaffected."
 msgstr "%1$sが<npcname>の%2$sに強烈な電撃を流し込みましたが、何の影響もありません。"
 
+#: data/json/monster_special_attacks/monster_attacks.data.lua
+msgid "%1$s bears down on your %2$s with its jaws!"
+msgstr ""
+
+#: data/json/monster_special_attacks/monster_attacks.data.lua
+msgid "%1$s bears down on <npcname>'s %2$s with its jaws!"
+msgstr ""
+
 #: data/json/monster_special_attacks/monster_deaths.data.lua
 msgid "Game over, man!"
 msgstr "ゲームオーバー！"
@@ -16505,8 +17974,8 @@ msgstr "迷宮内のタレットが用いる破壊光線です。"
 msgid "a loud tearing!"
 msgstr "[何かが引き裂かれる大きな音！]"
 
-#, lua-format
 #: data/json/monster_special_attacks/spells.data.lua
+#, lua-format
 msgid "The %s makes a deafening screech"
 msgstr "%sは耳障りな叫び声を発しました。"
 
@@ -16562,7 +18031,6 @@ msgstr "[ノコギリの回転音]"
 msgid "a leg"
 msgstr "肢"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
 #: data/json/monster_weakpoints/arthropod_weakpoints.data.lua
@@ -16583,6 +18051,7 @@ msgstr "肢"
 #: data/mods/Xedra_Evolved/weakpoints/wp_combat_cyborg.data.lua
 #: data/mods/aftershock_exoplanet/monsters/monster_weakpoints/robot_weakpoints.data.lua
 #: data/mods/classic_zombies/monsters/weakpoints.data.lua
+#, lua-format
 msgid "The %s is knocked off-balance!"
 msgstr "%sはバランスを崩しました！"
 
@@ -16592,16 +18061,16 @@ msgstr "%sはバランスを崩しました！"
 msgid "a joint"
 msgstr "接合部"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
 #: data/json/monster_weakpoints/arthropod_weakpoints.data.lua
+#, lua-format
 msgid "The %s's leg falls limp!"
 msgstr "%sの肢が損傷して折れ曲がりました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
 #: data/json/monster_weakpoints/arthropod_weakpoints.data.lua
+#, lua-format
 msgid "The %s's leg is disabled!"
 msgstr "%sの肢が動かなくなりました！"
 
@@ -16648,7 +18117,6 @@ msgstr "頭"
 msgid "the eye"
 msgstr "目"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
 #: data/json/monster_weakpoints/arthropod_weakpoints.data.lua
@@ -16659,6 +18127,7 @@ msgstr "目"
 #: data/mods/Megafauna/mf_weakpoint_sets.data.lua
 #: data/mods/XedraWood/monsters/weakpoints.data.lua
 #: data/mods/classic_zombies/monsters/weakpoints.data.lua
+#, lua-format
 msgid "The %s's eyes are obliterated!"
 msgstr "%sの目が破壊されました！"
 
@@ -16666,13 +18135,13 @@ msgstr "%sの目が破壊されました！"
 msgid "the acid gland"
 msgstr "酸嚢"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
+#, lua-format
 msgid "The %s's acid glands are maimed!"
 msgstr "%sの酸嚢が潰れました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
+#, lua-format
 msgid "The %s's acid glands are destroyed!"
 msgstr "%sの酸嚢が破壊されました！"
 
@@ -16680,13 +18149,13 @@ msgstr "%sの酸嚢が破壊されました！"
 msgid "the proboscis"
 msgstr "口吻"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
+#, lua-format
 msgid "The %s's proboscis is maimed!"
 msgstr "%sの口吻が潰れました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
+#, lua-format
 msgid "The %s's proboscis is destroyed!"
 msgstr "%sの口吻が破壊されました！"
 
@@ -16699,9 +18168,9 @@ msgstr "薄い装甲"
 msgid "a thick part of its armor"
 msgstr "厚い装甲"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
 #: data/json/monster_weakpoints/arthropod_weakpoints.data.lua
+#, lua-format
 msgid "The %s's armor cracks!"
 msgstr "%sの装甲が砕けました！"
 
@@ -16716,13 +18185,13 @@ msgstr "装甲のヒビ"
 msgid "the glowing organ"
 msgstr "発光器官"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
+#, lua-format
 msgid "Sparks fly from the %s!"
 msgstr "%sから火花が飛び散りました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
+#, lua-format
 msgid "The %s's glowing organ sputters out!"
 msgstr "%sの発光器官が機能を停止しました。"
 
@@ -16732,17 +18201,17 @@ msgstr "%sの発光器官が機能を停止しました。"
 msgid "the mandibles"
 msgstr "虫顎"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
 #: data/json/monster_weakpoints/arthropod_weakpoints.data.lua
 #: data/json/monsters/insect_spider.data.lua
+#, lua-format
 msgid "The %s's mandibles are maimed!"
 msgstr "%sの顎が潰れました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
 #: data/json/monster_weakpoints/arthropod_weakpoints.data.lua
 #: data/json/monsters/insect_spider.data.lua
+#, lua-format
 msgid "The %s's mandibles are destroyed!"
 msgstr "%sの顎が破壊されました！"
 
@@ -16751,13 +18220,13 @@ msgstr "%sの顎が破壊されました！"
 msgid "the tail"
 msgstr "尾"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
+#, lua-format
 msgid "The %s's tail is maimed!"
 msgstr "%sの尾が潰れました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
+#, lua-format
 msgid "The %s's tail is disabled!"
 msgstr "%sの尾が動かなくなりました！"
 
@@ -16768,18 +18237,17 @@ msgstr "%sの尾が動かなくなりました！"
 msgid "the wings"
 msgstr "翅"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
+#, lua-format
 msgid "The %s's wings are maimed!"
 msgstr "%sの翅が潰れました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/abomination_weakpoints.data.lua
 #: data/json/monster_weakpoints/arthropod_weakpoints.data.lua
+#, lua-format
 msgid "The %s's wings are disabled!"
 msgstr "%sの翅が機能しなくなりました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
 #: data/json/monster_weakpoints/arthropod_weakpoints.data.lua
 #: data/json/monster_weakpoints/bird_weakpoints.data.lua
@@ -16795,10 +18263,10 @@ msgstr "%sの翅が機能しなくなりました！"
 #: data/mods/XedraWood/monsters/weakpoints.data.lua
 #: data/mods/Xedra_Evolved/weakpoints/wp_combat_cyborg.data.lua
 #: data/mods/classic_zombies/monsters/weakpoints.data.lua
+#, lua-format
 msgid "The %s is stunned!"
 msgstr "%sは動きを止めました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
 #: data/json/monster_weakpoints/bird_weakpoints.data.lua
 #: data/json/monster_weakpoints/cyborg_weakpoints.data.lua
@@ -16811,6 +18279,7 @@ msgstr "%sは動きを止めました！"
 #: data/mods/Xedra_Evolved/weakpoints/wp_combat_cyborg.data.lua
 #: data/mods/aftershock_exoplanet/monsters/monster_weakpoints/robot_weakpoints.data.lua
 #: data/mods/classic_zombies/monsters/weakpoints.data.lua
+#, lua-format
 msgid "The %s is blinded!"
 msgstr "%sは視力を失いました！"
 
@@ -16818,13 +18287,13 @@ msgstr "%sは視力を失いました！"
 msgid "the mouth"
 msgstr "口"
 
-#, lua-format
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
+#, lua-format
 msgid "The %s's mouth hangs slack!"
 msgstr "%sの口が力を失い垂れ下がりました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
+#, lua-format
 msgid "The %s's mouth is crippled!"
 msgstr "%sの口が動かなくなりました！"
 
@@ -16832,8 +18301,8 @@ msgstr "%sの口が動かなくなりました！"
 msgid "the fore leg"
 msgstr "前脚"
 
-#, lua-format
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
+#, lua-format
 msgid "The %s's leg goes limp!"
 msgstr "%sの脚が力を失って折れ曲がりました！"
 
@@ -16854,23 +18323,23 @@ msgstr "腹"
 msgid "the tongue"
 msgstr "舌"
 
-#, lua-format
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
+#, lua-format
 msgid "The %s's tongue recoils in pain!"
 msgstr "%sの舌が引きつりました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
+#, lua-format
 msgid "The %s's tongue is crippled!"
 msgstr "%sの舌が動かなくなりました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
+#, lua-format
 msgid "The %s's tail goes limp!"
 msgstr "%sの尾が力を失って垂れ下がりました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
+#, lua-format
 msgid "The %s's tail is permanently damaged!"
 msgstr "%sの尾が酷い傷を負いました！"
 
@@ -16878,18 +18347,18 @@ msgstr "%sの尾が酷い傷を負いました！"
 msgid "the electric organ"
 msgstr "発電器官"
 
-#, lua-format
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
+#, lua-format
 msgid "The %s twitches and spasms!  It's zapping itself!"
 msgstr "%sがピクピクと痙攣しました！感電しているようです！"
 
-#, lua-format
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
+#, lua-format
 msgid "The %s electrifies itself!  It begins seizing!"
 msgstr "%sが電気を帯び、やがて反応しなくなりました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/amphibian_weakpoints.data.lua
+#, lua-format
 msgid "The %s begins seizing!  It is electrocuting itself!"
 msgstr "%sは感電し、ぐったりとしました！"
 
@@ -16922,8 +18391,8 @@ msgstr "腹柄節"
 msgid "the abdomen"
 msgstr "腹部"
 
-#, lua-format
 #: data/json/monster_weakpoints/arthropod_weakpoints.data.lua
+#, lua-format
 msgid "The %s retracts its stinger!"
 msgstr "%sが針を引っ込めました！"
 
@@ -16931,17 +18400,16 @@ msgstr "%sが針を引っ込めました！"
 msgid "the stinger"
 msgstr "針"
 
-#, lua-format
 #: data/json/monster_weakpoints/arthropod_weakpoints.data.lua
+#, lua-format
 msgid "The %s's stinger is disabled!"
 msgstr "%sの針が機能しなくなりました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/arthropod_weakpoints.data.lua
+#, lua-format
 msgid "The %s's wings flutter uselessly"
 msgstr "%sの翅は上手く動きません。"
 
-#, lua-format
 #: data/json/monster_weakpoints/arthropod_weakpoints.data.lua
 #: data/json/monster_weakpoints/bird_weakpoints.data.lua
 #: data/json/monster_weakpoints/cyborg_weakpoints.data.lua
@@ -16956,6 +18424,7 @@ msgstr "%sの翅は上手く動きません。"
 #: data/mods/Xedra_Evolved/weakpoints/wp_combat_cyborg.data.lua
 #: data/mods/aftershock_exoplanet/monsters/monster_weakpoints/robot_weakpoints.data.lua
 #: data/mods/classic_zombies/monsters/weakpoints.data.lua
+#, lua-format
 msgid "The %s is knocked down!"
 msgstr "%sは倒れました！"
 
@@ -17089,8 +18558,8 @@ msgstr "金属装甲に覆われていない接合部"
 msgid "a strong, rigid chunk of metal"
 msgstr "厚く強靭な金属"
 
-#, lua-format
 #: data/json/monster_weakpoints/generic_weakpoints.data.lua
+#, lua-format
 msgid "With a clean attack to the head, %s drops dead like a puppet with strings cut."
 msgstr "頭部への攻撃が完璧に命中し、%sは糸を切られた操り人形のように倒れました。"
 
@@ -17103,8 +18572,8 @@ msgstr "胸部"
 msgid "the vitals"
 msgstr "致命部位"
 
-#, lua-format
 #: data/json/monster_weakpoints/generic_weakpoints.data.lua
+#, lua-format
 msgid "The %s is shot in the vitals!"
 msgstr "%sは致命部位を撃たれました！"
 
@@ -17121,8 +18590,8 @@ msgstr "脇腹"
 msgid "the body armor"
 msgstr "胴の装甲"
 
-#, lua-format
 #: data/json/monster_weakpoints/humanoid_weakpoints.data.lua
+#, lua-format
 msgid "The %s's armor is shattered!"
 msgstr "%sの装甲が砕けました！"
 
@@ -17172,19 +18641,19 @@ msgstr "顔の装甲"
 msgid "the goggles"
 msgstr "ゴーグル"
 
-#, lua-format
 #: data/json/monster_weakpoints/humanoid_weakpoints.data.lua
 #: data/mods/classic_zombies/monsters/weakpoints.data.lua
+#, lua-format
 msgid "The %s is blinded!  The goggles, they did nothing!"
 msgstr "ゴーグルは意味をなさず、%sは視力を失いました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/migo_weakpoints.data.lua
+#, lua-format
 msgid "The %s is tripped off-balance!"
 msgstr "%sはバランスを崩して転倒しました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/migo_weakpoints.data.lua
+#, lua-format
 msgid "The %s is pushed off-balance!"
 msgstr "%sはバランスを崩してふらつきました！"
 
@@ -17204,8 +18673,8 @@ msgstr "装甲の薄い部分"
 msgid "a band of vulnerable flesh."
 msgstr "柔らかい筋繊維"
 
-#, lua-format
 #: data/json/monster_weakpoints/netherium_weakpoints.data.lua
+#, lua-format
 msgid "Foul vapor starts seeping from the %s body!"
 msgstr "%sの体から悪臭を放つ蒸気が漏れ出しました！"
 
@@ -17221,8 +18690,8 @@ msgstr "露出した内部構造"
 msgid "appendage"
 msgstr "触腕"
 
-#, lua-format
 #: data/json/monster_weakpoints/netherium_weakpoints.data.lua
+#, lua-format
 msgid "The %s makes a pained screech as the appendage goes limp!"
 msgstr "%sは苦痛に満ちた悲鳴を上げ、触腕がぐったりと垂れ下がりました！"
 
@@ -17242,8 +18711,8 @@ msgstr "装甲の隙間の柔らかい部位"
 msgid "the photoreceptors"
 msgstr "光受容体"
 
-#, lua-format
 #: data/json/monster_weakpoints/netherium_weakpoints.data.lua
+#, lua-format
 msgid "The %s's photoreceptors are obliterated!"
 msgstr "%sの光受容体が破壊されました！"
 
@@ -17299,13 +18768,13 @@ msgstr "特に厚い樹皮"
 msgid "the main motor"
 msgstr "メインモーター"
 
-#, lua-format
 #: data/json/monster_weakpoints/turret_weakpoints.data.lua
+#, lua-format
 msgid "The %s's motor starts to jam up!"
 msgstr "%sのモーターが不具合を起こしました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/turret_weakpoints.data.lua
+#, lua-format
 msgid "The %s's motor grinds to a halt!"
 msgstr "%sのモーターが停止しました！"
 
@@ -17313,18 +18782,18 @@ msgstr "%sのモーターが停止しました！"
 msgid "the camera"
 msgstr "カメラレンズ"
 
-#, lua-format
 #: data/json/monster_weakpoints/turret_weakpoints.data.lua
+#, lua-format
 msgid "The %s's camera is lightly scratched!"
 msgstr "%sのカメラレンズが少し傷付きました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/turret_weakpoints.data.lua
+#, lua-format
 msgid "The %s's camera is cracked!"
 msgstr "%sのカメラレンズが割れました！"
 
-#, lua-format
 #: data/json/monster_weakpoints/turret_weakpoints.data.lua
+#, lua-format
 msgid "The %s's camera lens shatters into pieces!"
 msgstr "%sのカメラレンズが粉々に砕け散りました！"
 
@@ -17332,13 +18801,13 @@ msgstr "%sのカメラレンズが粉々に砕け散りました！"
 msgid "the weapon"
 msgstr "武器"
 
-#, lua-format
 #: data/json/monster_weakpoints/turret_weakpoints.data.lua
+#, lua-format
 msgid "The %s struggles to clear its jammed weapon!"
 msgstr "%sは詰まった弾薬を取り除こうとしています！"
 
-#, lua-format
 #: data/json/monster_weakpoints/turret_weakpoints.data.lua
+#, lua-format
 msgid "A round gets stuck in the %s's misshapen barrel, disabling the weapon!"
 msgstr "%sの変形した銃身に弾薬が詰まり、発砲できなくなりました！"
 
@@ -17390,8 +18859,8 @@ msgstr[0] "アイゲンスペクトル"
 msgid "This is the opposite of a human silhouette; every facet of every detail on display, with no shape to make sense of them.  You can see both sides of an ID badge on a white labcoat.  You can see every muscle and nerve in eyes blown wide with horror."
 msgstr "人間の形状を反転させたような何かです。あらゆる面が細部に至るまで表出しており、理解できる部分はまったくありません。まとった白衣には、裏と表が同時に見えるバッジが付いています。恐怖で見開かれた目元の筋肉や神経すらはっきりと視認できます。"
 
-#, lua-format
 #: data/json/monsters/LIXA_monsters.data.lua
+#, lua-format
 msgid "The %s becomes part of the endless chamber."
 msgstr "%sは無限回廊に同化しました。"
 
@@ -17404,18 +18873,18 @@ msgstr[0] "発光するアイゲンスペクトル"
 msgid "The endless details of this figure are mercifully obscured by the viscous light coursing 'through' it.  It cannot contain anything, but the smears of light follow the shapes of stomach and intestines, and are splattered across what must be the lips and chin."
 msgstr "この人物の極限まで緻密に描写されているであろう姿は、その肉体を「通り抜けている」粘つく光の塊によって慈悲深く隠されています。混じり気のない光は胃や腸の形状を照らし出し、唇や顎と思しき場所から飛び散っています。"
 
-#, lua-format
 #: data/json/monsters/LIXA_monsters.data.lua
+#, lua-format
 msgid "The %s emits a torrent of congealed light!"
 msgstr "%sは凝固した光を吐き出しました！"
 
-#, lua-format
 #: data/json/monsters/LIXA_monsters.data.lua
+#, lua-format
 msgid "The %s flings a gobbet of congealed light!"
 msgstr "%sは凝固した光の塊を飛び散らせました！"
 
-#, lua-format
 #: data/json/monsters/LIXA_monsters.data.lua
+#, lua-format
 msgid "The %s becomes part of the endless chamber, and congealed light splashes away from the spot it occupied."
 msgstr "%sは無限回廊に同化し、光の塊がその場で飛び散りました。"
 
@@ -17428,8 +18897,8 @@ msgstr[0] "回転するアイゲンスペクトル"
 msgid "This distorted figure is a kaleidoscope of borders.  Every part of a human, flattened into place, warps wildly from second to second.  The word your mind conjures to describe it is 'rotating', though you're not sure why."
 msgstr "まるで万華鏡を覗いているかのような、歪んだ形状の物体です。均一化され一か所にまとまった人間のあらゆる部位が、次から次へと激しく変化していきます。この状態を説明するとして、理由は分かりませんが、まず「回転」という言葉が頭に思い浮かびました。"
 
-#, lua-format
 #: data/json/monsters/LIXA_monsters.data.lua
+#, lua-format
 msgid "The %s is in two places at once, and leaves something of itself behind."
 msgstr "%sはその場に何らかの痕跡を残し、二か所に同時に出現しました。"
 
@@ -17451,13 +18920,13 @@ msgstr[0] "展開された不可能物体"
 msgid "This is the entirety of the infinite chamber you are in, which perfectly contains itself.  If you look very closely, you might see yourself looking back.  You are sure that at any other time, seeing this would crack your brain like an eggshell.  But you understand it just fine right now.  And you can see it breathing."
 msgstr "これは、今立っている無限回廊の全てであり、一部でもあります。目を凝らせば、振り返ってこちらを見ている自分自身が見えるかもしれません。別の状況でこんなものと対峙したら、きっと脳が卵の殻のように砕けてしまうでしょう。しかし、今は何故か存在を理解できます。しかも、こいつは呼吸しているようです。"
 
-#, lua-format
 #: data/json/monsters/LIXA_monsters.data.lua
+#, lua-format
 msgid "The %s rapidly rearranges the coordinates of the infinite chamber."
 msgstr "%sが無限回廊の座標を素早く変化させました。"
 
-#, lua-format
 #: data/json/monsters/LIXA_monsters.data.lua
+#, lua-format
 msgid "The %s rearranges the parts of itself you occupy, dilating them around you."
 msgstr "%sが無限回廊の座標を素早く変化させ、付近に出現しました。"
 
@@ -17497,20 +18966,20 @@ msgstr[0] "ニワトリ"
 msgid "A domesticated descendant of junglefowl, it may still be the most numerous bird in the world.  Before the Cataclysm, it was raised by humans as a source of meat, eggs, and early morning wakeup calls."
 msgstr "家畜化したヤケイの子孫であるニワトリは、今なお世界で最も生息数が多い鳥かもしれません。大変動前は肉や卵、早朝の目覚ましの供給源として人間に飼育されていました。"
 
-#, lua-format
 #: data/json/monsters/bird.data.lua
 #: data/mods/MindOverMatter/monsters/animal_psychics.data.lua
 #: data/mods/Tamable_Wildlife/bird.data.lua
 #: data/mods/TropiCataclysm/monsters/tropical_bird.data.lua
+#, lua-format
 msgid "The %s seems to like you!  It runs around your legs and seems friendly."
 msgstr "%sに懐かれたようです！足下で友好的に動き回っています。"
 
-#, lua-format
 #: data/json/monsters/bird.data.lua
 #: data/mods/MindOverMatter/monsters/animal_psychics.data.lua
 #: data/mods/Tamable_Wildlife/bird.data.lua
 #: data/mods/Tamable_Wildlife/mammal.data.lua
 #: data/mods/TropiCataclysm/monsters/tropical_bird.data.lua
+#, lua-format
 msgid "The %s runs around your leg."
 msgstr "%sは足下を動き回っています。"
 
@@ -18007,8 +19476,8 @@ msgstr "砲台から発射された花火が炸裂しました！"
 msgid "an igniter clicks rapidly!"
 msgstr "[点火装置のせわしない駆動音]"
 
-#, lua-format
 #: data/json/monsters/defense_bot.data.lua
+#, lua-format
 msgid "Loud rock music blares as the %s explodes!"
 msgstr "ロックミュージックが大音量で鳴り響き、%sが爆発しました！"
 
@@ -18071,8 +19540,8 @@ msgid "autonomous drone"
 msgid_plural "autonomous drones"
 msgstr[0] "自律式無人機"
 
-#, lua-format
 #: data/json/monsters/drones.data.lua
+#, lua-format
 msgid "The %s's interior compartment sizzles with destructive energy."
 msgstr "%sの内部機構がシューと鳴って破壊的なエネルギーを発しました。"
 
@@ -18171,6 +19640,10 @@ msgid_plural "cunning ferals"
 msgstr[0] "狡猾な狂人"
 
 #: data/json/monsters/feral_humans.data.lua
+msgid "This feral human's eyes look more focused, and its movements steadier, than others of their kind.  They're carrying a crude spear, and have assembled some basic armor from scavenged clothing and bits of riot armor, though you can see several gaps.  Despite these signs of greater intelligence, this creature is still only a few steps away from being a zombie themselves."
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
 msgid "feral troglobite"
 msgid_plural "feral troglobites"
 msgstr[0] "狂った地底人"
@@ -18227,6 +19700,14 @@ msgstr "深淵をじっと見つめすぎたためか、世迷言をブツブツ
 msgid "feral security guard"
 msgid_plural "feral security guards"
 msgstr[0] "狂った警備員"
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "This security guard still breathes, but has been lost to some terrible madness.  They move among the undead with a handgun and a baton, their wide eyes scanning for threats in a mockery of their former duty."
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "The feral security guard fires their handgun!"
+msgstr ""
 
 #: data/json/monsters/feral_humans.data.lua
 msgid "At first glance, this disheveled figure could almost pass for a survivor, but the bloodshot eyes give them away as one of the humans who have gone feral and joined the undead without dying.  Their uniform suggests that this was at some point a security guard, and they still carry a stun gun and a heavy-duty flashlight that looks like it could easily double as a club."
@@ -18299,6 +19780,14 @@ msgid_plural "mad militias"
 msgstr[0] "狂った民兵"
 
 #: data/json/monsters/feral_humans.data.lua
+msgid "Wearing a tactical camo uniform with a Kevlar vest, this person seems to have been a militia member, now turned feral.  Their hands grip onto a semi-automatic rifle as their bloodshot eyes scan for threats; a flashlight strapped to their helmet illuminates their presence and surroundings."
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "The mad militiaman fires their rifle!"
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
 msgid "feral soldier"
 msgid_plural "feral soldiers"
 msgstr[0] "狂った兵士"
@@ -18311,6 +19800,14 @@ msgstr "この狂人は高度な訓練を受けた軍人のようです。軍服
 msgid "feral biker"
 msgid_plural "feral bikers"
 msgstr[0] "狂ったバイカー"
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "A rough-looking feral human, clad in black leather and wielding a pump-action shotgun.  Body armor does not seem to have been one of their priorities."
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "The feral biker fires their shotgun!"
+msgstr ""
 
 #: data/json/monsters/feral_humans.data.lua
 msgid "feral swimmer"
@@ -18343,6 +19840,15 @@ msgid "Still dressed in a grease spattered uniform, this crewman appears to have
 msgstr "油まみれの制服を着たこの水兵は、かつては海軍の機関兵だったようです。整っていない髪や汚れた服、握りしめたボックスレンチを見れば、船内か航空機の整備を担当していたことが推測できますが、それ以外の人間的な要素はすべて捨て去られ、ここには狂ったように震える怪物しか残っていません。"
 
 #: data/json/monsters/feral_humans.data.lua
+msgid "feral Marine"
+msgid_plural "feral Marines"
+msgstr[0] ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "This twitching, bloodied person is still clad in a ragged Marine uniform, the insignia of the Marines visible on their coat and a corresponding tattoo on their forearm.  Clutching a rifle in their quivering hands, you see them repeatedly pull the weapon's trigger, constantly muttering incoherently and yanking back on the gun's charging handle every time the rifle fails to fire.  Seemingly having lost the capability to comprehend that their weapon is empty, you'd feel relatively safe were it not for the gleaming bayonet still attached to the end of their firearm."
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
 msgid "feral officer"
 msgid_plural "feral officers"
 msgstr[0] "狂った士官"
@@ -18350,6 +19856,10 @@ msgstr[0] "狂った士官"
 #: data/json/monsters/feral_humans.data.lua
 msgid "This person, clad in the tattered uniform of a naval officer, twitches erratically as their bloodshot eyes dart about and their breaths come in ragged pants.  The Cataclysm has clearly done something horrible to this military professional, inaudible mutterings emanating from their lips as they creep about like a skittish animal.  In their quivering hands they clutch a service pistol, the officer's fingers nervously fidgeting with the weapon.  They may not be an undead corpse, but you doubt that they're any more rational than the zombies which now infest the world."
 msgstr "ボロボロの海軍制服を身に着けたこの人物は、充血した目をせわしなく動かしながら、息を荒げて不規則に痙攣しています。大変動がこの軍人に何らかの恐ろしい影響を与えたようです。不明瞭な言葉を発しながら臆病な動物のように忍び足で歩き回り、震える手で握りしめたピストルをしきりに弄っています。これがゾンビだとは思えませんが、一方でゾンビよりも理性的かと問われると疑問を感じずにはいられません。"
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "The feral officer fires their M18!"
+msgstr ""
 
 #: data/json/monsters/feral_humans.data.lua
 msgid "feral cop"
@@ -18373,6 +19883,52 @@ msgstr[0] "狂った囚人"
 msgid "This frenzied prisoner has somehow avoided turning into one of the undead thus far, though seeing how zombies seem to ignore this shiv-wielding, blood-stained maniac, they are likely not far off from that fate."
 msgstr "このナイフを振り回し狂乱する血まみれの囚人は、何故か現時点ではゾンビになっていません。ゾンビに襲われもしないことから、そう遠くない未来にゾンビの仲間入りをすると思われます。"
 
+#: data/json/monsters/feral_humans.data.lua
+msgid "feral test subject"
+msgid_plural "feral test subjects"
+msgstr[0] ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "This person, clad in the remnants of an orange jumpsuit, looks healthy.  Their eyes are bright, without any red markings; their hair has a pleasant shine; and their skin is practically glowing.  Only the twitching and the pipe held in one hand as they walk among the zombies would tell you that they've gone feral."
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "Clad in the remnants of an orange jumpsuit, this feral swings a pipe as they walk.  They hold it in one hand and move it like it's a stick, despite the  fittings on the end that must be increasing its weight."
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "With bloodshot eyes and a ripped orange jumpsuit, this obviously-feral human wanders among the undead.  Their movements are uncanny, almost like an old-fashioned camera film that's been sped up.  All of their motions are jerky and unfocused but they make them at blinding speed."
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "Despite their bloodshot eyes, this feral exhibits a level of awareness not seen among most of their fellows.  Their eyes purposefully scan their surroundings for danger, they carry a homemade spear, and they wear a set of armor they've cobbled together from bits of riot armor and lab supplies.  The remnants of an orange jumpsuit are visible under their improvised armor."
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "In light, this feral is clearly visible but they blend into the darkness like a ghost, despite the orange jumpsuit they still wear.  They don't seem to have any problems seeing in the dark either."
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "This former socialite wears fancy clothes and clutches a repeating crossbow.  Their bloodshot eyes track your movements."
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "The feral human shoots its crossbow!"
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "armed feral prepper"
+msgid_plural "armed feral preppers"
+msgstr[0] ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "This person looks well prepared for the apocalypse, but their bloodshot eyes give them away.  They carry a handgun and a makeshift mace."
+msgstr ""
+
+#: data/json/monsters/feral_humans.data.lua
+msgid "The feral prepper haphazardly fires their firearm!"
+msgstr ""
+
 #: data/json/monsters/fish.data.lua
 msgid "alpha razorclaw"
 msgid_plural "alpha razorclaws"
@@ -18391,10 +19947,10 @@ msgstr[0] "稚魚"
 msgid "A minuscule half-translucent fish larva.  Impossible to identify which species it belongs to."
 msgstr "非常に小さな、半透明の稚魚です。種類は特定できません。"
 
-#, lua-format
 #: data/json/monsters/fish.data.lua
 #: data/json/monsters/reptile_amphibian.data.lua
 #: data/mods/TropiCataclysm/monsters/tropical_fish.data.lua
+#, lua-format
 msgid "The %s is smashed to non-recognizable pieces."
 msgstr "%sはグチャグチャに潰れました。"
 
@@ -18993,7 +20549,6 @@ msgstr[0] "真菌生垣"
 msgid "Looking at first glance like a dull gray privet, this \"hedge\" is really a mass of barbed fungal tendrils, defending the fungal tower."
 msgstr "鈍い灰色の低木のような見た目をした「生垣」です。棘が付いた真菌巻髭が大量に集まって、真菌塔を守っています。"
 
-#, lua-format
 #: data/json/monsters/fungus.data.lua data/json/monsters/misc.data.lua
 #: data/mods/Magiclysm/monsters/forgedwellers.data.lua
 #: data/mods/Magiclysm/monsters/monsters.data.lua
@@ -19001,6 +20556,7 @@ msgstr "鈍い灰色の低木のような見た目をした「生垣」です。
 #: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 #: data/mods/Xedra_Evolved/monsters/monster.data.lua
 #: data/mods/Xedra_Evolved/monsters/nightmares_and_chimeras.data.lua
+#, lua-format
 msgid "The %s disintegrates!"
 msgstr "%sは崩壊しました！"
 
@@ -19278,7 +20834,6 @@ msgstr[0] "真菌媒介ゾンビ"
 msgid "Every breath of this crooked, fungus-ridden zombie emits a fine dust of spores, and it constantly looks like it's emerging from a cloud of mist."
 msgstr "完全に真菌に乗っ取られたゾンビです。口から常に細かな胞子を放出しており、まるで神秘的な雲間から出現したように見えます。"
 
-#, lua-format
 #: data/json/monsters/fungus_zombie.data.lua
 #: data/json/monsters/insect_spider.data.lua
 #: data/json/monsters/starers.data.lua data/json/monsters/utility_bot.data.lua
@@ -19290,6 +20845,7 @@ msgstr "完全に真菌に乗っ取られたゾンビです。口から常に細
 #: data/mods/CrazyCataclysm/crazy_monsters.data.lua
 #: data/mods/DinoMod/monsters/zinosaur_burned.data.lua
 #: data/mods/TropiCataclysm/monsters/zed_plant.data.lua
+#, lua-format
 msgid "The %s explodes!"
 msgstr "%sが爆発しました！"
 
@@ -19802,6 +21358,11 @@ msgid "This four legged, oversized cat seems to spew spores from its pawpads wit
 msgstr "常にバランスを崩しながら何とか体勢を立て直そうとしているように見える、四足歩行の特大のネコ科動物です。ふらつきながら着地する度に、足下から胞子が舞い飛びます。"
 
 #: data/json/monsters/fungus_zombie.data.lua
+msgid "rotten fungal horse"
+msgid_plural "rotten fungal horses"
+msgstr[0] ""
+
+#: data/json/monsters/fungus_zombie.data.lua
 msgid "This hulking horse-figure seems to re-learn galloping with every step, as large fungi cling and sprout off of its mane.  It travels towards anything moving, even though in the center of each eye lies multiple fungal blooms."
 msgstr "この巨大なウマは、たてがみに付いた大きな真菌の塊が芽を出しており、一歩進む度に足の動かし方を学び直そうとしているようなぎこちなさがあります。目からは無数の真菌の花が飛び出していますが、そんなことはお構いなしに動くものに向かって突進します。"
 
@@ -20288,6 +21849,16 @@ msgid "The maimed legs start twitching erratically!"
 msgstr "歪んだ肢が不規則に動き出しました！"
 
 #: data/json/monsters/insect_spider.data.lua
+#, lua-format
+msgid "One of the %s's legs falls limp!"
+msgstr ""
+
+#: data/json/monsters/insect_spider.data.lua
+#, lua-format
+msgid "One of the %s's legs is disabled!"
+msgstr ""
+
+#: data/json/monsters/insect_spider.data.lua
 msgid "detached spider leg"
 msgid_plural "detached spider legs"
 msgstr[0] "クモの肢"
@@ -20488,6 +22059,10 @@ msgid_plural "wasp larvae"
 msgstr[0] "スズメバチ(幼虫)"
 
 #: data/json/monsters/insect_spider.data.lua
+msgid "A dog-sized white grub, featureless apart from a vestigial mouthpart.  It hangs upside-down in its cell, and regurgitates sweet-smelling fluid in return for the scraps of viscera fed to it by the workers below."
+msgstr ""
+
+#: data/json/monsters/insect_spider.data.lua
 msgid "wasp pupa"
 msgid_plural "wasp pupae"
 msgstr[0] "スズメバチ(蛹)"
@@ -20670,13 +22245,13 @@ msgstr[0] "巨大強酸アリ"
 msgid "A monstrous brown ant with a swollen abdomen that ends with a small orifice at the tip.  Glistening liquid seems to drip out periodically."
 msgstr "膨れた腹部の終端に小さな管をもつ、巨大な赤いアリです。管からは光沢のある液体が定期的に滴り落ちています。"
 
-#, lua-format
 #: data/json/monsters/insect_spider.data.lua
 #: data/json/monsters/zanimal_upgrade.data.lua
 #: data/json/monsters/zed_acid.data.lua
 #: data/json/monsters/zed_amphibian.data.lua
 #: data/mods/DinoMod/monsters/zinosaur_upgrade.data.lua
 #: data/mods/aftershock_exoplanet/monsters/zombies.data.lua
+#, lua-format
 msgid "The %s's body leaks acid."
 msgstr "%sから酸が漏れ出ています。"
 
@@ -21331,7 +22906,6 @@ msgstr[0] "実験用ラット"
 msgid "The albino Norway rat, an omnivorous rodent with sleek white fur and a long, rough tail.  While its ancestors were harbingers of plague, these clever animals are omnipresent in modern biomedical research.  Due to its albino nature, its vision in both day and nighttime environments is very diminished."
 msgstr "滑らかな白い毛皮と毛の生えた長い尾をもつ、雑食性のドブネズミのアルビノです。この賢い生き物の祖先は疫病の媒介者でしたが、現在では生物医学研究に欠かせない存在になっています。アルビノの性質により、昼夜共に視力が非常に低下しています。"
 
-#, lua-format
 #: data/json/monsters/mammal.data.lua
 #: data/mods/FuturismCataclysmLegacy/monsters/cyborgs.data.lua
 #: data/mods/Magiclysm/monsters/monsters.data.lua
@@ -21347,12 +22921,13 @@ msgstr "滑らかな白い毛皮と毛の生えた長い尾をもつ、雑食性
 #: data/mods/aftershock_exoplanet/monsters/PrepPhyle_mobs.data.lua
 #: data/mods/aftershock_exoplanet/monsters/aliens.data.lua
 #: data/mods/innawood/monsters/insect_spider.data.lua
+#, lua-format
 msgid "The %s seems to like you!  It lets you pat its head and seems friendly."
 msgstr "%sに懐かれたようです！頭を撫でても怒らないほど友好的です。"
 
-#, lua-format
 #: data/json/monsters/mammal.data.lua
 #: data/mods/Tamable_Wildlife/mammal.data.lua
+#, lua-format
 msgid "The %s lets out a happy squeak as you give its head a small scritch."
 msgstr "%sの頭を優しく撫でると、嬉しそうに鳴き声を上げました。"
 
@@ -21403,15 +22978,15 @@ msgstr[0] "短毛猫"
 msgid "In the absence of human stewardship, this small, domesticated predator has grown wary of humans.  Harried by the elements and the rigors of survival, it has become very skittish but is still motivated by food."
 msgstr "飼い主のもとを離れて野生の警戒心を取り戻した、小型の肉食哺乳類です。過酷な生存環境のせいで臆病になっていますが、それでもエサには目がありません。"
 
-#, lua-format
 #: data/json/monsters/mammal.data.lua
 #: data/mods/Tamable_Wildlife/mammal.data.lua
+#, lua-format
 msgid "The %s seems to like you!  Or maybe it just tolerates your presence better.  It's hard to tell with felines."
 msgstr "%sに気に入られたようです！あるいは、近寄ることを許されただけかもしれません。ネコの気持ちを理解するのは困難です。"
 
-#, lua-format
 #: data/json/monsters/mammal.data.lua
 #: data/mods/Tamable_Wildlife/mammal.data.lua
+#, lua-format
 msgid "The %s softly purrs as you pet it.  It demands more."
 msgstr "%sを撫でると優しく喉を鳴らし、もっと撫でるよう要求してきました。"
 
@@ -21717,13 +23292,13 @@ msgstr[0] "ラブラドールミックス"
 msgid "This once-average Labrador mixed-breed dog has clearly gone feral.  Though it likely still instinctively trusts humans, it's probably far from domestic by now."
 msgstr "かつて飼い犬だったと思われるラブラドールミックスは、明らかに野生化しています。人間を信頼する本能は残っているようですが、今はペットとは程遠い状態です。"
 
-#, lua-format
 #: data/json/monsters/mammal.data.lua
 #: data/mods/FuturismCataclysmLegacy/monsters/cyborgs.data.lua
 #: data/mods/Magiclysm/monsters/goblin.data.lua
 #: data/mods/MindOverMatter/monsters/animal_psychics.data.lua
 #: data/mods/Tamable_Wildlife/mammal.data.lua
 #: data/mods/aftershock_exoplanet/monsters/PrepPhyle_mobs.data.lua
+#, lua-format
 msgid "The %s happily wags its tail while you pat its head."
 msgstr "%sの頭を撫でると、嬉しそうに尻尾を振りました。"
 
@@ -22301,6 +23876,11 @@ msgid "The long-tailed weasel, a small but ubiquitous predator whose range exten
 msgstr "オナガオコジョとも呼ばれる、大陸全土に広く生息しているイタチ科の小型肉食動物です。小さな穴の中で暮らしており、獲物の巣穴を奪って自らの巣にすることを好みます。"
 
 #: data/json/monsters/mammal.data.lua
+msgid "wolf"
+msgid_plural "wolves"
+msgstr[0] ""
+
+#: data/json/monsters/mammal.data.lua
 msgid "A cunning pack predator, once extinct in the New England area, the wolf was successfully reintroduced and their numbers reached record highs in the decade before the Cataclysm.  Lucky you."
 msgstr "ニューイングランド地域で一度は絶滅した、群れで行動する狡猾な肉食獣です。絶滅後に再移入が成功し、大変動以前の10年間で個体数は過去最高を記録しました。よかったですね。"
 
@@ -22490,7 +24070,6 @@ msgstr "膝"
 msgid "the bugs"
 msgstr "バグ"
 
-#, lua-format
 #: data/json/monsters/misc.data.lua data/json/monsters/nether.data.lua
 #: data/json/monsters/slimes.data.lua
 #: data/json/monsters/zed_amalgamation.data.lua
@@ -22502,12 +24081,18 @@ msgstr "バグ"
 #: data/mods/Mythos-Creatures/monsters/mythos.data.lua
 #: data/mods/Xedra_Evolved/monsters/dream_wound_monsters.data.lua
 #: data/mods/Xedra_Evolved/monsters/monster.data.lua
+#, lua-format
 msgid "The %s melts away."
 msgstr "%sは溶けて無くなりました。"
 
 #: data/json/monsters/misc.data.lua
 msgid "impossible to hit"
 msgstr "命中不可能部位"
+
+#: data/json/monsters/misc.data.lua
+#, lua-format
+msgid "The %s is disorientated."
+msgstr ""
 
 #: data/json/monsters/misc.data.lua
 msgid "ancient red dragon"
@@ -22896,6 +24481,24 @@ msgid "An adorable, but unusual puppy.  It wags its tail happily but something a
 msgstr "奇妙な愛らしい子犬です。嬉しそうに尻尾を振っていますが、足先に変異の兆候があります。"
 
 #: data/json/monsters/mutant_mammal.data.lua
+msgid "wyrmhound"
+msgid_plural "wyrmhounds"
+msgstr[0] ""
+
+#: data/json/monsters/mutant_mammal.data.lua
+msgid "This dog is so heavily mutated you weren't entirely sure of the original animal for a moment.  It has no fur at all, being covered entirely by scales instead, and its serpentine head has yellow eyes and a pair of vicious fangs near the front of its muzzle.  It is not looking at you like it wants you to pet it."
+msgstr ""
+
+#: data/json/monsters/mutant_mammal.data.lua
+msgid "wyrmhound puppy"
+msgid_plural "wyrmhound puppies"
+msgstr[0] ""
+
+#: data/json/monsters/mutant_mammal.data.lua
+msgid "A heavily mutated small dog.  Almost all of its fur has been replaced by scales, and it has no ears.  Its eyes are an unsettling yellow color."
+msgstr ""
+
+#: data/json/monsters/mutant_mammal.data.lua
 msgid "dextrous raccoon"
 msgid_plural "dextrous raccoons"
 msgstr[0] "狡猾アライグマ"
@@ -22968,8 +24571,8 @@ msgstr[0] "無数の棘"
 msgid "Uncountable jagged spikes, cleaving reality as they fly through its invisible seams."
 msgstr "鋭く尖った大量の棘が、空間上の見えない亀裂を通り抜け、現実世界に突き刺さろうとしています。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
+#, lua-format
 msgid "The %s grows inert."
 msgstr "%sは活動を停止しました。"
 
@@ -22986,8 +24589,8 @@ msgstr "歪んだコンクリートと鉄筋で作られた棘が、空間の歪
 msgid "Scraps of metal fly off the spur and into the nearby swarms!"
 msgstr "構造体から金属片が飛び出し、付近にいる無数の棘に加わりました！"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
+#, lua-format
 msgid "The distortion fades as the %s crumbles."
 msgstr "空間の歪みが消え、%sが崩れ去りました。"
 
@@ -23000,8 +24603,8 @@ msgstr[0] "虚空の織り手の雛"
 msgid "The distressed movements of the juvenile reveal conjoined layers of flailing legs and fangs."
 msgstr "もがく肢と牙が結合したような物体が、でたらめにのたうち回っています。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
+#, lua-format
 msgid "The %s shatters like pane of glass."
 msgstr "%sがガラスのように砕け散りました。"
 
@@ -23090,8 +24693,8 @@ msgstr "かつてどこかで飼われていた雑種のイヌです。人間が
 msgid "."
 msgstr "。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
+#, lua-format
 msgid "The %s emerges!"
 msgstr "%sが出現しました！"
 
@@ -23155,6 +24758,15 @@ msgstr[0] "触手犬"
 #: data/json/monsters/nether.data.lua
 msgid "A dog's body with a mass of ropey, black tentacles reaching out from its head."
 msgstr "胴体はイヌのものですが、頭から縄状の黒い触手の塊が伸びています。"
+
+#: data/json/monsters/nether.data.lua
+msgid "crypt revenant"
+msgid_plural "crypt revenants"
+msgstr[0] ""
+
+#: data/json/monsters/nether.data.lua
+msgid "A burial shroud contours a humanoid form which frequently breaks when the shadows of its all too many limbs press against the garment.  What limbs you can see are unnervingly life-like, and heavily adorned with bracelets and golden chains."
+msgstr ""
 
 #: data/json/monsters/nether.data.lua
 msgid "star-crowned hound"
@@ -23273,10 +24885,10 @@ msgstr "互いに矛盾する鏡像が混じり合ってできた染みが、不
 msgid "The shifting mass passes through you as if you were an illusion, and a slight wave of fatigue washes over you."
 msgstr "変位物体がまるで幻のように肉体を通り抜け、軽い倦怠感に襲われました。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
 #: data/mods/Xedra_Evolved/monsters/summoned_monsters.data.lua
 #: data/mods/innawood/monsters/nether.data.lua
+#, lua-format
 msgid "The %s fades away."
 msgstr "%sは消えました。"
 
@@ -23311,9 +24923,9 @@ msgstr "何もない空間だと五感で理解していても、本能は騙さ
 msgid "The absence intensifies."
 msgstr "無の気配が濃くなりました。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
 #: data/mods/innawood/monsters/nether.data.lua
+#, lua-format
 msgid "The %s returns to normal levels of empty."
 msgstr "%sが消えて元の状態に戻りました。"
 
@@ -23327,9 +24939,9 @@ msgstr[0] "巨大触腕"
 msgid "A gigantic, probing appendage blindly feeling the area around it.  All of your senses scream at you that it's the size of a truck, and yet it only takes up about as much space in the world as you do.  It seems to be jutting through a portal, suggesting that it's merely a smaller extension of something much larger."
 msgstr "巨大な感覚器官が周囲を探っています。五感の全てが、この怪物の実体がトラックほどのサイズだと警告を発していますが、こちらの世界で知覚できるものは、人間ほどの大きさしかありません。恐らくもっと巨大な何かが、ポータルの向こうから小さな器官を伸ばしているのでしょう。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
 #: data/mods/innawood/monsters/nether.data.lua
+#, lua-format
 msgid "The %s is pulled back through the closing portal."
 msgstr "%sは閉じそうになるポータルの中へ戻っていきました。"
 
@@ -23342,14 +24954,14 @@ msgstr[0] "二次元人"
 msgid "An oblong figure floating parallel with the ground, some feet in the air like a piece of paper - Its far thinner than one as well, to the point it would be invisible if looked at with the right angle."
 msgstr "地面と平行に浮かんでいる薄っぺらい人影です。紙が浮遊しているようにしか見えませんが、紙よりも更に薄く、真横から見ると存在を認識できないほどです。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
 #: data/json/monsters/netherum/labyrinth_monsters.data.lua
+#, lua-format
 msgid "Standing close to the %s, your body is violently dragged down to the second dimension.  You're there for only an instant but the experience is enough to send you reeling."
 msgstr "%sに近寄った途端、肉体が二次元の世界に強く引き寄せられました。ほんの一瞬の出来事ですが、動揺を抑えることができません。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
+#, lua-format
 msgid "Your memory can't decide whether the %s was even there in the first place."
 msgstr "%sが忽然と消失し、記憶からすっぽりと抜け落ちたかのように思い返すことすらできません。"
 
@@ -23363,9 +24975,9 @@ msgstr[0] "記憶の亡霊"
 msgid "The silhouette of a human body, reaching towards you like it needs help.  It has no eyes, but you can still feel it staring through you."
 msgstr "助けを求めるように手を伸ばす人の影です。目はありませんが、じっと見つめられているような気がします。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
 #: data/mods/innawood/monsters/nether.data.lua
+#, lua-format
 msgid "The %s begins to cry as it disappears."
 msgstr "%sは悲鳴を上げて消失しました。"
 
@@ -23439,13 +25051,13 @@ msgstr[0] "虚ろな影"
 msgid "This looks nothing like you.  It's barely real.  So why does your mind keep mistaking it for you?"
 msgstr "自分の姿にまったく似ていません。存在すら不明瞭です。しかし、これが自分自身だと心から信じてしまうのは何故でしょう？"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
+#, lua-format
 msgid "You can feel the %s."
 msgstr "%sの存在を感じます。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
+#, lua-format
 msgid "The %s vanishes but you can still feel it."
 msgstr "%sは消失しましたが、今もその存在を感じます。"
 
@@ -23528,8 +25140,8 @@ msgstr "一般的な人間です。人間の外見をしています。あなた
 msgid "You feel something was destroyed inside you."
 msgstr "自分の中の何かが壊れたような気がしました。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
+#, lua-format
 msgid "The %s just disappeared."
 msgstr "%sは消えました。"
 
@@ -23634,8 +25246,8 @@ msgstr[0] "不可視のチョウ"
 msgid "There is barely anything there, but you do notice hints of a faint, translucent veiled creature that you can only describe as butterfly-like.  While strangely alluring, it seems unsuited to the atmosphere and is slowly falling apart."
 msgstr "ほとんど視認できませんが、半透明のベールに覆われたチョウとしか形容できない何かがそこに存在しています。神秘的な魅力がありますが、その雰囲気とは裏腹に、姿が少しずつ崩れていきます。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
+#, lua-format
 msgid "The %s fades away into nothingness."
 msgstr "%sは消えてなくなりました。"
 
@@ -23685,8 +25297,8 @@ msgstr[0] "輝く糸玉"
 msgid "A multitude of thin, fluorescent purple strings violently writhe about the air.  Occasionally, individual strings lash out extremely far before retracting almost instantly.  The strings are so dense that they form a nearly solid, suffocating mass."
 msgstr "紫色に発光する細い無数の糸が空中で激しく蠢いています。時折、一本の糸が遠くまで伸びたかと思うと、瞬時に縮まり糸玉の中へ戻っていきます。糸は極めて密に絡み合い、窮屈そうな塊を形成しています。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
+#, lua-format
 msgid "The %s shatters into innumerable, impossibly small fragments!"
 msgstr "%sは無数の非常に細かい破片に砕け散りました！"
 
@@ -23699,8 +25311,8 @@ msgstr[0] "絡み合う光輪"
 msgid "A mass of uncountable, gleaming halos, each large enough to encompass ten humans, all impossibly intermingled and rapidly rotating.  At its core is a dark flame, with the shadow of a twitching humanoid."
 msgstr "数え切れないほど多くの煌めく光輪が一か所に集まっています。一つ一つの輪は人間十人ほどを囲めるほど大きく、それぞれが非常に複雑に絡み合いながら猛烈な勢いで回転しています。内部では暗い炎が燃え、その中心には身悶えする人影が浮かんでいます。"
 
-#, lua-format
 #: data/json/monsters/nether.data.lua
+#, lua-format
 msgid "The %s implodes upon itself with a deafening crack!"
 msgstr "%sは耳をつんざく轟音を響かせ、内側から崩壊しました！"
 
@@ -23722,8 +25334,8 @@ msgstr[0] "液体猫"
 msgid "It is universally known that cats are liquid, but this cat's body is actually quivering while it walks around.  It also enjoys resting while twisting its body in ways that would break a normal cat's bones."
 msgstr "猫が液体であることは万国共通の常識ですが、この猫は実際に体をプルプルと波打たせながら這いずります。普通の猫ですら骨折してしまうような体勢のままリラックスしています。"
 
-#, lua-format
 #: data/json/monsters/nether_animal.data.lua
+#, lua-format
 msgid "The %s's body splashes one last time."
 msgstr "%sの肉体は飛び散って消えました。"
 
@@ -23854,6 +25466,11 @@ msgstr "消防ホースと大砲を掛け合わせたような巨大な筒が、
 #: data/json/monsters/netherum/labyrinth_monsters.data.lua
 msgid "klaxon blasts increasing in frequency."
 msgstr "[徐々に間隔が早くなる警報音]"
+
+#: data/json/monsters/netherum/labyrinth_monsters.data.lua
+msgid "stiltwalker"
+msgid_plural "stiltwalkers"
+msgstr[0] ""
 
 #: data/json/monsters/netherum/labyrinth_monsters.data.lua
 msgid "This lanky, quadrupedal entity has a loosely humanoid torso, towering high over the ground on long bladed legs.  Its body is covered in what looks like fur made of rusting, metallic wire, and its face is a polished, hollow mask with holes where the mouth and eyes should be."
@@ -24009,10 +25626,54 @@ msgid "A cloth facsimile of a bird, flailing around in the air.  It seems delibe
 msgstr "空中で羽ばたいている、鳥のような形の布です。まるで生きているかのように動きます。"
 
 #: data/json/monsters/regional_north_america.data.lua
+msgid "ERT zombie"
+msgid_plural "ERT zombies"
+msgstr[0] ""
+
+#: data/json/monsters/regional_north_america.data.lua
+msgid "This armored zombie wears the battered insignia of a Canadian police Emergency Response Team."
+msgstr ""
+
+#: data/json/monsters/regional_north_america.data.lua
+msgid "FERI zombie"
+msgid_plural "FERI zombies"
+msgstr[0] ""
+
+#: data/json/monsters/regional_north_america.data.lua
+msgid "This armored zombie once served in the Mexican National Guard's Fuerza Especial de Reacción e Intervención."
+msgstr ""
+
+#: data/json/monsters/regional_north_america.data.lua
+msgid "naval boarding party zombie"
+msgid_plural "naval boarding party zombies"
+msgstr[0] ""
+
+#: data/json/monsters/regional_north_america.data.lua
+msgid "The torn combat uniform on this corpse identifies it as a former member of a Royal Canadian Navy boarding party."
+msgstr ""
+
+#: data/json/monsters/regional_north_america.data.lua
+msgid "Mexican marine zombie"
+msgid_plural "Mexican marine zombies"
+msgstr[0] ""
+
+#: data/json/monsters/regional_north_america.data.lua
+msgid "An insignia on the remains of this corpse's uniform marks it as an infantry member of the Armada de México."
+msgstr ""
+
+#: data/json/monsters/regional_north_america.data.lua
 #: data/json/monsters/zed_soldiers.data.lua
 msgid "bestial stalker"
 msgid_plural "bestial stalkers"
 msgstr[0] "凶暴水兵ゾンビ"
+
+#: data/json/monsters/regional_north_america.data.lua
+msgid "This clawed creature stalks on all fours, dragging scraps of a Royal Canadian Navy combat uniform."
+msgstr ""
+
+#: data/json/monsters/regional_north_america.data.lua
+msgid "This clawed creature stalks on all fours, dragging scraps of a Mexican naval infantry uniform."
+msgstr ""
 
 #: data/json/monsters/reptile_amphibian.data.lua
 msgid "timber rattlesnake snakelet"
@@ -24578,6 +26239,24 @@ msgstr[0] "超巨大刺突ヒキガエル"
 msgid "This massive toad's jaw bones have grown out from its lips into a powerful beak, large enough to snap a bicycle in two.  The bony growths extend to its face, ringing its eyes and shielding its parotoid glands, swollen with poison.  Though intimidating, it appears more interested in a soothing mud bath than anything violent."
 msgstr "この巨大なヒキガエルは、顎の骨が長く異常発達し、自転車程度なら真っ二つに折ってしまえるサイズの嘴になっています。骨は目を避ける形で顔面を覆い、毒が詰まった耳下腺を保護しています。威圧的な見た目ですが、敵を攻撃するよりも心地よい泥に浸かっている方が好きなようです。"
 
+#: data/json/monsters/reverberation.data.lua
+msgid "giant solar beetle"
+msgid_plural "giant solar beetles"
+msgstr[0] ""
+
+#: data/json/monsters/reverberation.data.lua
+msgid "Giant beetle-like robot with a glistening blue plastic shell, its open elytra is covered with curved solar panels.  Despite it's robotic appearance, it motions like an organic creature."
+msgstr ""
+
+#: data/json/monsters/reverberation.data.lua
+msgid "malnourished giant solar beetle"
+msgid_plural "malnourished giant solar beetles"
+msgstr[0] ""
+
+#: data/json/monsters/reverberation.data.lua
+msgid "Giant beetle-like robot with a scratched blue plastic shell, the exterior of its open elytra is covered with curved solar panels.  Despite weak attempts, it can't move."
+msgstr ""
+
 #: data/json/monsters/reverberation_cabin.data.lua
 msgid "languorous spectre"
 msgid_plural "languorous spectres"
@@ -24756,6 +26435,15 @@ msgstr[0] "銃士マウス"
 msgid "This humanoid rat seems to be inexplicably dressed for a renfaire in an imitation of Ancien Régime light cavalry, complete with a sword."
 msgstr "人型のマウスです。アンシャン・レジーム期の軽騎兵を模した、ルネサンスフェアの参加者のような格好をしており、剣で武装しています。"
 
+#: data/json/monsters/scarlet_sea.data.lua
+msgid "zombie explorer"
+msgid_plural "zombie explorers"
+msgstr[0] ""
+
+#: data/json/monsters/scarlet_sea.data.lua
+msgid "You see a human - or, at least, what was a human - wearing some sort of armored spacesuit.  The interlocking plates of reflective metal have been stained a faint yellowish-red, most prominently in the joints."
+msgstr ""
+
 #: data/json/monsters/slimes.data.lua
 msgid "A black blob of viscous goo, oozing across the ground like a glob of living oil."
 msgstr "粘性のある黒い塊です。まるで命を宿した石油のように地面を這っています。"
@@ -24787,9 +26475,9 @@ msgstr[0] "小型スライム"
 msgid "A small black blob of viscous goo, oozing across the ground like a glob of living oil."
 msgstr "粘性のある黒い小さな塊です。まるで命を宿した石油のように地面を這っています。"
 
-#, lua-format
 #: data/json/monsters/slimes.data.lua
 #: data/json/monsters/zed_amphibian.data.lua
+#, lua-format
 msgid "The %s's body melts away."
 msgstr "%sは溶けて無くなりました。"
 
@@ -24812,8 +26500,8 @@ msgstr[0] "小型スライム"
 msgid "A small wriggling slime, a first line of defense for the colony."
 msgstr "コロニーの第一防衛ラインとなる、蠢く小さなスライムです。"
 
-#, lua-format
 #: data/json/monsters/slimes.data.lua
+#, lua-format
 msgid "The %s's body dissolves into acid."
 msgstr "%sは酸によって溶解しました。"
 
@@ -24835,8 +26523,8 @@ msgstr[0] "下水スライム"
 msgid "This moving, black glob emits a foul stench.  It has incorporated both the liquid and solid contents of the sewer water."
 msgstr "悪臭を放つ黒い塊です。下水道を流れる液体と固体、両方の成分が含まれています。"
 
-#, lua-format
 #: data/json/monsters/slimes.data.lua
+#, lua-format
 msgid "The %s bursts, releasing its vile contents!"
 msgstr "%sが爆発し、中身がぶちまけられました！"
 
@@ -24862,8 +26550,8 @@ msgstr[0] "線状生命体M"
 msgid "A vibration - whatever it is is almost invisible, but the space around it seems to oscillate in random directions.  It always seems oriented toward you, no matter where you are."
 msgstr "その正体が何であれほとんど視認できませんが、周囲の空間がランダムに振動しているようです。こちらへ向かってきているようです。"
 
-#, lua-format
 #: data/json/monsters/string_dimension.data.lua
+#, lua-format
 msgid "The %s blinks out of existence."
 msgstr "%sの存在が消滅しました。"
 
@@ -24877,8 +26565,8 @@ msgid "yellow linelander"
 msgid_plural "yellow linelander"
 msgstr[0] "線状生命体Y"
 
-#, lua-format
 #: data/json/monsters/string_dimension.data.lua
+#, lua-format
 msgid "The %s vibrates violently, then is gone."
 msgstr "%sが激しく振動し、消滅しました。"
 
@@ -25201,8 +26889,8 @@ msgstr[0] "アペイロヘドラ"
 msgid "Its uncountable surfaces flow against each other in a dazzling sea of gold."
 msgstr "無数の多面体が互いにぶつかり合い、眩い黄金の波しぶきを立てています。"
 
-#, lua-format
 #: data/json/monsters/yrax.data.lua
+#, lua-format
 msgid "The %s folds away."
 msgstr "%sは縮小して消えました。"
 
@@ -25215,9 +26903,9 @@ msgstr[0] "デルタ"
 msgid "A kite shaped blade of metal, darting through air and foes by indiscernible means."
 msgstr "凧の形をした金属製の刃のような物体です。未知の手段で宙に浮き、敵を飛び越えて進みます。"
 
-#, lua-format
 #: data/json/monsters/yrax.data.lua
 #: data/json/monsters/zed_amalgamation.data.lua
+#, lua-format
 msgid "A bolt of electricity arcs from %s!"
 msgstr "%sが放出する電撃が弧を描いて迫ってきました！"
 
@@ -25658,6 +27346,10 @@ msgid_plural "decayed zombies"
 msgstr[0] "腐敗ゾンビ"
 
 #: data/json/monsters/zed-classic.data.lua
+msgid "A once-dead human corpse.  Its discolored, swollen flesh is riddled with festering wounds and open sores.  It smells indescribably awful."
+msgstr ""
+
+#: data/json/monsters/zed-classic.data.lua
 msgid "SWAT zombie"
 msgid_plural "SWAT zombies"
 msgstr[0] "SWATゾンビ"
@@ -25747,9 +27439,9 @@ msgstr[0] "繭玉爬行ゾンビ"
 msgid "This half of a human corpse is wrapped in sticky black fibers that cover everything from the neck down.  Beneath the wrapping there is a strange rhythmic movement, grotesque to behold."
 msgstr "粘つく黒い糸で首から下を包まれている、身長が半分になった人間の死体です。糸玉の内側で醜い何かが規則的に蠢いているのがはっきりと分かります。"
 
-#, lua-format
 #: data/json/monsters/zed-pupating.data.lua
 #: data/mods/MindOverMatter/monsters/zombies.data.lua
+#, lua-format
 msgid "%s bursts, and gore-smeared winged beasts climb out of the corpse!"
 msgstr "%sが破裂し、翼をもった肉片塗れの怪物が飛び出しました！"
 
@@ -25780,8 +27472,8 @@ msgstr[0] "繭玉巨体ゾンビ"
 msgid "The bloated torso of this gigantic corpse is wrapped in sticky black fibers.  Beneath the wrapping there is a strange rhythmic movement, grotesque to behold."
 msgstr "首から下を粘つく黒い糸で包まれた、巨大化した人間の死体です。糸玉の内側では何かが規則的に蠢いています。"
 
-#, lua-format
 #: data/json/monsters/zed-pupating.data.lua
+#, lua-format
 msgid "%s opens its mouth, and a gore-smeared winged beast flies out of it!"
 msgstr "%sが口を開くと、中から翼をもった肉片塗れの怪物が飛び出しました！"
 
@@ -25794,8 +27486,8 @@ msgstr[0] "冥暗繭玉ゾンビ"
 msgid "An uncanny shadow envelops this creature.  You can make out the outline of what once may have been a human being, but its edges bulge rhythmically in places that are not anatomically possible for humans."
 msgstr "全身が不気味な影に覆われており、人型の輪郭だけがぼんやりとみえていますが、人間では解剖学的に不可能な形状へと周期的に変化しています。"
 
-#, lua-format
 #: data/json/monsters/zed-pupating.data.lua
+#, lua-format
 msgid "%s bursts, and shadowy winged beasts climb out of the corpse!"
 msgstr "%sが破裂し、翼をもった影のような怪物が飛び出しました！"
 
@@ -25920,8 +27612,8 @@ msgstr[0] "小型肉繭"
 msgid "A small, wet sack of pink skin, with something dog-sized moving around underneath the surface.  Black roots anchor it to the ground."
 msgstr "ピンク色の皮で覆われた、小さな湿った嚢です。底から生えている黒い根によって地面に固定されており、内部ではイヌほどのサイズの何かが動き回っています。"
 
-#, lua-format
 #: data/json/monsters/zed_amalgamation.data.lua
+#, lua-format
 msgid "The %s explodes in a shower of gore!"
 msgstr "%sが破裂し、血肉を撒き散らしました！"
 
@@ -26001,8 +27693,8 @@ msgstr[0] "帯電融合体"
 msgid "A short, crablike creature waddling around on six multi-jointed legs, its body dominated by a large glowing organ bulging from between the white armor plates.  A single raised appendage connects to the mass, its tip surrounded by brilliant white sparks."
 msgstr "6本の多関節の肢でよたよたと歩く、背の低いカニ型の生物です。胴は白い外殻で覆われており、大きく膨らんだ器官が放つ光がその隙間から漏れ出ています。器官からは尖った部位が一本突き出しており、先端部は火花を散らしながら白く輝いています。"
 
-#, lua-format
 #: data/json/monsters/zed_amalgamation.data.lua
+#, lua-format
 msgid "A cloud of electricity explodes from the %s"
 msgstr "%sが周囲に電撃を放出しました"
 
@@ -26087,8 +27779,8 @@ msgstr[0] "膨満ゾンビヒキガエル"
 msgid "This zombified toad wobbles as it drags along its immense, inflated form.  A yellow-brown sludge dribbles from its mouth and seeps out from its bulging, cracking skin."
 msgstr "このヒキガエルのゾンビは、膨らんだ巨大な胴を引きずりながら、フラフラと動き回っています。黄褐色の粘液が口元から滴り、膨らみ過ぎて亀裂が入った皮膚からも染み出ています。"
 
-#, lua-format
 #: data/json/monsters/zed_amphibian.data.lua
+#, lua-format
 msgid "The %s's body bursts, expelling sludge."
 msgstr "%sの体が破裂し、ヘドロをまき散らしました。"
 
@@ -26119,8 +27811,8 @@ msgstr[0] "化膿ゾンビヒキガエル"
 msgid "A festering toad the size of a dune buggy.  It struggles to pull its bulk towards you.  The warts covering its back appear fit to burst with yellow sludge, and more of the stuff flows freely from both ends of it."
 msgstr "バギーカーほどのサイズの、化膿したイボに覆われているヒキガエルです。大きな胴を苦しそうに引きずっています。背中を覆う黄色いイボは今にも破裂しそうで、端からは既に粘液が溢れ出しています。"
 
-#, lua-format
 #: data/json/monsters/zed_amphibian.data.lua
+#, lua-format
 msgid "The %s's body bursts, expelling a copious amount of sludge."
 msgstr "%sの体が破裂し、大量のヘドロをまき散らしました。"
 
@@ -26142,8 +27834,8 @@ msgstr[0] "焼焦ゾンビガエル"
 msgid "The dehydrated remains of a frog, like the unfortunate sort you might find trapped between a window and screen.  This one is much larger than those and surely capable of doing you real harm.  You see its dry skin crack and shed wisps of tainted dust as it moves."
 msgstr "干からびたカエルのゾンビです。窓と網戸の間に挟まっている不幸なカエルそっくりですが、サイズは通常より遥かに大きく、危険な存在であることは明らかです。動くたびに乾いた皮膚がひび割れ、汚染された滓が飛び散ります。"
 
-#, lua-format
 #: data/json/monsters/zed_amphibian.data.lua
+#, lua-format
 msgid "The %s crumbles!"
 msgstr "%sは崩壊しました！"
 
@@ -26385,8 +28077,8 @@ msgstr "伸びた脂肪が積層を成し、大きく膨れ上がった丸い人
 msgid "gurgling."
 msgstr "ゴボゴボ。"
 
-#, lua-format
 #: data/json/monsters/zed_explosive.data.lua
+#, lua-format
 msgid "The %s spews bile!"
 msgstr "%sは胆汁を吐き出しました！"
 
@@ -26403,8 +28095,8 @@ msgstr[0] "巨体ブーマーゾンビ"
 msgid "This boomer, normally swollen and ready to burst, has strengthened and solidified.  The bile dribbling from its mouth also appears to have changed…"
 msgstr "普通のブーマーゾンビは膨れ上がって今にもはちきれそうですが、こいつはより強く、頑丈になっています。その口から垂れる汁もいつものと違うような..."
 
-#, lua-format
 #: data/json/monsters/zed_explosive.data.lua
+#, lua-format
 msgid "A %s explodes!"
 msgstr "%sが爆発しました！"
 
@@ -26807,8 +28499,8 @@ msgstr[0] "ブーマーゾンビマンサー"
 msgid "At first this creature looks like nothing more than a grotesque and oleaginous husk, bloated and punctured by jet-black pustules.  When approached, its glowing red eyes and an aching grin take form; its skin tears and its guts teem with unmatched fecundity, as its gaze inspires fear of nothing less than cosmic, inhuman ecstasy."
 msgstr "気味の悪い脂肪の塊のようにしか見えない、黒い汁を垂れ流す肥大化したゾンビです。近づいてみると輝く赤い瞳が笑っているようにも見え、その眼差しは宇宙的、非人間的な法悦を呼び起こします。皮膚は傷つき、内臓がありえない大きさに膨らんでいます。"
 
-#, lua-format
 #: data/json/monsters/zed_misc.data.lua
+#, lua-format
 msgid "The %s lets out an unholy screech, and the corpses around it stir."
 msgstr "%sが邪悪な金切り声を上げると、周囲の死体が目覚めました。"
 
@@ -27014,6 +28706,24 @@ msgstr[0] "疫病ゾンビ"
 msgid "The skin of this walking corpse glistens with disturbing fluids.  Even at a distance, the smell nearly makes you gag."
 msgstr "このゾンビの皮膚は不気味な体液に塗れて光沢を帯びています。鼻の曲がるような臭いが遠くからでも漂ってきます。"
 
+#: data/json/monsters/zed_misc.data.lua
+msgid "splitjaw biter"
+msgid_plural "splitjaw biters"
+msgstr[0] ""
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "This zombie's long lower jaw is split down the middle.  The two halves splay as it opens its mouth and clamp inward as it bites."
+msgstr ""
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "bonecrushing biter"
+msgid_plural "bonecrushing biters"
+msgstr[0] ""
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "A thick ridge of muscle bulges from this zombie's neck, and its short, broad jaws hang low against its chest.  Once it clamps onto something, it braces to bite down harder."
+msgstr ""
+
 #: data/json/monsters/zed_nomex.data.lua
 msgid "Nomex zombie"
 msgid_plural "Nomex zombies"
@@ -27186,8 +28896,12 @@ msgid "bilious soldier zombie"
 msgid_plural "bilious soldier zombies"
 msgstr[0] "強酸兵士ゾンビ"
 
-#, lua-format
 #: data/json/monsters/zed_soldiers.data.lua
+msgid "This staggering soldier wears a burnt gas mask, now fused to its face.  Through the melted, bile-encrusted ruination of the mask protrudes some sort of hardened, fleshy proboscis, with steaming corrosive fluid leaking from the end."
+msgstr ""
+
+#: data/json/monsters/zed_soldiers.data.lua
+#, lua-format
 msgid "The %s launches a corrosive dart!"
 msgstr "%sは腐食性の液体を発射しました！"
 
@@ -27200,8 +28914,8 @@ msgstr[0] "腐食兵士ゾンビ"
 msgid "This zombie wears what appears to have once been a soldier's uniform and armor, now a series of cracked and melted plates that have fused to its skin and thickened hide.  Its face and arms blister with strange, mutated tubes that pulse and drip with acid."
 msgstr "かつては兵士の制服と防具を身に着けていたようですが、その痕跡は硬い皮膚と融合したヒビだらけの装甲しか残っていません。顔や腕は酸を放出する管で覆われ、変異によって膨れ上がっています。"
 
-#, lua-format
 #: data/json/monsters/zed_soldiers.data.lua
+#, lua-format
 msgid "The %s launches a hail of corrosive darts!"
 msgstr "%sは腐食性の液体を矢継ぎ早に発射しました！"
 
@@ -27818,6 +29532,14 @@ msgid "A grave."
 msgstr "墓地です。"
 
 #: data/json/overmap/map_extras.data.lua
+msgid "Zombie Trap"
+msgstr ""
+
+#: data/json/overmap/map_extras.data.lua
+msgid "Someone put up a trap against zombies here."
+msgstr ""
+
+#: data/json/overmap/map_extras.data.lua
 msgid "Last Stand"
 msgstr "最後の砦"
 
@@ -27900,6 +29622,166 @@ msgstr "砂浜"
 #: data/json/overmap/map_extras.data.lua
 msgid "A sandy beach."
 msgstr "砂が堆積した浜辺です。"
+
+#: data/json/overmap/map_extras.data.lua
+msgid "Vanguard Truck"
+msgstr ""
+
+#: data/json/overmap/map_extras.data.lua
+msgid "A crashed Vanguard Pharmaceuticals truck."
+msgstr ""
+
+#: data/json/overmap/map_extras_dimensions.data.lua
+msgid "Cracked Mirror"
+msgstr ""
+
+#: data/json/overmap/map_extras_dimensions.data.lua
+msgid "Nether creatures have found there way in here."
+msgstr ""
+
+#: data/json/overmap/map_extras_dimensions.data.lua
+msgid "Ingress"
+msgstr ""
+
+#: data/json/overmap/map_extras_dimensions.data.lua
+msgid "Distortion"
+msgstr ""
+
+#: data/json/overmap/map_extras_dimensions.data.lua
+msgid "A strange item is here."
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_ecotones.data.lua
+msgid "aspen parkland"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_ecotones.data.lua
+msgid "longleaf pine savanna"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_ecotones.data.lua
+msgid "inland larch mixed forest"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_ecotones.data.lua
+msgid "Madrean pinyon-juniper woodland"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_ecotones.data.lua
+msgid "eastern mesic fruit woodland"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "giant sequoia grove"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "coast redwood forest"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Great Dismal Swamp peat forest"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Grand Canyon dry canyonland"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Grand Canyon rim woodland"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "eroded badlands"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Arctic tundra"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Hudson Bay peatland"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Mexican high mountain zacaton grassland"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Hartweg's pine treeline"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "alpine fellfield"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "subalpine woodland and meadow"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Pacific temperate rainforest"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Mojave Desert scrub"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Sonoran cactus scrub"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Chihuahuan desert grass and scrub"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Great Basin sagebrush steppe"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "California chaparral"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Atlantic Coastal Plain pocosin"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "oyamel fir forest"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Mexican montane cloud forest"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_habitats.data.lua
+msgid "Everglades sawgrass marsh"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_substrate.data.lua
+msgid "black spruce bog"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_substrate.data.lua
+msgid "tamarack and sedge fen"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_substrate.data.lua
+msgid "Shield wooded swamp"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_substrate.data.lua
+msgid "Shield sedge marsh"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_substrate.data.lua
+msgid "Taiga Shield lichen woodland"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/north_america_substrate.data.lua
+msgid "Shield jack pine rock woodland"
+msgstr ""
 
 #: data/json/overmap/overmap_terrain/overmap_terrain.data.lua
 msgid "Unexplored"
@@ -28796,6 +30678,30 @@ msgstr "アリの巣(キノコ菌床)"
 #: data/json/overmap/overmap_terrain/overmap_terrain_ants.data.lua
 msgid "ant tunnel"
 msgstr "アリの巣(通路)"
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_atlas_campus.data.lua
+msgid "university residence hall"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_atlas_campus.data.lua
+msgid "university residence hall roof"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_atlas_campus.data.lua
+msgid "university quadrangle"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_atlas_campus.data.lua
+msgid "university residence courtyard"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_atlas_campus.data.lua
+msgid "university campus gate"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_atlas_campus.data.lua
+msgid "university perimeter wall"
+msgstr ""
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_balthazar.data.lua
 msgid "bunker complex"
@@ -30160,6 +32066,10 @@ msgstr "研究所(診療室)"
 msgid "Lab Maintenance Zone"
 msgstr "研究所(整備区画)"
 
+#: data/json/overmap/overmap_terrain/overmap_terrain_labyrinth_earth.data.lua
+msgid "alien scrap metal spire"
+msgstr ""
+
 #: data/json/overmap/overmap_terrain/overmap_terrain_mall.data.lua
 msgid "mall"
 msgstr "ショッピングモール"
@@ -30457,6 +32367,15 @@ msgstr "深淵"
 #: data/json/overmap/overmap_terrain/overmap_terrain_nether.data.lua
 msgid "abyssal cavern"
 msgstr "深淵洞窟"
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_nether.data.lua
+msgid "somewhere"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_nether.data.lua
+#: data/mods/dda/portal_storm_dungeon.lua
+msgid "elsewhere"
+msgstr ""
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_nether_monster_corpse.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
@@ -31146,6 +33065,46 @@ msgstr "マリーナ(駐車場)"
 msgid "hedge maze"
 msgstr "迷路庭園"
 
+#: data/json/overmap/overmap_terrain/overmap_terrain_recreational.data.lua
+msgid "park pavilion roof"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_regional_houses.data.lua
+msgid "Cape Cod cottage"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_regional_houses.data.lua
+msgid "Craftsman bungalow"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_regional_houses.data.lua
+msgid "Gulf Coast shotgun house"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_regional_houses.data.lua
+msgid "Prairie farmhouse"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_regional_houses.data.lua
+msgid "Brick bungalow"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_regional_houses.data.lua
+msgid "Pueblo Revival adobe house"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_regional_houses.data.lua
+msgid "Quebec stone cottage"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_regional_houses.data.lua
+msgid "Mexican patio house"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_regional_houses.data.lua
+msgid "Suburban ranch house"
+msgstr ""
+
 #: data/json/overmap/overmap_terrain/overmap_terrain_residential.data.lua
 #: data/json/overmap/overmap_terrain/overmap_terrain_retirement_community.data.lua
 #: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
@@ -31431,8 +33390,16 @@ msgid "road, manhole"
 msgstr "道路(マンホール)"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
+msgid "service lane"
+msgstr ""
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
 msgid "highway"
 msgstr "幹線道路"
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
+msgid "avenue"
+msgstr ""
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
 msgid "road bridge"
@@ -31811,6 +33778,46 @@ msgstr "クラーケンの巣穴"
 msgid "river cave tunnel"
 msgstr "水上洞窟(通路)"
 
+#: data/json/vehicleparts/airship.data.lua
+msgid "A balloon that provides lift, but requires aircraft propellers for horizontal momentum."
+msgstr ""
+
+#: data/json/vehicleparts/airship.data.lua
+msgid "airship balloon"
+msgstr ""
+
+#: data/json/vehicleparts/airship.data.lua
+msgid "external airship balloon"
+msgstr ""
+
+#: data/json/vehicleparts/airship.data.lua
+msgid "A set of aerofoil propeller rotors, when spun at high speed, they generate thrust via horizontal momentum."
+msgstr ""
+
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "A 100-litre electric water heater with fittings for a hot-water radiator loop."
+msgstr ""
+
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "A 200-litre electric water heater with fittings for a hot-water radiator loop."
+msgstr ""
+
+#: data/json/vehicleparts/ballista_turret.data.lua
+msgid "simple wooden turret mount"
+msgstr ""
+
+#: data/json/vehicleparts/ballista_turret.data.lua
+msgid "A simple hardpoint for mounting a weapon.  Lacks the necessary electronics to support firing remotely or installing turret controls.  If your hands are empty, you can stand on the same tile as a mounted gun and 'f'ire the weapon."
+msgstr ""
+
+#: data/json/vehicleparts/ballista_turret.data.lua
+msgid "mounted ballista"
+msgstr ""
+
+#: data/json/vehicleparts/ballista_turret.data.lua
+msgid "mounted huge crossbow"
+msgstr ""
+
 #: data/json/vehicleparts/battery.data.lua
 msgid "A battery for storing electrical power, and discharging it to power electrical devices built into the vehicle."
 msgstr "蓄えた電力を車両内の電気製品に供給するバッテリーです。"
@@ -31830,6 +33837,14 @@ msgstr "交換式蓄電池L"
 #: data/json/vehicleparts/battery.data.lua
 msgid "A battery for storing electrical power, and discharging it to power electrical devices built into the vehicle.  This one is mounted on a quick release framework to allow it to be easily swapped, though it still weighs so much that a lifting tool of some kind is necessary for some people."
 msgstr "蓄えた電力を車両内の電気製品に供給するバッテリーです。すぐに取り外せる枠に搭載されていますが、非常に重いため、持ち上げ性能を持った工具を使わなければ交換できないこともあります。"
+
+#: data/json/vehicleparts/battery.data.lua
+msgid "portable power station"
+msgstr ""
+
+#: data/json/vehicleparts/battery.data.lua
+msgid "A portable power station wired for grid use."
+msgstr ""
 
 #: data/json/vehicleparts/boards.data.lua
 #: data/json/vehicleparts/frames.data.lua
@@ -32112,6 +34127,30 @@ msgstr "通常の半分の高さの、薄い金属製の壁です。ゾンビが
 msgid "A half-height heavy metal wall.  Commonly used in forklifts to balance them when lifting heavy things."
 msgstr "通常の半分の高さの、重い鋼鉄製の壁面です。フォークリフトに設置し、重い荷物を運ぶ際に車体のバランスを取ります。"
 
+#: data/json/vehicleparts/boards.data.lua
+msgid "hood"
+msgstr ""
+
+#: data/json/vehicleparts/boards.data.lua
+msgid "A hinged metal engine cover.  Open it to inspect and expose the engine bay, or close it to shield the engine and keep aerodynamics streamlined."
+msgstr ""
+
+#: data/json/vehicleparts/boards.data.lua
+msgid "heavy-duty hood"
+msgstr ""
+
+#: data/json/vehicleparts/boards.data.lua
+msgid "A heavy-duty hinged steel engine cover.  Open it to inspect and expose the engine bay, or close it to armor the engine compartment."
+msgstr ""
+
+#: data/json/vehicleparts/boards.data.lua
+msgid "extra-light hood"
+msgstr ""
+
+#: data/json/vehicleparts/boards.data.lua
+msgid "A hinged lightweight engine cover.  Open it to inspect and expose the engine bay, or close it to shield the engine and keep aerodynamics streamlined."
+msgstr ""
+
 #: data/json/vehicleparts/cargo.data.lua
 msgid "storage bag"
 msgstr "保存袋"
@@ -32180,6 +34219,14 @@ msgstr "ストラップと枠棒が付いたL字型のアルミプレートで�
 #: data/json/vehicleparts/combustion.data.lua
 msgid "A spartan, prototype engine-generator made to burn all fuels."
 msgstr "あらゆる種類の燃料に対応している、簡素な試作エンジン発電機です。"
+
+#: data/json/vehicleparts/deck_stairs.data.lua
+msgid "interior stairs"
+msgstr ""
+
+#: data/json/vehicleparts/deck_stairs.data.lua
+msgid "A removable passage connecting this vehicle deck to the one above.  Both decks need a vehicle part you can stand on."
+msgstr ""
 
 #: data/json/vehicleparts/doors.data.lua
 msgid "A door.  Has a window so you can see out of it, even when closed."
@@ -32466,9 +34513,169 @@ msgstr "太陽光反射パネル"
 msgid "A faceted reflector dish that concentrates sunlight for cooking.  Only works outdoors in strong direct sunlight."
 msgstr "太陽光を一点に集め、その熱を調理に活用する反射パネルです。強い直射日光が当たる屋外でのみ機能します。"
 
+#: data/json/vehicleparts/exhaust.data.lua
+msgid "exhaust pipe"
+msgstr ""
+
+#: data/json/vehicleparts/exhaust.data.lua
+msgid "A flexible exhaust section joining adjacent chassis mounts.  Install a continuous run from each combustion engine to a muffler and tailpipe.  A broken or missing section leaks exhaust under the vehicle and bypasses the disconnected silencer."
+msgstr ""
+
+#: data/json/vehicleparts/exhaust.data.lua
+msgid "short exhaust pipe"
+msgstr ""
+
+#: data/json/vehicleparts/exhaust.data.lua
+msgid "A compact silencer and tailpipe assembly.  It only suppresses engine noise when working pipes connect it to the engine."
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "narrow windshield"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "wide windshield"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "narrow reinforced windshield"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "wide reinforced windshield"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "narrow trunk door"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "wide trunk door"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "narrow heavy-duty trunk door"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "wide heavy-duty trunk door"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "narrow hatchback trunk"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "wide hatchback trunk"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "narrow shutter door"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "wide shutter door"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "narrow glazed tailgate"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "wide glazed tailgate"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "narrow heavy-duty glazed tailgate"
+msgstr ""
+
+#: data/json/vehicleparts/fitted_panels.data.lua
+msgid "wide heavy-duty glazed tailgate"
+msgstr ""
+
 #: data/json/vehicleparts/frames.data.lua
 msgid "A small, lightweight frame made from pipework.  Other vehicle components can be mounted on it, and it can be attached to other frames to increase the vehicle's size.  If all the frames and components of a vehicle are foldable, the vehicle can be folding into a small package and picked up as a normal item."
 msgstr "パイプでできた、折り畳み可能な小型軽量フレームです。車両部品を取り付けられるようになっており、更にフレームを接続して車両を大型化することも可能です。フレームと車両部品が全て折り畳み可能であれば、車両を小さく折り畳んでアイテムとして所持できます。"
+
+#: data/json/vehicleparts/frames.data.lua
+msgid "narrow extra-light frame"
+msgstr ""
+
+#: data/json/vehicleparts/frames.data.lua
+msgid "A narrow pipework frame for bicycles, scooters and other slim vehicles."
+msgstr ""
+
+#: data/json/vehicleparts/frames.data.lua
+msgid "small extra-light frame"
+msgstr ""
+
+#: data/json/vehicleparts/frames.data.lua
+msgid "A compact pipework base for shopping carts, hand trucks and other small wheeled equipment."
+msgstr ""
+
+#: data/json/vehicleparts/frames.data.lua
+msgid "small foldable extra-light frame"
+msgstr ""
+
+#: data/json/vehicleparts/frames.data.lua
+msgid "A compact folding pipework base for small wheeled equipment."
+msgstr ""
+
+#: data/json/vehicleparts/frunks.data.lua
+msgid "front trunk"
+msgstr ""
+
+#: data/json/vehicleparts/frunks.data.lua
+msgid "An enclosed front luggage compartment with a hinged lid.  It uses the same locks and cargo access as a rear trunk, with a hood-shaped exterior."
+msgstr ""
+
+#: data/json/vehicleparts/frunks.data.lua
+msgid "heavy-duty front trunk"
+msgstr ""
+
+#: data/json/vehicleparts/frunks.data.lua
+msgid "An enclosed front luggage compartment with a reinforced hinged lid.  It uses the same locks and cargo access as a rear trunk, with a hood-shaped exterior."
+msgstr ""
+
+#: data/json/vehicleparts/frunks.data.lua
+msgid "extra-light front trunk"
+msgstr ""
+
+#: data/json/vehicleparts/frunks.data.lua
+msgid "An enclosed front luggage compartment with a lightweight hinged lid.  It uses the same locks and cargo access as a rear trunk, with a hood-shaped exterior."
+msgstr ""
+
+#: data/json/vehicleparts/generators.data.lua
+msgid "A small portable generator, normally used for camping.  This generator is installed in a vehicle."
+msgstr ""
+
+#: data/json/vehicleparts/generators.data.lua
+msgid "A powerful, large generator primarily used for street construction.  This generator is installed in a vehicle."
+msgstr ""
+
+#: data/json/vehicleparts/generators.data.lua
+msgid "A powerful, large generator with a camouflage-painted casing.  This generator is installed in a vehicle."
+msgstr ""
+
+#: data/json/vehicleparts/generators.data.lua
+msgid "high-output gasoline generator"
+msgstr ""
+
+#: data/json/vehicleparts/generators.data.lua
+msgid "A 12,000-watt gasoline generator that remains relatively portable while providing enough power for an entire house.  This generator is installed in a vehicle."
+msgstr ""
+
+#: data/json/vehicleparts/glazed_tailgates.data.lua
+msgid "A rear luggage-compartment door with a glass window.  It has the footprint, locks and opening behavior of a trunk door."
+msgstr ""
+
+#: data/json/vehicleparts/ladders.data.lua
+msgid "A ladder that lets you down from heights."
+msgstr ""
+
+#: data/json/vehicleparts/ladders.data.lua
+msgid "3-story rope ladder"
+msgstr ""
 
 #: data/json/vehicleparts/lights.data.lua
 msgid "aisle lights"
@@ -32687,6 +34894,114 @@ msgstr "足首と手首に嵌める拘束具が内蔵された、鋼鉄製のベ
 msgid "steel bench"
 msgstr "ベンチシート(鋼)"
 
+#: data/json/vehicleparts/shells.data.lua
+msgid "A slim steel sill or tunnel cross-member that mounts narrow doors, center shifter consoles, and perimeter hardware."
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "narrow side door"
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "A slim automotive side door contoured to fit an outer sill frame.  Has a window so you can see out of it, even when closed."
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "opaque narrow side door"
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "A slim solid-steel automotive side door.  Solid construction means you can't see through it when closed."
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "heavy-duty narrow door"
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "A reinforced slim side door with armored glass.  You can still see out of it even when closed."
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "A slim center tunnel console housing a gear selector, handbrake lever, and cupholders between the front seats."
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "motorcycle fairing shell"
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "A sculpted front fairing and tail cowl shell that trims motorcycle wind resistance."
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "microcar body shell"
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "A tiny city-car outer body shell sized for two-seat microcars and narrow cabin commuters."
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "compact car body shell"
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "A formed sheet-steel hatchback body shell sized for subcompact and compact passenger cars."
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "sedan body shell"
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "A stamped sheet-steel sedan outer shell providing balanced aerodynamics, crumple absorption, and weather protection."
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "aerodynamic streamline shell"
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "A sleek low-drag aluminum and composite body shell engineered for high-speed stability and reduced fuel consumption."
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "SUV body shell"
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "A reinforced tall-profile steel body shell for crossovers, wagons, and off-road utility vehicles."
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "commercial truck body shell"
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "A heavy stamped-steel cab and cargo shell designed for vans, pickups, ambulances, and delivery trucks."
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "full-length coach shell"
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "A full-length heavy outer coachwork shell for city buses, motorhomes, semi tractors, and commercial trailers."
+msgstr ""
+
+#: data/json/vehicleparts/shells.data.lua
+msgid "A heavy sloped hardened-steel hull shell offering ballistic protection and high collision hardness for tactical vehicles."
+msgstr ""
+
+#: data/json/vehicleparts/skyfarer_parts.data.lua
+msgid "Sails and rigging fit for a yacht or sloop, about as large as a single person can reasonably crew."
+msgstr ""
+
+#: data/json/vehicleparts/skyfarer_parts.data.lua
+msgid "light wooden seat"
+msgstr ""
+
 #: data/json/vehicleparts/tanks.data.lua
 msgid "vehicle tank (2 L)"
 msgstr "車両用タンク(2L)"
@@ -32763,6 +35078,250 @@ msgstr "外付アルミタンク(200L)"
 msgid "roof-mounted aluminum tank (200 L)"
 msgstr "アルミルーフタンク(200L)"
 
+#: data/json/vehicleparts/tanks.data.lua
+msgid "vehicle tank (100 L)"
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 175/65 R14 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 185/65 R15 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 195/65 R15 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 205/55 R16 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 215/55 R17 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 225/55 R17 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 225/50 R17 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 235/50 R18 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 235/55 R18 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 235/55 R19 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 245/45 R18 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 245/40 R19 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 255/45 R20 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 265/50 R20 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 235/55 R17 all-season tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 195/55 R16 summer tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 205/50 R17 summer tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 215/45 R17 summer tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 225/45 R17 summer tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 225/40 R18 summer tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 225/50 R18 summer tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 235/45 R18 summer tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 245/45 R18 summer tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 245/40 R19 summer tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 255/40 R19 summer tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 275/40 R19 summer tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 225/40 R18 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 225/40 R19 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 235/40 R18 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 245/40 R18 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 245/35 R19 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 255/35 R19 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 265/35 R19 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 265/35 R20 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 275/35 R19 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 275/30 R20 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 285/30 R20 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 295/35 R20 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 305/30 R20 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 285/40 R22 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 345/35 R19 performance tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 245/40 R18 semi-slick tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 255/35 R19 semi-slick tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 275/35 R19 semi-slick tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 305/30 R20 semi-slick tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 245/40 R18 slick tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 275/35 R19 slick tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 305/30 R20 slick tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 205/55 R16 winter tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 225/45 R17 winter tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 225/40 R18 winter tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 245/40 R19 winter tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 225/75 R16 all-terrain tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 245/75 R16 all-terrain tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 265/70 R17 all-terrain tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 275/65 R18 all-terrain tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 285/70 R17 all-terrain tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 265/75 R16 mud-terrain tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 285/70 R17 mud-terrain tire and wheel assembly."
+msgstr ""
+
+#: data/json/vehicleparts/tires.data.lua
+msgid "A complete 315/70 R17 mud-terrain tire and wheel assembly."
+msgstr ""
+
 #: data/json/vehicleparts/utilities.data.lua
 msgid "An electric forge for metalworking, powered by the vehicle's batteries.  With a hammer and other tools, you could use this for metalworking.  If you attempt to craft an item that needs a forge, you will be given the option of selecting it as a tool."
 msgstr "車両のバッテリーの電力を消費して駆動する、携帯型の金属加工用鍛造炉です。ハンマーなどの道具と共に使えば、金属を加工できます。炉が必要なアイテム製作を実行する際は、自動的に道具として適用されます。"
@@ -32791,13 +35350,25 @@ msgstr "コンクリートミキサードラム"
 msgid "A plastic 100-liter drum of a portable concrete mixer."
 msgstr "小型コンクリートミキサー用の、容量100Lのプラスチック製ドラムです。"
 
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/science_items.lua
+msgid "mobile weather station"
+msgstr ""
+
 #: data/json/vehicleparts/utilities.data.lua
 msgid "A mobile weather station.  Its instruments are deployed on its tall telescoping stand."
 msgstr "気象観測ステーションです。伸縮式の長いスタンドに観測機器が設置されています。"
 
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/nre_recorder.lua
+msgid "mobile hazardous environment weather station"
+msgstr ""
+
 #: data/json/vehicleparts/utilities.data.lua
 msgid "A mobile hazardous environment weather station.  Its instruments are deployed on its tall telescoping stand."
 msgstr "特殊気象観測ステーションです。伸縮式の長いスタンドに観測機器が設置されています。"
+
+#: data/json/vehicleparts/utilities.data.lua data/mods/dda/nre_recorder.lua
+msgid "mobile HEW-NRE station"
+msgstr ""
 
 #: data/json/vehicleparts/vehicle_parts.data.lua
 msgid "cart handle"
@@ -32858,6 +35429,16 @@ msgstr "ルーフ(高耐久)"
 #: data/json/vehicleparts/vehicle_parts.data.lua
 msgid "An armored black box, a device meant to record and preserve data of a military vehicle in the field in case it gets destroyed."
 msgstr "軍用車両が破壊された場合に備えてデータを記録し保存する、装甲が施されたブラックボックスです。"
+
+#: data/json/vehicleparts/vehicle_parts.data.lua
+msgctxt "vpart_variants"
+msgid "Up"
+msgstr ""
+
+#: data/json/vehicleparts/vehicle_parts.data.lua
+msgctxt "vpart_variants"
+msgid "Down"
+msgstr ""
 
 #: data/json/vehicleparts/vehicle_parts.data.lua
 msgid "A small washing machine.  With detergent, water, and some electrical power, you could clean a lot of clothes.  'e'xamine the tile with the washing machine to use it."
@@ -33067,6 +35648,10 @@ msgstr "3インチオードナンスライフル砲(閉栓)"
 msgid "Unfortunately, some responsible killjoy poured concrete in the barrel of this historic cannon to make it safe for display."
 msgstr "心無い責任者が砲身にコンクリートを注ぎ込んでしまったため、この歴史的な大砲は安全な状態で展示されています。"
 
+#: data/json/vehicleparts/vehicle_parts.data.lua
+msgid "An electronic central-locking actuator for a vehicle door, trunk lid, or hood.  Requires a paired car key fob or an electrohack to unlock from outside."
+msgstr ""
+
 #: data/json/vehicleparts/wheel.data.lua
 msgid "wooden wheel mount (steerable)"
 msgstr "木製ホイールハブ(転舵輪)"
@@ -33112,6 +35697,26 @@ msgstr "一輪車ホイール"
 #: data/json/vehicleparts/wheel.data.lua
 msgid "wheelchair wheels"
 msgstr "車椅子ホイール"
+
+#: data/json/vehicleparts/window.data.lua
+msgid "door window"
+msgstr ""
+
+#: data/json/vehicleparts/window.data.lua
+msgid "A sheet of glass fitted into a vehicle door."
+msgstr ""
+
+#: data/json/vehicleparts/window.data.lua
+msgid "strong door window"
+msgstr ""
+
+#: data/json/vehicleparts/window.data.lua
+msgid "A sheet of tempered glass fitted into a vehicle door."
+msgstr ""
+
+#: data/json/vehicleparts/window.data.lua
+msgid "roll-down door window"
+msgstr ""
 
 #: data/json/vehicleparts/windshields.data.lua
 msgid "A sheet of glass that lets you see outside the vehicle."
@@ -33209,6 +35814,38 @@ msgstr "外を見渡せるガラスパネルです。ワイヤーで補強され
 msgid "reinforced windshield"
 msgstr "強化ガラス"
 
+#: data/json/vehicleparts/wood_gasifier.data.lua
+msgid "wood gasifier"
+msgstr ""
+
+#: data/json/vehicleparts/wood_gasifier.data.lua
+msgid "A downdraft wood gasifier reactor with cyclone, cooler, and filter drum.  Load dry wood (70% conversion efficiency, ~14 min warm-up) or charcoal (78% efficiency, ~8 min warm-up), light it from the vehicle menu, and connect it to a gasoline engine using wood gas pipes.  Producer gas cuts engine peak power to roughly 60%."
+msgstr ""
+
+#: data/json/vehicleparts/wood_gasifier.data.lua
+msgid "wood gas pipe"
+msgstr ""
+
+#: data/json/vehicleparts/wood_gasifier.data.lua
+msgid "A steel gas line joining neighboring chassis mounts.  Install a continuous run from a wood gasifier to each gasoline engine that should run on wood gas."
+msgstr ""
+
+#: data/json/vehicleparts/wood_gasifier.data.lua
+msgid "short wood gas pipe"
+msgstr ""
+
+#: data/json/vehicles/airship.data.lua
+msgid "airship"
+msgstr ""
+
+#: data/json/vehicles/airship.data.lua
+msgid "airboat"
+msgstr ""
+
+#: data/json/vehicles/airship.data.lua
+msgid "aircanoe"
+msgstr ""
+
 #: data/json/vehicles/bikes.data.lua
 #: data/mods/Magiclysm/vehicles/bikes.data.lua
 msgid "Bicycle"
@@ -33305,6 +35942,10 @@ msgstr "電動ジェットスキー"
 #: data/json/vehicles/boats.data.lua
 msgid "raft"
 msgstr "いかだ"
+
+#: data/json/vehicles/boats.data.lua
+msgid "inflatable boat"
+msgstr ""
 
 #: data/json/vehicles/boats.data.lua
 msgid "motor boat"
@@ -33543,7 +36184,7 @@ msgstr "ソーラーカー"
 #: data/mods/classic_zombies/vehicles/electric_bike_overrides.data.lua
 #: data/mods/classic_zombies/vehicles/electric_car_overrides.data.lua
 msgid "SUV"
-msgstr "SUV"
+msgstr ""
 
 #: data/json/vehicles/cars.data.lua
 msgid "Electric SUV"
@@ -33667,6 +36308,14 @@ msgstr "貨物トレーラー"
 msgid "DARPA SilentEagle Motorbike"
 msgstr "DARPAサイレントイーグル"
 
+#: data/json/vehicles/custom_vehicles.data.lua
+msgid "Vanguard Pharmaceuticals Armored Car"
+msgstr ""
+
+#: data/json/vehicles/double_decker_rv.data.lua
+msgid "double-decker RV"
+msgstr ""
+
 #: data/json/vehicles/emergency.data.lua
 msgid "Ambulance"
 msgstr "救急車"
@@ -33702,6 +36351,10 @@ msgstr "警察犬輸送車"
 #: data/json/vehicles/emergency.data.lua
 msgid "SWAT Truck"
 msgstr "SWATトラック"
+
+#: data/json/vehicles/emergency.data.lua
+msgid "Old-Style Police Car"
+msgstr ""
 
 #: data/json/vehicles/factional.data.lua
 msgid "Caravaner's Pickup Truck"
@@ -33831,6 +36484,202 @@ msgstr "軍用貨物トラック"
 msgid "cannon"
 msgstr "大砲"
 
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "1.5 L Turbo Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.0 L Turbo Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.4 L Turbo SUV"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.5 L Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.5 L V6 Coupe"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.0 L Twin-Turbo Sports Coupe"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.5 L V6 SUV"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.7 L V6 Sports Coupe"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "5.0 L V8 Sports Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.5 L V6 Sports Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.7 L V6 Sports Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.5 L V6 Luxury Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "1.5 L Turbo Hatchback"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.0 L Turbo Hatchback"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.5 L Coupe"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.7 L V6 Sports Car"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.0 L Twin-Turbo Shooting Brake"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.4 L Turbo Long Shooting Brake"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.5 L V6 Crew Cab Pickup"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.0 L Turbo I4 Hatchback"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.0 L Turbo Diesel I4 Hatchback"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.0 L Turbo I4 Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.3 L Turbo I4 Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.0 L Turbo Diesel I4 Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.0 L Turbo I6 Sports Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.0 L Turbo Diesel I6 Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "4.6 L SOHC V8 Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "4.0 L Twin-Turbo V8 Luxury Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.0 L Turbo Diesel I6 Luxury Sedan"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.3 L Turbo I4 Coupe"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "6.2 L OHV V8 Muscle Coupe"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "6.2 L Supercharged V8 Muscle Coupe"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.0 L Turbo I6 Sports Car"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "6.2 L OHV V8 Sports Car"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "6.2 L Supercharged V8 Sports Car"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.5 L Twin-Turbo V6 SUV"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "4.0 L Twin-Turbo V8 SUV"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.0 L Turbo Diesel I6 SUV"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "6.2 L OHV V8 SUV"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.0 L Turbo I4 Station Wagon"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "2.0 L Turbo Diesel I4 Station Wagon"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "4.6 L SOHC V8 Town Car"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.0 L Turbo I6 Shooting Brake"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "4.0 L Twin-Turbo V8 Shooting Brake"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.5 L Twin-Turbo V6 Pickup"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "6.2 L OHV V8 Pickup"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "3.5 L Twin-Turbo V6 Crew Cab Pickup"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "6.2 L OHV V8 Crew Cab Pickup"
+msgstr ""
+
+#: data/json/vehicles/road_engine_variants.data.lua
+msgid "6.0 L High-Revving V12 Supercar"
+msgstr ""
+
 #: data/json/vehicles/trains.data.lua
 msgid "Passenger Car"
 msgstr "客車"
@@ -33874,6 +36723,10 @@ msgstr "列車の車台"
 #: data/json/vehicles/trucks.data.lua
 msgid "Flatbed Truck"
 msgstr "平床トラック"
+
+#: data/json/vehicles/trucks.data.lua
+msgid "Wood-Gas Pickup Truck"
+msgstr ""
 
 #: data/json/vehicles/trucks.data.lua
 msgid "Extended Bed 4 Seat Pickup Truck"
@@ -34033,5 +36886,10 @@ msgid "empty prototype"
 msgstr "空白原型"
 
 #: data/mods/dda/terrain_transforms.lua
+msgid "You hear a resounding CRACK!"
+msgstr ""
+
+#: data/mods/dda/terrain_transforms.lua
 msgid "You enter the code and door mechanism clicks as it unlocks."
 msgstr "暗証番号を入力すると、カチッと音がしてドアのロックが解除されました。"
+

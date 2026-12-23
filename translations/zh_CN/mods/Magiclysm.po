@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-21 13:24+0800\n"
-"PO-Revision-Date: 2026-12-23 04:10\n"
+"POT-Creation-Date: 2026-12-23 04:59+0000\n"
+"PO-Revision-Date: 2026-12-23 13:33\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -13,8 +13,8 @@ msgstr ""
 "X-Crowdin-Project: cataclysm-cleanwater-bomb\n"
 "X-Crowdin-Project-ID: 962213\n"
 "X-Crowdin-Language: zh-CN\n"
-"X-Crowdin-File: /lang/po/cataclysm-dda.pot\n"
-"X-Crowdin-File-ID: 6\n"
+"X-Crowdin-File: /sources/mods/Magiclysm.pot\n"
+"X-Crowdin-File-ID: 34\n"
 
 #: data/mods/BombasticPerks/perks.data.lua
 #: data/mods/Magiclysm/mutations/mutation_paths/fantasy_species.data.lua
@@ -2114,6 +2114,14 @@ msgstr "一个简单的咒语，向目标位置掷出一道闪电。虽然不像
 msgid "The shaman summons a crocodile!"
 msgstr "蜥蜴人萨满召唤出一只鳄鱼！"
 
+#: data/mods/Magiclysm/Spells/magic_types.data.lua
+msgid "You can't cast any of the spells you know!"
+msgstr ""
+
+#: data/mods/Magiclysm/Spells/magic_types.data.lua
+msgid "You can't cast that spell right now!"
+msgstr ""
+
 #: data/mods/Magiclysm/Spells/magus.data.lua
 msgid "Shadow Field"
 msgstr "暗影结界"
@@ -2411,6 +2419,11 @@ msgstr "一个众所周知的标志性“风暴塑造者”法术，其效果正
 #: data/mods/Magiclysm/Spells/stormshaper.data.lua
 msgid "Air Blast"
 msgstr "空气冲击"
+
+#: data/mods/Magiclysm/Spells/stormshaper.data.lua
+#: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
+msgid "A concentrated puff of air that knocks down a single foe."
+msgstr ""
 
 #: data/mods/Magiclysm/Spells/stormshaper.data.lua
 msgid "Windstrike"
@@ -3425,6 +3438,11 @@ msgid_plural "mana infused blood"
 msgstr[0] "注魔之血"
 
 #: data/mods/Magiclysm/ammunition_types.lua
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "orichalcum arrow"
+msgstr ""
+
+#: data/mods/Magiclysm/ammunition_types.lua
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "alumentum"
 msgid_plural "alumentum"
@@ -3561,7 +3579,7 @@ msgstr "这本书描述让施法等级超出一般水平的不同方法。统御
 #: data/mods/Magiclysm/book_items/items/books.lua
 msgid "ᚲᚨᚲ:ᚲᛟᚹᚨᛏ:ᛗᛁᚠᚱᛁᛚ"
 msgid_plural "ᚲᚨᚲ:ᚲᛟᚹᚨᛏ:ᛗᛁᚠᚱᛁᛚ"
-msgstr[0] "ᚲᚨᚲ:ᚲᛟᚹᚨᛏ:ᛗᛁᚠᚱᛁᛚ"
+msgstr[0] ""
 
 #: data/mods/Magiclysm/book_items/items/books.lua
 msgid "This book is written in a runic language unfamiliar to you.  Fortunately, there are several very detailed pictures that demonstrate the process of forging a sword from an ingot of silvery metal.  You get the impression that this is some sort of textbook for blacksmiths."
@@ -4193,9 +4211,17 @@ msgid_plural "Scrolls of Petrifying Touch"
 msgstr[0] "石化之触卷轴"
 
 #: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
+msgid "Your hands try to transform the body of your enemy into pure stone.  The effect is temporary, but it can deal significant damage."
+msgstr ""
+
+#: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
 msgid "Scroll of Reactive Armor"
 msgid_plural "Scrolls of Reactive Armor"
 msgstr[0] "反应装甲卷轴"
+
+#: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
+msgid "Explode your stone skin to deal massive damage to all enemies around."
+msgstr ""
 
 #: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
 msgid "Scroll of Impalement"
@@ -4474,6 +4500,11 @@ msgstr[0] "闪电束卷轴"
 #: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
 msgid "The go-to spell for many Stormshapers, this iconic spell does just what you expect: you shoot lightning from your fingertips.  However, this lightning is more directed than most lightning, and travels in a line through most non-solid targets."
 msgstr "对于许多风暴塑造者来说，这个标志性法术正如你所期待的那样：你可以从指尖射出闪电。不过这种闪电比其他闪电更有方向性，并以直线穿过大多数非固体目标。"
+
+#: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
+msgid "Scroll of Air Blast"
+msgid_plural "Scrolls of Air Blast"
+msgstr[0] ""
 
 #: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
 msgid "Scroll of Windstrike"
@@ -6822,12 +6853,20 @@ msgid "Select nearby tree"
 msgstr "选择一棵附近的树木"
 
 #: data/mods/Magiclysm/druid_spells.lua
+msgid "You must be near a tree to shape it."
+msgstr ""
+
+#: data/mods/Magiclysm/druid_spells.lua
 msgid "The wood of the tree grows and forms as you cast the spell and when it ends, there is a log lying on the ground, entirely covered in bark but otherwise straight and ready to be used in other projects."
 msgstr "施法之时，树木的木质随之生长塑形。法术结束，一根表皮完整、干体笔直的圆木便会落在地上，可直接用于其他项目。"
 
 #: data/mods/Magiclysm/druid_spells.lua
 msgid "Select natural earth"
 msgstr "选择天然土地"
+
+#: data/mods/Magiclysm/druid_spells.lua
+msgid "You can only call up a spring on natural earth."
+msgstr ""
 
 #: data/mods/Magiclysm/druid_spells.lua
 #: data/mods/Magiclysm/logic/earthshaper_druid.lua
@@ -6859,6 +6898,10 @@ msgid "While outdoors and not underground, the druid can create a profusion of l
 "In <color_yellow>addition to</color> mana, this spell also requires <color_red>hit points</color> to cast and <color_yellow>will fail</color> if you are too injured."
 msgstr "只要身处室外而非地下，德鲁伊就能在自身周围催生万物，令青草破开路面，灌木与花卉萌芽，树木在片刻间长成。\n\n"
 "<color_yellow>除了魔力</color>之外，此法术还需消耗<color_red>生命力</color>才能施放，如果你伤势过重，则施法将会<color_yellow>失败</color>。"
+
+#: data/mods/Magiclysm/druid_spells.lua
+msgid "You must be outside to cast Renewing the Forest."
+msgstr ""
 
 #: data/mods/Magiclysm/druid_spells.lua
 msgid "Shape Wood"
@@ -7672,6 +7715,10 @@ msgid "Illuminatio"
 msgstr "照耀"
 
 #: data/mods/Magiclysm/effects/effects.lua
+msgid "Your body emits a lot of light around you."
+msgstr ""
+
+#: data/mods/Magiclysm/effects/effects.lua
 msgid "Your skin glow like an old lantern.  You feel no discomfort for some reason."
 msgstr "你的皮肤像旧灯笼一样在发光。不过出于某种原因，你没有感到不适。"
 
@@ -8447,6 +8494,79 @@ msgstr "一股温暖的怀抱围绕着你，如同母亲抱着她的孩子一般
 #: data/mods/Magiclysm/effects/shared.lua
 msgid "Your communion with Mother Nature fades."
 msgstr "你同自然之母的联结逐渐消散。"
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Force blade"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "The damage done and light emitted by this sword increase with intelligence and spell level."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Magic armor"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "This magical armor improves with your intelligence and the spell's level."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Storm hammer"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "A magical hammer whose damage increases with the spell."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Icy talons to freeze your enemies."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Feral Aura"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Unleashing the rage within."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Enhanced Feral Aura"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Enhanced Vision"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Looking through your enchanted lens allows you to see farther than ever."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Stormglove"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "A coating of lighting on your hand and lower arm."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Luck Bone"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "The spirits within are giving you their blessing."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantments.lua
+msgid "You recover some mana."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantments.lua
+#: data/mods/Magiclysm/inline_special_vision.lua
+msgid "You see the ley lines of a wielder of magic."
+msgstr ""
 
 #: data/mods/Magiclysm/factions.lua
 msgid "The Ancient Ones"
@@ -9326,6 +9446,11 @@ msgstr[0] "力之瓶"
 #: data/mods/Magiclysm/generic_items/items/ethereal_items.lua
 msgid "A three-liter container made out of transparent force.  Can be used to store liquids."
 msgstr "一个用透明魔法力量构成的三公升容器。可以用来储存液体。"
+
+#: data/mods/Magiclysm/generic_items/items/ethereal_items.lua
+msgid "earthshaper map"
+msgid_plural "earthshaper maps"
+msgstr[0] ""
 
 #: data/mods/Magiclysm/generic_items/items/furniture.lua
 msgid "A tall, homemade candelabra that holds multiple everburning torches.  You could set it up somewhere to kindle the torches and provide light."
@@ -10578,8 +10703,8 @@ msgstr[0] "小型灵木鹿角虫球"
 msgid "A small ball made of wildwood.  A narrative relief of a stag beetle dancing wraps the ball.  A soft chittering noise can be heard from it."
 msgstr "一枚灵木制成的小球，球体环绕着一圈叙事浮雕，描绘着一只翩翩起舞的鹿角虫，从中还能听见轻柔的虫鸣。"
 
-#, lua-format
 #: data/mods/Magiclysm/inherited_items/items/druid_items.lua
+#, lua-format
 msgid "The %s surges in size.  It shudders and rolls around as the relief begins to move on its own."
 msgstr "%s 的体型猛然暴涨，它不住地颤抖翻滚，其上的浮雕也开始自行蠕动。"
 
@@ -11013,6 +11138,15 @@ msgstr[0] "泛灵师献祭短刀"
 #: data/mods/Magiclysm/inherited_items/items/enchanted_melee.lua
 msgid "A steel ritual knife used by Animists to draw blood for summoning.  Their school rune is embedded in the crossguard."
 msgstr "一把仪式用钢刀，泛灵师用它来放血进行召唤。剑格上面镶嵌着一个泛灵师符文。"
+
+#: data/mods/Magiclysm/inherited_items/items/enchanted_melee.lua
+msgid "Hy-Brasilian khanjar"
+msgid_plural "Hy-Brasilian khanjars"
+msgstr[0] ""
+
+#: data/mods/Magiclysm/inherited_items/items/enchanted_melee.lua
+msgid "An ornate curved blade made of glassteel covered in intricate looping designs that refract light.  These are the ceremonial daggers of the Hy-Brasil honor guard."
+msgstr ""
 
 #: data/mods/Magiclysm/inherited_items/items/enchanted_misc.lua
 msgid "skeleton key of opening"
@@ -11527,6 +11661,15 @@ msgid "Your shovel transforms into a hammer!"
 msgstr "你的铲子变成锤子了！"
 
 #: data/mods/Magiclysm/inherited_items/items/ethereal_items.lua
+msgid "druid antiseptic"
+msgid_plural "druid antiseptic"
+msgstr[0] ""
+
+#: data/mods/Magiclysm/inherited_items/items/ethereal_items.lua
+msgid "A magical disinfectant.  You should never actually see this."
+msgstr ""
+
+#: data/mods/Magiclysm/inherited_items/items/ethereal_items.lua
 msgid "aetherspeaker (speaking)"
 msgid_plural "aetherspeakers (speaking)"
 msgstr[0] "以太对讲机（对讲）"
@@ -11671,6 +11814,10 @@ msgid_plural "Magic Circles Rank 1"
 msgstr[0] "魔法阵等级1"
 
 #: data/mods/Magiclysm/inherited_items/items/tools.lua
+msgid "This is the pseudo-tool provided by having a nearby magic circle.  You shouldn't see this as an individual item."
+msgstr ""
+
+#: data/mods/Magiclysm/inherited_items/items/tools.lua
 msgid "Magic Circle Rank 2"
 msgid_plural "Magic Circles Rank 2"
 msgstr[0] "魔法阵等级2"
@@ -11709,8 +11856,16 @@ msgid "This weapon measures about 3 feet in length and is fletched like an arrow
 msgstr "这根大约有3英尺（约90厘米）长的标枪上像箭一样安装了尾翼，提高了命中率。它的尖端有个看上去很邪恶的倒钩，能够导致大量出血。"
 
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
+msgid "copper infusion bracelet"
+msgstr ""
+
+#: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "This bracelet has runes engraved on it.  You sense a faint air of mysticism when you look at it.  It would be useful for imbuing mana into material."
 msgstr "这个手镯上刻着符文。当你看着它的时候，你会感觉到一种神秘的微弱气息。它将有助于将魔力灌注到物质中。"
+
+#: data/mods/Magiclysm/items/alchemy_items.data.lua
+msgid "silver infusion bracelet"
+msgstr ""
 
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "potion starter"
@@ -11729,6 +11884,10 @@ msgstr[0] "强效基础药剂"
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "Pure ethanol saturated with magical energy.  The sheer power concentrated within causes the surface of the potion to ripple continuously."
 msgstr "充满魔法能量的纯净乙醇。聚集在其中的魔力使药剂表面不断地波动起伏。"
+
+#: data/mods/Magiclysm/items/alchemy_items.data.lua
+msgid "large adrenal gland"
+msgstr ""
 
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "An organ located above the kidneys responsible for secretion of adrenaline, cortisol, and aldosterone.  This one is huge, whether by nature or mutation."
@@ -11765,32 +11924,64 @@ msgid "An arrow composed of a sliver of orichalcum.  The arrow has a mysterious 
 msgstr "由山铜制成的箭，正发出神秘的光芒。射击后有很大概率可以保持完好，但是只能从神弓伊奇巴尔上射出。"
 
 #: data/mods/Magiclysm/items/archery.data.lua
+msgid "tangler arrow"
+msgstr ""
+
+#: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a druid rune in the arrowhead.  It unleashes a storm of entangling vegetation when it strikes."
 msgstr "箭头中嵌有德鲁伊符文碎片的箭矢。命中目标时，它会释放出一阵疯长的缠绕草木。"
+
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "thunderclap arrow"
+msgstr ""
 
 #: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a stormshaper rune in the arrowhead.  It trails lightning and explodes with a crash of thunder."
 msgstr "一支箭，箭头嵌有风暴塑造者符文碎片。飞行时拖曳雷光尾迹，命中时在雷光震响中炸裂。"
 
 #: data/mods/Magiclysm/items/archery.data.lua
+msgid "avalanche arrow"
+msgstr ""
+
+#: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a earthshaper rune in the arrowhead.  It hits the target with the force of an avalanche."
 msgstr "箭头中嵌有塑地者符文碎片的箭矢。它会以山崩之力冲击目标。"
+
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "fireball arrow"
+msgstr ""
 
 #: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a kelvinist rune in the arrowhead.  It explodes into a firestorm."
 msgstr "一支箭，其箭头上有炽霜法师的符文碎片。在发射后爆炸并形成火焰风暴。"
 
 #: data/mods/Magiclysm/items/archery.data.lua
+msgid "visceral arrow"
+msgstr ""
+
+#: data/mods/Magiclysm/items/archery.data.lua
 msgid "A disturbing bone arrow with a fragment of a biomancer rune in the arrowhead.  It showers its target in acid."
 msgstr "一根令人不安的骨箭，箭头中嵌有生化术士符文的碎片。它会向目标泼洒酸液。"
+
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "sparking arrow"
+msgstr ""
 
 #: data/mods/Magiclysm/items/archery.data.lua
 msgid "A metallic arrow with a fragment of a technomancer rune in the arrowhead.  It destroys electronic targets."
 msgstr "一支金属箭，其箭头上有科技法师的符文碎片。用来摧毁电子目标。"
 
 #: data/mods/Magiclysm/items/archery.data.lua
+msgid "gravity arrow"
+msgstr ""
+
+#: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a magus rune in the arrowhead.  It reverses flight briefly after striking its target and then hits another one."
 msgstr "其箭头上有魔法符文的碎片。击中目标后，这只箭矢会在短时间内向反方向飞行，从而击中另一个目标。"
+
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "enervating arrow"
+msgstr ""
 
 #: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of an animist rune in the arrowhead.  It unleashes a cloud of enervating gas."
@@ -11829,12 +12020,28 @@ msgid_plural "pairs of demon chitin arm guards"
 msgstr[0] "恶魔甲壳护臂"
 
 #: data/mods/Magiclysm/items/armor.data.lua
+msgid "demonous chitin scale mail suit"
+msgstr ""
+
+#: data/mods/Magiclysm/items/armor.data.lua
 msgid "A full body suit of chitin sections overlapping with each other, secured to a leather backing.  The odd irregular shapes make full coverage impossible, but at least it's made with a strong chitin.  Seems to be made more out of desperation than anything, and would benefit greatly from some underlying armor."
 msgstr "一件全身甲，由相互交叠的甲壳片固定在皮革衬底上制成。奇特而不规则的形状使其无法提供全面防护，但好在甲壳本身足够坚固。与其说是精心制作，不如说是绝望下的产物，若能搭配内衬护甲，防护效果将大为改善。"
 
 #: data/mods/Magiclysm/items/armor.data.lua
+msgid "demon chitin armor"
+msgstr ""
+
+#: data/mods/Magiclysm/items/armor.data.lua
+msgid "demonous chitin scale mail hood"
+msgstr ""
+
+#: data/mods/Magiclysm/items/armor.data.lua
 msgid "Chitin sections overlapping with each other secured to a leather backing in the shape of a hood.  The odd irregular shapes make full coverage impossible, but at least it's made with a strong chitin.  Seems to be made more out of desperation than anything, and would benefit greatly from some underlying armor."
 msgstr "由相互交叠的甲壳片固定在皮革衬底上，塑造成兜帽的形状。奇特而不规则的形状使其无法提供全面防护，但好在甲壳本身足够坚固。与其说是精心制作，不如说是绝望下的产物，若能搭配内衬护甲，防护效果将大为改善。"
+
+#: data/mods/Magiclysm/items/armor.data.lua
+msgid "demon chitin helmet"
+msgstr ""
 
 #: data/mods/Magiclysm/items/armor.data.lua
 msgid "demonous chitin scale mail gauntlets (pair)"
@@ -11969,12 +12176,24 @@ msgid "A helmet made from incredibly durable black dragonscale, held together wi
 msgstr "一顶用黑龙鳞与黑龙皮制成的头盔，全覆面设计，面罩已经被升起。"
 
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
+msgid "black dragonhide helmet"
+msgstr ""
+
+#: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A helmet made from very durable black dragonhide.  It protects your head well, but doesn't cover your face."
 msgstr "一顶用黑龙皮制成的头盔，提供出色的头部防护，又不会遮挡面部。"
 
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
+msgid "black dragonscale armor"
+msgstr ""
+
+#: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A full suit of incredibly durable black dragon scale mail.  It comes with all the accoutrements that cover your torso, legs, and arms, with the benefit of being very light and flexible."
 msgstr "全套黑龙鳞甲，部件覆盖躯干、腿、手臂，轻便且灵活。"
+
+#: data/mods/Magiclysm/items/black_dragon_items.data.lua
+msgid "black dragonhide armor"
+msgstr ""
 
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A full suit of very durable black dragonhide armor.  It comes with all the accoutrements that cover your torso, legs, and arms, with the benefit of being very light and flexible."
@@ -12033,6 +12252,10 @@ msgstr "特大码的全套黑龙鳞甲，部件覆盖躯干、腿、手臂，能
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A massive full suit of very durable black dragonhide armor.  It comes with all the accoutrements that cover your torso, legs, and arms; sized to fit even the strangest of bodies."
 msgstr "特大码的全套黑龙皮甲，部件覆盖躯干、腿、手臂，能容下各种变异肢体。"
+
+#: data/mods/Magiclysm/items/black_dragon_items.data.lua
+msgid "dragonhide backpack"
+msgstr ""
 
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A custom-built backpack.  Made of very durable dragon leather and carefully crafted to hold as much stuff as possible."
@@ -12403,16 +12626,32 @@ msgid "You feel a surge of power as the syringe deposits the sludge inside your 
 msgstr "随着针筒将强化浆注入你的体内你感觉到一股力量在涌动。"
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "owlbear egg"
+msgstr ""
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "This egg laid by an owlbear seems almost indistinguishable from a large rock until you touch it and can feel the warm glow of potential life energy from within.  It's hard to believe that an owlbear could grow so quickly from something so small.  Perhaps you could carefully crack it open to get at the liquid golden goodness inside."
 msgstr "这是一个由枭熊产下的蛋，在你触摸到它之前，似乎与一块石头没有什么区别，你可以从里面感受到温暖的生命力。很难相信一只枭熊能从在小的东西中迅速成长。也许你可以小心地把打开它，以得到里面金黄色的蛋液。"
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "aenorhi egg"
+msgstr ""
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "A large egg laid by an aenor.  You could feed a lot of people with this."
 msgstr "一枚由艾诺尔产下的大蛋。这一枚蛋足以喂饱很多人。"
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "owlbear egg yolk"
+msgstr ""
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "The liquid innards of an owlbear egg.  Good eating."
 msgstr "枭熊蛋里的蛋液。很美味。"
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "hairball"
+msgstr ""
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "A big, ugly ball of animal spit and licked-off hairs.  Don't swallow it."
@@ -12426,6 +12665,10 @@ msgstr[0] "龙肉"
 #: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "The meat from a slain dragon.  It does not seem to respond to cooking the same way as other meat, making it obvious that it still retains some magical properties."
 msgstr "龙肉，对烹饪的反应与其他肉截然不同，显然还残留着一些魔法性质。"
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "scream mushroom"
+msgstr ""
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "The mushrooms harvested from a dead shrieker.  Could be used in potions."
@@ -12489,8 +12732,8 @@ msgstr[0] "灵木织者幼体"
 msgid "This weaver is immature, it needs to be fed with awakened water to grow.  It attentively observes its surroundings."
 msgstr "这个织造者尚未成熟，需要以觉醒之水喂养方能成长。它正专注地观察着周遭。"
 
-#, lua-format
 #: data/mods/Magiclysm/items/druid_items.data.lua
+#, lua-format
 msgid "The %s matures.  Another pair of legs sharpen into blades for cutting fabric.  It still has some room to grow."
 msgstr "%s 成熟了。又一对腿锐化为切割织物的刀刃。它还有继续成长的空间。"
 
@@ -12891,6 +13134,10 @@ msgid "A well-made pair of old-fashioned pants, made of silvery iridescent mater
 msgstr "一条制作精良样式古典的宽松马裤，由银光闪闪色彩斑斓的毛纱制成。舒适，但没有口袋。当你看着它时，它会闪闪发光。由群勃龙毛纱制成，它有时隐约地映射出在这里事物，有时则不是。这件上有个特别的海盗的标志，闪烁着迷人的光芒。"
 
 #: data/mods/Magiclysm/items/enchanted_clothes.data.lua
+msgid "parabolan wool blouse"
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_clothes.data.lua
 msgid "A loose silvery iridescent blouse in a style most often associated with pirates and renfaires.  It shimmers as you look at it.  Made of parabolan wool, it sometimes dimly shows reflections of things here and not."
 msgstr "一件色彩斑斓的宽松上衣，通常与海盗和文艺复兴节联系在一起。当你看着它时，它会闪闪发光。由群勃龙毛纱制成，它有时隐约地映射出在这里事物，有时则不是。"
 
@@ -12904,12 +13151,24 @@ msgid "A well-made pair of old-fashioned pants, made of silvery iridescent mater
 msgstr "一条制作精良样式古典的宽松马裤，由色彩斑斓的毛纱制成。舒适，但没有口袋。当你看着它时，它会闪闪发光。由群勃龙毛纱制成，它有时隐约地映射出在这里事物，有时则不是。"
 
 #: data/mods/Magiclysm/items/enchanted_clothes.data.lua
+msgid "parabolan wool gambeson"
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_clothes.data.lua
 msgid "A padded greatcoat assembled by quilting rarely available iridescent wool that was intended as standalone armor, this is half the thickness of a historical gambeson due to the quality of its material.  Famed for its resistance to arrows in olden times, one might wonder how effective it might be against modern projectiles."
 msgstr "一件由珍稀虹彩羊毛绗缝而成的加厚大衣，其设计本意是作为独立护甲。由于材质上乘，它的厚度仅有传统布面甲的一半。它在古代以抵御箭矢而闻名，不知对现代的抛射物效果如何。"
 
 #: data/mods/Magiclysm/items/enchanted_clothes.data.lua
+msgid "thin-sleeved parabolan wool gambeson"
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_clothes.data.lua
 msgid "A thick iridescent wool greatcoat famed for its resistance to arrows in olden times.  Compared to conventional wool, this is much lighter and less warm.  The sleeves are a lot thinner for flexibility and it drapes below your legs, providing additional protection there."
 msgstr "一件厚实的虹彩羊毛大衣，在古代以抵御箭矢而闻名。与传统羊毛相比，它要轻便许多，也没那么保暖。为了保证灵活性，衣袖做得非常纤薄，衣摆则垂于腿后，提供额外的防护。"
+
+#: data/mods/Magiclysm/items/enchanted_clothes.data.lua
+msgid "sleeveless parabolan wool gambeson"
+msgstr ""
 
 #: data/mods/Magiclysm/items/enchanted_clothes.data.lua
 msgid "A thick iridescent wool surcoat famed for its resistance to arrows in the olden times.  Compared to conventional wool, this is much lighter and less warm.  It drapes below your legs, providing additional protection there, and it lacks sleeves entirely."
@@ -13068,8 +13327,39 @@ msgid "This is a small glass box that contains a spider that diligently works da
 msgstr "这是一个装着一只蜘蛛的小玻璃盒。这只蜘蛛日以继夜地产出丝线并储存起来，你打开盒子便可以收集。"
 
 #: data/mods/Magiclysm/items/enchanted_misc.data.lua
+msgid "91/30 Boreal clip"
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_misc.data.lua
 msgid "A tiny piece of grooved metal designed to allow a shooter to quickly load a bolt-action rifle."
 msgstr "一种带凹槽的小金属片，用来让射手快速为栓动步枪装弹。"
+
+#: data/mods/Magiclysm/items/enchanted_necklaces.data.lua
+msgid "periapt of health"
+msgid_plural "periapts of health"
+msgstr[0] ""
+
+#: data/mods/Magiclysm/items/enchanted_necklaces.data.lua
+msgid "Previously a common means of displaying wealth through overpriced miscellany, these have now become invaluable after the Cataclysm, where even a single illness could severely endanger your life.  Does nothing against poison, and may not work on more esoteric diseases."
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_necklaces.data.lua
+msgid "periapt of proof against poison"
+msgid_plural "periapts of proof against poison"
+msgstr[0] ""
+
+#: data/mods/Magiclysm/items/enchanted_necklaces.data.lua
+msgid "Useful in both the medieval era for traditional poisons and the modern day for allergies.  Does nothing against disease, and may not work on more esoteric poisons."
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_necklaces.data.lua
+msgid "periapt of wound closure"
+msgid_plural "periapts of wound closure"
+msgstr[0] ""
+
+#: data/mods/Magiclysm/items/enchanted_necklaces.data.lua
+msgid "Standard issue at emergency rooms across the country, this is an item that grants preternatural skill at bandaging and disinfecting wounds.  Still takes some basic skill to use with maximum efficacy."
+msgstr ""
 
 #: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 msgid "M47A1 Techno-Medusa"
@@ -13090,6 +13380,10 @@ msgid "These beautifully-made enchanted flintlock pistols were specially made fo
 msgstr "一把制作精良的附魔燧发手枪，专门为海军卫队的年轻贵族子弟制造。它们作为家族珍宝传承至今，因为它们的魔法属性，它们仍然能用来作战。"
 
 #: data/mods/Magiclysm/items/enchanted_ranged.data.lua
+msgid "gunblade"
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 msgid "Constructed similarly to a falcata, this forward-sloping blade has a short-barrel pump shotgun attached to the blade's spine for finishing blows or a first strike."
 msgstr "它的结构类似于一把伊比利亚短剑，这把向前倾斜的短刀上有一把短筒泵动式霰弹枪，连接在刀背上，以终结对手或先发打击。"
 
@@ -13101,6 +13395,10 @@ msgstr[0] "莫辛纳甘 1891/30 \"北寒\"步枪"
 #: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 msgid "A modernized version of the Mosin-Nagant 1891/30 by Cannith Industries, chambered in 7.62x51 NATO.  The barrel is enchanted to give bullets a minor freezing property."
 msgstr "一把由坎尼斯工业公司改进的现代版莫辛纳甘1891/30步枪，使用7.62x51 NATO弹。枪管被施了魔法，子弹具有轻微的冰冻特性。"
+
+#: data/mods/Magiclysm/items/enchanted_ranged.data.lua
+msgid "sharpened bone"
+msgstr ""
 
 #: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 msgid "A sharp bone, you wonder why someone had the trouble to make this."
@@ -13444,6 +13742,10 @@ msgid "A golden ring that greatly reduces your need to eat, drink, or sleep whil
 msgstr "一枚金戒指，佩戴时可大幅减少你对食物、水分和睡眠的需求。然而，它无法消除饥饿感，并且需要连续佩戴一整天后才能生效。"
 
 #: data/mods/Magiclysm/items/enchanted_unarmed.data.lua
+msgid "flaming fist"
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_unarmed.data.lua
 msgid "A heavy metal guard that covers the fist and increases striking power, with stout padding underneath to protect the wearers hand.  It has been enchanted to emit dark magical flames that only harm enemies."
 msgstr "一只沉重的金属护手，套在拳头上可以增加打击力度，下方增加了结实的衬垫保护穿戴者的手不受伤害。这只拳套被附过魔，发出只会伤害敌人的黑暗魔法火焰。"
 
@@ -13547,8 +13849,16 @@ msgid "This is a wicked spear/halberd hybrid entirely created of bone."
 msgstr "这是一柄邪恶的长矛，完全是由骨头组成的。"
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "Woodbow"
+msgstr ""
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A magically conjured ornate recurve bow of solid flexible wood.  A matching conjured wooden arrow appears when you draw the string back for firing."
 msgstr "一把魔法生成的华丽反曲弓。由结实而有弹性的木料制成，拉开弓弦就会自动生成一只箭。"
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "Woodquiver"
+msgstr ""
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A magically conjured quiver, marvelously light and easy to wear despite the arrows it holds."
@@ -13559,8 +13869,16 @@ msgid "A magically conjured quiver, marvelously light and easy to wear despite t
 msgstr "一个用魔法召唤出来的箭筒，虽然里面装着箭，但却出奇的轻巧，而且佩戴方便。这是你通过精通法术创造出来的增强版。"
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "nature's arrow"
+msgstr ""
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A magically conjured arrow made of twisted wood."
 msgstr "一支扭曲木头组成的魔法箭。"
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "twisted wooden arrow"
+msgstr ""
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A arrow that looks more like it was grown than carved.  Despite that, it flies straight and true.  It explodes into a mass of entangling vegetation when it hits its target."
@@ -13664,6 +13982,10 @@ msgstr[0] "极光外壳"
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A sturdy shell that wraps your body, granting a sturdy defense."
 msgstr "一件结实的外壳紧紧包裹着你的身体，提供了坚固的防护。"
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "ethereal pocket"
+msgstr ""
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A small ethereal pocket located under your left arm.  You can store your potions here, but it seems it has no real limitations."
@@ -13786,6 +14108,10 @@ msgid "Parabolan wool yarn; could be used to knit iridescent wool clothing."
 msgstr "群勃龙毛纱；可用于编织色彩斑斓的毛线服装。"
 
 #: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
+msgid "philosopher's flower"
+msgstr ""
+
+#: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
 msgid "A fractal corolla winds inward in mathematical harmony, reflecting beauty in its ideal form."
 msgstr "一个分形的花冠在数学的和谐中向内蜿蜒，反映了其理想形式的美。"
 
@@ -13826,12 +14152,24 @@ msgid "Stalks cut from a golden reed.  They have a strong, spiced aroma."
 msgstr "从金芦苇上剪下的茎秆，具有强烈的香料味。"
 
 #: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
+msgid "wood barnacle"
+msgstr ""
+
+#: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
 msgid "Heavy wooden shells surrounding a diminutive white fruit."
 msgstr "沉重的木质外壳，包裹着一个微小的白色果仁。"
 
 #: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
+msgid "dragonail"
+msgstr ""
+
+#: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
 msgid "Knife sharp thorns from a dragonail bush.  Eating them raw would be a dangerous challenge."
 msgstr "来自龙尾丛的荆棘，像刀一样锋利。生吃它们将是一个危险的挑战。"
+
+#: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
+msgid "moly tuber"
+msgstr ""
 
 #: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
 msgid "The black root of a moly plant, extracted from the ground through great effort.  Rumored to grant protection to those who consume it."
@@ -13912,6 +14250,10 @@ msgstr "你的龙族黑鳞薄如蝉翼，却坚逾钛金，甚至能抵御小型
 #: data/mods/Magiclysm/items/mana_crystals.data.lua
 msgid "Some crystallized mana.  This can be reloaded into rechargeable mana crystals, but can never be unloaded."
 msgstr "一些结晶化的魔力。能被装进可复装的魔力水晶，但无法再抽取出来。"
+
+#: data/mods/Magiclysm/items/mana_crystals.data.lua
+msgid "small mana crystal"
+msgstr ""
 
 #: data/mods/Magiclysm/items/mana_crystals.data.lua
 msgid "This is a small mana crystal specifically designed to be attached to wand tips."
@@ -14146,6 +14488,230 @@ msgstr "一把注入了魔力的多花黄精果。它能恢复你的魔力。"
 msgid "bulette plating"
 msgstr "鲨蜥兽骨板"
 
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "As you intone the final words of the spell, you wait for the change, but nothing happens.  You must need more practice."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "You intone the final words of the spell, but without the proper conditions being fulfilled it has no effect."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "You do not have enough mana to fuel your searing footsteps!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Grab Item"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Pick up an item and pull it to you"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Pull Creature"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Target a creature and pull it toward you"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "As you make the gestures and recite the incantation, a brief glow fills your surroundings."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "You shout out the word of recall and suddenly you are somewhere else."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Your ley lines flare up!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "The air around you suddenly shimmers with a lambent glow."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "As you complete the incantation, your mana-leech shackle becomes loose and inert.  It won't stop you from casting spells anymore."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "You are not wearing a mana-leech shackle, so this spell wouldn't do anything for you."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Your whole body pulses in time with the raging storm."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "The beetles come swiftly, bearing some mushrooms."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "You feel an insane pain, as your soul is pulled off, out of your body.  Second later, your mind were pulled somewhere else, in the place you visit before."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Your bond with the stag beetle fades.  Another can answer the call now."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "The stag beetle arrives, it is massive and powerful.  It can be used to carry you and your belongings so long as you have a wildwood rune and the skill to ride it."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "The wildwood beetle makes its call.  You feel something large coming, and it is coming fast."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "The wildwood beetle makes its call, but only some small beetles respond.  They'll bring you a small gift."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Call stag beetle for riding"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Call a stag beetle for riding.  Will respond if you haven't called for one in awhile."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Call beetles for foraging"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Call local beetles to forage hidden areas around you."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "Without a direct connection to the living earth, the spell fails."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "As you break your connection to the living earth, your magical senses fade away."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You must be on the living earth to use Earth Gate."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "Select nearby earth to gate to."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You sink into the earth and re-emerge nearby."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You must select a patch of earth to transport to."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You must be on the ground to raise the granite aegis."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "Select diggable ground."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "The magic simply does not take hold.  The item cannot be repaired, even with sorcery."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "As you complete the spell, the earth parts beneath you and you sink down into the stone."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "As you nearly complete the spell, you stop in your tracks.  There's something odd about the ground below you, and sinking into it would be too dangerous."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You must be standing on the living earth to sink into the stone!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "As you recite the words of release, you feel yourself rising until you stand in the clear air once again."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "Part of your body and soul were divorced."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "With an internal twist, you're suddenly back on the island."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "You briefly see the familiar sights of the floating island before you feel a wrenching sensation and you're suddenly back on the surface.  Whatever powers have put you in this situation must not be happy with you trying to circumvent the rules."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "As you come out of the darkness and the cold and see the surface, you feel a sudden wrenching sensation.  Pain washes over your entire body as your vision goes red, and the air burns as you take in a ragged breath.  The powers behind your situation are not happy at your attempt to circumvent their rules."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "You gain a sudden burst of speed!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "Burning your soul before it healed only resulted in some damage to your body."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/forge_and_item_auras.lua
+msgid "MANUALLY FINDING THE FORGE AS A FALLBACK (PRESS SPACE)."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/forge_and_item_auras.lua
+msgid "As you recite the incantation the scroll burns away in your hands.  And in the blink of an eye you are suddenly somewhere else."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/forge_and_item_auras.lua
+msgid "You need to be able to see, read, and speak to recite the incantation."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/forge_and_item_auras.lua
+msgid "As you recite the incantation the runes on the scroll begin to shift.  And in the blink of an eye you are suddenly somewhere else."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "Your wings carry you upward."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "You cannot fly up with a ceiling above you!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "As you approach civilization, your spell fades."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "As you leave the water, your spell fades."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "You must be standing on water to cast Water Strider's Walk"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/shapeshift_and_species.lua
+msgid "Your body fills with demonic power!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/shapeshift_and_species.lua
+msgid "You are already enormous--the spell cannot make you any larger!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/shapeshift_and_species.lua
+msgid "It wasn't easy being green."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/shapeshift_and_species.lua
+msgid "Your ravenfolk traits have been updated."
+msgstr ""
+
 #: data/mods/Magiclysm/materials.lua
 msgid "Arcane Skin"
 msgstr "奥术皮肤"
@@ -14260,8 +14826,16 @@ msgid "You are unseen in between of the sand that cover you."
 msgstr "躲藏在沙子中间来不被发现。"
 
 #: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
+msgid "acid resistance aura"
+msgstr ""
+
+#: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
 msgid "An all-encompassing, invisible layer of protection against acid."
 msgstr "一个覆盖全身的肉眼无法看见的防酸光环。"
+
+#: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
+msgid "greater acid resistance aura"
+msgstr ""
 
 #: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
 msgid "aura of repelling arc"
@@ -14271,6 +14845,10 @@ msgstr[0] "电弧光环"
 #: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
 msgid "An invisible aura that strikes melee attackers with arcs of electricity."
 msgstr "一个肉眼无法看见的能向近战攻击你的敌人放出电弧的光环。"
+
+#: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
+msgid "impact sling"
+msgstr ""
 
 #: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
 msgid "A leather sling, quivering with energy when in your palm to the point of almost tearing.  A pebble appears when you begin spinning it."
@@ -14307,9 +14885,9 @@ msgstr[0] "蔓生怪"
 msgid "This giant plant mess is one of the oldest magic species in the world.  They were very rare before the Cataclysm, but their population has since dramatically increased."
 msgstr "这种巨大的植物是世界上最古老的魔法物种之一。在大灾变之前，它们非常罕见，但自那以后它们的数量已经急剧增加。"
 
-#, lua-format
 #: data/mods/Magiclysm/migration_and_obsoletion/monsters.data.lua
 #: data/mods/Magiclysm/monsters/monsters.data.lua
+#, lua-format
 msgid "The %s dissolves."
 msgstr "%s 融化消失了。"
 
@@ -14477,6 +15055,10 @@ msgstr "<trait_name:perk_caster_level_up_druid>：“<trait_description:perk_cas
 msgid "<trait_name:perk_caster_level_up_biomancer>: \"<trait_description:perk_caster_level_up_biomancer>\""
 msgstr "<trait_name:perk_caster_level_up_biomancer>：“<trait_description:perk_caster_level_up_biomancer>”"
 
+#: data/mods/Magiclysm/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Gain [<trait_name:perk_portal_storm_mutator_mana>]"
+msgstr ""
+
 #: data/mods/Magiclysm/mod_interactions/bombastic_perks/perks.data.lua
 msgid "School Focus: Animist"
 msgstr "深耕：泛灵师"
@@ -14512,6 +15094,10 @@ msgstr "深耕：德鲁伊"
 #: data/mods/Magiclysm/mod_interactions/bombastic_perks/perks.data.lua
 msgid "School Focus: Biomancer"
 msgstr "深耕：生化术士"
+
+#: data/mods/Magiclysm/mod_interactions/bombastic_perks/perks.data.lua
+msgid "Stormwrought: Mana-Touched"
+msgstr ""
 
 #: data/mods/Magiclysm/mod_interactions/defense_mode/species.lua
 #: data/mods/Magiclysm/species.lua
@@ -14660,13 +15246,13 @@ msgstr "%1$s试图啃咬你的%2$s，但被你的护甲弹开了。"
 msgid "%1$s tries to bite <npcname>, but glances off their armor."
 msgstr "%1$s试图啃咬，但被<npcname>的护甲弹开了。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/demon_spider.data.lua
+#, lua-format
 msgid "%s tries to sink its fangs into you, but you dodge!"
 msgstr "%s试图用毒牙咬你，但被你躲开了！"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/demon_spider.data.lua
+#, lua-format
 msgid "%s tries to sink its fangs into <npcname>, but they dodge!"
 msgstr "%s试图用毒牙咬<npcname>，但被躲开了！"
 
@@ -14686,13 +15272,13 @@ msgstr "%1$s朝你呕出黑色灵液，但什么也没发生！"
 msgid "%1$s vomits black ichor at <npcname>, but nothing happens!"
 msgstr "%1$s朝<npcname>呕出黑色灵液，但什么也没发生！"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/demon_spider.data.lua
+#, lua-format
 msgid "%s vomits black ichor!  You avoid it!"
 msgstr "%s呕出黑色灵液！你避开了！"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/demon_spider.data.lua
+#, lua-format
 msgid "%s vomits black ichor but <npcname> avoids it!"
 msgstr "%s呕出黑色灵液，但<npcname>避开了！"
 
@@ -14726,14 +15312,14 @@ msgstr[0] "艾诺伦"
 msgid "Graceful and resembling herons but stretched to the size of a horse, the aenóren (\"white-striders\" in Brocéliandean) were domesticated by the elves millennia ago.  While not useful as draft beasts, they retained popularity as courier or racing mounts due to their speed, at least until the invention of automobiles."
 msgstr "艾诺伦（在布罗塞利安语中意为“白行者”）体态优雅，形似苍鹭，体型却有马匹般大小，于数千年前被精灵所驯养。它们不适于充当役兽，但凭借其惊人速度，一直都是备受青睐的信使或竞赛坐骑，至少在汽车发明前是如此。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/domestic.data.lua
+#, lua-format
 msgid "The %s seems to like you!  It trills a few notes and lowers its head, allowing you to pet it."
 msgstr "这只%s似乎很喜欢你！它发出了几声颤音，并低下头让你抚摸。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/domestic.data.lua
 #: data/mods/Megafauna/monsters/mf_predators.data.lua
+#, lua-format
 msgid "The %s bows to you, clicking its beak while you pat their massive head."
 msgstr "这只%s向你鞠躬，在你轻拍它巨大的头时，它的喙发出了咔哒声。"
 
@@ -14952,15 +15538,15 @@ msgstr "%1$s扑向你的%2$s，但它的牙齿被护甲弹开了。"
 msgid "%1$s's lunges at <npcname>, but its teeth glance off their armor."
 msgstr "%1$s扑向<npcname>，但它的牙齿被护甲弹开了。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/feral_fantasy_species.data.lua
 #: data/mods/Magiclysm/monsters/zombified_fantasy_species.data.lua
+#, lua-format
 msgid "%s lunges forward to bite you, but you dodge!"
 msgstr "%s冲上前试图咬你，但你躲开了！"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/feral_fantasy_species.data.lua
 #: data/mods/Magiclysm/monsters/zombified_fantasy_species.data.lua
+#, lua-format
 msgid "%s lunges forward to bite <npcname>, but they dodge!"
 msgstr "%s冲上前试图咬<npcname>，但你躲开了！"
 
@@ -15517,8 +16103,8 @@ msgstr[0] "座狼"
 msgid "An enormous wolf, a meter and a half high at the shoulder, as large as a young horse.  Tamed wargs were common as pets before the Cataclysm, but this one looks anything but tame."
 msgstr "一头巨大的狼，肩高一米半，和马驹一般大。在大灾变之前，被驯服的座狼是很常见的宠物，但这只看起来一点也不驯服。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/goblin.data.lua
+#, lua-format
 msgid "The %s approaches you, acknowledging your ancient bond, and eats the meat you offer."
 msgstr "这只%s回应了你们之间古老的羁绊，走上前来，吃掉了你献上的肉。"
 
@@ -15773,8 +16359,8 @@ msgstr[0] "守望者灵魂"
 msgid "A summoned watcher spirit, translucent and barely visible.  It gazes all around itself."
 msgstr "一个被召唤的守望者的灵魂，半透明的，几乎看不见。它凝视着周围的一切。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/mics.data.lua
+#, lua-format
 msgid "The %s dissipates in a gust of wind!"
 msgstr "%s在一阵风中消散了！"
 
@@ -15948,8 +16534,8 @@ msgstr[0] "火焰梦魇"
 msgid "A colossal figure which seems to consist entirely of shadows engulfed in flames.  Their immense dark wings extend from wall to wall.  Two eyes that resemble burning coals are gazing down on you with hatred.  In one hand they hold a huge sword, in the other a many thonged whip, both glowing with red-hot flames."
 msgstr "一个巨大的身影，似乎完全由被火焰吞噬的阴影组成。它巨大的黑色翅膀从一堵墙伸展到另一堵墙。两只像燃烧煤块一样的眼睛带着仇恨向下凝视着你。它一手拿着一把巨大的剑，另一手拿着一把多节鞭，两把武器都发出炽热的红光。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/monsters.data.lua
+#, lua-format
 msgid "The %s melts away.  Only embers remain."
 msgstr "%s溶化了。只剩下余烬。"
 
@@ -15962,8 +16548,8 @@ msgstr[0] "特拉伏特"
 msgid "A small energy sphere that slowly floats towards the target."
 msgstr "一个小能量球，正缓慢的向目标飘去。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/monsters.data.lua
+#, lua-format
 msgid "The %s explode, creating a giant cloud of sparks."
 msgstr "%s爆炸了，创造出巨大的电火花云。"
 
@@ -15981,8 +16567,8 @@ msgstr[0] "闪电恶魔"
 msgid "Small, pure electric elemental that jumps from target to target, attacking anything and everything in their sight bar the caster."
 msgstr "一个可以在目标间跳跃的小型纯净电元素，会攻击它们视线内的任何东西。施法者除外。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/monsters.data.lua
+#, lua-format
 msgid "A %s explode!"
 msgstr "%s 爆炸了！"
 
@@ -16064,8 +16650,8 @@ msgstr[0] "苔藓怪"
 msgid "A dog-sized mass of lichen and plant matter, ambling about on a series of short limbs.  It looks around the forest floor for fallen leaves to eat."
 msgstr "狗一般大小的一堆地衣和植物，用一系列短小的四肢漫步。它在森林的地面上寻找落叶来吃。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/nature_spirits.data.lua
+#, lua-format
 msgid "The %s collapses into a pile of moss."
 msgstr "%s倒在一片青苔上。"
 
@@ -16080,9 +16666,9 @@ msgstr[0] "树精"
 msgid "You would have thought this was a tree until it suddenly moved.  It is human-shaped and human-sized, but with wood for skin and leaves for hair.  It regards you impassively."
 msgstr "你原本以为这是一棵树，直到它突然动了起来。它的形状和大小与人一样，但木头为肤，树叶成发。它冷漠地看着你。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/nature_spirits.data.lua
 #: data/mods/XedraWood/monsters/nature_spirits.data.lua
+#, lua-format
 msgid "The %s collapses into splinters."
 msgstr "%s崩为碎片。"
 
@@ -16099,8 +16685,8 @@ msgstr "一堆有生命的苔藓、树叶、枝条和腐殖质，几乎有三米
 msgid "Questing roots explode out of %1$s toward %3$s!"
 msgstr "%1$s体内爆射出无数根须，直扑%3$s！"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/nature_spirits.data.lua
+#, lua-format
 msgid "The %s collapses into a massive pile of leaves and sticks."
 msgstr "%s倒在一大摞叶子和木棍中。"
 
@@ -16125,8 +16711,8 @@ msgstr "%1$s用根须绞缠着<npcname>！"
 msgid "%1$s squeezes your %2$s, but your armor protects you."
 msgstr "%1$s用根须绞缠着你的%2$s，但你的护甲保护了你。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/nature_spirits.data.lua
+#, lua-format
 msgid "The %s returns to immobility."
 msgstr "这只%s重新归于静止。"
 
@@ -16145,8 +16731,8 @@ msgstr[0] "土地精"
 msgid "A small mass of animate stone in the rough shape of a human, with clay for joints.  Two gemstone eyes stare at you without blinking."
 msgstr "一小块化为粗糙人形的有生命石头，用粘土做关节。两只宝石般的眼睛一眨不眨地盯着你。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/nature_spirits.data.lua
+#, lua-format
 msgid "The %s collapses into broken stone!"
 msgstr "%s倒在碎石之中！"
 
@@ -16345,8 +16931,8 @@ msgstr "一阵狂风呼啸而过，抽打着你的衣服。"
 msgid "A blast of wind whips <npcname>'s clothes as it flies past."
 msgstr "一阵狂风呼啸而过，抽打着<npcname>的衣服。"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/summoned.data.lua
+#, lua-format
 msgid "The %s blows away."
 msgstr "%s呼啸着走开。"
 
@@ -16679,6 +17265,46 @@ msgstr "魔触之魂"
 #: data/mods/Magiclysm/mutation_categories.lua
 msgid "Your ley lines surge with mana and power."
 msgstr "你的灵脉中，魔力与权能正汹涌澎湃。"
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "%1$s's thorny brambles bite into their attacker."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "Thorns tear at your opponent as they strike you."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "A coating of frost appears on their opponent as %1$s is struck."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "Frost rimes over your attacker as they strike you."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "%1$s's body arcs electricity from the wound."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "Electricity arcs out from where you've been hit."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "%1$s's body is enveloped in a bright glare."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "A brilliant light radiates from where you've been hit."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "%1$s's attacks seems to have an afterimage of shadowy claws striking behind them about a half a second."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "Shadowy claws follow behind your strikes and the afterimage shrivels flesh as it passes through."
+msgstr ""
 
 #: data/mods/Magiclysm/mutations/magic_classes/attunements.data.lua
 msgid "Artificer"
@@ -17055,8 +17681,8 @@ msgstr "龙腿"
 msgid "Your legs and feet have become dragon-like and the claws on your toes have developed into incredibly tough talons.  These are fearsome and powerful, but prevent you from wearing shoes and slightly impede your movement."
 msgstr "你的腿和脚已经变得像龙一样，脚趾上的爪子已经坚硬得难以置信。这些爪子可怕而有力，但使你无法穿鞋，还会略微妨碍你的行动。"
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/mutation_paths/black_dragon.data.lua
+#, lua-format
 msgid "You slash %s with your clawed feet!"
 msgstr "你用爪足猛地割向 %s！"
 
@@ -17128,8 +17754,8 @@ msgstr "龙角"
 msgid "You have a pair of long, curved back, dragon-like horns.  They allow you to make a strong bashing headbutt attack, but prevent wearing headwear that is not made of fabric."
 msgstr "你头上有一对又长又向后弯曲的龙角。你可以用你的头撞击对方造成钝击伤害，但也让你没法戴上不是织物做的帽子。"
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/mutation_paths/black_dragon.data.lua
+#, lua-format
 msgid "You headbutt %s with your draconic horns!"
 msgstr "你用龙角头锤攻击%s！"
 
@@ -17145,8 +17771,8 @@ msgstr "黑龙之翼"
 msgid "You have a pair of large, black scaled dragon wings.  While you have control of them and can make attacks with them, they are not large enough nor strong enough to allow you to fly and they throw you off balance, greatly reducing your ability to dodge.  They can be used to cast a protective spell on yourself however."
 msgstr "你的背后有双巨大的黑色龙翼，虽然你控制了它们，可以用它们攻击敌人，但它们不够大，不够强壮以至于不但让你飞不起来还使你的身体失去了平衡，降低了你的闪避能力。不过，你可以用来它们对自己施放保护法术。"
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/mutation_paths/black_dragon.data.lua
+#, lua-format
 msgid "You bash %s with your powerful wings!"
 msgstr "你用强力双翼猛击 %s！"
 
@@ -17215,8 +17841,8 @@ msgstr "鳞嘴"
 msgid "Your scales have grown up and around your mouth, digging into your gums and retracting your lips.  On the down side, it makes speaking difficult.  On the positive side, it makes it very easy to bite things, though what's driving you to do that?"
 msgstr "你的鳞片开始在你的嘴周围生长，它们扎在你的牙床上，让你的嘴唇回缩。往坏了说，这让你说话困难。往好了说，这让你咬东西变得很容易，但你为什么要这么做呢？"
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/mutation_paths/black_dragon.data.lua
+#, lua-format
 msgid "You bite a chunk out of %s!"
 msgstr "你咬掉了 %s 的一部分！"
 
@@ -17248,8 +17874,8 @@ msgstr "短龙尾"
 msgid "You have a short, dragonlike tail.  You can use it decently as a club of sorts, but it's not doing anything to help you balance.  Prevents wearing non-fabric pants."
 msgstr "你有一条又短又粗的龙尾巴。你可以像挥舞棍棒一样轻松使用它，但它并不能帮助你保持平衡，还会让你没法穿上不是织物的裤子。"
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/mutation_paths/black_dragon.data.lua
+#, lua-format
 msgid "You whap %s with your tail!"
 msgstr "你用尾巴抽击%s！"
 
@@ -17760,6 +18386,10 @@ msgid "Debug Spell Mutation"
 msgstr "大魔法调试法术变异"
 
 #: data/mods/Magiclysm/mutations/mutations.data.lua
+msgid "Gives all of the debug spells at max level."
+msgstr ""
+
+#: data/mods/Magiclysm/mutations/mutations.data.lua
 msgid "Wildshape: Fish"
 msgstr "变身术（鱼）"
 
@@ -17875,8 +18505,8 @@ msgstr "恶魔之角"
 msgid "Large ram horns curl around your ears on each side of your head.  Gives you a headbutt attack and head protection."
 msgstr "你的头部两侧长出了大公羊一样的角，蜷曲在你的耳旁。这使你能头槌攻击敌人并提供了头部防护。"
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/shapeshifter_mutations.data.lua
+#, lua-format
 msgid "You headbutt %s with your horns!"
 msgstr "你用角头锥攻击%s！"
 
@@ -17892,8 +18522,8 @@ msgstr "恶魔之蹄"
 msgid "Your toes have merged into cloven hooves, like that of a goat.  You also have coarse brown fur from the waist down."
 msgstr "你的脚趾和山羊一样，已经变成了偶蹄。你从腰部以下也长出了粗糙的棕色毛皮。"
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/shapeshifter_mutations.data.lua
+#, lua-format
 msgid "You kick %s with your hooves!"
 msgstr "你用蹄子踢%s！"
 
@@ -17945,8 +18575,8 @@ msgstr "魔法让你长成巨大的身躯！"
 msgid "You have a pair of vicious barbed tentacles growing from your shoulders."
 msgstr "你的肩膀上长出了一对带刺的恶毒触手。"
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/spell_invoked_mutations.data.lua
+#, lua-format
 msgid "You lash at %s with your tentacles!"
 msgstr "你用触手猛击%s！"
 
@@ -18435,6 +19065,10 @@ msgstr "一个哥布林营地。"
 #: data/mods/Magiclysm/npc/TALK_FORGE_DIVINER.data.lua
 msgid "A swamp dragon cave!"
 msgstr "一座沼泽龙巢穴！"
+
+#: data/mods/Magiclysm/npc/TALK_FORGE_DIVINER.data.lua
+msgid "A balrog mine."
+msgstr ""
 
 #: data/mods/Magiclysm/npc/TALK_FORGE_DIVINER.data.lua
 msgid "Seeking to pick around your civilization's corpse?  You're not the first and you won't be the last."
@@ -19526,6 +20160,38 @@ msgstr "科技法师"
 msgid "healer"
 msgstr "治疗者"
 
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "shapeshifting (forest king)"
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "Practice the druidic art of shapeshifting into a bear.  Once you've mastered that, "
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "shapeshifting (stalking hunter)"
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "Practice the druidic art of shapeshifting into a cougar."
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "shapeshifting (swift runner)"
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "Practice the druidic art of shapeshifting into a deer."
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "shapeshifting (soaring wings)"
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "Practice the druidic art of shapeshifting into a raven."
+msgstr ""
+
 #: data/mods/Magiclysm/professions.data.lua
 msgctxt "profession_female"
 msgid "Would-be Wizard"
@@ -19925,6 +20591,46 @@ msgstr "你一直对恐怖小说着迷，并利用你手中的财富买来各种
 msgctxt "prof_desc_male"
 msgid "You've long had an obsession with horror novels, and used your wealth to augment yourself with spells and bionics into a denizen of the night.  Your neglect to your health in your pursuit has left you pale and unlively."
 msgstr "你一直对恐怖小说着迷，并利用你手中的财富买来各种法术和生化插件强化自己，使你成为一个暗夜的居民。你在追求抛瓦的过程中忽视了自己的健康，结果使你面色苍白，毫无生气。"
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "profession_female"
+msgid "Academy Wizard (Magus)"
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "profession_male"
+msgid "Academy Wizard (Magus)"
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "prof_desc_female"
+msgid "A year of enrollment in a wizard's academy has taught you patience, wisdom, and a handful of useful magi spells.  With the teachers converted into the undead and classes canceled, the final lesson has begun."
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "prof_desc_male"
+msgid "A year of enrollment in a wizard's academy has taught you patience, wisdom, and a handful of useful magi spells.  With the teachers converted into the undead and classes canceled, the final lesson has begun."
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "profession_female"
+msgid "Academy Wizard (Stormshaper)"
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "profession_male"
+msgid "Academy Wizard (Stormshaper)"
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "prof_desc_female"
+msgid "A year of enrollment in a wizard's academy has taught you patience, wisdom, and a handful of useful stormshaping spells.  With the teachers converted into the undead and classes canceled, the final lesson has begun."
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "prof_desc_male"
+msgid "A year of enrollment in a wizard's academy has taught you patience, wisdom, and a handful of useful stormshaping spells.  With the teachers converted into the undead and classes canceled, the final lesson has begun."
+msgstr ""
 
 #: data/mods/Magiclysm/professions.data.lua
 msgctxt "profession_female"
@@ -20657,6 +21363,70 @@ msgctxt "start_name"
 msgid "Exiled"
 msgstr "流放地"
 
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "ritual of the forest king"
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "With your new mastery of transformation, finalize the attunement of the form of the forest king."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "You've successfully mastered the art of transforming into a bear."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "ritual of the stalking hunter"
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "With your new mastery of transformation, finalize the attunement of the form of the stalking hunter."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "You've successfully mastered the art of transforming into a cougar."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "ritual of the swift runner"
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "With your new mastery of transformation, finalize the attunement of the form of the swift runner."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "You've successfully mastered the art of transforming into a deer."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "ritual of the soaring wings"
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "With your new mastery of transformation, finalize the attunement of the form of the soaring wings."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "You've successfully mastered the art of transforming into a raven."
+msgstr ""
+
+#: data/mods/Magiclysm/shopkeeper_rules.lua
+msgid "<npcname> is only interested in alchemy."
+msgstr ""
+
+#: data/mods/Magiclysm/shopkeeper_rules.lua
+msgid "<npcname> does not want this in the library."
+msgstr ""
+
+#: data/mods/Magiclysm/shopkeeper_rules.lua
+msgid "<npcname> does not care for this."
+msgstr ""
+
+#: data/mods/Magiclysm/shopkeeper_rules.lua
+msgid "<npcname> is thoroughly uninterested in this."
+msgstr ""
+
 #: data/mods/Magiclysm/skills.lua
 msgid "Your skill in the arcane.  Represents magic theory and all that entails.  A higher skill increases how quickly you can learn spells, and decreases their spell failure chance.  You learn this skill by studying books or spells."
 msgstr "神秘的奥术。代表了魔法理论和相关知识。更高的技能可以提高你学习法术的速度，降低法术失败几率。你可以通过学习魔法书及法术来提高这项技能。"
@@ -20696,6 +21466,10 @@ msgstr "你的吟唱如行云流水，亦能从容应对魔法反馈。"
 #: data/mods/Magiclysm/skills.lua
 msgid "You cast complex spells effortlessly, as if speaking a native tongue."
 msgstr "你施展繁复法术已如呼吸般自然，仿佛那是与生俱来的本能。"
+
+#: data/mods/Magiclysm/skills.lua
+msgid "You grasp the underlying logic of the arcane and have worked in some thaumaturgy research."
+msgstr ""
 
 #: data/mods/Magiclysm/skills.lua
 msgid "You've dissected more spell structures than you care to count, and probably even improved a few spells."
@@ -20965,6 +21739,10 @@ msgid "a huge spider"
 msgstr "巨型蜘蛛"
 
 #: data/mods/Magiclysm/species.lua
+msgid "an entrepreneurial being"
+msgstr ""
+
+#: data/mods/Magiclysm/species.lua
 msgid "a short and entrepreneurial humanoid"
 msgstr "一种矮小但野心勃勃的人型生物。"
 
@@ -21076,23 +21854,43 @@ msgstr "魔法师湖畔度假地"
 msgid "Last Mage on Earth Shelter"
 msgstr "LMOE避难所"
 
+#: data/mods/Magiclysm/stepped_recipes.lua
+msgid "Calcinate the mana"
+msgstr ""
+
+#: data/mods/Magiclysm/stepped_recipes.lua
+msgid "Alchemical purification"
+msgstr ""
+
+#: data/mods/Magiclysm/stepped_recipes.lua
+msgid "Focus the mana"
+msgstr ""
+
 #: data/mods/Magiclysm/techniques.data.lua
 msgid "The Great Divide"
 msgstr "裂隙一击"
 
-#, lua-format
 #: data/mods/Magiclysm/techniques.data.lua
+#, lua-format
 msgid "Snicker-snack!  You slice through %s like a hot knife slices through butter"
 msgstr "嘶咔！你切开%s，如热刀剖黄油般轻而易举"
 
-#, lua-format
 #: data/mods/Magiclysm/techniques.data.lua
+#, lua-format
 msgid "Snicker-snack!  <npcname> slices through %s like a hot knife slices through butter"
 msgstr "嘶咔！  <npcname>切开%s 如热刀剖黄油般毫不费力"
 
 #: data/mods/Magiclysm/techniques.data.lua
 msgid "Cut damage multiply by 2, crit only"
 msgstr "斩击伤害 x2，仅暴击"
+
+#: data/mods/Magiclysm/techniques.data.lua
+msgid "Hy-Brasil Enchantment"
+msgstr ""
+
+#: data/mods/Magiclysm/techniques.data.lua
+msgid "Casts different spells on crit depending on user hp."
+msgstr ""
 
 #: data/mods/Magiclysm/techniques_fantasy_species.data.lua
 msgid "Goblin Bite"
@@ -21118,13 +21916,13 @@ msgstr "蜥族牙咬"
 msgid "Bite someone with a lizardfolk's naturally-sharp teeth."
 msgstr "用蜥族天生的尖牙咬人。"
 
-#, lua-format
 #: data/mods/Magiclysm/techniques_fantasy_species.data.lua
+#, lua-format
 msgid "You viciously tear into %s"
 msgstr "你残忍地撕裂了%s"
 
-#, lua-format
 #: data/mods/Magiclysm/techniques_fantasy_species.data.lua
+#, lua-format
 msgid "<npcname> viciously tears %s"
 msgstr "<npcname>凶狠地撕裂了%s"
 
@@ -21181,6 +21979,10 @@ msgid "The door opens forcefully!"
 msgstr "门被强行打开了！"
 
 #: data/mods/Magiclysm/terrain_transforms.lua
+msgid "The gate opens forcefully!"
+msgstr ""
+
+#: data/mods/Magiclysm/terrain_transforms.lua
 msgid "There's a rippling in the air and a blast of cold air, then the crystal forms."
 msgstr "空气中闪过一道涟漪和一阵冷风，然后形成了一块冰晶。"
 
@@ -21199,6 +22001,10 @@ msgstr "植物顷刻间枯萎腐烂，化为乌有！"
 #: data/mods/Magiclysm/terrain_transforms.lua
 msgid "The trees caught in the spell crack and desiccate, their branches warping and shrinking."
 msgstr "树木在法术的侵蚀下纷纷开裂干枯，枝干扭曲萎缩。"
+
+#: data/mods/Magiclysm/terrain_transforms.lua
+msgid "The fires suddenly vanish!"
+msgstr ""
 
 #: data/mods/Magiclysm/terrain_transforms.lua
 msgid "The air begins glowing softly."
@@ -21227,6 +22033,10 @@ msgstr "大地被烈焰焚烧殆尽！"
 #: data/mods/Magiclysm/tile_interactions.lua
 msgid "Dismiss the imperishable light?"
 msgstr "驱散不灭之光？"
+
+#: data/mods/Magiclysm/tile_interactions.lua
+msgid "There is no nearby light to dismiss."
+msgstr ""
 
 #: data/mods/Magiclysm/tool_qualities.lua
 msgid "mana focusing"
@@ -21472,3 +22282,4 @@ msgstr "艾诺伦小屋阁楼"
 #: data/mods/Magiclysm/worldgen/overmap_terrain.data.lua
 msgid "aenóren hutch roof"
 msgstr "艾诺伦小屋顶"
+

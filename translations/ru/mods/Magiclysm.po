@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-21 13:24+0800\n"
-"PO-Revision-Date: 2026-12-22 03:33\n"
+"POT-Creation-Date: 2026-12-23 04:59+0000\n"
+"PO-Revision-Date: 2026-12-23 13:29\n"
 "Last-Translator: None\n"
 "Language-Team: Russian\n"
 "Language: ru\n"
@@ -13,8 +13,8 @@ msgstr ""
 "X-Crowdin-Project: cataclysm-cleanwater-bomb\n"
 "X-Crowdin-Project-ID: 962213\n"
 "X-Crowdin-Language: ru\n"
-"X-Crowdin-File: /lang/po/cataclysm-dda.pot\n"
-"X-Crowdin-File-ID: 6\n"
+"X-Crowdin-File: /sources/mods/Magiclysm.pot\n"
+"X-Crowdin-File-ID: 34\n"
 
 #: data/mods/BombasticPerks/perks.data.lua
 #: data/mods/Magiclysm/mutations/mutation_paths/fantasy_species.data.lua
@@ -2140,6 +2140,14 @@ msgstr "Простое заклинание, швыряющее огненный
 msgid "The shaman summons a crocodile!"
 msgstr "Шаман призывает крокодила!"
 
+#: data/mods/Magiclysm/Spells/magic_types.data.lua
+msgid "You can't cast any of the spells you know!"
+msgstr ""
+
+#: data/mods/Magiclysm/Spells/magic_types.data.lua
+msgid "You can't cast that spell right now!"
+msgstr ""
+
 #: data/mods/Magiclysm/Spells/magus.data.lua
 msgid "Shadow Field"
 msgstr "Поле теней"
@@ -2433,6 +2441,15 @@ msgstr "Удар молнии"
 #: data/mods/Magiclysm/Spells/stormshaper.data.lua
 msgid "An iconic Stormshaper spell in the popular mind, this iconic spell does just what you expect: shoot lightning from your fingertips.  However, this lightning is more directed than most lightning, and travels in a line through most non-solid targets."
 msgstr "Культовое заклинание штормового кузнеца в массовом сознании, это знаковое заклинание делает именно то, что вы ожидаете: выпускает молнию из кончиков ваших пальцев.  Однако эта молния более направленная, чем большинство молний, и пролетает линией сквозь большинство непрочных целей."
+
+#: data/mods/Magiclysm/Spells/stormshaper.data.lua
+msgid "Air Blast"
+msgstr ""
+
+#: data/mods/Magiclysm/Spells/stormshaper.data.lua
+#: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
+msgid "A concentrated puff of air that knocks down a single foe."
+msgstr ""
 
 #: data/mods/Magiclysm/Spells/stormshaper.data.lua
 msgid "Windstrike"
@@ -3542,6 +3559,11 @@ msgstr[2] "кровь, наполненная маной"
 msgstr[3] "кровь, наполненная маной"
 
 #: data/mods/Magiclysm/ammunition_types.lua
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "orichalcum arrow"
+msgstr ""
+
+#: data/mods/Magiclysm/ammunition_types.lua
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "alumentum"
 msgid_plural "alumentum"
@@ -3699,10 +3721,10 @@ msgstr "Эта книга подробно рассказывает о разл�
 #: data/mods/Magiclysm/book_items/items/books.lua
 msgid "ᚲᚨᚲ:ᚲᛟᚹᚨᛏ:ᛗᛁᚠᚱᛁᛚ"
 msgid_plural "ᚲᚨᚲ:ᚲᛟᚹᚨᛏ:ᛗᛁᚠᚱᛁᛚ"
-msgstr[0] "ᚲᚨᚲ:ᚲᛟᚹᚨᛏ:ᛗᛁᚠᚱᛁᛚ"
-msgstr[1] "ᚲᚨᚲ:ᚲᛟᚹᚨᛏ:ᛗᛁᚠᚱᛁᛚ"
-msgstr[2] "ᚲᚨᚲ:ᚲᛟᚹᚨᛏ:ᛗᛁᚠᚱᛁᛚ"
-msgstr[3] "ᚲᚨᚲ:ᚲᛟᚹᚨᛏ:ᛗᛁᚠᚱᛁᛚ"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
 
 #: data/mods/Magiclysm/book_items/items/books.lua
 msgid "This book is written in a runic language unfamiliar to you.  Fortunately, there are several very detailed pictures that demonstrate the process of forging a sword from an ingot of silvery metal.  You get the impression that this is some sort of textbook for blacksmiths."
@@ -4580,12 +4602,20 @@ msgstr[2] "Свитков «Окаменяющее касание»"
 msgstr[3] "Свитки «Окаменяющее касание»"
 
 #: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
+msgid "Your hands try to transform the body of your enemy into pure stone.  The effect is temporary, but it can deal significant damage."
+msgstr ""
+
+#: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
 msgid "Scroll of Reactive Armor"
 msgid_plural "Scrolls of Reactive Armor"
 msgstr[0] "Свиток «Реактивная броня»"
 msgstr[1] "Свитка «Реактивная броня»"
 msgstr[2] "Свитков «Реактивная броня»"
 msgstr[3] "Свитки «Реактивная броня»"
+
+#: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
+msgid "Explode your stone skin to deal massive damage to all enemies around."
+msgstr ""
 
 #: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
 msgid "Scroll of Impalement"
@@ -4978,6 +5008,14 @@ msgstr[3] "Свитки Удара Молнии"
 #: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
 msgid "The go-to spell for many Stormshapers, this iconic spell does just what you expect: you shoot lightning from your fingertips.  However, this lightning is more directed than most lightning, and travels in a line through most non-solid targets."
 msgstr "Незаменимое заклинание для многих грозовых формовщиков, это культовое заклинание делает именно то, что вы ожидаете: вы выпускаете молнию из кончиков пальцев.  Однако эта молния более направленная, чем большинство молний, и пролетает линией сквозь большинство нетвёрдых целей."
+
+#: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
+msgid "Scroll of Air Blast"
+msgid_plural "Scrolls of Air Blast"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
 
 #: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
 msgid "Scroll of Windstrike"
@@ -6797,7 +6835,7 @@ msgstr[3] "книги «Руководство техноманта по деб�
 
 #: data/mods/Magiclysm/book_items/items/spellbooks.lua
 msgid "static std::string description( spell sp ) const;"
-msgstr "static std::string description( spell sp ) const;"
+msgstr ""
 
 #: data/mods/Magiclysm/book_items/items/spellbooks.lua
 msgid "A Beginner's Guide to Magic"
@@ -7982,6 +8020,10 @@ msgstr "Единение с природой"
 msgid "You focus on the bounty of nature around you and commune with it, improving your health and mood and calming nearby wildlife.  This spell may only be cast outdoors away from civilization."
 msgstr "Вы сосредотачиваетесь на дарах окружающей природы и единитесь с ней, восстанавливая здоровье, поднимая настроение и успокаивая ближайших диких зверей.  Это заклинание можно использовать только на открытом воздухе вдали от цивилизации."
 
+#: data/mods/Magiclysm/druid_spells.lua
+msgid "You must be surrounded by nature to commune with nature."
+msgstr ""
+
 #: data/mods/Magiclysm/druid_spells.lua data/mods/XedraWood/forest_rituals.lua
 msgid "You are already in tune with the rhythms of the forest.  Further magic cannot deepen your bond."
 msgstr "Вы уже в гармонии с ритмами леса.  Дальнейшая магия не сможет укрепить вашу связь."
@@ -8031,12 +8073,20 @@ msgid "Select nearby tree"
 msgstr "Выберите дерево поблизости"
 
 #: data/mods/Magiclysm/druid_spells.lua
+msgid "You must be near a tree to shape it."
+msgstr ""
+
+#: data/mods/Magiclysm/druid_spells.lua
 msgid "The wood of the tree grows and forms as you cast the spell and when it ends, there is a log lying on the ground, entirely covered in bark but otherwise straight and ready to be used in other projects."
 msgstr "Пока вы произносите заклинание, древесина растёт и принимает нужную форму.  Когда оно заканчивается, на земле лежит бревно, полностью покрытое корой, но в остальном ровное и готовое к использованию в других проектах."
 
 #: data/mods/Magiclysm/druid_spells.lua
 msgid "Select natural earth"
 msgstr "Выберите естественную почву"
+
+#: data/mods/Magiclysm/druid_spells.lua
+msgid "You can only call up a spring on natural earth."
+msgstr ""
 
 #: data/mods/Magiclysm/druid_spells.lua
 #: data/mods/Magiclysm/logic/earthshaper_druid.lua
@@ -8068,6 +8118,10 @@ msgid "While outdoors and not underground, the druid can create a profusion of l
 "In <color_yellow>addition to</color> mana, this spell also requires <color_red>hit points</color> to cast and <color_yellow>will fail</color> if you are too injured."
 msgstr "Находясь на открытом воздухе и не под землёй, друид может создать вокруг себя изобилие жизни, заставив траву пробиваться сквозь асфальт, кусты и цветы прорастать, а деревья вырастать до полной высоты за мгновения.\n\n"
 "Помимо маны, для использования этого заклинания требуются <color_red>очки здоровья</color>, и оно <color_yellow>не сработает</color>, если вы слишком ранены."
+
+#: data/mods/Magiclysm/druid_spells.lua
+msgid "You must be outside to cast Renewing the Forest."
+msgstr ""
 
 #: data/mods/Magiclysm/druid_spells.lua
 msgid "Shape Wood"
@@ -9661,6 +9715,79 @@ msgstr "Вас окружают теплые объятия, словно мат
 msgid "Your communion with Mother Nature fades."
 msgstr "Ваше общение с Матерью-Природой угасает."
 
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Force blade"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "The damage done and light emitted by this sword increase with intelligence and spell level."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Magic armor"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "This magical armor improves with your intelligence and the spell's level."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Storm hammer"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "A magical hammer whose damage increases with the spell."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Icy talons to freeze your enemies."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Feral Aura"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Unleashing the rage within."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Enhanced Feral Aura"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Enhanced Vision"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Looking through your enchanted lens allows you to see farther than ever."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Stormglove"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "A coating of lighting on your hand and lower arm."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "Luck Bone"
+msgstr ""
+
+#: data/mods/Magiclysm/enchantment_values.lua
+msgid "The spirits within are giving you their blessing."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantments.lua
+msgid "You recover some mana."
+msgstr ""
+
+#: data/mods/Magiclysm/enchantments.lua
+#: data/mods/Magiclysm/inline_special_vision.lua
+msgid "You see the ley lines of a wielder of magic."
+msgstr ""
+
 #: data/mods/Magiclysm/factions.lua
 msgid "The Ancient Ones"
 msgstr "Древние"
@@ -10650,6 +10777,14 @@ msgstr[3] "сосуды силы"
 #: data/mods/Magiclysm/generic_items/items/ethereal_items.lua
 msgid "A three-liter container made out of transparent force.  Can be used to store liquids."
 msgstr "Трехлитровый контейнер из прозрачной силы.  Может использоваться для хранения жидкостей."
+
+#: data/mods/Magiclysm/generic_items/items/ethereal_items.lua
+msgid "earthshaper map"
+msgid_plural "earthshaper maps"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
 
 #: data/mods/Magiclysm/generic_items/items/furniture.lua
 msgid "A tall, homemade candelabra that holds multiple everburning torches.  You could set it up somewhere to kindle the torches and provide light."
@@ -12049,8 +12184,8 @@ msgstr[3] "маленькие шары диколесья с жуками-оле
 msgid "A small ball made of wildwood.  A narrative relief of a stag beetle dancing wraps the ball.  A soft chittering noise can be heard from it."
 msgstr "Маленький шар из диколесья.  Вокруг него обёрнут сюжетный барельеф с танцующим жуком-оленем.  Из него доносится тихое стрекотание."
 
-#, lua-format
 #: data/mods/Magiclysm/inherited_items/items/druid_items.lua
+#, lua-format
 msgid "The %s surges in size.  It shudders and rolls around as the relief begins to move on its own."
 msgstr "%s увеличивается в размерах.  Он дрожит и катится, а барельеф начинает двигаться сам по себе."
 
@@ -12721,6 +12856,18 @@ msgstr[3] "атамы Анимиста"
 #: data/mods/Magiclysm/inherited_items/items/enchanted_melee.lua
 msgid "A steel ritual knife used by Animists to draw blood for summoning.  Their school rune is embedded in the crossguard."
 msgstr "Стальной ритуальный нож, которым Анимисты выпускают кровь для призывающих заклинаний.  На гарде выгравирована руна их школы."
+
+#: data/mods/Magiclysm/inherited_items/items/enchanted_melee.lua
+msgid "Hy-Brasilian khanjar"
+msgid_plural "Hy-Brasilian khanjars"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: data/mods/Magiclysm/inherited_items/items/enchanted_melee.lua
+msgid "An ornate curved blade made of glassteel covered in intricate looping designs that refract light.  These are the ceremonial daggers of the Hy-Brasil honor guard."
+msgstr ""
 
 #: data/mods/Magiclysm/inherited_items/items/enchanted_misc.lua
 msgid "skeleton key of opening"
@@ -13439,6 +13586,18 @@ msgid "Your shovel transforms into a hammer!"
 msgstr "Ваша лопата превращается в молот!"
 
 #: data/mods/Magiclysm/inherited_items/items/ethereal_items.lua
+msgid "druid antiseptic"
+msgid_plural "druid antiseptic"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: data/mods/Magiclysm/inherited_items/items/ethereal_items.lua
+msgid "A magical disinfectant.  You should never actually see this."
+msgstr ""
+
+#: data/mods/Magiclysm/inherited_items/items/ethereal_items.lua
 msgid "aetherspeaker (speaking)"
 msgid_plural "aetherspeakers (speaking)"
 msgstr[0] "эфироговоритель (передача)"
@@ -13619,6 +13778,10 @@ msgstr[2] "Магических кругов 1-го ранга"
 msgstr[3] "Магические круги 1-го ранга"
 
 #: data/mods/Magiclysm/inherited_items/items/tools.lua
+msgid "This is the pseudo-tool provided by having a nearby magic circle.  You shouldn't see this as an individual item."
+msgstr ""
+
+#: data/mods/Magiclysm/inherited_items/items/tools.lua
 msgid "Magic Circle Rank 2"
 msgid_plural "Magic Circles Rank 2"
 msgstr[0] "Магический круг 2-го ранга"
@@ -13669,8 +13832,16 @@ msgid "This weapon measures about 3 feet in length and is fletched like an arrow
 msgstr "Это оружие примерно метр длиной и заострено как стрела для большей точности.  Наконечник джавелина покрыт опасно выглядящими колючками, которые могут вызвать серьезное кровотечение."
 
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
+msgid "copper infusion bracelet"
+msgstr ""
+
+#: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "This bracelet has runes engraved on it.  You sense a faint air of mysticism when you look at it.  It would be useful for imbuing mana into material."
 msgstr "Браслет с выгравированными рунами.  Вы ощущаете лёгкое мистическое дуновение, когда смотрите на него.  Он пригодится для пропитывания материалов маной."
+
+#: data/mods/Magiclysm/items/alchemy_items.data.lua
+msgid "silver infusion bracelet"
+msgstr ""
 
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "potion starter"
@@ -13695,6 +13866,10 @@ msgstr[3] "превосходная основа для зелий"
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "Pure ethanol saturated with magical energy.  The sheer power concentrated within causes the surface of the potion to ripple continuously."
 msgstr "Чистый спирт, насыщенный магической энергией.  Сила, сконцентрированная внутри, заставляет поверхность зелья непрерывно покрываться волнами."
+
+#: data/mods/Magiclysm/items/alchemy_items.data.lua
+msgid "large adrenal gland"
+msgstr ""
 
 #: data/mods/Magiclysm/items/alchemy_items.data.lua
 msgid "An organ located above the kidneys responsible for secretion of adrenaline, cortisol, and aldosterone.  This one is huge, whether by nature or mutation."
@@ -13737,32 +13912,64 @@ msgid "An arrow composed of a sliver of orichalcum.  The arrow has a mysterious 
 msgstr "Стрела, содержащая осколок орихалка.  Стрела испускает таинственное свечение.  Имеет очень высокий шанс остаться целым при выстреле, однако может быть запущена только из Ихайвалья."
 
 #: data/mods/Magiclysm/items/archery.data.lua
+msgid "tangler arrow"
+msgstr ""
+
+#: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a druid rune in the arrowhead.  It unleashes a storm of entangling vegetation when it strikes."
 msgstr "Стрела с осколком руны друида в наконечнике.  При попадании вызывает бурю запутывающей растительности."
+
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "thunderclap arrow"
+msgstr ""
 
 #: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a stormshaper rune in the arrowhead.  It trails lightning and explodes with a crash of thunder."
 msgstr "Стрела с осколком руны громоверха в наконечнике.  Оставляет за собой след из молний и взрывается раскатом грома."
 
 #: data/mods/Magiclysm/items/archery.data.lua
+msgid "avalanche arrow"
+msgstr ""
+
+#: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a earthshaper rune in the arrowhead.  It hits the target with the force of an avalanche."
 msgstr "Стрела с осколком руны землекрушителя в наконечнике.  Поражает цель силой лавины."
+
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "fireball arrow"
+msgstr ""
 
 #: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a kelvinist rune in the arrowhead.  It explodes into a firestorm."
 msgstr "Стрела с осколком руны кельвиниста в наконечнике.  Взрывается огненной бурей."
 
 #: data/mods/Magiclysm/items/archery.data.lua
+msgid "visceral arrow"
+msgstr ""
+
+#: data/mods/Magiclysm/items/archery.data.lua
 msgid "A disturbing bone arrow with a fragment of a biomancer rune in the arrowhead.  It showers its target in acid."
 msgstr "Тревожная костяная стрела с осколком руны биоманта в наконечнике.  Осыпает цель кислотой."
+
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "sparking arrow"
+msgstr ""
 
 #: data/mods/Magiclysm/items/archery.data.lua
 msgid "A metallic arrow with a fragment of a technomancer rune in the arrowhead.  It destroys electronic targets."
 msgstr "Металлическая стрела с осколком руны техноманта в наконечнике.  Уничтожает электронные цели."
 
 #: data/mods/Magiclysm/items/archery.data.lua
+msgid "gravity arrow"
+msgstr ""
+
+#: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of a magus rune in the arrowhead.  It reverses flight briefly after striking its target and then hits another one."
 msgstr "Стрела с осколком руны мага в наконечнике.  Ненадолго меняет направление полёта после попадания в цель, а затем поражает другую."
+
+#: data/mods/Magiclysm/items/archery.data.lua
+msgid "enervating arrow"
+msgstr ""
 
 #: data/mods/Magiclysm/items/archery.data.lua
 msgid "An arrow with a fragment of an animist rune in the arrowhead.  It unleashes a cloud of enervating gas."
@@ -13813,12 +14020,28 @@ msgstr[2] "наручи из демонического хитина (пара)"
 msgstr[3] "наручи из демонического хитина (пара)"
 
 #: data/mods/Magiclysm/items/armor.data.lua
+msgid "demonous chitin scale mail suit"
+msgstr ""
+
+#: data/mods/Magiclysm/items/armor.data.lua
 msgid "A full body suit of chitin sections overlapping with each other, secured to a leather backing.  The odd irregular shapes make full coverage impossible, but at least it's made with a strong chitin.  Seems to be made more out of desperation than anything, and would benefit greatly from some underlying armor."
 msgstr "Полный доспех из секций хитина, наложенных друг на друга и прикреплённых к кожаной подкладке.  Из-за странных неправильных форм полное покрытие невозможно, но по крайней мере хитин прочный.  Сделано, похоже, скорее из отчаяния, чем по какой-то другой причине, и сильно бы выиграло от какой-нибудь брони под низ."
 
 #: data/mods/Magiclysm/items/armor.data.lua
+msgid "demon chitin armor"
+msgstr ""
+
+#: data/mods/Magiclysm/items/armor.data.lua
+msgid "demonous chitin scale mail hood"
+msgstr ""
+
+#: data/mods/Magiclysm/items/armor.data.lua
 msgid "Chitin sections overlapping with each other secured to a leather backing in the shape of a hood.  The odd irregular shapes make full coverage impossible, but at least it's made with a strong chitin.  Seems to be made more out of desperation than anything, and would benefit greatly from some underlying armor."
 msgstr "Секции хитина, наложенные друг на друга и прикреплённые к кожаной подкладке в форме капюшона.  Из-за странных неправильных форм полное покрытие невозможно, но по крайней мере хитин прочный.  Сделано, похоже, скорее из отчаяния, чем по какой-то другой причине, и сильно бы выиграло от какой-нибудь брони под низ."
+
+#: data/mods/Magiclysm/items/armor.data.lua
+msgid "demon chitin helmet"
+msgstr ""
 
 #: data/mods/Magiclysm/items/armor.data.lua
 msgid "demonous chitin scale mail gauntlets (pair)"
@@ -14001,12 +14224,24 @@ msgid "A helmet made from incredibly durable black dragonscale, held together wi
 msgstr "Шлем из  удивительно прочной чешуи чёрного дракона, скреплённый его же шкурой.  Имеется поднятое полное забрало."
 
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
+msgid "black dragonhide helmet"
+msgstr ""
+
+#: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A helmet made from very durable black dragonhide.  It protects your head well, but doesn't cover your face."
 msgstr "Шлем из  оченьпрочной шкуры чёрного дракона.  Отлично защищает голову и не прикрывает лица."
 
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
+msgid "black dragonscale armor"
+msgstr ""
+
+#: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A full suit of incredibly durable black dragon scale mail.  It comes with all the accoutrements that cover your torso, legs, and arms, with the benefit of being very light and flexible."
 msgstr "Полный набор лат из удивительно прочной чешуи чёрного дракона.  Части очень лёгкого и гибкого доспеха прикрывают торс, ноги и руки."
+
+#: data/mods/Magiclysm/items/black_dragon_items.data.lua
+msgid "black dragonhide armor"
+msgstr ""
 
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A full suit of very durable black dragonhide armor.  It comes with all the accoutrements that cover your torso, legs, and arms, with the benefit of being very light and flexible."
@@ -14071,6 +14306,10 @@ msgstr "Огромный полный набор лат из удивитель�
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A massive full suit of very durable black dragonhide armor.  It comes with all the accoutrements that cover your torso, legs, and arms; sized to fit even the strangest of bodies."
 msgstr "Огромный полный набор лат из очень прочной шкуры чёрного дракона.  Части очень лёгкого и гибкого доспеха прикрывают торс, ноги и руки; может быть подогнан даже под самую странную анатомию."
+
+#: data/mods/Magiclysm/items/black_dragon_items.data.lua
+msgid "dragonhide backpack"
+msgstr ""
 
 #: data/mods/Magiclysm/items/black_dragon_items.data.lua
 msgid "A custom-built backpack.  Made of very durable dragon leather and carefully crafted to hold as much stuff as possible."
@@ -14561,16 +14800,32 @@ msgid "You feel a surge of power as the syringe deposits the sludge inside your 
 msgstr "Вы чувствуете прилив сил, когда шприц вводит слизь в ваше тело."
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "owlbear egg"
+msgstr ""
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "This egg laid by an owlbear seems almost indistinguishable from a large rock until you touch it and can feel the warm glow of potential life energy from within.  It's hard to believe that an owlbear could grow so quickly from something so small.  Perhaps you could carefully crack it open to get at the liquid golden goodness inside."
 msgstr "Яйцо, отложенное совомедведем, почти неотличимое от крупного камня, если до него не дотронуться и не ощутить тёплое сияние потенциальной жизненной энергии, бьющей изнутри.  Трудно представить, чтобы совомедведь мог так быстро вырасти из такого маленького яйца.  Его можно аккуратно расколоть, чтобы добраться до жидкой золотистой драгоценности."
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "aenorhi egg"
+msgstr ""
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "A large egg laid by an aenor.  You could feed a lot of people with this."
 msgstr "Большое яйцо, снесённое аэнором.  Им можно накормить множество людей."
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "owlbear egg yolk"
+msgstr ""
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "The liquid innards of an owlbear egg.  Good eating."
 msgstr "Жидкое содержимое яйца совомедведя.  Хорошая закуска."
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "hairball"
+msgstr ""
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "A big, ugly ball of animal spit and licked-off hairs.  Don't swallow it."
@@ -14587,6 +14842,10 @@ msgstr[3] "драконье мясо"
 #: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "The meat from a slain dragon.  It does not seem to respond to cooking the same way as other meat, making it obvious that it still retains some magical properties."
 msgstr "Мясо поверженного дракона.  Похоже, его нельзя готовить как обычное мясо; оно всё ещё сохраняет некоторые магические свойства."
+
+#: data/mods/Magiclysm/items/comestibles.data.lua
+msgid "scream mushroom"
+msgstr ""
 
 #: data/mods/Magiclysm/items/comestibles.data.lua
 msgid "The mushrooms harvested from a dead shrieker.  Could be used in potions."
@@ -14668,8 +14927,8 @@ msgstr[3] "незрелые ткачи диколесья"
 msgid "This weaver is immature, it needs to be fed with awakened water to grow.  It attentively observes its surroundings."
 msgstr "Этот ткач незрел, ему нужно подкармливать пробуждённой водой, чтобы он рос.  Он внимательно наблюдает за окружением."
 
-#, lua-format
 #: data/mods/Magiclysm/items/druid_items.data.lua
+#, lua-format
 msgid "The %s matures.  Another pair of legs sharpen into blades for cutting fabric.  It still has some room to grow."
 msgstr "%s созревает.  Ещё одна пара ног затачивается в лезвия для резки ткани.  Ему ещё есть куда расти."
 
@@ -15202,6 +15461,10 @@ msgid "A well-made pair of old-fashioned pants, made of silvery iridescent mater
 msgstr "Хорошо сшитая пара старомодных штанов из серебристо-переливающегося материала.  Удобные, но без карманов.  Они мерцают, когда вы смотрите на них.  Сделаны из параболанской шерсти, которая иногда тускло отражает вещи, что есть здесь и чего нет.  Эта конкретная пара имеет пиратские штрихи и сверкает от заклинания."
 
 #: data/mods/Magiclysm/items/enchanted_clothes.data.lua
+msgid "parabolan wool blouse"
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_clothes.data.lua
 msgid "A loose silvery iridescent blouse in a style most often associated with pirates and renfaires.  It shimmers as you look at it.  Made of parabolan wool, it sometimes dimly shows reflections of things here and not."
 msgstr "Свободная серебристо-переливающаяся блуза в стиле, чаще всего ассоциирующемся с пиратами и ренессансными ярмарками.  Она мерцает, когда вы смотрите на неё.  Сделана из параболанской шерсти, которая иногда тускло отражает вещи, что есть здесь и чего нет."
 
@@ -15218,12 +15481,24 @@ msgid "A well-made pair of old-fashioned pants, made of silvery iridescent mater
 msgstr "Хорошо сшитая пара старомодных штанов из серебристо-переливающегося материала.  Удобные, но без карманов.  Они мерцают, когда вы смотрите на них.  Сделаны из параболанской шерсти, которая иногда тускло отражает вещи, что есть здесь и чего нет."
 
 #: data/mods/Magiclysm/items/enchanted_clothes.data.lua
+msgid "parabolan wool gambeson"
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_clothes.data.lua
 msgid "A padded greatcoat assembled by quilting rarely available iridescent wool that was intended as standalone armor, this is half the thickness of a historical gambeson due to the quality of its material.  Famed for its resistance to arrows in olden times, one might wonder how effective it might be against modern projectiles."
 msgstr "Стёганый камзол, собранный из редкой переливающейся шерсти, предназначенный как самостоятельная броня.  Он вдвое тоньше исторического гамбезона благодаря качеству материала.  В старину славился сопротивляемостью стрелам, и можно лишь гадать, насколько эффективен он против современных снарядов."
 
 #: data/mods/Magiclysm/items/enchanted_clothes.data.lua
+msgid "thin-sleeved parabolan wool gambeson"
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_clothes.data.lua
 msgid "A thick iridescent wool greatcoat famed for its resistance to arrows in olden times.  Compared to conventional wool, this is much lighter and less warm.  The sleeves are a lot thinner for flexibility and it drapes below your legs, providing additional protection there."
 msgstr "Толстый переливающийся шерстяной камзол, славившийся в старину сопротивляемостью стрелам.  По сравнению с обычной шерстью, он намного легче и менее тёплый.  Рукава значительно тоньше для гибкости, а подол ниспадает ниже ног, обеспечивая дополнительную защиту там."
+
+#: data/mods/Magiclysm/items/enchanted_clothes.data.lua
+msgid "sleeveless parabolan wool gambeson"
+msgstr ""
 
 #: data/mods/Magiclysm/items/enchanted_clothes.data.lua
 msgid "A thick iridescent wool surcoat famed for its resistance to arrows in the olden times.  Compared to conventional wool, this is much lighter and less warm.  It drapes below your legs, providing additional protection there, and it lacks sleeves entirely."
@@ -15430,8 +15705,48 @@ msgid "This is a small glass box that contains a spider that diligently works da
 msgstr "Маленькая стеклянная коробочка с паучком, который неустанно день и ночь ткет шелковую нить, скапливающуюся в отделении, из которого вы можете её забрать."
 
 #: data/mods/Magiclysm/items/enchanted_misc.data.lua
+msgid "91/30 Boreal clip"
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_misc.data.lua
 msgid "A tiny piece of grooved metal designed to allow a shooter to quickly load a bolt-action rifle."
 msgstr "Небольшой кусочек металла с желобками, позволяющий стрелку быстро зарядить винтовку с продольно-скользящим затвором."
+
+#: data/mods/Magiclysm/items/enchanted_necklaces.data.lua
+msgid "periapt of health"
+msgid_plural "periapts of health"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: data/mods/Magiclysm/items/enchanted_necklaces.data.lua
+msgid "Previously a common means of displaying wealth through overpriced miscellany, these have now become invaluable after the Cataclysm, where even a single illness could severely endanger your life.  Does nothing against poison, and may not work on more esoteric diseases."
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_necklaces.data.lua
+msgid "periapt of proof against poison"
+msgid_plural "periapts of proof against poison"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: data/mods/Magiclysm/items/enchanted_necklaces.data.lua
+msgid "Useful in both the medieval era for traditional poisons and the modern day for allergies.  Does nothing against disease, and may not work on more esoteric poisons."
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_necklaces.data.lua
+msgid "periapt of wound closure"
+msgid_plural "periapts of wound closure"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+msgstr[3] ""
+
+#: data/mods/Magiclysm/items/enchanted_necklaces.data.lua
+msgid "Standard issue at emergency rooms across the country, this is an item that grants preternatural skill at bandaging and disinfecting wounds.  Still takes some basic skill to use with maximum efficacy."
+msgstr ""
 
 #: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 msgid "M47A1 Techno-Medusa"
@@ -15458,6 +15773,10 @@ msgid "These beautifully-made enchanted flintlock pistols were specially made fo
 msgstr "Изящные заколдованные пистолеты с кремневым замком, специально созданные для молодых благородных отпрысков из Гардемаринов.  Они все ещё существуют сегодня как невероятно редкие семейные реликвии, которые остаются боеспособными из-за своей магической природы."
 
 #: data/mods/Magiclysm/items/enchanted_ranged.data.lua
+msgid "gunblade"
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 msgid "Constructed similarly to a falcata, this forward-sloping blade has a short-barrel pump shotgun attached to the blade's spine for finishing blows or a first strike."
 msgstr "Похожий на широкий меч фалькату, этот изогнутый клинок имеет прикрепленный к обуху короткоствольный помповый дробовик.  Предназначен для нанесения как первого, так и последнего удара."
 
@@ -15472,6 +15791,10 @@ msgstr[3] "Мосин-Наганы 1891/30 Бореаль"
 #: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 msgid "A modernized version of the Mosin-Nagant 1891/30 by Cannith Industries, chambered in 7.62x51 NATO.  The barrel is enchanted to give bullets a minor freezing property."
 msgstr "Модернизированная версия винтовки Мосина 1891/30 от Cannith Industries под патрон 7,62х51 NATO.  Ствол зачарован, чтобы придавать пулям небольшую замораживающую способность."
+
+#: data/mods/Magiclysm/items/enchanted_ranged.data.lua
+msgid "sharpened bone"
+msgstr ""
 
 #: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 msgid "A sharp bone, you wonder why someone had the trouble to make this."
@@ -15926,6 +16249,10 @@ msgid "A golden ring that greatly reduces your need to eat, drink, or sleep whil
 msgstr "Золотое кольцо, которое сильно уменьшает потребность в еде, питье и сне, пока надето.  Оно не избавляет от чувства голода, и для проявления магии требуется целый день ношения."
 
 #: data/mods/Magiclysm/items/enchanted_unarmed.data.lua
+msgid "flaming fist"
+msgstr ""
+
+#: data/mods/Magiclysm/items/enchanted_unarmed.data.lua
 msgid "A heavy metal guard that covers the fist and increases striking power, with stout padding underneath to protect the wearers hand.  It has been enchanted to emit dark magical flames that only harm enemies."
 msgstr "Пластина из тяжёлого металла, покрывающая кулак и увеличивающая силу удара, с крепкой прокладкой под ней для защиты руки.  Наложено зачарование, извергающее темное магическое пламя, обжигающее только врагов."
 
@@ -16062,8 +16389,16 @@ msgid "This is a wicked spear/halberd hybrid entirely created of bone."
 msgstr "Жуткая помесь копья и алебарды, полностью состоящая из кости."
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "Woodbow"
+msgstr ""
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A magically conjured ornate recurve bow of solid flexible wood.  A matching conjured wooden arrow appears when you draw the string back for firing."
 msgstr "Магически созданный изукрашенный лук из прочной гибкой древесины.  Когда вы оттягиваете тетиву, появляется такая же магически вызванная стрела."
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "Woodquiver"
+msgstr ""
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A magically conjured quiver, marvelously light and easy to wear despite the arrows it holds."
@@ -16074,8 +16409,16 @@ msgid "A magically conjured quiver, marvelously light and easy to wear despite t
 msgstr "Магически созданный колчан, удивительно лёгкий и удобный в ношении, несмотря на стрелы, которые он содержит.  Это улучшенная версия, созданная благодаря вашему возросшему мастерству заклинания."
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "nature's arrow"
+msgstr ""
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A magically conjured arrow made of twisted wood."
 msgstr "Магически созданная стрела из скрученного дерева."
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "twisted wooden arrow"
+msgstr ""
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A arrow that looks more like it was grown than carved.  Despite that, it flies straight and true.  It explodes into a mass of entangling vegetation when it hits its target."
@@ -16212,6 +16555,10 @@ msgstr[3] "Полярный оберег"
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A sturdy shell that wraps your body, granting a sturdy defense."
 msgstr "Прочная оболочка, обвивающая ваше тело и дарующая надёжную защиту."
+
+#: data/mods/Magiclysm/items/ethereal_items.data.lua
+msgid "ethereal pocket"
+msgstr ""
 
 #: data/mods/Magiclysm/items/ethereal_items.data.lua
 msgid "A small ethereal pocket located under your left arm.  You can store your potions here, but it seems it has no real limitations."
@@ -16364,6 +16711,10 @@ msgid "Parabolan wool yarn; could be used to knit iridescent wool clothing."
 msgstr "Параболановая шерстяная пряжа, можно использовать для вязания переливающейся шерстяной одежды."
 
 #: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
+msgid "philosopher's flower"
+msgstr ""
+
+#: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
 msgid "A fractal corolla winds inward in mathematical harmony, reflecting beauty in its ideal form."
 msgstr "Фрактальный венчик извивается внутрь в математической гармонии, отражая красоту в её идеальной форме."
 
@@ -16416,12 +16767,24 @@ msgid "Stalks cut from a golden reed.  They have a strong, spiced aroma."
 msgstr "Стебли, срезанные с золотого тростника.  Обладают сильным пряным ароматом."
 
 #: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
+msgid "wood barnacle"
+msgstr ""
+
+#: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
 msgid "Heavy wooden shells surrounding a diminutive white fruit."
 msgstr "Тяжёлые деревянные скорлупы, окружающие крошечный белый плод."
 
 #: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
+msgid "dragonail"
+msgstr ""
+
+#: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
 msgid "Knife sharp thorns from a dragonail bush.  Eating them raw would be a dangerous challenge."
 msgstr "Острые как нож шипы с куста драконьего когтя.  Съесть их сырыми — опасное испытание."
+
+#: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
+msgid "moly tuber"
+msgstr ""
 
 #: data/mods/Magiclysm/items/herbs_and_flowers.data.lua
 msgid "The black root of a moly plant, extracted from the ground through great effort.  Rumored to grant protection to those who consume it."
@@ -16523,6 +16886,10 @@ msgstr "Тонкая, но прочная как титан, ваша драко
 #: data/mods/Magiclysm/items/mana_crystals.data.lua
 msgid "Some crystallized mana.  This can be reloaded into rechargeable mana crystals, but can never be unloaded."
 msgstr "Немного кристаллизованной маны.  Может быть заряжена в перезаряжаемый кристалл маны, но после этого не может быть извлечена."
+
+#: data/mods/Magiclysm/items/mana_crystals.data.lua
+msgid "small mana crystal"
+msgstr ""
 
 #: data/mods/Magiclysm/items/mana_crystals.data.lua
 msgid "This is a small mana crystal specifically designed to be attached to wand tips."
@@ -16832,6 +17199,230 @@ msgstr "Пригоршня ягод звёздчатой смилацины, п�
 msgid "bulette plating"
 msgstr "броня булитта"
 
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "As you intone the final words of the spell, you wait for the change, but nothing happens.  You must need more practice."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "You intone the final words of the spell, but without the proper conditions being fulfilled it has no effect."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "You do not have enough mana to fuel your searing footsteps!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Grab Item"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Pick up an item and pull it to you"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Pull Creature"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Target a creature and pull it toward you"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "As you make the gestures and recite the incantation, a brief glow fills your surroundings."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "You shout out the word of recall and suddenly you are somewhere else."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Your ley lines flare up!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "The air around you suddenly shimmers with a lambent glow."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "As you complete the incantation, your mana-leech shackle becomes loose and inert.  It won't stop you from casting spells anymore."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "You are not wearing a mana-leech shackle, so this spell wouldn't do anything for you."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/arcane_schools.lua
+msgid "Your whole body pulses in time with the raging storm."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "The beetles come swiftly, bearing some mushrooms."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "You feel an insane pain, as your soul is pulled off, out of your body.  Second later, your mind were pulled somewhere else, in the place you visit before."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Your bond with the stag beetle fades.  Another can answer the call now."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "The stag beetle arrives, it is massive and powerful.  It can be used to carry you and your belongings so long as you have a wildwood rune and the skill to ride it."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "The wildwood beetle makes its call.  You feel something large coming, and it is coming fast."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "The wildwood beetle makes its call, but only some small beetles respond.  They'll bring you a small gift."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Call stag beetle for riding"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Call a stag beetle for riding.  Will respond if you haven't called for one in awhile."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Call beetles for foraging"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/conjuration_items.lua
+msgid "Call local beetles to forage hidden areas around you."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "Without a direct connection to the living earth, the spell fails."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "As you break your connection to the living earth, your magical senses fade away."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You must be on the living earth to use Earth Gate."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "Select nearby earth to gate to."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You sink into the earth and re-emerge nearby."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You must select a patch of earth to transport to."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You must be on the ground to raise the granite aegis."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "Select diggable ground."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "The magic simply does not take hold.  The item cannot be repaired, even with sorcery."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "As you complete the spell, the earth parts beneath you and you sink down into the stone."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "As you nearly complete the spell, you stop in your tracks.  There's something odd about the ground below you, and sinking into it would be too dangerous."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "You must be standing on the living earth to sink into the stone!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/earthshaper_druid.lua
+msgid "As you recite the words of release, you feel yourself rising until you stand in the clear air once again."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "Part of your body and soul were divorced."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "With an internal twist, you're suddenly back on the island."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "You briefly see the familiar sights of the floating island before you feel a wrenching sensation and you're suddenly back on the surface.  Whatever powers have put you in this situation must not be happy with you trying to circumvent the rules."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "As you come out of the darkness and the cold and see the surface, you feel a sudden wrenching sensation.  Pain washes over your entire body as your vision goes red, and the air burns as you take in a ragged breath.  The powers behind your situation are not happy at your attempt to circumvent their rules."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "You gain a sudden burst of speed!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/encounters_perks.lua
+msgid "Burning your soul before it healed only resulted in some damage to your body."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/forge_and_item_auras.lua
+msgid "MANUALLY FINDING THE FORGE AS A FALLBACK (PRESS SPACE)."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/forge_and_item_auras.lua
+msgid "As you recite the incantation the scroll burns away in your hands.  And in the blink of an eye you are suddenly somewhere else."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/forge_and_item_auras.lua
+msgid "You need to be able to see, read, and speak to recite the incantation."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/forge_and_item_auras.lua
+msgid "As you recite the incantation the runes on the scroll begin to shift.  And in the blink of an eye you are suddenly somewhere else."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "Your wings carry you upward."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "You cannot fly up with a ceiling above you!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "As you approach civilization, your spell fades."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "As you leave the water, your spell fades."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/nature_and_biocasting.lua
+msgid "You must be standing on water to cast Water Strider's Walk"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/shapeshift_and_species.lua
+msgid "Your body fills with demonic power!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/shapeshift_and_species.lua
+msgid "You are already enormous--the spell cannot make you any larger!"
+msgstr ""
+
+#: data/mods/Magiclysm/logic/shapeshift_and_species.lua
+msgid "It wasn't easy being green."
+msgstr ""
+
+#: data/mods/Magiclysm/logic/shapeshift_and_species.lua
+msgid "Your ravenfolk traits have been updated."
+msgstr ""
+
 #: data/mods/Magiclysm/materials.lua
 msgid "Arcane Skin"
 msgstr "загадочная кожа"
@@ -16961,8 +17552,16 @@ msgid "You are unseen in between of the sand that cover you."
 msgstr "Вы незаметны среди песка, что покрывает вас."
 
 #: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
+msgid "acid resistance aura"
+msgstr ""
+
+#: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
 msgid "An all-encompassing, invisible layer of protection against acid."
 msgstr "Полностью покрывающий вас невидимый слой магии, защищающий от кислоты."
+
+#: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
+msgid "greater acid resistance aura"
+msgstr ""
 
 #: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
 msgid "aura of repelling arc"
@@ -16975,6 +17574,10 @@ msgstr[3] "ауры отталкивающих разрядов"
 #: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
 msgid "An invisible aura that strikes melee attackers with arcs of electricity."
 msgstr "Невидимая аура, наносящая урон противникам, атакующим в ближнем бою."
+
+#: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
+msgid "impact sling"
+msgstr ""
 
 #: data/mods/Magiclysm/migration_and_obsoletion/items.data.lua
 msgid "A leather sling, quivering with energy when in your palm to the point of almost tearing.  A pebble appears when you begin spinning it."
@@ -17020,9 +17623,9 @@ msgstr[3] "шаркающие кучи"
 msgid "This giant plant mess is one of the oldest magic species in the world.  They were very rare before the Cataclysm, but their population has since dramatically increased."
 msgstr "Эта гигантская растительная масса — один из древнейших магических видов в мире.  До Катаклизма они были очень редки, но с тех пор их численность резко возросла."
 
-#, lua-format
 #: data/mods/Magiclysm/migration_and_obsoletion/monsters.data.lua
 #: data/mods/Magiclysm/monsters/monsters.data.lua
+#, lua-format
 msgid "The %s dissolves."
 msgstr "%s растворяется."
 
@@ -17191,6 +17794,10 @@ msgstr "<trait_name:perk_caster_level_up_druid>: \"<<trait_description:perk_cast
 msgid "<trait_name:perk_caster_level_up_biomancer>: \"<trait_description:perk_caster_level_up_biomancer>\""
 msgstr "<trait_name:perk_caster_level_up_biomancer>: \"<<trait_description:perk_caster_level_up_biomancer>\""
 
+#: data/mods/Magiclysm/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Gain [<trait_name:perk_portal_storm_mutator_mana>]"
+msgstr ""
+
 #: data/mods/Magiclysm/mod_interactions/bombastic_perks/perks.data.lua
 msgid "School Focus: Animist"
 msgstr "Продвинутая школа магии: Анимист"
@@ -17226,6 +17833,10 @@ msgstr "Продвинутая школа магии: Друид"
 #: data/mods/Magiclysm/mod_interactions/bombastic_perks/perks.data.lua
 msgid "School Focus: Biomancer"
 msgstr "Продвинутая школа магии: Биомант"
+
+#: data/mods/Magiclysm/mod_interactions/bombastic_perks/perks.data.lua
+msgid "Stormwrought: Mana-Touched"
+msgstr ""
 
 #: data/mods/Magiclysm/mod_interactions/defense_mode/species.lua
 #: data/mods/Magiclysm/species.lua
@@ -17380,13 +17991,13 @@ msgstr "%1$s пытается укусить вашу %2$s, но клыки со
 msgid "%1$s tries to bite <npcname>, but glances off their armor."
 msgstr "%1$s пытается укусить <npcname>, но клыки соскальзывают с брони."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/demon_spider.data.lua
+#, lua-format
 msgid "%s tries to sink its fangs into you, but you dodge!"
 msgstr "Вы уклоняетесь от клыков %s!"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/demon_spider.data.lua
+#, lua-format
 msgid "%s tries to sink its fangs into <npcname>, but they dodge!"
 msgstr "<npcname> уклоняется от клыков %s!"
 
@@ -17406,13 +18017,13 @@ msgstr "%1$s изрыгает чёрную ихор в вас, но ничего
 msgid "%1$s vomits black ichor at <npcname>, but nothing happens!"
 msgstr "%1$s изрыгает чёрную ихор в <npcname>, но ничего не происходит!"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/demon_spider.data.lua
+#, lua-format
 msgid "%s vomits black ichor!  You avoid it!"
 msgstr "%s изрыгает чёрную ихор!  Вы уворачиваетесь!"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/demon_spider.data.lua
+#, lua-format
 msgid "%s vomits black ichor but <npcname> avoids it!"
 msgstr "%s изрыгает чёрную ихор, но <npcname> уворачивается!"
 
@@ -17452,14 +18063,14 @@ msgstr[3] "энорены"
 msgid "Graceful and resembling herons but stretched to the size of a horse, the aenóren (\"white-striders\" in Brocéliandean) were domesticated by the elves millennia ago.  While not useful as draft beasts, they retained popularity as courier or racing mounts due to their speed, at least until the invention of automobiles."
 msgstr "Грациозные и напоминающие цапель, но достигающие размеров лошади, энорены («белошапочники» по-брокелиански) были одомашнены эльфами тысячелетия назад.  Хотя они и не были полезны в качестве тягловых животных, благодаря своей скорости они сохраняли популярность в качестве курьерских или гоночных скакунов, по крайней мере, до изобретения автомобилей."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/domestic.data.lua
+#, lua-format
 msgid "The %s seems to like you!  It trills a few notes and lowers its head, allowing you to pet it."
 msgstr "%s, кажется, вами нравится!  Он трелит несколько нот и опускает голову, позволяя вам погладить его."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/domestic.data.lua
 #: data/mods/Megafauna/monsters/mf_predators.data.lua
+#, lua-format
 msgid "The %s bows to you, clicking its beak while you pat their massive head."
 msgstr "%s кланяется вам, щёлкая клювом, пока вы гладите его массивную голову."
 
@@ -17711,15 +18322,15 @@ msgstr "%1$s бросается на вашу %2$s, но его зубы сос�
 msgid "%1$s's lunges at <npcname>, but its teeth glance off their armor."
 msgstr "%1$s бросается на <npcname>, но его зубы соскальзывают с их брони."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/feral_fantasy_species.data.lua
 #: data/mods/Magiclysm/monsters/zombified_fantasy_species.data.lua
+#, lua-format
 msgid "%s lunges forward to bite you, but you dodge!"
 msgstr "%s бросается вперёд, чтобы укусить вас, но вы уворачиваетесь!"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/feral_fantasy_species.data.lua
 #: data/mods/Magiclysm/monsters/zombified_fantasy_species.data.lua
+#, lua-format
 msgid "%s lunges forward to bite <npcname>, but they dodge!"
 msgstr "%s бросается вперёд, чтобы укусить <npcname>, но они уворачиваются!"
 
@@ -18354,8 +18965,8 @@ msgstr[3] "варги"
 msgid "An enormous wolf, a meter and a half high at the shoulder, as large as a young horse.  Tamed wargs were common as pets before the Cataclysm, but this one looks anything but tame."
 msgstr "Волк гигантских размеров, полтора метра в холке, с молодую лошадь.  Приручённые варги были обычными питомцами до Катаклизма, но этот выглядит отнюдь не ручным."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/goblin.data.lua
+#, lua-format
 msgid "The %s approaches you, acknowledging your ancient bond, and eats the meat you offer."
 msgstr "%s подходит к вам, признавая вашу древнюю связь, и съедает предложенное вами мясо."
 
@@ -18673,8 +19284,8 @@ msgstr[3] "духи-наблюдатели"
 msgid "A summoned watcher spirit, translucent and barely visible.  It gazes all around itself."
 msgstr "Призванный дух-наблюдатель, полупрозрачный и едва заметный.  Он постоянно осматривается вокруг себя."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/mics.data.lua
+#, lua-format
 msgid "The %s dissipates in a gust of wind!"
 msgstr "%s рассеивается под порывом ветра!"
 
@@ -18902,8 +19513,8 @@ msgstr[3] "пламенные кошмары"
 msgid "A colossal figure which seems to consist entirely of shadows engulfed in flames.  Their immense dark wings extend from wall to wall.  Two eyes that resemble burning coals are gazing down on you with hatred.  In one hand they hold a huge sword, in the other a many thonged whip, both glowing with red-hot flames."
 msgstr "Колоссальная фигура, словно целиком состоящая из теней, охваченных пламенем.  Её огромные темные крылья простираются от стены до стены.  Два глаза, похожие на горящие угли, смотрят на вас с ненавистью.  В одной руке она держит огромный меч, в другой — кнут с множеством ремешков, оба пылают раскаленным пламенем."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/monsters.data.lua
+#, lua-format
 msgid "The %s melts away.  Only embers remain."
 msgstr "%s тает.  Остаются лишь тлеющие угольки."
 
@@ -18919,8 +19530,8 @@ msgstr[3] "теравольты"
 msgid "A small energy sphere that slowly floats towards the target."
 msgstr "Небольшая энергетическая сфера, медленно плывущая к цели."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/monsters.data.lua
+#, lua-format
 msgid "The %s explode, creating a giant cloud of sparks."
 msgstr "%s взрывается, создавая гигантское облако искр."
 
@@ -18944,8 +19555,8 @@ msgstr[3] "электрические демоны"
 msgid "Small, pure electric elemental that jumps from target to target, attacking anything and everything in their sight bar the caster."
 msgstr "Маленький чистый электрический элементаль, перепрыгивающий с цели на цель и атакующий всё и вся в поле зрения, кроме заклинателя."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/monsters.data.lua
+#, lua-format
 msgid "A %s explode!"
 msgstr "%s взрывается!"
 
@@ -19045,8 +19656,8 @@ msgstr[3] "мохлинги"
 msgid "A dog-sized mass of lichen and plant matter, ambling about on a series of short limbs.  It looks around the forest floor for fallen leaves to eat."
 msgstr "Сгусток лишайника и растительности размером с собаку, бродящий на коротких конечностях по лесу.  Он ищет по земле упавшие листья."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/nature_spirits.data.lua
+#, lua-format
 msgid "The %s collapses into a pile of moss."
 msgstr "%s рассыпается в груду мха."
 
@@ -19064,9 +19675,9 @@ msgstr[3] "дриад"
 msgid "You would have thought this was a tree until it suddenly moved.  It is human-shaped and human-sized, but with wood for skin and leaves for hair.  It regards you impassively."
 msgstr "Можно было бы принять это за дерево, пока оно внезапно не зашевелилось.  Форма и размеры человеческие, но кожа — из древесины, а волосы — из листвы.  Существо смотрит на вас безучастно."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/nature_spirits.data.lua
 #: data/mods/XedraWood/monsters/nature_spirits.data.lua
+#, lua-format
 msgid "The %s collapses into splinters."
 msgstr "%s рассыпается в щепки."
 
@@ -19086,8 +19697,8 @@ msgstr "Ожившая куча мха, листьев, веток и проче
 msgid "Questing roots explode out of %1$s toward %3$s!"
 msgstr "Змеящиеся корни вырываются из %1$s в направлении %3$s!"
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/nature_spirits.data.lua
+#, lua-format
 msgid "The %s collapses into a massive pile of leaves and sticks."
 msgstr "%s осыпается в огромную кучу листьев и веток."
 
@@ -19115,8 +19726,8 @@ msgstr "%1$s сжимает <npcname> своими корнями!"
 msgid "%1$s squeezes your %2$s, but your armor protects you."
 msgstr "%1$s сжимает ваш %2$s, но ваша броня защищает вас."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/nature_spirits.data.lua
+#, lua-format
 msgid "The %s returns to immobility."
 msgstr "%s снова застывает неподвижно."
 
@@ -19141,8 +19752,8 @@ msgstr[3] "гномы"
 msgid "A small mass of animate stone in the rough shape of a human, with clay for joints.  Two gemstone eyes stare at you without blinking."
 msgstr "Небольшой сгусток одушевлённого камня грубой человеческой формы, с глиняными суставами.  Два глаза из самоцветов смотрят на вас, не моргая."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/nature_spirits.data.lua
+#, lua-format
 msgid "The %s collapses into broken stone!"
 msgstr "%s рассыпается в каменные осколки!"
 
@@ -19374,8 +19985,8 @@ msgstr "Порыв ветра хлещёт вашу одежду, пронося
 msgid "A blast of wind whips <npcname>'s clothes as it flies past."
 msgstr "Порыв ветра хлещёт одежду <npcname>, проносясь мимо."
 
-#, lua-format
 #: data/mods/Magiclysm/monsters/summoned.data.lua
+#, lua-format
 msgid "The %s blows away."
 msgstr "%s развеивается."
 
@@ -19778,6 +20389,46 @@ msgstr "Тронутый маной"
 msgid "Your ley lines surge with mana and power."
 msgstr "Ваши лей-линии полнятся маной и силой."
 
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "%1$s's thorny brambles bite into their attacker."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "Thorns tear at your opponent as they strike you."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "A coating of frost appears on their opponent as %1$s is struck."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "Frost rimes over your attacker as they strike you."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "%1$s's body arcs electricity from the wound."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "Electricity arcs out from where you've been hit."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "%1$s's body is enveloped in a bright glare."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "A brilliant light radiates from where you've been hit."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "%1$s's attacks seems to have an afterimage of shadowy claws striking behind them about a half a second."
+msgstr ""
+
+#: data/mods/Magiclysm/mutation_enchantments.lua
+msgid "Shadowy claws follow behind your strikes and the afterimage shrivels flesh as it passes through."
+msgstr ""
+
 #: data/mods/Magiclysm/mutations/magic_classes/attunements.data.lua
 msgid "Artificer"
 msgstr "Магический изобретатель"
@@ -20153,8 +20804,8 @@ msgstr "Драконьи лапы"
 msgid "Your legs and feet have become dragon-like and the claws on your toes have developed into incredibly tough talons.  These are fearsome and powerful, but prevent you from wearing shoes and slightly impede your movement."
 msgstr "Ваши ноги и ступни стали похожи на драконьи, а когти на пальцах ног превратились в невероятно прочные когти.  Они внушают страх и обладают огромной силой, но не позволяют носить обувь и немного затрудняют передвижение."
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/mutation_paths/black_dragon.data.lua
+#, lua-format
 msgid "You slash %s with your clawed feet!"
 msgstr "Вы разрезаете %s своими когтистыми ногами!"
 
@@ -20226,8 +20877,8 @@ msgstr "Драконьи рога"
 msgid "You have a pair of long, curved back, dragon-like horns.  They allow you to make a strong bashing headbutt attack, but prevent wearing headwear that is not made of fabric."
 msgstr "У вас выросла пара длинных, изогнутых назад драконьих рогов.  Они позволяют наносить сильную ударную атаку головой, но мешают ношению головных уборов, кроме тех, что сделаны из ткани."
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/mutation_paths/black_dragon.data.lua
+#, lua-format
 msgid "You headbutt %s with your draconic horns!"
 msgstr "Вы бьёте %s головой своими драконьими рогами!"
 
@@ -20243,8 +20894,8 @@ msgstr "Крылья чёрного дракона"
 msgid "You have a pair of large, black scaled dragon wings.  While you have control of them and can make attacks with them, they are not large enough nor strong enough to allow you to fly and they throw you off balance, greatly reducing your ability to dodge.  They can be used to cast a protective spell on yourself however."
 msgstr "У вас выросла пара больших крыльев чёрного дракона, покрытых чешуёй.  Хотя вы можете ими управлять и атаковать ими, они недостаточно велики и сильны, чтобы позволить вам летать, и нарушают ваше равновесие, значительно снижая способность уклоняться.  Однако их можно использовать для наложения на себя защитного заклинания."
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/mutation_paths/black_dragon.data.lua
+#, lua-format
 msgid "You bash %s with your powerful wings!"
 msgstr "Вы бьёте %s своими мощными крыльями!"
 
@@ -20313,8 +20964,8 @@ msgstr "Чешуйчатый рот"
 msgid "Your scales have grown up and around your mouth, digging into your gums and retracting your lips.  On the down side, it makes speaking difficult.  On the positive side, it makes it very easy to bite things, though what's driving you to do that?"
 msgstr "Чешуя разрослась вокруг рта, впилась в дёсны и вытянула губы.  Плохая новость: это затрудняет разговор.  Хорошая: с ней очень легко кусать вещи, хотя зачем вам это делать?"
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/mutation_paths/black_dragon.data.lua
+#, lua-format
 msgid "You bite a chunk out of %s!"
 msgstr "Вы откусываете от %s кусок!"
 
@@ -20346,8 +20997,8 @@ msgstr "Короткий драконий хвост"
 msgid "You have a short, dragonlike tail.  You can use it decently as a club of sorts, but it's not doing anything to help you balance.  Prevents wearing non-fabric pants."
 msgstr "У вас вырос короткий драконий хвост.  Вы можете использовать его в качестве дубины, но он никак не помогает сохранять равновесие.  Мешает ношению штанов, кроме тех, что сделаны из ткани."
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/mutation_paths/black_dragon.data.lua
+#, lua-format
 msgid "You whap %s with your tail!"
 msgstr "Вы хлещете %s своим хвостом!"
 
@@ -20854,6 +21505,14 @@ msgid "Your breath could metaphorically melt lead.  It's horrible.  It's so bad 
 msgstr "Образно говоря, ваше дыхание может расплавить свинец.  Это ужасно.  Это настолько плохо, что может отвлечь от ваших попыток кого-то запугать."
 
 #: data/mods/Magiclysm/mutations/mutations.data.lua
+msgid "Debug Spell Mutation"
+msgstr ""
+
+#: data/mods/Magiclysm/mutations/mutations.data.lua
+msgid "Gives all of the debug spells at max level."
+msgstr ""
+
+#: data/mods/Magiclysm/mutations/mutations.data.lua
 msgid "Wildshape: Fish"
 msgstr "Дикая форма: рыба"
 
@@ -20969,8 +21628,8 @@ msgstr "Демонические рога"
 msgid "Large ram horns curl around your ears on each side of your head.  Gives you a headbutt attack and head protection."
 msgstr "Большие бараньи рога вьются вокруг ушей с обоих сторон вашей головы.  Дает вам возможность нанести удар головой и защиту головы."
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/shapeshifter_mutations.data.lua
+#, lua-format
 msgid "You headbutt %s with your horns!"
 msgstr "Вы бодаете %s своими рогами!"
 
@@ -20986,8 +21645,8 @@ msgstr "Демонические копыта"
 msgid "Your toes have merged into cloven hooves, like that of a goat.  You also have coarse brown fur from the waist down."
 msgstr "Ваши пальцы ног слились в раздвоенные копыта, как у козла. ещё у вас появился грубый коричневый мех ниже талии."
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/shapeshifter_mutations.data.lua
+#, lua-format
 msgid "You kick %s with your hooves!"
 msgstr "Вы лягаете %s своими копытами!"
 
@@ -21039,8 +21698,8 @@ msgstr "Магия заставила тебя вырасти до огромн�
 msgid "You have a pair of vicious barbed tentacles growing from your shoulders."
 msgstr "У тебя из плеч растёт пара жестоких колючих щупалец."
 
-#, lua-format
 #: data/mods/Magiclysm/mutations/spell_invoked_mutations.data.lua
+#, lua-format
 msgid "You lash at %s with your tentacles!"
 msgstr "Вы хлещете %s щупальцами!"
 
@@ -21426,7 +22085,7 @@ msgstr "Счастливого чтения."
 
 #: data/mods/Magiclysm/npc/TALK_FORGE_DIVINER.data.lua
 msgid "Mary Machen"
-msgstr "Mary Machen"
+msgstr ""
 
 #: data/mods/Magiclysm/npc/TALK_FORGE_DIVINER.data.lua
 msgid "Diviner"
@@ -21529,6 +22188,10 @@ msgstr "Лагерь гоблинов."
 #: data/mods/Magiclysm/npc/TALK_FORGE_DIVINER.data.lua
 msgid "A swamp dragon cave!"
 msgstr "Пещеру болотного дракона!"
+
+#: data/mods/Magiclysm/npc/TALK_FORGE_DIVINER.data.lua
+msgid "A balrog mine."
+msgstr ""
 
 #: data/mods/Magiclysm/npc/TALK_FORGE_DIVINER.data.lua
 msgid "Seeking to pick around your civilization's corpse?  You're not the first and you won't be the last."
@@ -22619,6 +23282,38 @@ msgstr "технолог"
 msgid "healer"
 msgstr "целитель"
 
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "shapeshifting (forest king)"
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "Practice the druidic art of shapeshifting into a bear.  Once you've mastered that, "
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "shapeshifting (stalking hunter)"
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "Practice the druidic art of shapeshifting into a cougar."
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "shapeshifting (swift runner)"
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "Practice the druidic art of shapeshifting into a deer."
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "shapeshifting (soaring wings)"
+msgstr ""
+
+#: data/mods/Magiclysm/practice_recipes.lua
+msgid "Practice the druidic art of shapeshifting into a raven."
+msgstr ""
+
 #: data/mods/Magiclysm/professions.data.lua
 msgctxt "profession_female"
 msgid "Would-be Wizard"
@@ -23018,6 +23713,46 @@ msgstr "Вы всегда обожали романы ужасов и испол
 msgctxt "prof_desc_male"
 msgid "You've long had an obsession with horror novels, and used your wealth to augment yourself with spells and bionics into a denizen of the night.  Your neglect to your health in your pursuit has left you pale and unlively."
 msgstr "Вы всегда обожали романы ужасов и использовали своё состояние, чтобы улучшить себя с помощью заклинаний и бионики до обитателя ночи.  Ваше пренебрежение собственным здоровьем на этом пути оставило вас бледным и мрачным."
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "profession_female"
+msgid "Academy Wizard (Magus)"
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "profession_male"
+msgid "Academy Wizard (Magus)"
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "prof_desc_female"
+msgid "A year of enrollment in a wizard's academy has taught you patience, wisdom, and a handful of useful magi spells.  With the teachers converted into the undead and classes canceled, the final lesson has begun."
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "prof_desc_male"
+msgid "A year of enrollment in a wizard's academy has taught you patience, wisdom, and a handful of useful magi spells.  With the teachers converted into the undead and classes canceled, the final lesson has begun."
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "profession_female"
+msgid "Academy Wizard (Stormshaper)"
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "profession_male"
+msgid "Academy Wizard (Stormshaper)"
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "prof_desc_female"
+msgid "A year of enrollment in a wizard's academy has taught you patience, wisdom, and a handful of useful stormshaping spells.  With the teachers converted into the undead and classes canceled, the final lesson has begun."
+msgstr ""
+
+#: data/mods/Magiclysm/professions.data.lua
+msgctxt "prof_desc_male"
+msgid "A year of enrollment in a wizard's academy has taught you patience, wisdom, and a handful of useful stormshaping spells.  With the teachers converted into the undead and classes canceled, the final lesson has begun."
+msgstr ""
 
 #: data/mods/Magiclysm/professions.data.lua
 msgctxt "profession_female"
@@ -23768,6 +24503,70 @@ msgctxt "start_name"
 msgid "Exiled"
 msgstr "Изгнание"
 
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "ritual of the forest king"
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "With your new mastery of transformation, finalize the attunement of the form of the forest king."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "You've successfully mastered the art of transforming into a bear."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "ritual of the stalking hunter"
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "With your new mastery of transformation, finalize the attunement of the form of the stalking hunter."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "You've successfully mastered the art of transforming into a cougar."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "ritual of the swift runner"
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "With your new mastery of transformation, finalize the attunement of the form of the swift runner."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "You've successfully mastered the art of transforming into a deer."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "ritual of the soaring wings"
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "With your new mastery of transformation, finalize the attunement of the form of the soaring wings."
+msgstr ""
+
+#: data/mods/Magiclysm/shapeshifting_recipes.lua
+msgid "You've successfully mastered the art of transforming into a raven."
+msgstr ""
+
+#: data/mods/Magiclysm/shopkeeper_rules.lua
+msgid "<npcname> is only interested in alchemy."
+msgstr ""
+
+#: data/mods/Magiclysm/shopkeeper_rules.lua
+msgid "<npcname> does not want this in the library."
+msgstr ""
+
+#: data/mods/Magiclysm/shopkeeper_rules.lua
+msgid "<npcname> does not care for this."
+msgstr ""
+
+#: data/mods/Magiclysm/shopkeeper_rules.lua
+msgid "<npcname> is thoroughly uninterested in this."
+msgstr ""
+
 #: data/mods/Magiclysm/skills.lua
 msgid "Your skill in the arcane.  Represents magic theory and all that entails.  A higher skill increases how quickly you can learn spells, and decreases their spell failure chance.  You learn this skill by studying books or spells."
 msgstr "Ваш навык волшебства.  Представляет теоретическую магию и всё связанное.  С уровнем навыка растёт скорость изучения заклинаний и уменьшается шанс провала заклинания.  Вы повышаете навык, изучая книги или заклинания."
@@ -23807,6 +24606,10 @@ msgstr "Ваши заклинания текут естественно, и вы
 #: data/mods/Magiclysm/skills.lua
 msgid "You cast complex spells effortlessly, as if speaking a native tongue."
 msgstr "Вы произносите сложные заклинания без усилий, как будто говорите на родном языке."
+
+#: data/mods/Magiclysm/skills.lua
+msgid "You grasp the underlying logic of the arcane and have worked in some thaumaturgy research."
+msgstr ""
 
 #: data/mods/Magiclysm/skills.lua
 msgid "You've dissected more spell structures than you care to count, and probably even improved a few spells."
@@ -24073,6 +24876,10 @@ msgid "a huge spider"
 msgstr "большой паук"
 
 #: data/mods/Magiclysm/species.lua
+msgid "an entrepreneurial being"
+msgstr ""
+
+#: data/mods/Magiclysm/species.lua
 msgid "a short and entrepreneurial humanoid"
 msgstr "невысокий предприимчивый гуманоид"
 
@@ -24184,23 +24991,43 @@ msgstr "Островное убежище волшебника"
 msgid "Last Mage on Earth Shelter"
 msgstr "Убежище последнего мага на Земле"
 
+#: data/mods/Magiclysm/stepped_recipes.lua
+msgid "Calcinate the mana"
+msgstr ""
+
+#: data/mods/Magiclysm/stepped_recipes.lua
+msgid "Alchemical purification"
+msgstr ""
+
+#: data/mods/Magiclysm/stepped_recipes.lua
+msgid "Focus the mana"
+msgstr ""
+
 #: data/mods/Magiclysm/techniques.data.lua
 msgid "The Great Divide"
 msgstr "Великая пропасть"
 
-#, lua-format
 #: data/mods/Magiclysm/techniques.data.lua
+#, lua-format
 msgid "Snicker-snack!  You slice through %s like a hot knife slices through butter"
 msgstr "Цяк-цик!  Вы рассекаете %s, как раскалённый нож масло"
 
-#, lua-format
 #: data/mods/Magiclysm/techniques.data.lua
+#, lua-format
 msgid "Snicker-snack!  <npcname> slices through %s like a hot knife slices through butter"
 msgstr "Цяк-цик!  <npcname> рассекает %s, как раскалённый нож масло"
 
 #: data/mods/Magiclysm/techniques.data.lua
 msgid "Cut damage multiply by 2, crit only"
 msgstr "Режущий урон умножается на 2, только при крите"
+
+#: data/mods/Magiclysm/techniques.data.lua
+msgid "Hy-Brasil Enchantment"
+msgstr ""
+
+#: data/mods/Magiclysm/techniques.data.lua
+msgid "Casts different spells on crit depending on user hp."
+msgstr ""
 
 #: data/mods/Magiclysm/techniques_fantasy_species.data.lua
 msgid "Goblin Bite"
@@ -24226,13 +25053,13 @@ msgstr "Укус ящеролюда"
 msgid "Bite someone with a lizardfolk's naturally-sharp teeth."
 msgstr "Укусить кого-либо природно-острыми зубами ящеролюда."
 
-#, lua-format
 #: data/mods/Magiclysm/techniques_fantasy_species.data.lua
+#, lua-format
 msgid "You viciously tear into %s"
 msgstr "Вы яростно вгрызаетесь в %s"
 
-#, lua-format
 #: data/mods/Magiclysm/techniques_fantasy_species.data.lua
+#, lua-format
 msgid "<npcname> viciously tears %s"
 msgstr "<npcname> яростно вгрызается в %s"
 
@@ -24289,6 +25116,10 @@ msgid "The door opens forcefully!"
 msgstr "Дверь с силой распахивается!"
 
 #: data/mods/Magiclysm/terrain_transforms.lua
+msgid "The gate opens forcefully!"
+msgstr ""
+
+#: data/mods/Magiclysm/terrain_transforms.lua
 msgid "There's a rippling in the air and a blast of cold air, then the crystal forms."
 msgstr "В воздухе появляется рябь и дуновение холодного воздуха, затем формируется кристалл."
 
@@ -24307,6 +25138,10 @@ msgstr "Растения вянут и гниют, превращаясь в н�
 #: data/mods/Magiclysm/terrain_transforms.lua
 msgid "The trees caught in the spell crack and desiccate, their branches warping and shrinking."
 msgstr "Деревья, попавшие под действие заклинания, трескаются и иссушаются, их ветви искажаются и съёживаются."
+
+#: data/mods/Magiclysm/terrain_transforms.lua
+msgid "The fires suddenly vanish!"
+msgstr ""
 
 #: data/mods/Magiclysm/terrain_transforms.lua
 msgid "The air begins glowing softly."
@@ -24335,6 +25170,10 @@ msgstr "Земля выжжена начисто!"
 #: data/mods/Magiclysm/tile_interactions.lua
 msgid "Dismiss the imperishable light?"
 msgstr "Отпустить нетленный свет?"
+
+#: data/mods/Magiclysm/tile_interactions.lua
+msgid "There is no nearby light to dismiss."
+msgstr ""
 
 #: data/mods/Magiclysm/tool_qualities.lua
 msgid "mana focusing"
@@ -24583,3 +25422,4 @@ msgstr "чердак эноренской клетки"
 #: data/mods/Magiclysm/worldgen/overmap_terrain.data.lua
 msgid "aenóren hutch roof"
 msgstr "крыша эноренской клетки"
+
