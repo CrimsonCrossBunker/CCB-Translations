@@ -1,0 +1,60 @@
+name: "Upload translations to Crowdin"
+
+concurrency:
+  group: crowdin-sync
+  cancel-in-progress: false
+
+on:
+  workflow_dispatch:
+    inputs:
+      finalize_cutover:
+        description: "Delete legacy File ID 6 only after all 25 locales reach >= 99.8% parity"
+        required: false
+        default: false
+        type: boolean
+      workers:
+        description: "Concurrent Crowdin upload workers (1-10)"
+        required: false
+        default: "5"
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  upload-translations:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 240
+    steps:
+      - name: Checkout CCB-Translations
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Upload split PO translations to Crowdin
+        shell: bash
+        env:
+          CROWDIN_PERSONAL_TOKEN: ${{ secrets.CROWDIN_PERSONAL_TOKEN }}
+          CROWDIN_PROJECT_ID: ${{ vars.CROWDIN_PROJECT_ID }}
+          FINALIZE_CUTOVER: ${{ inputs.finalize_cutover }}
+          WORKERS: ${{ inputs.workers }}
+        run: |
+          set -euo pipefail
+          if [ -z "${CROWDIN_PERSONAL_TOKEN:-}" ] || [ -z "${CROWDIN_PROJECT_ID:-}" ]; then
+            echo "::error::Missing CROWDIN_PERSONAL_TOKEN or CROWDIN_PROJECT_ID"
+            exit 1
+          fi
+          if ! [[ "${WORKERS}" =~ ^[0-9]+$ ]] || [ "${WORKERS}" -lt 1 ] || [ "${WORKERS}" -gt 10 ]; then
+            echo "::error::Invalid workers count: ${WORKERS} (expected 1-10)"
+            exit 1
+          fi
+          extra_args=()
+          if [ "${FINALIZE_CUTOVER}" = "true" ]; then
+            extra_args+=(--finalize-cutover)
+          fi
+          python3 scripts/upload_translations_to_crowdin.py \
+            --translations-dir translations \
+            --workers "${WORKERS}" \
+            "${extra_args[@]}"
