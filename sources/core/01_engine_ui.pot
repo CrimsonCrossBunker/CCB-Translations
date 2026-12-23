@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-dda 0.J\n"
-"POT-Creation-Date: 2026-12-21 13:24+0800\n"
-"PO-Revision-Date: 2026-12-21 13:24+0800\n"
+"POT-Creation-Date: 2026-12-23 04:59+0000\n"
+"PO-Revision-Date: 2026-12-23 04:59+0000\n"
 "Last-Translator: None\n"
 "Language-Team: None\n"
 "Language: en\n"
@@ -16823,6 +16823,95 @@ msgid "kerblam!"
 msgstr ""
 
 #, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "You pump your %s, ejecting the spent casing and chambering a round."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid ""
+"You work the lever of your %s, ejecting the spent casing and chambering a "
+"round."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid ""
+"You cycle the bolt of your %s, ejecting the spent casing and chambering a "
+"round."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "<npcname> pumps their %s."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "<npcname> works the lever of their %s."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "<npcname> cycles the bolt of their %s."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "You pump your %s, ejecting the spent casing."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "You work the lever of your %s, ejecting the spent casing."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "You cycle the bolt of your %s, ejecting the spent casing."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "You release the bolt of your %s, chambering a round."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "<npcname> releases the bolt of their %s."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "You chamber a round in your %s."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "<npcname> chambers a round in their %s."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "You release the bolt of your %s."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "Your %s has no bolt catch or chamber to release."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "Your %s already has a round chambered."
+msgstr ""
+
+#, c-format
+#: src/domains/combat/ranged_bolt_action.cpp
+msgid "The bolt on your %s is already closed."
+msgstr ""
+
+#, c-format
 #: src/domains/combat/ranged_fire_sweep.cpp
 msgid "You fire %d round."
 msgid_plural "You fire %d rounds."
@@ -26458,6 +26547,7 @@ msgid "Get items"
 msgstr ""
 
 #: src/domains/iexamine/iexamine_appliances.cpp
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
 msgid "Start a fire"
 msgstr ""
 
@@ -26467,10 +26557,12 @@ msgstr ""
 
 #: src/domains/iexamine/iexamine_appliances.cpp
 #: src/domains/iexamine/iexamine_helpers.cpp
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
 msgid "Use a CBM to start a fire"
 msgstr ""
 
 #: src/domains/iexamine/iexamine_appliances.cpp
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
 msgid "Extinguish fire"
 msgstr ""
 
@@ -28830,6 +28922,30 @@ msgid ""
 "present</info>."
 msgstr ""
 
+#: src/domains/items/item_factory_slots_misc.cpp
+#: src/domains/items/itype_slots_ranged.h
+msgid "chk-clack."
+msgstr ""
+
+#, c-format
+#: src/domains/items/item_firearm_chamber.cpp
+msgid "The empty %s ejects from your %s."
+msgstr ""
+
+#, c-format
+#: src/domains/items/item_firearm_chamber.cpp
+msgid "The empty %s falls out of your %s."
+msgstr ""
+
+#, c-format
+#: src/domains/items/item_firearm_chamber.cpp
+msgid "You release the bolt on your %s, chambering a round."
+msgstr ""
+
+#: src/domains/items/item_firearm_chamber.cpp
+msgid "no mag"
+msgstr ""
+
 #: src/domains/items/item_gun_ammo_firing_reqs.cpp
 msgid "charge from some UPS"
 msgid_plural "charges from some UPS"
@@ -30342,11 +30458,11 @@ msgid "Mod: "
 msgstr ""
 
 #: src/domains/items/item_info_contents_props.cpp
-msgid "<bold>Contents of this item</bold>:"
+msgid "<bold>Contents of this item</bold> (top to bottom):"
 msgstr ""
 
 #: src/domains/items/item_info_contents_props.cpp
-msgid "<bold>Throwing aid bonuses</bold>"
+msgid "<bold>Contents of this item</bold>:"
 msgstr ""
 
 #: src/domains/items/item_info_contents_props.cpp
@@ -30375,6 +30491,67 @@ msgstr ""
 
 #: src/domains/items/item_info_contents_props.cpp
 msgid "Throwing effective weight: "
+msgstr ""
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid ""
+"* This item has been modified to listen to <info>radio signals</info>.  It "
+"can still be activated manually."
+msgstr ""
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid "* This item can only be activated by a <info>radio signal</info>."
+msgstr ""
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid "<color_c_red>red</color> radio signal"
+msgstr ""
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid "<color_c_blue>blue</color> radio signal"
+msgstr ""
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid "<color_c_green>green</color> radio signal"
+msgstr ""
+
+#, c-format
+#: src/domains/items/item_info_contents_props.cpp
+msgid "* It will be activated by the %s."
+msgstr ""
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid ""
+"* Activating this item with a <info>radio signal</info> will "
+"<neutral>detonate</neutral> it immediately."
+msgstr ""
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid "* This item is <info>reserved</info> by a craft of yours left running."
+msgstr ""
+
+#, c-format
+#: src/domains/items/item_info_contents_props.cpp
+msgid "* This item is <info>reserved</info> by a craft %s left running."
+msgstr ""
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid "* This item is <info>reserved</info> by a craft left running."
+msgstr ""
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid ""
+"* Its <bad>UPS charge is not protected</bad> and may be drained by anything."
+msgstr ""
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid ""
+"* This holds an item <info>reserved</info> by a craft, so it cannot be used "
+"for crafting."
+msgstr ""
+
+#: src/domains/items/item_info_contents_props.cpp
+msgid "<bold>Throwing aid bonuses</bold>"
 msgstr ""
 
 #: src/domains/items/item_info_contents_props.cpp
@@ -30417,39 +30594,6 @@ msgid ""
 "or a comestible."
 msgstr ""
 
-#: src/domains/items/item_info_contents_props.cpp
-msgid ""
-"* This item has been modified to listen to <info>radio signals</info>.  It "
-"can still be activated manually."
-msgstr ""
-
-#: src/domains/items/item_info_contents_props.cpp
-msgid "* This item can only be activated by a <info>radio signal</info>."
-msgstr ""
-
-#: src/domains/items/item_info_contents_props.cpp
-msgid "<color_c_red>red</color> radio signal"
-msgstr ""
-
-#: src/domains/items/item_info_contents_props.cpp
-msgid "<color_c_blue>blue</color> radio signal"
-msgstr ""
-
-#: src/domains/items/item_info_contents_props.cpp
-msgid "<color_c_green>green</color> radio signal"
-msgstr ""
-
-#, c-format
-#: src/domains/items/item_info_contents_props.cpp
-msgid "* It will be activated by the %s."
-msgstr ""
-
-#: src/domains/items/item_info_contents_props.cpp
-msgid ""
-"* Activating this item with a <info>radio signal</info> will "
-"<neutral>detonate</neutral> it immediately."
-msgstr ""
-
 #, c-format
 #: src/domains/items/item_info_contents_props.cpp
 msgid ""
@@ -30459,30 +30603,6 @@ msgstr ""
 #, c-format
 #: src/domains/items/item_info_contents_props.cpp
 msgid "* This item is currently used by %s"
-msgstr ""
-
-#: src/domains/items/item_info_contents_props.cpp
-msgid "* This item is <info>reserved</info> by a craft of yours left running."
-msgstr ""
-
-#, c-format
-#: src/domains/items/item_info_contents_props.cpp
-msgid "* This item is <info>reserved</info> by a craft %s left running."
-msgstr ""
-
-#: src/domains/items/item_info_contents_props.cpp
-msgid "* This item is <info>reserved</info> by a craft left running."
-msgstr ""
-
-#: src/domains/items/item_info_contents_props.cpp
-msgid ""
-"* Its <bad>UPS charge is not protected</bad> and may be drained by anything."
-msgstr ""
-
-#: src/domains/items/item_info_contents_props.cpp
-msgid ""
-"* This holds an item <info>reserved</info> by a craft, so it cannot be used "
-"for crafting."
 msgstr ""
 
 #, c-format
@@ -30708,17 +30828,78 @@ msgstr ""
 msgid "Skill used: "
 msgstr ""
 
+#, c-format
+#: src/domains/items/item_info_ranged.cpp
+msgid "Capacity (%s): "
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Action: "
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "open bolt (no +1 chamber)"
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "closed bolt semi / open bolt auto (+1 chamber, bolt hold-open)"
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "closed bolt semi / open bolt auto (+1 chamber)"
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "closed bolt (+1 chamber, bolt hold-open)"
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "closed bolt (+1 chamber)"
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Chamber: "
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "<bad>spent casing (needs pumping)</bad>"
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "<bad>spent casing (lever needs cycling)</bad>"
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "<bad>spent casing (bolt needs cycling)</bad>"
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "<info>empty (bolt locked open)</info>"
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
+msgid "empty"
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Pump cycle time: "
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Lever cycle time: "
+msgstr ""
+
+#: src/domains/items/item_info_ranged.cpp
+msgid "Bolt cycle time: "
+msgstr ""
+
 #: src/domains/items/item_info_ranged.cpp
 #: src/domains/items/item_info_tools_books.cpp
 msgid "Magazine: "
 msgid_plural "Magazines: "
 msgstr[0] ""
 msgstr[1] ""
-
-#, c-format
-#: src/domains/items/item_info_ranged.cpp
-msgid "Capacity (%s): "
-msgstr ""
 
 #: src/domains/items/item_info_ranged.cpp
 msgid "Type: "
@@ -30759,11 +30940,6 @@ msgstr ""
 
 #: src/domains/items/item_info_ranged.cpp
 msgid "<bold>Mods</bold>:"
-msgstr ""
-
-#: src/domains/items/item_info_ranged.cpp
-#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
-msgid "empty"
 msgstr ""
 
 #, c-format
@@ -31422,29 +31598,6 @@ msgstr ""
 msgid "<bold>Can't put hard armor on: %s</bold>."
 msgstr ""
 
-#, c-format
-#: src/domains/items/item_pocket_info.cpp
-msgid "Pocket %d:"
-msgstr ""
-
-#, c-format
-#: src/domains/items/item_pocket_info.cpp
-msgid "<bold>%s pocket %d</bold>"
-msgstr ""
-
-#, c-format
-#: src/domains/items/item_pocket_info.cpp
-msgid "<bold>Pocket %d</bold>: %s"
-msgstr ""
-
-#: src/domains/items/item_pocket_info.cpp
-msgid "This pocket is empty."
-msgstr ""
-
-#: src/domains/items/item_pocket_info.cpp
-msgid "This pocket is <info>sealed</info>."
-msgstr ""
-
 #: src/domains/items/item_pocket_info.cpp
 #: src/legacy_frontends/menus/armor_layers.cpp
 msgid "Coverage:"
@@ -31476,12 +31629,39 @@ msgctxt "protection info"
 msgid " %s: "
 msgstr ""
 
+#, c-format
+#: src/domains/items/item_pocket_info.cpp
+msgid "Pocket %d:"
+msgstr ""
+
+#, c-format
+#: src/domains/items/item_pocket_info.cpp
+msgid "<bold>%s pocket %d</bold>"
+msgstr ""
+
+#, c-format
+#: src/domains/items/item_pocket_info.cpp
+msgid "<bold>Pocket %d</bold>: %s"
+msgstr ""
+
+#: src/domains/items/item_pocket_info.cpp
+msgid "This pocket is empty."
+msgstr ""
+
+#: src/domains/items/item_pocket_info.cpp
+msgid "This pocket is <info>sealed</info>."
+msgstr ""
+
 #: src/domains/items/item_pocket_info.cpp
 msgid " of "
 msgstr ""
 
 #: src/domains/items/item_pocket_info.cpp
 msgid "This pocket is over capacity and will spill if moved!"
+msgstr ""
+
+#: src/domains/items/item_pocket_info.cpp
+msgid "<bold>Contents of this pocket</bold> (top to bottom):"
 msgstr ""
 
 #: src/domains/items/item_pocket_info.cpp
@@ -31926,6 +32106,11 @@ msgstr ""
 #, c-format
 #: src/domains/items/item_unload.cpp
 msgid "Your %s isn't loaded."
+msgstr ""
+
+#, c-format
+#: src/domains/items/item_unload.cpp
+msgid "You eject the spent casing from your %s."
 msgstr ""
 
 #: src/domains/items/material.cpp
@@ -33778,6 +33963,7 @@ msgstr ""
 #, c-format
 #: src/domains/iuse/iuse_actor_transform.cpp
 #: src/domains/vehicles/vehicle_part_refs.cpp
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
 msgid "%s (%s)"
 msgstr ""
@@ -37883,7 +38069,6 @@ msgstr ""
 msgid "Failed to parse prefetched submap %1$s: %2$s"
 msgstr ""
 
-#, c++-format
 #: src/domains/map/mapbuffer.cpp
 msgid "Failed to load submaps from {0}, could not open zzip."
 msgstr ""
@@ -45062,8 +45247,8 @@ msgstr ""
 #: src/domains/systems/options_reg_interface.cpp
 msgid ""
 "If true, the default ammo is added to weapon and magazine names.  For "
-"example \"Mosin-Nagant M44 (4/5)\" becomes \"Mosin-Nagant M44 (4/5 7.62x54mm)"
-"\"."
+"example \"Mosin-Nagant M44 (4/5)\" becomes \"Mosin-Nagant M44 (4/5 "
+"7.62x54mm)\"."
 msgstr ""
 
 #: src/domains/systems/options_reg_interface.cpp
@@ -50493,6 +50678,16 @@ msgid "Activate  %s"
 msgstr ""
 
 #: src/domains/vehicles/vehicle_use_interact_menu.cpp
+msgid "Operate wood gasifier"
+msgstr ""
+
+#. ~ Key binding name
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
+#: data/raw/keybindings/vehicle.json
+msgid "Smart controller settings"
+msgstr ""
+
+#: src/domains/vehicles/vehicle_use_interact_menu.cpp
 msgid "Stop controlling"
 msgstr ""
 
@@ -50516,12 +50711,6 @@ msgstr ""
 
 #: src/domains/vehicles/vehicle_use_interact_menu.cpp
 msgid "Show driving guidance"
-msgstr ""
-
-#. ~ Key binding name
-#: src/domains/vehicles/vehicle_use_interact_menu.cpp
-#: data/raw/keybindings/vehicle.json
-msgid "Smart controller settings"
 msgstr ""
 
 #: src/domains/vehicles/vehicle_use_interact_menu.cpp
@@ -50649,6 +50838,188 @@ msgstr ""
 
 #: src/domains/vehicles/vehicle_water.cpp
 msgid "Select tank to purify"
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid "The %s's wood gasifier runs out of fuel and dies out."
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid ""
+"The %s's wood gasifier flare burns steady and blue!  It is ready to run the "
+"engine."
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "This %s has no working wood gasifier."
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid ""
+"You light the %s's wood gasifier and engage the draft blower (warming up, "
+"~%d min to 800 C)."
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid "You relight the %s's hot wood gasifier.  It is ready immediately."
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid ""
+"Load dry wood or charcoal into the %s's wood gasifier hopper first (or it is "
+"already lit)."
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid ""
+"You shut the %s's wood gasifier air intake and let the hearth cool down."
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid "The %s's wood gasifier is already out."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "off"
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+#: src/legacy_frontends/menus/gunmod_ui.cpp
+msgid "ready"
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid "warming up (~%d min)"
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid ""
+"Wood gasifier: %1$s | %2$.0f C / 800 C | pipe: %3$s | fuel: ~%4$.1f L "
+"gasoline equiv"
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid "DISCONNECTED"
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid "connected"
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid "The %s's wood gasifier is not connected to the %s by wood gas pipes."
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid "The %s's wood gasifier hopper is empty.  Load dry wood or charcoal."
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid "The %s's wood gasifier is cold.  Light it first from the vehicle menu."
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier.cpp
+msgid "The %s's wood gasifier is warming up (%.0f C / 800 C, ~%d min left)."
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "%s (inventory)"
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "%s (ground)"
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "No dry wood or charcoal found in your inventory or nearby cargo/ground."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "Load all fitting wood and charcoal"
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "Add fuel to wood gasifier"
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "You load %d fuel items into the wood gasifier hopper."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "The wood gasifier hopper is full."
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "You load the %s into the wood gasifier hopper."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "Not enough space left in the wood gasifier hopper."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "The wood gasifier hopper is empty."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "Remove fuel from wood gasifier"
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "You remove the %s from the wood gasifier hopper."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "warming up"
+msgstr ""
+
+#, c-format
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid ""
+"Wood gasifier [%1$s | %2$.0f/%3$.0f C | hopper %4$.1f/%5$.0f L (%6$.1f kg)]"
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "Add fuel (wood or charcoal)"
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "Start a fire... you'll need a fire source."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "Use vehicle battery igniter (5 kJ)"
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "Remove fuel from hopper"
+msgstr ""
+
+#: src/domains/vehicles/vehicle_wood_gasifier_menu.cpp
+msgid "Check detailed status"
 msgstr ""
 
 #: src/domains/worldgen/mapgen.cpp
@@ -52755,6 +53126,10 @@ msgstr ""
 #, c-format
 #: src/legacy_frontends/input/action_combat.cpp
 msgid "Your %s has only one firing mode."
+msgstr ""
+
+#: src/legacy_frontends/input/action_combat.cpp
+msgid "You are not wielding a firearm."
 msgstr ""
 
 #: src/legacy_frontends/input/action_combat.cpp
@@ -60742,10 +61117,6 @@ msgid "No matching modifications."
 msgstr ""
 
 #: src/legacy_frontends/menus/gunmod_ui.cpp
-msgid "ready"
-msgstr ""
-
-#: src/legacy_frontends/menus/gunmod_ui.cpp
 msgid "incompatible"
 msgstr ""
 
@@ -66741,6 +67112,7 @@ msgid ""
 "gun for ranged combat, and enhances many actions that require finesse."
 msgstr ""
 
+#, c-format
 #: src/legacy_frontends/menus/player_display_stats_tabs.cpp
 msgid "Melee to-hit bonus: <color_white>%+.1lf</color>"
 msgstr ""
@@ -67454,8 +67826,8 @@ msgid ""
 "Use [<color_yellow>%s</color>] to change value.\n"
 "Use [<color_yellow>%s</color> or <color_yellow>%s</color>] to switch between "
 "sliders.\n"
-"Use [<color_yellow>%s</color> and <color_yellow>%s</color>] to move "
-"sliders.Use [<color_yellow>%s</color>] to apply changes and quit."
+"Use [<color_yellow>%s</color> and <color_yellow>%s</color>] to move sliders."
+"Use [<color_yellow>%s</color>] to apply changes and quit."
 msgstr ""
 
 #: src/legacy_frontends/menus/smart_controller_ui.cpp
