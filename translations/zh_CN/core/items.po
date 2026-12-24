@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:38\n"
+"PO-Revision-Date: 2026-12-24 22:40\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -205,6 +205,12 @@ msgstr[0] "油炸锅"
 msgid "industrial oil press"
 msgid_plural "industrial oil presses"
 msgstr[0] "工业榨油机"
+
+#: data/json/furniture_and_terrain/appliances.data.lua
+#: data/json/furniture_and_terrain/netherum/furniture_labyrinth_safehouse.data.lua
+#: data/mods/dda/inherited_items/items/netherum/labyrinth_furniture_appliances.lua
+msgid "A huge, pot-bellied device that resembles something between a coal-burning stove and a boiler, with a wide, hinged cage covering the combustion chamber.  Three unmarked gauges sit like alien eyes upon its face.  A side-mounted crank starts the combustion chamber.  In defiance of its apparent function, it has no exhaust vent; in its place is a hose twisted on itself several times, coiled in copper, and terminating in a bulbous back-mounted battery pack.  A separate reservoir stores water and has fittings for a radiator loop."
+msgstr "这是一个巨大的、大腹便便的装置，外形介于燃煤炉和锅炉之间，燃烧室上方覆盖着一个宽阔的、带铰链的笼子。三个没有标记的仪表盘像外星人的眼睛一样镶嵌在它的脸上。侧面的曲柄用于启动燃烧室。尽管它看起来有这样的功能，但它却没有排气口；取而代之的是一根多次缠绕的软管，用铜线盘绕，末端是一个球状的背部电池组。一个单独的储水罐用于储存水，并配有散热器回路的配件。"
 
 #: data/json/furniture_and_terrain/appliances_generators.data.lua
 #: data/json/vehicleparts/generators.data.lua
@@ -463,6 +469,13 @@ msgstr "冬青"
 #: data/json/items/comestibles/seed.data.lua
 msgid "Japanese knotweed"
 msgstr "日本虎杖"
+
+#: data/json/furniture_and_terrain/furniture-flora.data.lua
+#: data/json/items/comestibles/raw_grain.data.lua
+#: data/json/items/comestibles/seed.data.lua
+msgid "wild rice"
+msgid_plural "handfuls of wild rice"
+msgstr[0] "野生稻"
 
 #: data/json/furniture_and_terrain/furniture-flora_marine.data.lua
 #: data/json/items/comestibles/raw_veggy.data.lua
@@ -807,6 +820,18 @@ msgstr[0] "蒸馏器"
 msgid "screw press"
 msgid_plural "screw presses"
 msgstr[0] "螺旋压榨机"
+
+#: data/json/furniture_and_terrain/furniture-tools.data.lua
+#: data/mods/dda/inherited_items/items/basecamp.lua
+msgid "grain dryer"
+msgid_plural "grain dryers"
+msgstr[0] "谷物干燥机"
+
+#: data/json/furniture_and_terrain/furniture-tools.data.lua
+#: data/mods/dda/inherited_items/items/basecamp.lua
+msgid "industrial drum grain dryer"
+msgid_plural "industrial drum grain dryers"
+msgstr[0] "工业滚筒谷物干燥机"
 
 #: data/json/furniture_and_terrain/furniture-tools.data.lua
 #: data/mods/dda/inherited_items/items/fake.lua
@@ -3287,6 +3312,11 @@ msgid_plural ".50 BMG AP, reloaded"
 msgstr[0] ".50 BMG 穿甲弹（复装）"
 
 #: data/json/items/ammo/50.data.lua
+msgid ".50 BMG M33 ball, reloaded"
+msgid_plural ".50 BMG M33 ball, reloaded"
+msgstr[0] ".50 BMG M33（复装）"
+
+#: data/json/items/ammo/50.data.lua
 msgid ".50 BMG tracer, black powder"
 msgid_plural ".50 BMG tracer, black powder"
 msgstr[0] ".50 BMG 曳光弹（黑火药）"
@@ -3295,6 +3325,11 @@ msgstr[0] ".50 BMG 曳光弹（黑火药）"
 msgid ".50 BMG Match, black powder"
 msgid_plural ".50 BMG Match, black powder"
 msgstr[0] ".50 BMG 竞赛弹（黑火药）"
+
+#: data/json/items/ammo/50.data.lua
+msgid ".50 BMG M33 ball, black powder"
+msgid_plural ".50 BMG M33 ball, black powder"
+msgstr[0] ".50 BMG M33（黑火药）"
 
 #: data/json/items/ammo/50.data.lua
 msgid ".50 BMG AP, black powder"
@@ -4071,6 +4106,10 @@ msgid "Pressurized chemical payload for the Khuunäöfaai.  An incredibly powerf
 msgstr "锟厄焚火炮的加压化学载荷。内含强度非凡的粘合剂和密封剂，将其从罐中取出会是个坏主意。"
 
 #: data/json/items/ammo/exodii.data.lua
+msgid "Pressurized chemical payload for the Khuunäöfaai.  A concentrated fungicide aerosol that is deadly to fungal life and poisonous to anyone who breathes it without gas-proof gear.  Removing it from the tank would be a bad idea."
+msgstr "Khuunäöfaai的加压化学载荷。一种浓缩的杀菌剂气雾剂，对真菌生命具有致命性，对未佩戴防毒装备而吸入者有毒性。将其从储罐中取出将是一个糟糕的主意。"
+
+#: data/json/items/ammo/exodii.data.lua
 msgid "3.3 naval FMJ"
 msgid_plural "3.3 naval FMJ"
 msgstr[0] "3.3 海军 被甲弹"
@@ -4287,6 +4326,75 @@ msgstr "一个沉重的塑料信号弹。似乎是由12号口径霰弹改造而�
 msgid "oxyacetylene"
 msgid_plural "oxyacetylene"
 msgstr[0] "氧乙炔"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "split air conditioner indoor unit"
+msgstr "分体式空调室内机"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "A wall-mounted indoor head.  Deploy it in a room, connect a matching outdoor unit with pipe or hose, and use a remote to set the thermostat."
+msgstr "壁挂式室内机。将其安装在房间内，通过管道或软管连接配套的室外机，并使用遥控器设置恒温器。"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "split air conditioner outdoor unit"
+msgstr "分体式空调室外机"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "A compressor and heat exchanger.  Place it outdoors and connect it to a power grid and an indoor head."
+msgstr "一个压缩机和热交换器。将其放置在室外，并连接到电网和一个室内机头上。"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "electric hot-water boiler"
+msgstr "电热水锅炉"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "A forty-litre boiler with circulating heat and water boiling modes.  Connect it to a power source, fill it with water, and pipe it to radiators."
+msgstr "一个容量为四十升的锅炉，具有循环加热和水沸腾两种模式。将其连接到电源，装满水，并用管道连接到散热器。"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "wood stove with a water boiler"
+msgid_plural "wood stoves with water boilers"
+msgstr[0] "带热水器的柴火炉"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "A wood stove fitted with a forty-litre water tank.  A lit fire warms the room and can boil the water.  A connected radiator loop carries heat from the tank."
+msgstr "一个装有四十升水箱的柴炉。点燃的火可以温暖房间，并烧开水。一个相连的散热器回路从水箱中传递热量。"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "hot-water radiator"
+msgstr "热水散热器"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "A metal panel that warms an enclosed room when piped to a hot-water boiler."
+msgstr "一种金属板，通过管道连接至热水锅炉，为封闭的房间供暖。"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "compact vehicle climate control unit"
+msgstr "紧凑型车辆气候控制单元"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+#: data/json/vehicleparts/atlas_hvac.data.lua
+msgid "A compact compressor, blower and heater for an enclosed vehicle.  Use the vehicle controls to set it."
+msgstr "为封闭式车辆配备的紧凑型压缩机、鼓风机和加热器。通过车辆控制装置进行设置。"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+msgid "air conditioner remote"
+msgstr "空调遥控器"
+
+#: data/json/items/appliances/atlas_hvac.data.lua
+msgid "A compact thermostat remote for operating nearby split air conditioners."
+msgstr "一款紧凑型恒温器遥控器，用于操作附近的分体式空调。"
 
 #: data/json/items/armor/ammo_pouch.data.lua
 #: data/mods/Generic_Guns/bandoliers/bandolier.data.lua
@@ -5219,6 +5327,11 @@ msgstr "ESAPI 防弹板"
 #: data/json/items/armor/ballistic_armor.data.lua
 msgid "A polygonal ballistic plate with a slightly concave profile, made of ceramic.  Its inner surface is coated with UHMW polyethylene and is labeled \"TOP\", while the outer surface is labeled \"STRIKE FACE\".  This is intended to be worn in a ballistic vest, and can withstand several high-energy rifle rounds before breaking."
 msgstr "一块有轻微凹面的多边形防弹装甲板，由陶瓷制成。其内表面涂有超高分子量聚乙烯，并印着“顶部”的字样，而在外表面印着着“打击面”的字样。它需要放进防弹背心后穿着使用，在完全破碎之前可以承受几次高能步枪子弹打击。"
+
+#: data/json/items/armor/ballistic_armor.data.lua
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "makes a crunch, something has shifted"
+msgstr "发出嘎吱声，说明有东西发生了移动"
 
 #: data/json/items/armor/ballistic_armor.data.lua
 msgid "soft stab panel"
@@ -6586,6 +6699,10 @@ msgid_plural "nomad utility belts"
 msgstr[0] "游牧多功能腰带"
 
 #: data/json/items/armor/bespoke_armor/utility.data.lua
+msgid "A sturdy leather belt and powered air purifying respirator blower designed for exploring the apocalyptic wasteland.  On one side hangs an archaic dagger sheath.  The other side has a custom open-top pouch lined with 10 cartridge loops fit for 27.3x110 Diyua shotshells.  Mounted to the back is a spartan PAPR blower, shielded in plastic, with connections for a bionic interface.  If loaded with a filter and paired with a PAPR mask this will protect from all manner of post-apocalyptic environmental threats.  Activate it to turn it on."
+msgstr "一条结实的皮带和电动空气净化呼吸器鼓风机，专为探索末日荒原而设计。一侧挂着一个古老的匕首鞘。另一侧则是一个定制的顶部开口的口袋，内衬10个弹药环，可装27.3x110 蒂约 霰弹。背部安装了一个简陋的PAPR鼓风机，用塑料罩住，配有仿生接口连接。如果装上过滤器并搭配PAPR面罩，这将能保护你免受各种末日后的环境威胁。启动它即可打开。"
+
+#: data/json/items/armor/bespoke_armor/utility.data.lua
 msgid "Store item"
 msgstr "存入物品"
 
@@ -6600,6 +6717,10 @@ msgid_plural "nomad utility belts (on)"
 msgstr[0] "游牧多功能腰带（开）"
 
 #: data/json/items/armor/bespoke_armor/utility.data.lua
+msgid "A sturdy leather belt and powered air purifying respirator blower designed for exploring the apocalyptic wasteland.  On one side hangs an archaic dagger sheath.  The other side has a custom open-top pouch lined with 10 cartridge loops fit for 27.3x110 Diyua shotshells.  Mounted to the back is a spartan PAPR blower, shielded in plastic, with connections for a bionic interface.  If loaded with a filter and paired with a PAPR mask this will protect from all manner of post-apocalyptic environmental threats.  The blower is active and draining power.  Activate it to turn it off."
+msgstr "一条坚固的皮带和电动空气净化呼吸器鼓风机，专为探索末日荒原而设计。一侧挂着一个古老的匕首鞘。另一侧则是一个定制的敞口式口袋，内衬10个弹药筒环，适合装27.3x110 蒂约 霰弹。背部安装了一个简陋的PAPR鼓风机，用塑料罩住，配有仿生接口连接线。如果装上过滤器并搭配PAPR面罩，这将能保护你免受各种末日后的环境威胁。鼓风机处于活动状态且正在耗电。激活它即可关闭。"
+
+#: data/json/items/armor/bespoke_armor/utility.data.lua
 #, lua-format
 msgid "You turn the PAPR blower on the %s off."
 msgstr "你关闭了你的%s上的PAPR送风机。"
@@ -6607,6 +6728,22 @@ msgstr "你关闭了你的%s上的PAPR送风机。"
 #: data/json/items/armor/bespoke_armor/utility.data.lua
 msgid "whooooo…"
 msgstr "呜呜呜呜…"
+
+#: data/json/items/armor/bespoke_armor/utility.data.lua
+msgid "A sturdy leather belt and powered air purifying respirator blower designed for exploring the apocalyptic wasteland.  On one side hangs an archaic dagger sheath.  The other side has three pouches, each fit for a 26-round PA md. 68 box magazine (although anything that size or smaller will fit).  Mounted to the back is a spartan PAPR blower, shielded in plastic, with connections for a bionic interface.  If loaded with a filter and paired with a PAPR mask this will protect from all manner of post-apocalyptic environmental threats.  Activate it to turn it on."
+msgstr "一条坚固的皮带和电动空气净化呼吸器鼓风机，专为探索末日荒原而设计。一侧挂着一个古老的匕首鞘。另一侧有三个口袋，每个口袋都能装下一个26发PA MD.68盒式弹匣（尽管任何相同或更小尺寸的弹匣都能装下）。背部安装了一个简陋的PAPR鼓风机，用塑料罩住，配有仿生接口连接线。如果装上过滤器并搭配PAPR面罩，这将能保护你免受各种末日后的环境威胁。启动它即可打开。"
+
+#: data/json/items/armor/bespoke_armor/utility.data.lua
+msgid "A sturdy leather belt and powered air purifying respirator blower designed for exploring the apocalyptic wasteland.  On one side hangs an archaic dagger sheath.  The other side has three pouches made to snugly and securely hold 26-round PA md. 68 box magazines, although anything that size or smaller will fit.  Mounted to the back is a spartan PAPR blower, shielded in plastic, with connections for a bionic interface.  If loaded with a filter and paired with a PAPR mask this will protect from all manner of post-apocalyptic environmental threats.  The blower is active and draining power.  Activate it to turn it off."
+msgstr "一条坚固的皮带和电动空气净化呼吸器鼓风机，专为探索末日荒原而设计。一侧挂着一个古老的匕首鞘。另一侧有三个口袋，每个口袋都能装下一个26发PA MD.68盒式弹匣（尽管任何相同或更小尺寸的弹匣都能装下）。背部安装了一个简陋的PAPR鼓风机，用塑料罩住，配有仿生接口连接线。如果装上过滤器并搭配PAPR面罩，这将能保护你免受各种末日后的环境威胁。鼓风机处于活动状态且正在耗电。激活它即可关闭。"
+
+#: data/json/items/armor/bespoke_armor/utility.data.lua
+msgid "A sturdy leather belt and powered air purifying respirator blower designed for exploring the apocalyptic wasteland.  On one side hangs an archaic dagger sheath.  The other side has a custom open-top pouch lined with 10 cartridge loops fit for 27.3x Diyua grenades.  Mounted to the back is a spartan PAPR blower, shielded in plastic, with connections for a bionic interface.  If loaded with a filter and paired with a PAPR mask this will protect from all manner of post-apocalyptic environmental threats.  Activate it to turn it on."
+msgstr "一条结实的皮带和电动空气净化呼吸器鼓风机，专为探索末日荒原而设计。一侧挂着一个古老的匕首鞘。另一侧有一个定制的敞口袋，内衬10个弹夹环，适合装27.3x 蒂约 榴弹。背部安装了一个简陋的PAPR鼓风机，用塑料罩住，配有仿生接口连接。如果装上过滤器并搭配PAPR面罩，这将能保护你免受各种末日后的环境威胁。启动它即可打开。"
+
+#: data/json/items/armor/bespoke_armor/utility.data.lua
+msgid "A sturdy leather belt and powered air purifying respirator blower designed for exploring the apocalyptic wasteland.  On one side hangs an archaic dagger sheath.  The other side has a custom open-top pouch lined with 10 cartridge loops fit for 27.3x Diyua grenades.  Mounted to the back is a spartan PAPR blower, shielded in plastic, with connections for a bionic interface.  If loaded with a filter and paired with a PAPR mask this will protect from all manner of post-apocalyptic environmental threats.  The blower is active and draining power.  Activate it to turn it off."
+msgstr "一条结实的皮带和电动空气净化呼吸器鼓风机，专为探索末日荒原而设计。一侧挂着一个古老的匕首鞘。另一侧有一个定制的敞口袋，内衬10个弹夹环，适合装27.3x 蒂约 榴弹。背部安装了一个简陋的PAPR鼓风机，用塑料罩住，配有仿生接口连接。如果装上过滤器并搭配PAPR面罩，这将能保护你免受各种末日后的环境威胁。鼓风机处于活动状态且正在耗电。激活它即可关闭。"
 
 #: data/json/items/armor/boots.data.lua
 msgid "cord sandals (pair)"
@@ -11126,6 +11263,15 @@ msgstr "回收的作战外骨骼MK.III型"
 msgid "This is supposed to be a combat exoskeleton of third generation but its environmental suit is severely damaged and the mechanical components are non functional.  A variety of webbing, magnets, and clips allows the attachment of special armor plating onto the frame."
 msgstr "这原本是一套第三代作战外骨骼，但其环境防护服已经严重受损，机械部件也已无法运作。框架上有多处织带、磁铁和卡扣，可用于安装特制装甲板。"
 
+#: data/json/items/armor/combat_exoskeleton.data.lua
+msgid "salvaged combat exoskeleton mk2"
+msgid_plural "salvaged combat exoskeletons mk2"
+msgstr[0] "回收的战斗外骨骼Mk2"
+
+#: data/json/items/armor/combat_exoskeleton.data.lua
+msgid "This was a second-generation combat exoskeleton, but its environmental suit is severely damaged and its mechanical components no longer function.  A variety of webbing, magnets, and clips allows the attachment of special armor plating onto the frame."
+msgstr "这是一套第二代战斗外骨骼，但其环境防护服严重受损，机械部件也已无法正常工作。通过多种织带、磁铁和夹子，可以将特殊装甲板固定在框架上。"
+
 #: data/json/items/armor/combat_exoskeleton_armor.data.lua
 msgid "heavy combat exoskeleton head armor"
 msgstr "重型作战外骨骼头部护甲"
@@ -11260,6 +11406,10 @@ msgstr "轻型作战外骨骼腿部护甲（强化）"
 #: data/json/items/armor/exotic.data.lua
 msgid "generic migo plate"
 msgstr "通用米戈甲板"
+
+#: data/json/items/armor/exotic.data.lua
+msgid "crumbles as blood oozes from its insides"
+msgstr "当鲜血从其内部渗出时，它便碎裂开来"
 
 #: data/json/items/armor/exotic.data.lua
 msgid "overgrown iridescent carapace plate"
@@ -12051,6 +12201,10 @@ msgstr[0] "羊毛绗缝连指手套（一对）"
 #: data/json/items/armor/gambesons.data.lua
 msgid "Very thick wool gauntlets worn in lieu of metal or leather armor.  Though they make it hard to do anything other than swing a weapon, and they're very warm, they offer excellent protection."
 msgstr "非常厚实的羊毛手套，是金属或皮革材质的替代品。也是因为太过厚实，除了挥动武器，做其他任何事情都不方便。它很暖和，提供不俗的防御。"
+
+#: data/json/items/armor/gambesons.data.lua
+msgid "A thick cloth jacket intended to be worn as standalone armor, as it's a little too thick to comfortably add chainmail or a cuirass on top.  Made of thick nylon with padded foam inserts, this armor is designed to protect you during HEMA competitions."
+msgstr "这是一款厚实的布质夹克，旨在作为独立护甲穿着，因为其厚度稍大，无法舒适地在其上叠加锁子甲或胸甲。这款护甲由厚尼龙制成，内嵌有填充泡沫，旨在在HEMA（历史性欧洲武术）比赛中为您提供保护。"
 
 #: data/json/items/armor/gloves.data.lua
 msgid "beekeeping gloves (pair)"
@@ -15035,6 +15189,11 @@ msgstr "你有一顶雄伟的鹿角冠，与鹿或驯鹿的很像。"
 msgid "Penumbral Interstitium"
 msgid_plural "Penumbral Interstitium"
 msgstr[0] "半影间质"
+
+#: data/json/items/armor/integrated.data.lua
+#: data/json/mutations/mutations.data.lua
+msgid "Your cells operate under different rules.  While you still need to breathe, you are otherwise extremely resistant to the thermal and chemical insults of the so-called universe."
+msgstr "你的细胞遵循不同的运作规则。虽然你仍然需要呼吸，但在其他方面，你对所谓的宇宙中的热和化学伤害具有极强的抵抗力。"
 
 #: data/json/items/armor/integrated.data.lua data/mods/dda/bionics.lua
 msgid "Air Filtration System"
@@ -21085,6 +21244,10 @@ msgid_plural "boiled leather horse bardings with caparison"
 msgstr[0] "华丽皮革马铠"
 
 #: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A quilted cloth covering with leather straps, fitted to protect a horse from bites and glancing blows.  It offers little protection against powerful attacks."
+msgstr "一种带有皮革绑带的棉质覆盖物，用于保护马匹免受咬伤和轻击。但它对强力攻击几乎无法提供保护。"
+
+#: data/json/items/armor/pets_horse_armor.data.lua
 msgid "saddle bags (pair)"
 msgid_plural "saddle bags (pair)"
 msgstr[0] "马鞍袋（一对）"
@@ -21216,6 +21379,18 @@ msgstr[0] "相位浸渡型通讯承载组件（已开启）"
 #: data/json/items/armor/phase_immersion_suit.data.lua
 msgid "A DARPA communications carrier assembly - a bundle of electronics, including a battery, microphone, headphones with active noise suppression, and slimmed down ground panoramic night vision goggles.  The assembly cannot be worn on its own.  It must be attached to an appropriate helmet.  Activate it to turn it off."
 msgstr "这是一套 DARPA 研发的通讯承载组件，集成电池、麦克风、带主动降噪功能的耳机，以及轻量化地面全景夜视镜。该组件无法单独佩戴，必须安装在适配头盔上。激活以关闭设备。"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "A plate carrier in Mexican woodland digital camouflage, with pockets for front, back, and side plates."
+msgstr "一款采用墨西哥林地数码迷彩设计的板式背包，前后和侧面均设有口袋，可放置前板、后板和侧板。"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "A dark duty vest with pockets for protective inserts, marked for Mexican police service."
+msgstr "一件深色执勤背心，配有口袋以放置防护插件，标明供墨西哥警察使用。"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "A dark plate carrier fitted with attachment points and marked for Mexican police tactical teams."
+msgstr "一个配有挂接点的深色板式载体，专为墨西哥警察战术小组设计。"
 
 #: data/json/items/armor/rm13_combat_armor.data.lua
 msgid "RM13 battery pack"
@@ -23267,6 +23442,10 @@ msgid "dog fursuit"
 msgstr "家犬兽装"
 
 #: data/json/items/armor/suits_clothes.data.lua
+msgid "A fuzzy full-body fursuit made to resemble an anthropomorphic domestic canine of unknown breed.  It is quite encumbering and has little storage but is very warm."
+msgstr "这是一件模糊的全身毛绒服装，模仿了未知品种的拟人化家犬。它相当笨重，存储空间有限，但非常保暖。"
+
+#: data/json/items/armor/suits_clothes.data.lua
 msgid "tiger fursuit"
 msgstr "虎型兽装"
 
@@ -23932,6 +24111,10 @@ msgstr "你解开袖子，重新穿好衣服。"
 msgid "Hub 01 hazardous materials suit"
 msgid_plural "Hub 01 hazardous materials suits"
 msgstr[0] "Hub 01有害物质防护服"
+
+#: data/json/items/armor/suits_protection.data.lua
+msgid "A hefty environmental suit incorporating Kevlar-lined boots and gloves, worn by Hub personnel in their rare forays aboveground.  This one has a large battery pack and otherworldly electronics which snake the entire exterior, making it substantially more cumbersome to wear than its base model.  Colored brown and blue, the white seal of Hub 01 is embroidered on both of its upper arms.  It requires a separate gas mask for full protection.  Activate it to turn on."
+msgstr "这是一套重型防护服，包括凯夫拉纤维内衬的靴子和手套，供Hub工作人员在罕见的地面突袭时穿着。这套防护服配备了一个大型电池组和遍布整个外部的超凡电子设备，使其比基本款更加笨重。它以棕色和蓝色为主色调，两臂上部都绣有Hub 01的白色徽章。为获得全面保护，需要佩戴一个单独的防毒面具。启动它即可打开。"
 
 #: data/json/items/armor/suits_protection.data.lua
 #, lua-format
@@ -24669,8 +24852,16 @@ msgid "full-face diving mask"
 msgstr "全脸潜水面罩"
 
 #: data/json/items/armor/swimming.data.lua
+msgid "A full-face diving mask that covers the face and eyes.  It requires a separate rebreather mask or SCUBA regulator for full protection."
+msgstr "一款覆盖脸部和眼睛的全脸潜水镜。为获得全面保护，需搭配单独的呼吸面罩或SCUBA调节器。"
+
+#: data/json/items/armor/swimming.data.lua
 msgid "modular full-face diving mask"
 msgstr "全脸潜水面罩（模块化）"
+
+#: data/json/items/armor/swimming.data.lua
+msgid "A high-end modular full-face diving mask that covers the face and eyes.  It requires a separate rebreather mask or SCUBA regulator for full protection."
+msgstr "一款高端模块化全面式潜水面罩，可覆盖面部和眼部。为获得全面保护，需搭配单独的呼吸面罩或SCUBA调节器。"
 
 #: data/json/items/armor/torso_armor.data.lua
 msgid "bell cuirass"
@@ -24771,6 +24962,10 @@ msgstr "一张长方形的粗糙地毯，上面开了个洞让你套在头上，
 #: data/json/items/armor/torso_armor.data.lua
 msgid "ichcahuipilli"
 msgstr "纳瓦特尔布甲"
+
+#: data/json/items/armor/torso_armor.data.lua
+msgid "A Mesoamerican armor of Nahuatl origin, somewhat similar to a European gambeson.  It is made of unspun cotton between two layers of quilted cotton crystallized by brine, edged with leather around its holes.  It is extremely thick and offers superb protection, but is also heavy.  This bad boy once stopped Spanish bullets and Aztec missiles alike, now its time has come to stop zombie bites."
+msgstr "源自纳瓦特尔语的中美洲盔甲，与欧洲的短上衣有些相似。它由两层经盐水结晶处理的棉质布料夹着未纺制的棉花制成，孔洞周围镶有皮革。它极其厚重，能提供卓越的保护，但同时也十分沉重。这件“猛男”盔甲曾能挡住西班牙的子弹和阿兹特克的投掷物，如今，它的使命是抵御僵尸的撕咬。"
 
 #: data/json/items/armor/torso_armor.data.lua
 msgid "lorica segmentata"
@@ -28049,6 +28244,10 @@ msgid_plural "Joint Torsion Ratchet CBMs"
 msgstr[0] "动力齿轮CBM"
 
 #: data/json/items/bionics.data.lua
+msgid "A set of torsion ratchets that replace the user's joints to slowly generate power when they move.  These can be toggled to generate more power, but movement will require more effort.  This system is actively detrimental to fully mechanical limbs; the additional joint resistance it relies on causes a net loss of bionic power."
+msgstr "一套扭转棘轮装置，可在用户移动时替代其关节缓慢产生动力。这些装置可通过切换来产生更多动力，但移动时需要付出更多努力。该系统对全机械肢体有明显的负面影响；它所依赖的额外关节阻力会导致仿生动力的净损失。"
+
+#: data/json/items/bionics.data.lua
 msgid "Joint Servo CBM"
 msgid_plural "Joint Servo CBMs"
 msgstr[0] "关节伺服电机CBM"
@@ -28386,20 +28585,36 @@ msgid "Hub 01 XM-LEG Interface"
 msgid_plural "Hub 01 XM-LEG Interfaces"
 msgstr[0] "Hub 01 XM-LEG 下肢外骨骼接口"
 
+#: data/json/items/bionics.data.lua
+msgid "Body area sensor networks were developed as unobtrusive, chip-free personalized medical devices, typically in the form of thin adhesive pads.  Hub 01 has adapted this technology into cybernetic implants that allow a neurobionic interface to communicate with external devices.  These implants will allow your neurobionic interface to communicate with Hub 01 Lower Extremity Gaitframes."
+msgstr "体表传感器网络被开发为一种非侵入式、无芯片的个性化医疗设备，通常采用薄型粘性贴片的形式。Hub 01已将此技术应用于控制论植入物中，使神经仿生接口能够与外部设备进行通信。这些植入物将使您的神经仿生接口能够与Hub 01下肢步态框架进行通信。"
+
 #: data/json/items/bionics.data.lua data/mods/dda/bionics.lua
 msgid "Hub 01 XM-ARM Interface"
 msgid_plural "Hub 01 XM-ARM Interfaces"
 msgstr[0] "Hub 01 XM-ARM 上肢外骨骼接口"
+
+#: data/json/items/bionics.data.lua
+msgid "Body area sensor networks were developed as unobtrusive, chip-free personalized medical devices, typically in the form of thin adhesive pads.  Hub 01 has adapted this technology into cybernetic implants that allow a neurobionic interface to communicate with external devices.  These implants will allow your neurobionic interface to communicate with Hub 01 Arm Reinforcement Motionframes."
+msgstr "体域传感器网络被开发为非侵入性、无芯片的个性化医疗设备，通常以薄型粘性贴片的形式存在。Hub 01已将此技术应用于控制论植入物中，使神经仿生接口能够与外部设备进行通信。这些植入物将使您的神经仿生接口能够与Hub 01手臂增强运动框架进行通信。"
 
 #: data/json/items/bionics.data.lua data/mods/dda/bionics.lua
 msgid "Hub 01 XM-BACK Interface"
 msgid_plural "Hub 01 XM-BACK Interfaces"
 msgstr[0] "Hub 01 XM-BACK 背部外骨骼接口"
 
+#: data/json/items/bionics.data.lua
+msgid "Body area sensor networks were developed as unobtrusive, chip-free personalized medical devices, typically in the form of thin adhesive pads.  Hub 01 has adapted this technology into cybernetic implants that allow a neurobionic interface to communicate with external devices.  These implants will allow your neurobionic interface to communicate with Hub 01 Biomechanical Assisted Carrying Kinetoframes."
+msgstr "体域传感器网络被开发为非侵入式、无芯片的个性化医疗设备，通常以薄粘性垫的形式存在。Hub 01已将此技术应用于控制论植入物中，使神经仿生接口能够与外部设备进行通信。这些植入物将使您的神经仿生接口能够与Hub 01生物力学辅助携带式动力框架进行通信。"
+
 #: data/json/items/bionics.data.lua data/mods/dda/bionics.lua
 msgid "Hub 01 XM-LENS Interface"
 msgid_plural "Hub 01 XM-LENS Interfaces"
 msgstr[0] "Hub 01 XM-LENS 神经传感器接口"
+
+#: data/json/items/bionics.data.lua
+msgid "Body area sensor networks were developed as unobtrusive, chip-free personalized medical devices, typically in the form of thin adhesive pads.  Installing this cybernetic will remove all of the hair on your head, but you'll have the benefit of being able to directly couple your brain to Hub 01 Low-latency ExoNeural Sensory system headgear."
+msgstr "体表传感器网络被开发为一种非侵入式、无芯片的个性化医疗设备，通常以薄粘性垫的形式存在。安装这种控制装置会移除你头上的所有头发，但你将能够直接将大脑与Hub 01低延迟外神经感觉系统头盔连接起来。"
 
 #: data/json/items/bionics.data.lua
 msgid "Dimensional Anchor CBM"
@@ -28423,6 +28638,10 @@ msgstr "这个植入物作为阅读灯和短距离激光扫描仪，允许植入
 msgid "Cranial EMF Shielding CBM"
 msgid_plural "Cranial EMF Shielding CBMs"
 msgstr[0] "颅骨电磁屏蔽层CBM"
+
+#: data/json/items/bionics.data.lua
+msgid "A microscopically thin layer of some non-newtonian fluid for skull application.  It can protect from some types of electromagnetic fields.  Is it useful?  Maybe."
+msgstr "一种用于颅骨应用的非牛顿流体微薄层。它能防护某些类型的电磁场。有用吗？也许有用。"
 
 #: data/json/items/bionics.data.lua
 msgid "Artificial Hair CBM"
@@ -29822,6 +30041,10 @@ msgstr "异界果实"
 msgid "A large fruit pulled from an alien tree.  The rind is extremely hard and you'll need to cut into it to eat it."
 msgstr "一种从外星树上摘下来的大果子。果皮非常硬，需要切开才能吃。"
 
+#: data/json/items/comestibles/avocado.data.lua
+msgid "A dark-skinned fruit with soft green flesh and a large pit."
+msgstr "一种深色果皮、绿色软果肉、果核较大的水果。"
+
 #: data/json/items/comestibles/baked.data.lua
 msgid "pumpkin muffin"
 msgstr "南瓜松饼"
@@ -30397,6 +30620,10 @@ msgstr[0] "根汁汽水（未发酵）"
 #: data/json/items/comestibles/brewing.data.lua
 msgid "A mixture of water, sugar, yeast, and sassafras roots that will eventually become root beer, if brewed in a fermenting vat."
 msgstr "由水、糖、酵母与檫树根混合而成，若置于发酵缸中酿造，即可制成根汁啤酒。"
+
+#: data/json/items/comestibles/canola_variants.data.lua
+msgid "Fall-sown canola seeds.  The plants overwinter as rosettes and need cold exposure before flowering the following spring.  The seeds have the same food and oil uses as ordinary canola."
+msgstr "秋播的油菜籽。植株以莲座丛的形式越冬，并在第二年春季开花前需经历低温。这些种子与普通油菜在食品和油料用途上相同。"
 
 #: data/json/items/comestibles/carnivore.data.lua
 msgid "frog legs (pair)"

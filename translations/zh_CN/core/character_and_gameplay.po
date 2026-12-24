@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:38\n"
+"PO-Revision-Date: 2026-12-24 22:40\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -616,6 +616,14 @@ msgstr "这个系统有个后门……总会有个后门在的。"
 #: data/json/achievements.data.lua
 msgid "Gain computers skill level 7"
 msgstr "获得7级计算机学技能"
+
+#: data/json/achievements.data.lua
+msgid "Baldness and Wigs"
+msgstr "秃顶与假发"
+
+#: data/json/achievements.data.lua
+msgid "No stereotype!  So are you from the Neumann school or the Turing school?"
+msgstr "没有刻板印象！你是诺伊曼学派还是图灵学派的？"
 
 #: data/json/achievements.data.lua
 msgid "Gain computers skill level 10"
@@ -3186,6 +3194,11 @@ msgid "Crack"
 msgstr "刀身裂纹"
 
 #: data/json/faults/faults_melee.data.lua
+#, lua-format
+msgid "There is a deep crack on the blade.  A sure sign that the entire thing will break apart sooner or later.  Any attempt to repair it would only further damage the blade, so the days for this %s are numbered."
+msgstr "刀刃上有一道很深的裂缝。这是一个肯定的迹象表明整个物品迟早会破裂。任何修复它的尝试都只会进一步损坏刀片，因此这%s的日子已经屈指可数了。"
+
+#: data/json/faults/faults_melee.data.lua
 msgid "Broken blade"
 msgstr "刀身折断"
 
@@ -3403,6 +3416,22 @@ msgstr "板材脱落"
 #: data/json/faults/faults_melee.data.lua
 msgid "The sheets of the %1$s have detached from the pipe shaft."
 msgstr "%1$s 的板材已从钢管杆身上脱落。"
+
+#: data/json/faults/faults_melee.data.lua
+msgid "The thong of the %1$s has ripped in half due to repeated use."
+msgstr "由于反复使用，%1$s的丁字裤已经撕成了两半。"
+
+#: data/json/faults/faults_melee.data.lua
+msgid "The tip of the %1$s has ripped off."
+msgstr "%1$s的尖端已经断裂。"
+
+#: data/json/faults/faults_melee.data.lua
+msgid "The %1$s has shattered."
+msgstr "%1$s 已被打碎。"
+
+#: data/json/faults/faults_melee.data.lua
+msgid "The %1$s is cracked."
+msgstr "%1$s 已被破解"
 
 #: data/json/faults/faults_tools.data.lua
 msgid "Chipping handle"
@@ -4462,8 +4491,24 @@ msgid "scarlet atmosphere"
 msgstr "猩红氛围"
 
 #: data/json/field_type.data.lua
+msgid "breaking ripple"
+msgstr "破碎波纹"
+
+#: data/json/field_type.data.lua
+msgid "breaking wave"
+msgstr "碎波"
+
+#: data/json/field_type.data.lua
+msgid "breaking redcap"
+msgstr "打破红帽子"
+
+#: data/json/field_type.data.lua
 msgid "scarlet haze"
 msgstr "猩红薄雾"
+
+#: data/json/field_type.data.lua
+msgid "The air here irritates your lungs!"
+msgstr "这里的空气让你的肺很难受！"
 
 #: data/json/field_type.data.lua
 msgid "scarlet smoke"
@@ -7365,6 +7410,14 @@ msgid "Attach to PAPR blower, pressurise, and suction test"
 msgstr "连接PAPR送风机，增压并测试吸力"
 
 #: data/json/item_actions.data.lua
+msgid "Engage the SCBA regulator"
+msgstr "启动SCBA调节器"
+
+#: data/json/item_actions.data.lua
+msgid "Open the valve"
+msgstr "打开阀门"
+
+#: data/json/item_actions.data.lua
 msgid "Cook"
 msgstr "烹饪"
 
@@ -7549,6 +7602,18 @@ msgstr "测量电压"
 #: data/json/item_actions.data.lua
 msgid "Make sound"
 msgstr "发出声音"
+
+#: data/json/item_actions.data.lua
+msgid "Adjust an air conditioner"
+msgstr "调整空调"
+
+#: data/json/item_actions.data.lua
+msgid "Lock or unlock paired vehicle"
+msgstr "锁定或解锁配对车辆"
+
+#: data/json/item_actions.data.lua
+msgid "Hack electronic lock or terminal"
+msgstr "破解电子锁或终端"
 
 #: data/json/martialarts_fictional.data.lua data/mods/MMA/mutations.data.lua
 msgid "Venom Mob Protege"
@@ -12030,8 +12095,20 @@ msgid "You have a major brain lesion and lots of leftover metal in your brain - 
 msgstr "由于脑部的较多金属残渣，你的脑部遭受严重损伤 - 移除和重新安装CBM导致的后遗症。两次。“聪明”的举动。"
 
 #: data/json/mutations/cybernetic_traits.data.lua
+msgid "Exodii-style cyborg"
+msgstr "Exodii式机器人"
+
+#: data/json/mutations/cybernetic_traits.data.lua
 msgid "Your body has been reduced to your nervous system, sensory organs, core skeleton and musculature, and other critical internal meat-bits.  It can now only exist inside of an Exodii Cyberframe."
 msgstr "你的躯体已被精简为仅存神经系统、感官器官、核心骨骼与肌群，以及其他关键的内脏肉体组织。如今，它只能存在流亡族改造人框架之中。"
+
+#: data/json/mutations/cybernetic_traits.data.lua
+msgid "Bulky Bionics"
+msgstr "重型仿生框架"
+
+#: data/json/mutations/cybernetic_traits.data.lua
+msgid "Your Exodii Cyberframe is so large that you won't fit through very small spaces, and you cannot wear most normal-sized clothing and armor."
+msgstr "你的Exodii框架体型巨大，以至于让你无法穿过非常狭小的空间，也无法穿戴大多数正常尺寸的衣物和盔甲。"
 
 #: data/json/mutations/cybernetic_traits.data.lua
 msgid "Exodii cyborg framework - style 1a"
@@ -12110,32 +12187,64 @@ msgid "Debug Clairvoyance"
 msgstr "调试用透视"
 
 #: data/json/mutations/debug.data.lua
+msgid "Being able to see through walls and the floor is clearly for dev purposes only."
+msgstr "能够透视墙壁和地板显然仅用于开发目的。"
+
+#: data/json/mutations/debug.data.lua
 msgid "Debug Clairvoyance Super"
 msgstr "调试用超级透视"
+
+#: data/json/mutations/debug.data.lua
+msgid "Much bigger range than the other Debug Clairvoyance trait.  Unsure which one to use?  Use them both!  You can see all the bugs with this one."
+msgstr "这个特性比其它“调试洞察”特性范围更广。不确定该用哪个？两个都用！有了这个特性，你可以看到所有的错误。"
 
 #: data/json/mutations/debug.data.lua
 msgid "Debug Night and Map Vision"
 msgstr "调试用夜视与地图视野"
 
 #: data/json/mutations/debug.data.lua
+msgid "Grants flawless night vision and the ability to see all of the overmaps without having to reveal them manually.  As such, you can clearly see that this is for dev purposes only."
+msgstr "赋予完美的夜视能力，并能够查看所有覆盖图而无需手动显示。因此，你可以清楚地看到这仅用于开发目的。"
+
+#: data/json/mutations/debug.data.lua
 msgid "Debug Mind Control"
 msgstr "调试用精神控制"
+
+#: data/json/mutations/debug.data.lua
+msgid "Mind the bugs, would you kindly?"
+msgstr "小心虫子，好吗？"
 
 #: data/json/mutations/debug.data.lua
 msgid "Debug Phase Movement"
 msgstr "调试用相位移动"
 
 #: data/json/mutations/debug.data.lua
+msgid "You can walk anywhere, do anything.  Neither walls nor gravity can stop you."
+msgstr "你可以随心所欲地行走，做任何事情。墙壁和重力都无法阻挡你。"
+
+#: data/json/mutations/debug.data.lua
 msgid "Debug Invisibility"
 msgstr "调试用隐形"
+
+#: data/json/mutations/debug.data.lua
+msgid "If you see this, you'd best be debugging something."
+msgstr "如果你看到这条信息，你最好正在调试什么东西。"
 
 #: data/json/mutations/debug.data.lua
 msgid "Debug Speed"
 msgstr "调试速度"
 
 #: data/json/mutations/debug.data.lua
+msgid "With this, you'll be fixing those bugs faster than ever!"
+msgstr "有了这个，你将能比以往更快地修复那些错误！"
+
+#: data/json/mutations/debug.data.lua
 msgid "Debug Stamina"
 msgstr "调试用耐力值"
+
+#: data/json/mutations/debug.data.lua
+msgid "Your energy to squash bugs is endless!"
+msgstr "你消灭bug的精力真是无穷无尽！"
 
 #: data/json/mutations/debug.data.lua
 msgid "Debug Cardio"
@@ -12158,16 +12267,32 @@ msgid "Debug Prevent Death"
 msgstr "调试用死亡防护"
 
 #: data/json/mutations/debug.data.lua
+msgid "You are prevented from death."
+msgstr "你被阻止了死亡。"
+
+#: data/json/mutations/debug.data.lua
 msgid "Debug 9000 HP"
 msgstr "调试用9000HP"
+
+#: data/json/mutations/debug.data.lua
+msgid "If you need to survive the deadliest bug attacks."
+msgstr "如果你需要在最致命的病毒攻击中幸存下来。"
 
 #: data/json/mutations/debug.data.lua
 msgid "Debug Regeneration"
 msgstr "调试用再生"
 
 #: data/json/mutations/debug.data.lua
+msgid "Heal yourself from this stupid bug attacks."
+msgstr "从这个愚蠢的病毒攻击中恢复过来。"
+
+#: data/json/mutations/debug.data.lua
 msgid "Debug Life Support"
 msgstr "调试用生命支持"
+
+#: data/json/mutations/debug.data.lua
+msgid "Holds hunger, thirst, and sleepiness stable.  You can debug all year long with this one!"
+msgstr "锁定饥饿、口渴和困倦感。有了这个，你一年到头都可以进行调试！"
 
 #: data/json/mutations/debug.data.lua
 msgid "Debug HVAC"
@@ -12190,12 +12315,24 @@ msgid "Debug Crafting Speed"
 msgstr "调试用制造速度"
 
 #: data/json/mutations/debug.data.lua
+msgid "Craft the bug out 50 times faster."
+msgstr "将bgu修复速度提升50倍。"
+
+#: data/json/mutations/debug.data.lua
 msgid "Debug Crafting Virtuoso"
 msgstr "调试用手工艺大师"
 
 #: data/json/mutations/debug.data.lua
+msgid "Crafting failures won't bug you any more."
+msgstr "制作失败不会再让你烦恼了。"
+
+#: data/json/mutations/debug.data.lua
 msgid "Debug Hammerspace"
 msgstr "调试用百宝袋"
+
+#: data/json/mutations/debug.data.lua
+msgid "Crafting and construction requirements bugger off with this one.  Apply with care."
+msgstr "此项工艺和施工要求较为繁琐，需谨慎申请。"
 
 #: data/json/mutations/debug.data.lua
 msgid "Debug Bionic Installation"
@@ -12210,12 +12347,28 @@ msgid "Debug Genetic Instability"
 msgstr "调试遗传不稳定性"
 
 #: data/json/mutations/debug.data.lua
+msgid "You just can't wait to turn into a bug!  Triggers a mutation using the normal mutation rules (requiring primer but no catalyst) every five seconds."
+msgstr "你迫不及待地想变成一个bug！每五秒使用普通变异规则触发一次变异（需要引物，但不需要催化剂）。"
+
+#: data/json/mutations/debug.data.lua
 msgid "Debug Mana"
 msgstr "调试用魔力"
 
 #: data/json/mutations/debug.data.lua
+msgid "To cast bug killing spells.  Also increase the cast speed of spells."
+msgstr "施放驱散bug法术。同时提高法术施放速度。"
+
+#: data/json/mutations/debug.data.lua
 msgid "Debug Mana Furnace"
 msgstr "调试：魔力熔炉"
+
+#: data/json/mutations/debug.data.lua
+msgid "Using mana to incinerate all bugs, activate to start burning."
+msgstr "使用魔力焚烧所有bug，激活以开始燃烧。"
+
+#: data/json/mutations/debug.data.lua
+msgid "You start using mana to burning bugs."
+msgstr "你开始使用魔法来烧死虫子。"
 
 #: data/json/mutations/debug.data.lua
 msgid "Debug Mana Furnace (ON)"
@@ -12250,20 +12403,49 @@ msgid "Debug Free Dodges"
 msgstr "调试用闪避"
 
 #: data/json/mutations/debug.data.lua
+msgid "You'll never get tired of testing dodges!"
+msgstr "你永远不会厌倦测试各种躲避技巧！"
+
+#: data/json/mutations/debug.data.lua
 msgid "Debug Tail"
 msgstr "调试用尾巴"
+
+#: data/json/mutations/debug.data.lua
+msgid "Gain a tail bodypart."
+msgstr "获得一个尾巴身体部位。"
 
 #: data/json/mutations/debug.data.lua
 msgid "Debug No Torso"
 msgstr "调试用无躯干"
 
 #: data/json/mutations/debug.data.lua
+msgid "They said college costs an arm and a leg, they sure weren't kidding!"
+msgstr "他们说上大学要花很多钱，这话可不是开玩笑的！"
+
+#: data/json/mutations/debug.data.lua
 msgid "Debug Big Head"
 msgstr "调试用大头"
 
 #: data/json/mutations/debug.data.lua
+#: data/mods/Limb_WIP/mutations/mutations.data.lua
+msgid "They said college what make me smart, this is a lot to lug around!"
+msgstr "他们说大学能让我变聪明，但要带着这么多东西到处跑，真是太麻烦了！"
+
+#: data/json/mutations/debug.data.lua
+msgid "Debug Half Weight"
+msgstr "调试半重力"
+
+#: data/json/mutations/debug.data.lua
+msgid "Better than GLP1 drugs!"
+msgstr "比GLP1药物更好！"
+
+#: data/json/mutations/debug.data.lua
 msgid "Debug No Encumbrance"
 msgstr "调试用无累赘"
+
+#: data/json/mutations/debug.data.lua
+msgid "Wear 20 shirts.  It's the end of the world, you can do what you want."
+msgstr "穿上20件衬衫。现在是世界末日，你可以随心所欲。"
 
 #: data/json/mutations/labyrinth_mutations_passcodes.data.lua
 msgid "Passcode: Thief's Pass"
@@ -12593,6 +12775,16 @@ msgid "<npcname> stings %s with their bug-laden tail"
 msgstr "<npcname>用调试bug尾巴蛰刺%s"
 
 #: data/json/mutations/mutation_techs.data.lua
+#, lua-format
+msgid "You bleed the %s dry!"
+msgstr "你被 %s 榨干了!"
+
+#: data/json/mutations/mutation_techs.data.lua
+#, lua-format
+msgid "You bonk the %s real good"
+msgstr "你狠狠地撞了%s一下"
+
+#: data/json/mutations/mutation_techs.data.lua
 #: data/mods/Xedra_Evolved/martial_arts/shapeshifter.data.lua
 msgid "Fang Bite"
 msgstr "牙咬"
@@ -12610,6 +12802,11 @@ msgstr "<npcname>啃咬%s"
 #, lua-format
 msgid "You bite %s"
 msgstr "你用牙咬向%s"
+
+#: data/json/mutations/mutation_techs.data.lua
+#, lua-format
+msgid "Saliva glistens across %s's wound!"
+msgstr "%s的伤口上，唾液闪闪发光！"
 
 #: data/json/mutations/mutation_techs.data.lua
 #: data/mods/Xedra_Evolved/martial_arts/shapeshifter.data.lua
@@ -12722,6 +12919,10 @@ msgstr "<npcname>一拳击中了%s"
 #, lua-format
 msgid "You punch %s"
 msgstr "你一拳击中了%s！"
+
+#: data/json/mutations/mutation_techs.data.lua
+msgid "A basic gooey punch"
+msgstr "一种基本的黏稠混合饮料"
 
 #: data/json/mutations/mutation_techs.data.lua
 #, lua-format
@@ -12872,6 +13073,11 @@ msgstr "你的藤蔓缠绕并击倒%s"
 msgid "<npcname> knocks down %s with their vines"
 msgstr "<npcname>用藤蔓缠绕并击倒%s"
 
+#: data/json/mutations/mutation_techs.data.lua
+#, lua-format
+msgid "%s is knocked to the ground!"
+msgstr "%s 被击倒在地！"
+
 #: data/json/mutations/mutation_techs.data.lua data/json/techniques.data.lua
 msgid "Kick"
 msgstr "踢击"
@@ -12946,6 +13152,11 @@ msgstr "你用爪足猛地蹬向%s。"
 #, lua-format
 msgid "<npcname> kicks %s with their taloned feet"
 msgstr "<npcname>用爪足猛地蹬向%s"
+
+#: data/json/mutations/mutation_techs.data.lua
+#, lua-format
+msgid "Your kick opens up bleeding gashes on %s!"
+msgstr "你的踢击在%s身上撕开了流血的伤口！"
 
 #: data/json/mutations/mutation_techs.data.lua
 msgid "Critical Toe Talon Kick"
@@ -13110,6 +13321,10 @@ msgstr "你用棒状尾猛烈击打%s"
 #, lua-format
 msgid "<npcname> brutally smashes %s with their club tail"
 msgstr "<npcname>用棒状尾猛烈击打%s"
+
+#: data/json/mutations/mutation_techs.data.lua
+msgid "A basic slime kick"
+msgstr "基础黏液踢击"
 
 #: data/json/mutations/mutations.data.lua
 msgid "Cold Intolerance"
@@ -14243,8 +14458,16 @@ msgid "Good Memory"
 msgstr "出色记忆"
 
 #: data/json/mutations/mutations.data.lua
+msgid "You have an exceptional memory, and find it easy to remember things.  This makes it easier to apply your theoretical knowledge when learning skills.  However, you don't benefit as much as other people from dropping a subject for a while and will thus end up learning slower."
+msgstr "你的记忆力超群，很容易记住事情。这使得你在学习技能时能更容易地运用理论知识。然而，暂时放下某个科目对你来说并没有其他人那么有益，因此你的学习进度会较慢。"
+
+#: data/json/mutations/mutations.data.lua
 msgid "Forgetful"
 msgstr "健忘"
+
+#: data/json/mutations/mutations.data.lua
+msgid "You have a hard time remembering things.  Your skills will erode slightly faster than usual, it's harder for you to apply your book-learning to the real world, and you have trouble keeping your story straight when lying."
+msgstr "你记东西很困难。你的技能会比常人退化得更快，你更难将书本知识应用到现实世界中，而且你在撒谎时很难保持故事的前后一致。"
 
 #: data/json/mutations/mutations.data.lua
 msgid "Bookworm"
@@ -15229,6 +15452,14 @@ msgid "Trait that makes it impossible to say anything."
 msgstr "让你无法说话的特性。"
 
 #: data/json/mutations/mutations.data.lua
+msgid "Mute (Dimensional Jaunt)"
+msgstr "静音（次元旅行）"
+
+#: data/json/mutations/mutations.data.lua
+msgid "Something is rendering you incapable of speech."
+msgstr "有什么东西让你无法说话。"
+
+#: data/json/mutations/mutations.data.lua
 msgid "Mute (Bird)"
 msgstr "失语（鸟人）"
 
@@ -16025,12 +16256,24 @@ msgid "Intermediate Eyestalks"
 msgstr "半凸眼柄"
 
 #: data/json/mutations/mutations.data.lua
+msgid "Your eyes barely protrude from your head on tentacles, preventing the use of any rigid eyewear.  On the plus side, you can have additional awareness, but sometimes your vision goes wonky as your brain tries to process the new angles."
+msgstr "你的眼睛从头部触角上仅微微凸出，因此无法佩戴任何硬质眼镜。从好的一面来看，你可以获得额外的感知能力，但有时当大脑试图处理这些新的角度时，你的视觉会变得紊乱。"
+
+#: data/json/mutations/mutations.data.lua
 msgid "Eyestalks"
 msgstr "眼柄"
 
 #: data/json/mutations/mutations.data.lua
+msgid "Your eyes protrude from your head on flexible tentacles, preventing the use of any eyewear.  On the plus side, you can see in two directions at once, and they automatically retract to reduce damage."
+msgstr "你的眼睛像灵活的触手一样从脑袋里凸出来，因此无法佩戴任何护目镜。不过，好处是你可以同时看到两个方向，而且它们会自动缩回以减少伤害。"
+
+#: data/json/mutations/mutations.data.lua
 msgid "Rigid Eyestalks"
 msgstr "刚性眼柄"
+
+#: data/json/mutations/mutations.data.lua
+msgid "You have compound eyes on rigid stalks that can fold back against your head to protect them from danger.  This gives you better all-around vision and allows you to see underwater, but interferes with eyewear.  Your vision and reaction limb scores are also increased."
+msgstr "你的眼睛长在刚性的柄上，可以折叠到头部后方以保护眼睛免受危险。这使你拥有更好的全方位视野，并能在水下视物，但会干扰眼镜佩戴。你的视力和反应速度得分也会提高。"
 
 #: data/json/mutations/mutations.data.lua
 msgid "Frog Eyes"
@@ -16067,6 +16310,10 @@ msgstr "你的舌头拉长了，而且经常伸到嘴以外。这没有效果。
 #: data/json/mutations/mutations.data.lua
 msgid "Whipping Tongue"
 msgstr "鞭舌"
+
+#: data/json/mutations/mutations.data.lua
+msgid "You've developed an extremely long and mobile tongue.  You may use it to pull your enemies towards you."
+msgstr "你的舌头已经变得异常长且灵活。你可以用它把敌人拉向你。"
 
 #: data/json/mutations/mutations.data.lua
 msgid "Stomach Cleanse"
@@ -16327,6 +16574,10 @@ msgstr "你的身体会生产少量使昆虫安心的信息素，使得昆虫不
 #: data/mods/Limb_WIP/mutations/mutations.data.lua
 msgid "Compound Eyes"
 msgstr "复眼"
+
+#: data/json/mutations/mutations.data.lua
+msgid "Your eyes are compound, like those of an insect.  This increases your reaction time, but your fine detailed vision isn't as acute."
+msgstr "你的眼睛是复眼，就像昆虫的眼睛一样。这增加了你的反应时间，但你的精细视觉并不那么敏锐。"
 
 #: data/json/mutations/mutations.data.lua
 msgid "Antennae"
@@ -16754,8 +17005,16 @@ msgid "Fey Vision"
 msgstr "精灵视觉"
 
 #: data/json/mutations/mutations.data.lua
+msgid "Your corneas have taken on the same weird green as your irises, and golden veins shift below the surface in a mesmerizing dance.  The shadows don't seem nearly as dark now."
+msgstr "你的眼角膜呈现出和虹膜一样的怪异绿色，而金黄色的脉络则在表面下以迷人的舞动方式移动。此刻，阴影似乎不再那么黑暗。"
+
+#: data/json/mutations/mutations.data.lua
 msgid "Fey Nightsight"
 msgstr "精灵夜视"
+
+#: data/json/mutations/mutations.data.lua
+msgid "Your corneas have taken on the same weird green as your irises, and golden veins shift below the surface in a mesmerizing dance.  You have great low-light vision now, but it doesn't allow you to perform fine tasks such as crafting and reading in darkness."
+msgstr "你的角膜已经呈现出和虹膜一样的奇怪绿色，金黄色的脉络在表面下以迷人的方式舞动。你现在在低光环境下视力很好，但这并不能让你在黑暗中执行精细任务，如手工制作和阅读。"
 
 #: data/json/mutations/mutations.data.lua
 #: data/mods/Xedra_Evolved/mutations/playable_changeling.data.lua
@@ -17512,6 +17771,10 @@ msgid "Leg Tentacles"
 msgstr "章鱼下肢"
 
 #: data/json/mutations/mutations_limbs.data.lua
+msgid "Your legs have transformed into six tentacles.  This decreases your speed on land by about 20%, makes your movement silent, increases your swimming speed and reduces wet penalties, but you can't use footwear any more.  Fortunately the lack of footwear does not reduce your speed, and your tentacles do not need splints to heal should they become critically damaged."
+msgstr "你的腿已经变成了六条触手。这会使你在陆地上的速度降低约20%，使你的移动变得无声，提高你的游泳速度，并减少潮湿惩罚，但你不能再穿鞋了。幸运的是，不穿鞋并不会降低你的速度，而且如果你的触手受到严重损伤，它们也不需要夹板来治疗。"
+
+#: data/json/mutations/mutations_limbs.data.lua
 msgid "Tentacle Bracing"
 msgstr "触手吸盘"
 
@@ -17526,6 +17789,14 @@ msgstr "触手钩刺"
 #: data/json/mutations/mutations_limbs.data.lua
 msgid "Your upper tentacles have grown large, hook-barbed rakes on the ends.  They're quite vicious, but really aren't suited for fine manipulation."
 msgstr "你的上部触手末端已进化成带钩刺的巨大耙状结构。它们攻击性极强，但确实不适合进行精细操作。"
+
+#: data/json/mutations/mutations_limbs.data.lua
+msgid "Dragonfly Head"
+msgstr "蜻蜓头"
+
+#: data/json/mutations/mutations_limbs.data.lua
+msgid "You remember having tiny, unassuming eyes condemned into cramped slits in your face.  No more.  Since your last molt your eyes take up most of your head, giving you inhuman reaction speed at the cost of fine vision.  You wouldn't want to cover up too much of the view, however."
+msgstr "你还记得自己曾经拥有一双微小、不起眼的小眼睛，它们被挤成了你脸上的两条细缝。现在，这一切都已不复存在。自从你上次蜕皮后，你的眼睛占据了头部的大部分空间，虽然牺牲了良好的视力，但却赋予了你超人的反应速度。不过，你肯定不希望遮挡住太多的视野。"
 
 #: data/json/mutations/mutations_skin.data.lua
 msgid "Thin-Skinned"
@@ -18137,6 +18408,11 @@ msgstr "麦克老鸭"
 #: data/json/mutations/npc_personality.data.lua
 msgid "<npc_name> collects trash like an RPG protagonist collects potions."
 msgstr "<npc_name>像开了自动拾取一样到处捡垃圾。"
+
+#: data/json/mutations/npc_personality.data.lua
+msgctxt "personality trait"
+msgid "Kind"
+msgstr "善良"
 
 #: data/json/mutations/npc_personality.data.lua
 msgid "<npc_name> just wants to help."
@@ -19202,6 +19478,10 @@ msgstr "一面巨大的由紫、白、灰和黑色组成的无性恋旗帜。黑
 #: data/mods/pride_items/variants.data.lua
 msgid "aromantic flag"
 msgstr "芳香旗帜"
+
+#: data/json/obsoletion_and_migration_0.J/pride_flag.data.lua
+msgid "A large black, gray, white and green aromantic flag.  The green and light green stripes cover everyone under the aromantic spectrum, white represents nonromantic forms of love and attraction, and the gray and black represent all sexualities under the aromantic spectrum."
+msgstr "一面巨大的黑色、灰色、白色和绿色的无浪漫旗帜。绿色和浅绿色的条纹覆盖了无浪漫光谱中的所有人，白色代表非浪漫形式的爱情和吸引，而灰色和黑色则代表无浪漫光谱中的所有性取向。"
 
 #: data/json/obsoletion_and_migration_0.J/pride_flag.data.lua
 #: data/mods/pride_items/variants.data.lua
@@ -20487,6 +20767,56 @@ msgstr "飞艇船长"
 msgctxt "profession_male"
 msgid "Airship Captain"
 msgstr "飞艇船长"
+
+#: data/json/professions.data.lua
+msgctxt "prof_desc_female"
+msgid "You once led a crew of skyfarers, traveling the skies for fame, bricks and sand.  Now you are on your own, and the ground is swarming with zombies.  At least this world has ground…"
+msgstr "你曾率领一队天空旅行者，为名利、砖块和沙子在天空中遨游。如今你孤身一人，而地面却满是丧尸。至少这个世界还有土地…"
+
+#: data/json/professions.data.lua
+msgctxt "prof_desc_male"
+msgid "You once led a crew of skyfarers, traveling the skies for fame, bricks and sand.  Now you are on your own, and the ground is swarming with zombies.  At least this world has ground…"
+msgstr "你曾带领一队天空旅行者，为名利、砖块和沙子在天空中遨游。如今你孤身一人，而地面却满是丧尸。至少这个世界还有土地…"
+
+#: data/json/professions.data.lua
+msgctxt "profession_female"
+msgid "Airboat Commander"
+msgstr "气垫船指挥官"
+
+#: data/json/professions.data.lua
+msgctxt "profession_male"
+msgid "Airboat Commander"
+msgstr "气垫船指挥官"
+
+#: data/json/professions.data.lua
+msgctxt "prof_desc_female"
+msgid "You were part of a squadron of skyfarers, plying the vastness to protect trade routes from nefarious air pirates.  Now you're adrift and alone, one vessel against an alien world swarming with the undead…"
+msgstr "你曾是天空航行者中队的一员，在广袤的宇宙中航行，保护贸易路线免受邪恶的空中海盗的侵扰。如今，你孤身一人，一艘船只面对着一个充满丧尸的外星世界…"
+
+#: data/json/professions.data.lua
+msgctxt "prof_desc_male"
+msgid "You were part of a squadron of skyfarers, plying the vastness to protect trade routes from nefarious air pirates.  Now you're adrift and alone, one vessel against an alien world swarming with the undead…"
+msgstr "你曾是天空航行者中队的一员，在广袤的宇宙中航行，保护贸易路线免受邪恶的空中海盗的侵扰。如今，你孤身一人，一艘船只面对着一个充满丧尸的外星世界…"
+
+#: data/json/professions.data.lua
+msgctxt "profession_female"
+msgid "Aircanoe Pilot"
+msgstr "单人飞行员"
+
+#: data/json/professions.data.lua
+msgctxt "profession_male"
+msgid "Aircanoe Pilot"
+msgstr "单人飞行员"
+
+#: data/json/professions.data.lua
+msgctxt "prof_desc_female"
+msgid "You're a lone skyfarer, scouting the endless blue for new routes across the sky.  Now you've caught sight of more land than you've seen in a lifetime, an unfamiliar land of monsters…"
+msgstr "你是一个孤独的航行者，在无垠的蓝天中寻找新的航线。现在，你看到了比你一生中见过的更多的陆地，那是一个充满怪物的陌生之地…"
+
+#: data/json/professions.data.lua
+msgctxt "prof_desc_male"
+msgid "You're a lone skyfarer, scouting the endless blue for new routes across the sky.  Now you've caught sight of more land than you've seen in a lifetime, an unfamiliar land of monsters…"
+msgstr "你是一个孤独的星际航行者，在无垠的蓝天中寻找新的航线。现在，你看到了比你一生中见过的更多的陆地，那是一个充满怪物的陌生之地…"
 
 #: data/json/professions.data.lua
 msgctxt "profession_female"
@@ -23902,6 +24232,26 @@ msgctxt "prof_desc_male"
 msgid "When power flickered, you didn't mind the dark.  But mutants down here don't make for a great community, and you yearn to see the night-sky."
 msgstr "灯光闪烁时，你并不介意黑暗。但此处的变种生物并非良伴，你渴望重见夜空繁星。"
 
+#: data/json/professions.data.lua
+msgctxt "profession_female"
+msgid "University Student"
+msgstr "大学生"
+
+#: data/json/professions.data.lua
+msgctxt "profession_male"
+msgid "University Student"
+msgstr "大学生"
+
+#: data/json/professions.data.lua
+msgctxt "prof_desc_female"
+msgid "You had a full course load and a room in student residence.  You never expected either to become a survival lesson."
+msgstr "你满载着课程负担，在学生宿舍里住着。你从未想过这两者会成为生存课。"
+
+#: data/json/professions.data.lua
+msgctxt "prof_desc_male"
+msgid "You had a full course load and a room in student residence.  You never expected either to become a survival lesson."
+msgstr "你满载着课程负担，在学生宿舍里住着。你从未想过这两者会成为生存课。"
+
 #: data/json/proficiencies/athletics.data.lua
 msgid "Parkour Expert"
 msgstr "跑酷专家"
@@ -25582,8 +25932,16 @@ msgid "Helicopter Piloting"
 msgstr "直升机驾驶"
 
 #: data/json/proficiencies/vehicles.data.lua
+msgid "Before the Cataclysm, you were a helicopter pilot.  Now, you just hope you can fly again.  With enough study and practice, the controls of a rotorcraft can be mastered from scratch."
+msgstr "在“大灾变”之前，你是一名直升机飞行员。现在，你只希望自己能再次飞翔。通过足够的学习和实践，可以从零开始掌握旋翼机的操控。"
+
+#: data/json/proficiencies/vehicles.data.lua
 msgid "Airship Piloting"
 msgstr "飞艇驾驶"
+
+#: data/json/proficiencies/vehicles.data.lua
+msgid "You understand how to manage the buoyancy of a lighter-than-air craft and steer it with propellers.  Slower and more forgiving than a helicopter, but the principles still take study to master."
+msgstr "你了解如何控制轻于空气的飞行器的浮力，并通过螺旋桨来操控它。虽然它比直升机速度更慢、操作更简单，但要掌握其中的原理仍需学习。"
 
 #: data/json/proficiencies/vehicles.data.lua
 msgid "Boat Piloting"
@@ -25676,6 +26034,14 @@ msgstr "有蹄目基本构造"
 #: data/json/proficiencies/weakpoints.data.lua
 msgid "Basic familiarity with the anatomy of various ungulates."
 msgstr "对各种有蹄目生物构造的基本熟悉"
+
+#: data/json/proficiencies/weakpoints.data.lua
+msgid "Bear Anatomy"
+msgstr "熊的解剖结构"
+
+#: data/json/proficiencies/weakpoints.data.lua
+msgid "You are familiar with the anatomy of bears and ways of putting them down easier."
+msgstr "你熟悉熊的解剖学，也知道如何让它们更容易安乐死。"
 
 #: data/json/proficiencies/weakpoints.data.lua
 msgid "Invertebrate Biology"
@@ -25892,6 +26258,50 @@ msgstr "业余制琴师"
 #: data/json/proficiencies/woodworking.data.lua
 msgid "Simple projects involving creating musical instruments out of wood."
 msgstr "涉及使用木材制作乐器的简单项目。"
+
+#: data/json/riding_skill.data.lua
+msgid "Mounted Combat (legacy)"
+msgstr "骑乘战斗（传统）"
+
+#: data/json/riding_skill.data.lua
+msgid "Legacy category retained for compatibility.  Mounted proficiencies are now in Athletics."
+msgstr "为保持兼容性，保留了“传统”类别。骑术熟练度现归入“运动”类别。"
+
+#: data/json/riding_skill.data.lua
+msgid "mounted combat"
+msgstr "骑乘战斗"
+
+#: data/json/riding_skill.data.lua
+msgid "You can keep an effective fighting posture while controlling a living mount."
+msgstr "你可以在控制一只活着的坐骑的同时，保持有效的战斗姿势。"
+
+#: data/json/riding_skill.data.lua
+msgid "mounted shooting"
+msgstr "骑射"
+
+#: data/json/riding_skill.data.lua
+msgid "You compensate for a mount's movement while aiming and firing ranged weapons."
+msgstr "你在瞄准和发射远程武器时，需要抵消坐骑的移动。"
+
+#: data/json/riding_skill.data.lua
+msgid "mounted thrusting"
+msgstr "骑乘猛冲"
+
+#: data/json/riding_skill.data.lua
+msgid "You align thrusting attacks with the motion and reach of your mount."
+msgstr "你使你的坐骑的动作和攻击范围与你的猛力攻击相协调。"
+
+#: data/json/riding_skill.data.lua
+msgid "mounted slashing"
+msgstr "骑乘劈砍"
+
+#: data/json/riding_skill.data.lua
+msgid "You deliver controlled cutting attacks without losing your seat."
+msgstr "你能够在不失去座位的情况下，进行有控制的切割攻击。"
+
+#: data/json/riding_skill.data.lua
+msgid "You use the mount's momentum to deliver balanced blunt strikes."
+msgstr "你利用坐骑的冲力进行平衡的钝击。"
 
 #: data/json/scenarios.data.lua
 msgctxt "scenario_female"
@@ -27220,6 +27630,21 @@ msgctxt "start_name"
 msgid "In the Middle of Town"
 msgstr "在市镇中心"
 
+#: data/json/scenarios.data.lua
+msgctxt "scen_desc_female"
+msgid "You stayed in the residence hall after classes were canceled.  The campus is quiet now, and you have your room, your books and whatever you can carry."
+msgstr "在课程取消后，你仍选择留在宿舍楼里。此刻校园静谧无声，你带着自己的房间、书籍以及所有能携带的物品。"
+
+#: data/json/scenarios.data.lua
+msgctxt "scen_desc_male"
+msgid "You stayed in the residence hall after classes were canceled.  The campus is quiet now, and you have your room, your books and whatever you can carry."
+msgstr "在课程取消后，你仍选择留在宿舍楼里。现在校园里静悄悄的，你拥有自己的房间、书籍以及任何你能携带的物品。"
+
+#: data/json/scenarios.data.lua
+msgctxt "start_name"
+msgid "University Residence"
+msgstr "大学宿舍"
+
 #: data/json/start_locations.data.lua
 msgid "Bastion Fort"
 msgstr "星堡"
@@ -28067,6 +28492,10 @@ msgstr "你快速攻击%s"
 msgid "50% moves, 66% damage, min 2 melee"
 msgstr "50%行动消耗，66%伤害，至少2级近战"
 
+#: data/json/techniques.data.lua data/mods/dda/main.lua
+msgid "Charge forward while mounted and strike the first creature in your path."
+msgstr "骑马时向前冲锋，攻击你前进道路上遇到的第一个生物。"
+
 #: data/json/techniques.data.lua
 msgid "Vorpal Strike"
 msgstr "致命一击"
@@ -28124,6 +28553,10 @@ msgstr "你横扫了%s"
 #: data/json/techniques.data.lua
 msgid "Down 2 turns, min 3 melee"
 msgstr "击倒2回合，至少3级近战"
+
+#: data/json/techniques.data.lua
+msgid "* Only works on a <info>non-downed humanoid</info> target of <info>similar or smaller</info> size"
+msgstr "* 仅对<info>未倒地</info>且<info>体型相似或更小</info>的人形目标有效"
 
 #: data/json/techniques.data.lua
 msgid "Sweet Spot Hit"
@@ -28223,6 +28656,10 @@ msgstr "你流畅地摔投了%s"
 #, lua-format
 msgid "<npcname> blocks and smoothly throws %s"
 msgstr "<npcname> 行云流水般地格挡了攻击并把%s摔了出去。"
+
+#: data/json/techniques.data.lua
+msgid "* Only works on a <info>non-downed humanoid</info> target of <info>similar or smaller</info> size, may fail on targets <info>grabbing you</info>"
+msgstr "* 仅对<info>未倒地</info>且体型<info>相似或更小</info>的人形目标有效，对<info>抓住你</info>的目标可能失效"
 
 #: data/json/techniques.data.lua
 msgid "Counter Throw (dodge)"
@@ -28437,6 +28874,10 @@ msgid "You uppercut %s"
 msgstr "你暗暗发劲，瞄准时机，随即一记迅速的上勾拳攻击%s"
 
 #: data/json/techniques.data.lua
+msgid "* Only works on a <info>non-stunned</info> target of <info>similar</info> size"
+msgstr "* 仅对<info>未昏迷</info>且<info>体型相似</info>的目标有效"
+
+#: data/json/techniques.data.lua
 #, lua-format
 msgid "You were almost grabbed by %s, but you force yourself free"
 msgstr "你差点被%s抓住，但是你用蛮力挣脱了"
@@ -28461,6 +28902,10 @@ msgid "Power Hit"
 msgstr "全力一击"
 
 #: data/json/techniques.data.lua
+msgid "* Only works on a <info>non-downed and non-stunned</info> target of <info>similar or smaller</info> size"
+msgstr "* 仅对<info>未倒地且未昏迷</info>且体型<info>相似或更小</info>的目标有效"
+
+#: data/json/techniques.data.lua
 msgid "Trip"
 msgstr "使绊子"
 
@@ -28473,6 +28918,10 @@ msgstr "<npcname> 绊倒了%s"
 #, lua-format
 msgid "You trip %s"
 msgstr "你绊倒%s"
+
+#: data/json/techniques.data.lua
+msgid "* Only works on a <info>non-downed humanoid</info> target of <info>similar</info> size"
+msgstr "* 仅对<info>未倒地</info>且体型<info>相似</info>的人形目标有效"
 
 #: data/json/techniques.data.lua
 #, lua-format
@@ -28865,6 +29314,10 @@ msgid "<npcname> throws %s to the ground"
 msgstr "<npcname> 把%s摔到了地上"
 
 #: data/json/techniques.data.lua
+msgid "* Only works on a <info>non-downed humanoid</info> target of <info>identical</info> size"
+msgstr "* 仅对<info>未倒地</info>且<info>体型相同</info>的类人生物目标有效"
+
+#: data/json/techniques.data.lua
 msgid "Disarming Throw"
 msgstr "缴械摔投"
 
@@ -29039,6 +29492,11 @@ msgid "*CRACK!* <npcname> brutally maims %s's arm"
 msgstr "咔的一声，<npcname> 狠狠地打残了%s的胳膊"
 
 #: data/json/techniques.data.lua
+#, lua-format
+msgid "The arm of %s is mangled beyond recognition!"
+msgstr "%s的手臂已经严重受损，无法辨认！"
+
+#: data/json/techniques.data.lua
 msgid "* Only works on a <info>downed</info> and <info>stunned</info> humanoid target"
 msgstr "* 仅对被<info>击倒</info>且<info>眩晕的类人型</info>目标生效"
 
@@ -29121,6 +29579,10 @@ msgstr "你纵身跃起，一招豹袭扑向%s"
 #, lua-format
 msgid "<npcname> leaps and pounces on %s"
 msgstr "<npcname> 纵身跃起，一招豹袭扑向%s"
+
+#: data/json/techniques.data.lua
+msgid "* Only works on a <info>non-downed humanoid</info> target of <info>identical or smaller</info> size"
+msgstr "* 仅对<info>未倒地</info>且<info>体型相同或更小</info>的人形目标有效"
 
 #: data/json/techniques.data.lua
 msgid "Grab"
@@ -29763,6 +30225,10 @@ msgstr "你一记左勾拳稳稳击退%s"
 #, lua-format
 msgid "<npcname> knocks %s back with a solid L-hook"
 msgstr "<npcname> 一记左勾拳稳稳击退%s"
+
+#: data/json/techniques.data.lua
+msgid "* Only works on a <info>non-downed humanoid</info> target of <info>similar or smaller</info> size, may fail on targets grabbing you"
+msgstr "* 仅对<info>未倒地</info>且<info>体型相似或更小</info>的人形目标有效，对抓住你的目标可能无效"
 
 #: data/json/techniques.data.lua
 #, lua-format
@@ -32148,6 +32614,12 @@ msgid "This food is <bad>unappetizing</bad> in a way that <bad>can't be covered 
 msgstr "这个食物让人<bad>倒胃口</bad>，且大多数烹饪方式都<bad>无法改善其口味</bad>。"
 
 #: data/mods/XedraWood/stepped_recipes.lua
+#: data/mods/dda/stepped_recipes/food_dry.lua
+#: data/mods/dda/stepped_recipes/other_materials.lua
+msgid "Gather resources and start the process"
+msgstr "收集资源并启动流程"
+
+#: data/mods/XedraWood/stepped_recipes.lua
 #: data/mods/dda/stepped_recipes/other_materials.lua
 msgid "Let it melt"
 msgstr "使其融化"
@@ -32485,6 +32957,10 @@ msgstr "下载：随机数据到SD卡"
 #: data/mods/dda/recipe_groups/basecamp_misc_and_hacking.lua
 msgid " Hack & Download: science data, SD-Memory card"
 msgstr "下载：科学数据到SD卡"
+
+#: data/mods/dda/activity_types.lua
+msgid "performing queued actions"
+msgstr "执行队列中的操作"
 
 #: data/mods/dda/activity_types.lua
 msgid "reloading"
@@ -33606,6 +34082,10 @@ msgctxt "bodypart_accusative"
 msgid "bionic mouth"
 msgstr "生化嘴部"
 
+#: data/mods/dda/bionic_body_parts.lua
+msgid "Servomotors are operating at abnormal load, reducing movement speed."
+msgstr "伺服电机在异常负载下运行，导致运动速度降低。"
+
 #: data/mods/dda/bionic_enchantments.lua
 msgid "You sense some creature moving underground here."
 msgstr "你感到一些生物在地下活动。"
@@ -33880,6 +34360,10 @@ msgid "You have been outfitted with three synthetic stomachs and industrial-grad
 msgstr "你的消化系统被改造成了拥有三个人造胃和工业级人造肠道的系统。你不仅可以从食物中吸收更多营养，还会对食物传染类疾病产生很高的抗性，另外偶尔也能吃下腐坏的食物。"
 
 #: data/mods/dda/bionics.lua
+msgid "The CBM has replaced the patient's digestive organs and cannot be removed."
+msgstr "CBM已取代患者的消化器官，且无法移除。"
+
+#: data/mods/dda/bionics.lua
 msgid "Acidic Discharge"
 msgstr "自体排酸"
 
@@ -33958,6 +34442,10 @@ msgstr "自动对焦眼球"
 #: data/mods/dda/bionics.lua
 msgid "Much of the material in your inner eye has been surgically removed and replaced with an array of high-powered, auto-focusing lenses.  They function as integrated binoculars, letting you see much farther than before, and any vision problems you might have had are now gone."
 msgstr "你眼球内的大部分组织已经被手术移除，取而代之的是一套高倍率的自动对焦透镜阵列。它们就像一个集成的双筒望远镜，让你比以前看得更远，以前的视力问题都消失了。"
+
+#: data/mods/dda/bionics.lua
+msgid "The CBM has completely replaced %1$s eyes now.  Removing them would leave %2$s blind."
+msgstr "现在，CBM已经完全取代了%1$s的眼睛。如果移除它们，%2$s就会失明。"
 
 #: data/mods/dda/bionics.lua
 msgid "Facial Distortion"
@@ -34084,6 +34572,10 @@ msgid "Your brain has been enhanced with bionic coprocessors, giving you a +2 bo
 msgstr "你的大脑被植入了生物处理芯片而得到强化，在供能状态下获得智力+2加成。但若失去供能，你将承受相应惩罚。"
 
 #: data/mods/dda/bionics.lua
+msgid "The bionic is now critical to the continued functionality of the user's brain."
+msgstr "仿生技术现在对用户大脑的持续功能至关重要。"
+
+#: data/mods/dda/bionics.lua
 msgid "Itchy Metal Thing"
 msgstr "金属瘙痒"
 
@@ -34150,6 +34642,10 @@ msgstr "记忆增强"
 #: data/mods/dda/bionics.lua
 msgid "Your memory has been enhanced with small quantum storage drives.  While active, you learn - both through reading and practice - more quickly.  Additionally, you forget skills you've learned slower."
 msgstr "一组小型量子存储器增强了你的记忆。当开启时，你通过阅读和实践训练技能的速度都变快了。此外，你遗忘技能的速度会变慢。"
+
+#: data/mods/dda/bionics.lua
+msgid "Removing this CBM would cause severe amnesia and neurological issues."
+msgstr "移除这个CBM会导致严重的失忆和神经问题。"
 
 #: data/mods/dda/bionics.lua
 msgid "Weather Reader"
@@ -34416,6 +34912,10 @@ msgid "You have highly efficient artificial lungs which greatly increase your ox
 msgstr "高效的人工肺，可以大大增加氧气摄入量。如果它们失去供能，你就会窒息，而且它们会在一定程度上削弱你的免疫系统。"
 
 #: data/mods/dda/bionics.lua
+msgid "The CBM has replaced the patient's lungs and cannot be removed."
+msgstr "CBM已经取代了患者的肺部，无法移除。"
+
+#: data/mods/dda/bionics.lua
 msgid "Targeting System"
 msgstr "瞄准系统"
 
@@ -34652,6 +35152,10 @@ msgid "Your body is integrated into a bulky Exodii Cyberframe.  Your important i
 msgstr "你的身体被整合进一副笨重的流亡族改造人框架之中。你的重要内脏器官，包括大部分核心骨骼与肌肉组织，都被封装在一个坚固的金属核心内。虽然你明显拥有头部和躯干，但很难分辨两者的分界。你将很难甚至无法挤过狭窄的空间，也无法穿戴正常尺寸的衣物和护甲。这副框架极大地增强了你的身体敏捷和力量，并具有极高的防护能力，但你的头部与躯干的内部构造仍会受到温度影响，依然能感受到疼痛，且在承受足够伤害时可能发生内出血。"
 
 #: data/mods/dda/bionics.lua
+msgid "Cyberframes cannot be removed, only swapped via specialized surgery.  Removing it would kill you."
+msgstr "赛博机体框架无法移除，只能通过专门的手术进行更换。移除它会致你于死地。"
+
+#: data/mods/dda/bionics.lua
 msgid "Cyberframe 1a: Bionic Left Leg"
 msgstr "改造人框架 1a：仿生左腿"
 
@@ -34722,6 +35226,10 @@ msgstr "神秘颈部植入物"
 #: data/mods/dda/bionics.lua
 msgid "You can feel something implanted in the nape of your neck, but you're not sure what it is.  The whole thing makes you feel a little stiff."
 msgstr "神秘颈部植入体"
+
+#: data/mods/dda/bionics.lua
+msgid "You know there's an implant there, but it doesn't show up on the scanners?"
+msgstr "你知道那里有一个植入物，但它在扫描仪上却显示不出来？"
 
 #: data/mods/dda/body_parts.lua
 msgctxt "bodypart_accusative"
@@ -34953,6 +35461,32 @@ msgstr "北侧营地床铺"
 #: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_1_recipe_modular_shelter_1_common.lua
 #: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_2_recipe_modular_shelter_2_common.lua
 #: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_recipe_modular_shelter_common.lua
+msgid "Straw bed"
+msgstr "稻草床"
+
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_fire_lookout_tower_recipe_modular_fire_lookout_tower_beds.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_lightindustry_recipe_modular_lightindustry_00_beds.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_lightindustry_recipe_modular_lightindustry_10_beds.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_radio_tower_recipe_modular_radio_tower_beds.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_firestation_1_recipe_modular_firestation1.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_common.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_common.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_1_recipe_modular_shelter_1_common.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_2_recipe_modular_shelter_2_common.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_recipe_modular_shelter_common.lua
+msgid "Makeshift bed"
+msgstr "临时床"
+
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_fire_lookout_tower_recipe_modular_fire_lookout_tower_beds.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_lightindustry_recipe_modular_lightindustry_00_beds.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_lightindustry_recipe_modular_lightindustry_10_beds.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_radio_tower_recipe_modular_radio_tower_beds.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_firestation_1_recipe_modular_firestation1.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_common.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_common.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_1_recipe_modular_shelter_1_common.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_2_recipe_modular_shelter_2_common.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_recipe_modular_shelter_common.lua
 #: data/mods/hunvre/json/effects_on_condition/misc_eoc.data.lua
 msgid "Bed"
 msgstr "床铺"
@@ -35052,6 +35586,140 @@ msgstr "我们需要一些庇护所，在营地的北方建造一间棚屋。"
 #: data/mods/dda/camp_recipes/basecamps_base_fbmc_fire_lookout_tower_recipe_modular_fire_lookout_tower_construction.lua
 msgid "northern shack"
 msgstr "北侧棚屋"
+
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_fire_lookout_tower_recipe_modular_fire_lookout_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_pottery_cottage_recipe_pottery_cottage_blacksmith.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_radio_tower_recipe_modular_radio_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_1_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_2_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_garage_version_2_recipe_modular_garage_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_2_recipe_modular_livestock_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_1_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_1_recipe_modular_workshop_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_2_recipe_modular_workshop_construction.lua
+msgid "Concrete walls and roof"
+msgstr "混凝土墙和屋顶"
+
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_fire_lookout_tower_recipe_modular_fire_lookout_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_pottery_cottage_recipe_pottery_cottage_blacksmith.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_radio_tower_recipe_modular_radio_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_1_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_2_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_garage_version_2_recipe_modular_garage_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_2_recipe_modular_livestock_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_saltworks_version_1_recipe_modular_saltworks_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_1_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_1_recipe_modular_workshop_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_2_recipe_modular_workshop_construction.lua
+msgid "Log walls and wooden roof"
+msgstr "原木墙和木制屋顶"
+
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_fire_lookout_tower_recipe_modular_fire_lookout_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_pottery_cottage_recipe_pottery_cottage_blacksmith.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_radio_tower_recipe_modular_radio_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_1_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_2_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_garage_version_2_recipe_modular_garage_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_2_recipe_modular_livestock_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_saltworks_version_1_recipe_modular_saltworks_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_1_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_2_recipe_modular_workshop_construction.lua
+msgid "Metal walls and roof"
+msgstr "金属墙和屋顶"
+
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_fire_lookout_tower_recipe_modular_fire_lookout_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_pottery_cottage_recipe_pottery_cottage_blacksmith.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_radio_tower_recipe_modular_radio_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_1_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_2_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_garage_version_2_recipe_modular_garage_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_2_recipe_modular_livestock_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_saltworks_version_1_recipe_modular_saltworks_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_1_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_1_recipe_modular_workshop_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_2_recipe_modular_workshop_construction.lua
+msgid "Mi-go resin walls and roof"
+msgstr "米戈树脂墙和屋顶"
+
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_fire_lookout_tower_recipe_modular_fire_lookout_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_pottery_cottage_recipe_pottery_cottage_blacksmith.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_radio_tower_recipe_modular_radio_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_1_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_2_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_garage_version_2_recipe_modular_garage_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_2_recipe_modular_livestock_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_saltworks_version_1_recipe_modular_saltworks_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_1_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_1_recipe_modular_workshop_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_2_recipe_modular_workshop_construction.lua
+msgid "Rammed earth walls and sod roof"
+msgstr "夯土墙和草皮屋顶"
+
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_fire_lookout_tower_recipe_modular_fire_lookout_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_pottery_cottage_recipe_pottery_cottage_blacksmith.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_radio_tower_recipe_modular_radio_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_1_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_2_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_garage_version_2_recipe_modular_garage_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_2_recipe_modular_livestock_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_saltworks_version_1_recipe_modular_saltworks_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_1_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_1_recipe_modular_workshop_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_2_recipe_modular_workshop_construction.lua
+msgid "Rock walls and wooden roof"
+msgstr "岩壁与木屋顶"
+
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_fire_lookout_tower_recipe_modular_fire_lookout_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_pottery_cottage_recipe_pottery_cottage_blacksmith.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_radio_tower_recipe_modular_radio_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_1_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_2_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_garage_version_2_recipe_modular_garage_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_2_recipe_modular_livestock_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_saltworks_version_1_recipe_modular_saltworks_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_1_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_1_recipe_modular_workshop_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_2_recipe_modular_workshop_construction.lua
+msgid "Wattle-and-daub walls and sod roof"
+msgstr "枝条泥巴墙与草皮屋顶"
+
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_fire_lookout_tower_recipe_modular_fire_lookout_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_pottery_cottage_recipe_pottery_cottage_blacksmith.lua
+#: data/mods/dda/camp_recipes/basecamps_base_fbmc_radio_tower_recipe_modular_radio_tower_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_1_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_2_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_garage_version_2_recipe_modular_garage_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_2_recipe_modular_livestock_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_saltworks_version_1_recipe_modular_saltworks_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_1_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_1_recipe_modular_workshop_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_2_recipe_modular_workshop_construction.lua
+msgid "Wooden walls and wooden roof"
+msgstr "木墙和木屋顶"
 
 #: data/mods/dda/camp_recipes/basecamps_base_fbmc_fire_lookout_tower_recipe_modular_fire_lookout_tower_construction.lua
 msgid "We need some shelter, so build a shack in the southern part of the camp."
@@ -35745,6 +36413,57 @@ msgstr "让我们用墙壁划分那边的停车位来扩大我们的生活区。
 msgid "build the living quarters walls"
 msgstr "建造生活区围墙"
 
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_firestation_1_recipe_modular_firestation_walls_all.lua
+msgid "White wooden walls"
+msgstr "白色木墙"
+
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_firestation_1_recipe_modular_firestation_walls_all.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_1_recipe_modular_shelter_1_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_2_recipe_modular_shelter_2_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_recipe_modular_shelter_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_1_recipe_modular_livestock_construction.lua
+msgid "Log walls"
+msgstr "原木墙"
+
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_firestation_1_recipe_modular_firestation_walls_all.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_1_recipe_modular_livestock_construction.lua
+msgid "Metal walls"
+msgstr "金属墙"
+
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_firestation_1_recipe_modular_firestation_walls_all.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_1_recipe_modular_livestock_construction.lua
+msgid "Mi-go resin walls"
+msgstr "米戈树脂墙"
+
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_firestation_1_recipe_modular_firestation_walls_all.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_1_recipe_modular_livestock_construction.lua
+msgid "Rammed earth walls"
+msgstr "夯土墙"
+
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_firestation_1_recipe_modular_firestation_walls_all.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_1_recipe_modular_shelter_1_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_2_recipe_modular_shelter_2_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_recipe_modular_shelter_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_1_recipe_modular_livestock_construction.lua
+msgid "Rock walls"
+msgstr "岩壁"
+
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_firestation_1_recipe_modular_firestation_walls_all.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_1_recipe_modular_shelter_1_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_2_recipe_modular_shelter_2_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_recipe_modular_shelter_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_1_recipe_modular_livestock_construction.lua
+msgid "Wattle-and-daub walls"
+msgstr "篱笆墙"
+
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_firestation_1_recipe_modular_firestation_walls_all.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_1_recipe_modular_shelter_1_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_2_recipe_modular_shelter_2_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_recipe_modular_shelter_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_1_recipe_modular_livestock_construction.lua
+msgid "Wooden walls"
+msgstr "木墙"
+
 #: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_common.lua
 msgid "We should survey the roof top and set up a bulletin board."
 msgstr "我们应该调查一下屋顶选址，并设立一个公告板。"
@@ -35763,6 +36482,16 @@ msgstr "东北侧灶具（火盆）"
 #: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_common.lua
 msgid "northeast cooking"
 msgstr "东北侧灶具"
+
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_common.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_common.lua
+msgid "Fireplace"
+msgstr "壁炉"
+
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_common.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_common.lua
+msgid "Woodstove"
+msgstr "柴火炉"
 
 #: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_common.lua
 #: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_common.lua
@@ -35925,6 +36654,11 @@ msgstr "北侧无线电控制台"
 #: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_construction.lua
 msgid "We need some shelter, so build half of a shack with a roof on the northeast side of the camp."
 msgstr "我们需要一些庇护所，在营地的东北方建造半间带屋顶的棚屋。"
+
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_construction.lua
+msgid "Adobe walls and wooden roof"
+msgstr "土坯墙和木屋顶"
 
 #: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_1_recipe_modular_field_construction.lua
 #: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_hub_version_2_recipe_modular_field_construction.lua
@@ -36520,6 +37254,12 @@ msgstr "建造西北卧室墙"
 
 #: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_1_recipe_modular_shelter_1_construction.lua
 #: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_2_recipe_modular_shelter_2_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_recipe_modular_shelter_construction.lua
+msgid "Standard walls"
+msgstr "标准墙"
+
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_1_recipe_modular_shelter_1_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_2_recipe_modular_shelter_2_construction.lua
 msgid "Let's build some living quarters so we can expand.  We will continue along the west wall."
 msgstr "让我们建一些生活区，这样我们就可以扩大规模了。继续沿着西侧墙面建造。"
 
@@ -36630,6 +37370,10 @@ msgid "build SE bedroom walls"
 msgstr "建造东南卧室墙"
 
 #: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_recipe_modular_shelter_construction.lua
+msgid "Regular walls"
+msgstr "普通墙"
+
+#: data/mods/dda/camp_recipes/basecamps_base_recipe_modular_shelter_recipe_modular_shelter_construction.lua
 msgid "Let's build some living quarters so we can expand.  We will continue along the other wall."
 msgstr "让我们建一些生活区，这样我们就可以扩大规模了。继续沿着另一面墙建造。"
 
@@ -36702,6 +37446,18 @@ msgstr "让我们开始建造中央厨房。"
 #: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_1_recipe_modular_canteen_construction.lua
 msgid "build the central kitchen room"
 msgstr "建造中央厨房"
+
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_1_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_2_recipe_modular_canteen_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_garage_version_2_recipe_modular_garage_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_2_recipe_modular_livestock_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_saltworks_version_1_recipe_modular_saltworks_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_1_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_1_recipe_modular_workshop_construction.lua
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_2_recipe_modular_workshop_construction.lua
+msgid "Brick walls and wooden roof"
+msgstr "砖墙和木屋顶"
 
 #: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_canteen_version_1_recipe_modular_canteen_construction.lua
 msgid "Let's finish the central kitchen."
@@ -37159,6 +37915,14 @@ msgid "northeast coop"
 msgstr "东北禽舍"
 
 #: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_1_recipe_modular_livestock_construction.lua
+msgid "Concrete walls"
+msgstr "混凝土墙"
+
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_1_recipe_modular_livestock_construction.lua
+msgid "Brick walls"
+msgstr "砖墙"
+
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_livestock_version_1_recipe_modular_livestock_construction.lua
 msgid "We could use a storage room for feed, animal gear and tools, so build a shack on the southeast side of the livestock field."
 msgstr "我们需要一间仓库来储藏饲料、畜牧装备和工具，所以在牧场东南侧建造一间棚屋。"
 
@@ -37548,6 +38312,30 @@ msgid "place 1 ½ aisles of storage in section A"
 msgstr "A区存储"
 
 #: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_storage.lua
+msgid "Bookcases (2000 L storage, contents visible from a distance, blocks LoS)"
+msgstr "书柜（2000升存储空间，内容物从远处可见，阻挡视线）"
+
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_storage.lua
+msgid "Dressers (2000 L storage, contents not visible from a distance, doesn't block LoS)"
+msgstr "梳妆台（2000升储物空间，从远处看不到内部物品，不会阻挡视线）"
+
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_storage.lua
+msgid "Lockers (2000 L storage, contents not visible from a distance, blocks LoS). Consider if bookcases or dressers might be better."
+msgstr "储物柜（2000升存储空间，从远处看不到内部物品，阻挡视线）。考虑是否书架或梳妆台可能更为合适。"
+
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_storage.lua
+msgid "Display racks (1750 L storage, contents visible from a distance, doesn't block LoS)"
+msgstr "展示架（1750升存储空间，内容物从远处可见，不会阻挡视线）"
+
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_storage.lua
+msgid "Wooden racks (1500 L storage, contents visible from a distance, doesn't block LoS)"
+msgstr "木制货架（1500升存储空间，从远处即可看到内部物品，不会阻挡视线）"
+
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_storage.lua
+msgid "Warehouse shelves (3500 L storage, contents visible from a distance, blocks LoS). The king of storage space, with a royal resource price tag."
+msgstr "仓库货架（3500升存储空间，内容物远距离可见，阻挡视线）。存储空间之王，价格高昂。"
+
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_storehouse_version_2_recipe_modular_storehouse_storage.lua
 msgid "place 1 ½ aisles of storage in section B"
 msgstr "B区存储"
 
@@ -37649,6 +38437,10 @@ msgstr "我们需要建造一个工坊。先修建一处给工人避雨的地方
 #: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_1_recipe_modular_workshop_construction.lua
 msgid "northeast wall"
 msgstr "东北墙壁"
+
+#: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_1_recipe_modular_workshop_construction.lua
+msgid "Metal walls and wooden roof"
+msgstr "金属墙壁和木制屋顶"
 
 #: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_1_recipe_modular_workshop_construction.lua
 msgid "Let's extend the north wall to the west and add some storage space."
@@ -37821,6 +38613,10 @@ msgstr "让我们建造一座制革工坊。"
 #: data/mods/dda/camp_recipes/basecamps_expansion_recipe_modular_workshop_version_2_recipe_modular_workshop_construction.lua
 msgid "tannery cottage"
 msgstr "制革工坊"
+
+#: data/mods/dda/camp_recipes/basecamps_special_hardcoded.lua
+msgid "NPC-only.  If you see this it's a bug."
+msgstr "仅限NPC。如果你看到此消息，说明出了bug。"
 
 #: data/mods/dda/camp_recipes/obsoletion_and_migration_0_I_obsolete_recipe_modular_workshop_salt_water_pipe.lua
 msgid "Construct a pipe to bring salt water from a nearby swamp to the Workshop, which will become available once a pump is built to connect to it.  This job just adds the first bit (in a swamp)."
@@ -38003,6 +38799,18 @@ msgid "You climb down onto the vehicle."
 msgstr "你爬到下方的车顶上。"
 
 #: data/mods/dda/climbing_aids.lua
+msgid "Climb down the vehicle ladder."
+msgstr "从车梯上爬下来。"
+
+#: data/mods/dda/climbing_aids.lua
+msgid "Climb down the vehicle ladder?"
+msgstr "从车梯上下来？"
+
+#: data/mods/dda/climbing_aids.lua
+msgid "You climb down the vehicle ladder."
+msgstr "你爬下车梯。"
+
+#: data/mods/dda/climbing_aids.lua
 #, lua-format
 msgid "Climb down %s here."
 msgstr "从这里的 %s 爬下。"
@@ -38160,6 +38968,54 @@ msgstr "拆下一根藤蔓你就可以爬回去（这是无害的）。"
 #: data/mods/dda/combat_techniques.lua
 msgid "A light lead-hand combination trades overall impact for speed and accuracy. The combination resolves as a single attack."
 msgstr "一种轻量的前手组合动作，以牺牲整体冲击力为代价，换取速度与精准度。该组合动作在结算时被视为单次攻击。"
+
+#: data/mods/dda/combat_techniques.lua
+msgid "Commit the rear shoulder and hip to a straight punch, with a longer recovery."
+msgstr "将后肩和臀部用力，打出直拳，并保持较长的恢复时间。"
+
+#: data/mods/dda/combat_techniques.lua
+msgid "A compact hook favors human-shaped opponents within arm's reach."
+msgstr "紧凑型钩子在手臂可及范围内更有利于对付人形对手。"
+
+#: data/mods/dda/combat_techniques.lua
+msgid "A planted reverse punch concentrates impact at the cost of recovery time."
+msgstr "一种有计划的反向冲压技术以牺牲恢复时间为代价，集中了冲击力。"
+
+#: data/mods/dda/combat_techniques.lua
+msgid "A controlled open-hand strike sacrifices some force for reliable contact."
+msgstr "有控制的张开手掌打击会牺牲一些力量，但能确保可靠的接触。"
+
+#: data/mods/dda/combat_techniques.lua
+msgid "A compact elbow delivers a quick close-range impact without a long windup."
+msgstr "紧凑的肘击无需长时间蓄力，即可迅速产生近距离冲击力。"
+
+#: data/mods/dda/combat_techniques.lua
+msgid "Drive a knee into a human-shaped opponent while maintaining your own established grip."
+msgstr "在保持自己既定握法的同时，用膝盖撞击人形对手。"
+
+#: data/mods/dda/combat_techniques.lua
+msgid "Extend the sole to make space against an upright opponent no larger than yourself."
+msgstr "在面对身高不超过自己的直立对手时，伸展脚掌以腾出空间。"
+
+#: data/mods/dda/combat_techniques.lua
+msgid "Turn the hip and drive the heel through a powerful but slower side kick."
+msgstr "转动臀部，用脚跟发力，踢出有力但速度较慢的侧踢。"
+
+#: data/mods/dda/combat_techniques.lua
+msgid "A committed turning kick trades accuracy and recovery for impact. Requires an upright stance."
+msgstr "一个有力的转身踢击需要牺牲准确性和恢复时间来换取冲击力。这需要保持一个直立的姿势。"
+
+#: data/mods/dda/combat_techniques.lua
+msgid "A compact straight-punch combination trades overall power for speed and accuracy. The combination resolves as a single attack."
+msgstr "紧凑的直拳组合以牺牲整体力量为代价，换取了速度和准确性。该组合作为单一攻击解决。"
+
+#: data/mods/dda/combat_techniques.lua
+msgid "A simple descending fist is forceful but easier to anticipate."
+msgstr "一个简单的下击拳虽然有力，但更容易被预判。"
+
+#: data/mods/dda/combat_techniques.lua
+msgid "Turn a human-shaped opponent's weapon hand. Requires your own grip and an armed opponent; not a general-purpose monster lock."
+msgstr "将一个类人生物的武器手转向。需要你自己握紧武器，且对手持有武器；不适用于通用怪物锁定。"
 
 #: data/mods/dda/construction_categories.lua
 msgid "Appliances"
