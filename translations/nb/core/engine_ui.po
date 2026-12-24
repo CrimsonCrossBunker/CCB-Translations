@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 21:09+0000\n"
-"PO-Revision-Date: 2026-12-23 22:46\n"
+"POT-Creation-Date: 2026-12-24 11:15+0000\n"
+"PO-Revision-Date: 2026-12-24 13:36\n"
 "Last-Translator: None\n"
 "Language-Team: Norwegian Bokmal\n"
 "Language: nb_NO\n"
@@ -496,11 +496,6 @@ msgstr "Verdier"
 msgctxt "UI sidebar"
 msgid "Place"
 msgstr "Plasser"
-
-#: data/json/ui/vehicle.data.lua
-#: data/mods/dda/materials/polymers_and_composites.lua
-msgid "Battery"
-msgstr "Batteri"
 
 #: src/activities/chopping_activity.cpp src/domains/iuse/iuse_actor_salvage.cpp
 #: src/legacy_frontends/menus/game_inventory_tools.cpp
@@ -1095,6 +1090,7 @@ msgstr "(smeltet)"
 #: src/domains/systems/options_reg_interface.cpp
 #: src/domains/systems/scenario_checks_and_queries.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/armor_layers.cpp
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
@@ -1660,6 +1656,12 @@ msgstr "Høyde:"
 msgid "ALL"
 msgstr "ALLE"
 
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid "Clear"
+msgstr "Klar"
+
 #: src/legacy_frontends/input/action_menus.cpp
 msgid "Drink"
 msgstr "Drikke"
@@ -1717,10 +1719,6 @@ msgstr "gGripe hvor?"
 #: src/legacy_frontends/input/action_world.cpp
 msgid "Smash where?"
 msgstr "Knuse hvor?"
-
-#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
-msgid "Clear"
-msgstr "Klar"
 
 #: src/legacy_frontends/main_menu.cpp
 msgid "Bugs?  Suggestions?  Use links in MOTD to report them."
@@ -2157,6 +2155,10 @@ msgstr "Er du SIKKER på at du er ferdig? Verdensnavnet vil bli tilfeldig genere
 #: src/legacy_frontends/menus/worldfactory_basic_android.cpp
 msgid "Do you want to abort World Generation?"
 msgstr "Vil du avslutte verdensgenerering?"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Battery"
+msgstr "Batteri"
 
 #: src/legacy_frontends/worldfactory.cpp
 msgid "Pick a world to enter game"

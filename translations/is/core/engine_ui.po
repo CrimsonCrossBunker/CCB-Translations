@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 21:09+0000\n"
-"PO-Revision-Date: 2026-12-23 22:46\n"
+"POT-Creation-Date: 2026-12-24 11:15+0000\n"
+"PO-Revision-Date: 2026-12-24 13:37\n"
 "Last-Translator: None\n"
 "Language-Team: Icelandic\n"
 "Language: is\n"
@@ -116,10 +116,6 @@ msgstr "Sólúr"
 #: data/json/ui/vehicle.data.lua
 msgid "Azimuth"
 msgstr "Azímút"
-
-#: data/json/ui/vehicle.data.lua data/mods/dda/item_categories.lua
-msgid "Fuel"
-msgstr "Eldsneyti"
 
 #: data/json/ui/warmth.data.lua
 msgid "w:H"
@@ -260,6 +256,7 @@ msgstr "Þér tekst ekki að bifa %s!"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Thirst"
 msgstr "Þorsti"
 
@@ -305,6 +302,7 @@ msgstr "Þú reynir að sofna."
 
 #: src/domains/combat/bonuses.cpp src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/player_display_skills_tabs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Speed"
 msgstr "Hraði"
 
@@ -878,6 +876,7 @@ msgstr "Staðsetning: %s"
 #: src/domains/systems/options_reg_interface.cpp
 #: src/domains/systems/scenario_checks_and_queries.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/armor_layers.cpp
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
@@ -1387,6 +1386,7 @@ msgid "Finish"
 msgstr "Ljúka"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Vehicle"
 msgstr "Farartæki"
 
@@ -1395,22 +1395,33 @@ msgid "Date"
 msgstr "Dags."
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Time"
 msgstr "Tími"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weather"
 msgstr "Veður"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Wind"
 msgstr "Vindur"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weariness"
 msgstr "Örmögnun"
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid "Clear"
+msgstr "Heiðskýrt"
 
 #: src/legacy_frontends/input/action_menus.cpp
 msgid "Food"
@@ -1423,10 +1434,6 @@ msgstr "Drekka"
 #: src/legacy_frontends/input/action_world.cpp
 msgid "Smash where?"
 msgstr "Stappa hvar?"
-
-#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
-msgid "Clear"
-msgstr "Heiðskýrt"
 
 #: src/legacy_frontends/menus/advanced_inv_ui.cpp
 #: src/legacy_frontends/menus/inventory_ui_pickup.cpp
@@ -1482,6 +1489,7 @@ msgstr " %s [%d]"
 #: src/legacy_frontends/menus/gunmod_ui.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weight"
 msgstr "Þyngd"
 
@@ -1650,6 +1658,10 @@ msgstr "--ENGAR NIÐURSTÖÐUR FUNDUST--"
 #: src/legacy_frontends/safemode_ui.cpp
 msgid "Mode"
 msgstr "Máti"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Fuel"
+msgstr "Eldsneyti"
 
 #: src/legacy_frontends/worldfactory.cpp
 msgid "Choose a new name for this world."

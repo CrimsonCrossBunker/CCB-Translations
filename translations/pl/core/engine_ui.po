@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 21:09+0000\n"
-"PO-Revision-Date: 2026-12-23 22:47\n"
+"POT-Creation-Date: 2026-12-24 11:15+0000\n"
+"PO-Revision-Date: 2026-12-24 13:38\n"
 "Last-Translator: None\n"
 "Language-Team: Polish\n"
 "Language: pl\n"
@@ -2495,10 +2495,6 @@ msgstr "Miejsce"
 msgid "Bionic Power"
 msgstr "Moc bioniczna"
 
-#: data/json/ui/power.data.lua data/json/ui/zenfs/bionic_power.data.lua
-msgid "Power"
-msgstr "Moc"
-
 #: data/json/ui/power.data.lua
 msgid "PwBal"
 msgstr "BalMocy"
@@ -2526,10 +2522,6 @@ msgstr "czerwony"
 #: data/json/ui/radiation.data.lua
 msgid " black "
 msgstr "czarny"
-
-#: data/json/ui/safe_mode.data.lua
-msgid "Safe"
-msgstr "Bezpieczny"
 
 #: data/json/ui/separator.data.lua
 msgid "Separator"
@@ -3305,15 +3297,6 @@ msgstr "Zegar słoneczny"
 #: data/json/ui/vehicle.data.lua
 msgid "Azimuth"
 msgstr "Azymut"
-
-#: data/json/ui/vehicle.data.lua data/mods/dda/item_categories.lua
-msgid "Fuel"
-msgstr "Paliwo"
-
-#: data/json/ui/vehicle.data.lua
-#: data/mods/dda/materials/polymers_and_composites.lua
-msgid "Battery"
-msgstr "Akumulator"
 
 #: data/json/ui/warmth.data.lua
 msgid "w:H"
@@ -7757,6 +7740,7 @@ msgstr "pięści"
 
 #: src/domains/character/char_inv_hauling_items.cpp
 #: src/domains/items/item_pocket_presets_favorites.cpp
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
 msgid "(empty)"
 msgstr "(puste)"
 
@@ -8157,6 +8141,7 @@ msgstr "Płaski teren"
 
 #: src/domains/character/char_movement.cpp
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Stamina"
 msgstr "Wytrzymałość"
 
@@ -8327,6 +8312,7 @@ msgstr "Niesiony ciężar"
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/player_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Pain"
 msgstr "Ból"
 
@@ -8335,6 +8321,7 @@ msgstr "Ból"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Thirst"
 msgstr "Pragnienie"
 
@@ -11053,6 +11040,7 @@ msgstr "Efektywność bloku"
 
 #: src/domains/combat/bonuses.cpp src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/player_display_skills_tabs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Speed"
 msgstr "Prędkość"
 
@@ -18572,16 +18560,16 @@ msgid "Overmap terrain"
 msgstr "Teren mapy głównej"
 
 #: src/domains/game/init_finalize.cpp
+msgid "Overmap locations"
+msgstr "Lokalizacje mapy głównej"
+
+#: src/domains/game/init_finalize.cpp
 msgid "Overmap connections"
 msgstr "Połączenia mapy głównej"
 
 #: src/domains/game/init_finalize.cpp
 msgid "Overmap specials"
 msgstr "Specjały mapy głównej"
-
-#: src/domains/game/init_finalize.cpp
-msgid "Overmap locations"
-msgstr "Lokalizacje mapy głównej"
 
 #: src/domains/game/init_finalize.cpp
 msgid "Cities"
@@ -22858,6 +22846,7 @@ msgstr "Rozładować co?"
 #: src/domains/systems/options_reg_interface.cpp
 #: src/domains/systems/scenario_checks_and_queries.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/armor_layers.cpp
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
@@ -26895,7 +26884,7 @@ msgstr "Autoklaw w %s skończył swój cykl."
 msgid "The autoclave has finished its cycle."
 msgstr "Autoklaw skończył swój cykl"
 
-#: src/domains/map/map_memory.cpp
+#: src/domains/map/map_memory_save.cpp
 #, c-format
 msgid "memory map region for (%d,%d,%d)"
 msgstr "region pamięci mapy dla (%d,%d,%d)"
@@ -26947,15 +26936,15 @@ msgstr "Ciężar %1$s"
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "%2$s w %1$s zderzają się z %4$s w %3$s."
 
-#: src/domains/map/mapbuffer.cpp
-#, c-format
-msgid "Please wait as the map saves [%d/%d]"
-msgstr "Proszę czekać na zapisanie mapy [%d/%d]"
-
 #: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
 #, c-format
 msgid "Failed to read from \"%1$s\": %2$s"
 msgstr "Nieudany odczyt z „%1$s”: %2$s"
+
+#: src/domains/map/mapbuffer_io.cpp
+#, c-format
+msgid "Please wait as the map saves [%d/%d]"
+msgstr "Proszę czekać na zapisanie mapy [%d/%d]"
 
 #: src/domains/map/mapdata_common.cpp
 msgid "You could harvest the following things from it:"
@@ -28010,17 +27999,17 @@ msgid "You push past %s blocking the way."
 msgstr "Przepychasz się między %s blokującym drogę."
 
 #: src/domains/movement/movement_vertical.cpp
+msgid "Halfway up, the way up becomes blocked off."
+msgstr "W połowie długości droga w górę staje się zablokowana."
+
+#: src/domains/movement/movement_vertical_landing.cpp
 #: src/domains/movement/vertical_movement.cpp
 msgid "You can't go down here!"
 msgstr "Nie możesz zejść w dół!"
 
-#: src/domains/movement/movement_vertical.cpp
+#: src/domains/movement/movement_vertical_landing.cpp
 msgid "You can't go up here!"
 msgstr "Nie możesz pójść w górę!"
-
-#: src/domains/movement/movement_vertical.cpp
-msgid "Halfway up, the way up becomes blocked off."
-msgstr "W połowie długości droga w górę staje się zablokowana."
 
 #: src/domains/movement/movement_walk.cpp
 msgid "You can't fit there."
@@ -29869,15 +29858,6 @@ msgid "custom colors"
 msgstr "własne kolory"
 
 #: src/domains/systems/debug_messages.cpp
-#, c-format
-msgid "See %s for a full stack backtrace"
-msgstr "Zobacz %s dla pełnego logu stosu"
-
-#: src/domains/systems/debug_messages.cpp
-msgid "An error has occurred!  Written below is the error report:"
-msgstr "Wystąpił błąd! Poniżej raport z błędu:"
-
-#: src/domains/systems/debug_messages.cpp
 msgid "Press <color_white>space bar</color> to continue the game."
 msgstr "Wciśnij <color_white>spację</color>, by kontynuować grę."
 
@@ -29888,6 +29868,15 @@ msgstr "Wciśnij <color_white>I</color> (lub <color_white>i</color>), by ponadto
 #: src/domains/systems/debug_messages.cpp
 msgid "Press <color_white>C</color> (or <color_white>c</color>) to copy this message to the clipboard."
 msgstr "Wciśnij <color_white>C</color> (lub <color_white>c</color>), by skopiować tę wiadomość do schowka."
+
+#: src/domains/systems/debug_messages.cpp
+#, c-format
+msgid "See %s for a full stack backtrace"
+msgstr "Zobacz %s dla pełnego logu stosu"
+
+#: src/domains/systems/debug_messages.cpp
+msgid "An error has occurred!  Written below is the error report:"
+msgstr "Wystąpił błąd! Poniżej raport z błędu:"
 
 #: src/domains/systems/debug_setup_ops.cpp
 msgid "Current overmap revealed."
@@ -30093,6 +30082,7 @@ msgid "Engorged"
 msgstr "Obżarty"
 
 #: src/domains/systems/display_body.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
 msgid "Full"
 msgstr "Pełny"
 
@@ -35486,13 +35476,13 @@ msgstr "Niewystarczająca moc by pozwolić na %s"
 
 #: src/domains/vehicles/vehicle_power_battery.cpp
 #, c-format
-msgid "The %s's reactor dies!"
-msgstr "Reaktor w %s padł!"
+msgid "The %s's battery dies!"
+msgstr "Akumulator w %s padł!"
 
 #: src/domains/vehicles/vehicle_power_battery.cpp
 #, c-format
-msgid "The %s's battery dies!"
-msgstr "Akumulator w %s padł!"
+msgid "The %s's reactor dies!"
+msgstr "Reaktor w %s padł!"
 
 #: src/domains/vehicles/vehicle_racks_merge.cpp
 #, c-format
@@ -35922,6 +35912,7 @@ msgstr "NW"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "North"
 msgstr "Północ"
 
@@ -35931,6 +35922,7 @@ msgstr "Północny-wschód"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "East"
 msgstr "Wschód"
 
@@ -35940,6 +35932,7 @@ msgstr "Południowy-wschód"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "South"
 msgstr "Południe"
 
@@ -35949,6 +35942,7 @@ msgstr "Południowy-zachód"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "West"
 msgstr "Zachód"
 
@@ -36627,6 +36621,7 @@ msgid "Combat"
 msgstr "Walka"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Vehicle"
 msgstr "Pojazd"
 
@@ -36635,25 +36630,31 @@ msgid "Date"
 msgstr "Data"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Time"
 msgstr "Czas"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weather"
 msgstr "Pogoda"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Wind"
 msgstr "Wiatr"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Light"
 msgstr "Zapal"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/safemode_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Sound"
 msgstr "Dźwięk"
 
@@ -36682,20 +36683,24 @@ msgstr "Inteligencja"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Hunger"
 msgstr "Głód"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/morale_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Morale"
 msgstr "Morale"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Focus"
 msgstr "Skup."
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/ranged_target_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Moves"
 msgstr "Ruchy"
 
@@ -36707,6 +36712,7 @@ msgstr "Senność"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weariness"
 msgstr "Strudzenie"
 
@@ -36783,6 +36789,17 @@ msgstr "Własny kolor (%s):"
 #: src/legacy_frontends/zone_manager_ui.cpp
 msgid "Save changes?"
 msgstr "Zapisać zmiany?"
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid "Clear"
+msgstr "przejrzyście"
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
+msgid "full"
+msgstr "pełny"
 
 #: src/legacy_frontends/imgui/imgui_demo.cpp
 msgid "ImGui Demo Screen"
@@ -37346,10 +37363,6 @@ msgstr "[<color_yellow>%c</color>] Resetuj przypisanie klawisza"
 #: data/raw/keybindings.json
 msgid "Search"
 msgstr "Szukaj"
-
-#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
-msgid "Clear"
-msgstr "przejrzyście"
 
 #: src/legacy_frontends/input/input_context_menu.cpp
 msgid "Conflict.  The following keybinding(s) will be removed from the respective action(s):\n"
@@ -38309,6 +38322,7 @@ msgstr "Podczęść"
 
 #: src/legacy_frontends/menus/bodygraph.cpp
 #: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Health"
 msgstr "Zdrowie"
 
@@ -39930,10 +39944,12 @@ msgid "Debug Functions"
 msgstr "Funkcje debugujące"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Torso"
 msgstr "Tułów"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Head"
 msgstr "Głowa"
 
@@ -41043,13 +41059,13 @@ msgstr "ustawienia kieszeni"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
-msgid "favorite"
-msgstr "ulubiony"
+msgid "unfavorite"
+msgstr "nieulubiony"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
-msgid "unfavorite"
-msgstr "nieulubiony"
+msgid "favorite"
+msgstr "ulubiony"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
@@ -41463,6 +41479,7 @@ msgstr "Pojawił się błąd poczas próby zapisania zrzutu ekranu."
 #: src/legacy_frontends/menus/gunmod_ui.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weight"
 msgstr "Waga"
 
@@ -44286,7 +44303,7 @@ msgstr ""
 "Aplikowanie zmian opcji…"
 
 #: src/legacy_frontends/menus/overmap_ui_draw.cpp
-#: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
+#: src/legacy_frontends/sdl/overmap_render_snapshot.cpp
 msgid "DANGEROUS AREA!"
 msgstr "OBSZAR NIEBEZPIECZEŃSTWA!"
 
@@ -46079,10 +46096,6 @@ msgid "mL"
 msgstr "ml"
 
 #: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
-msgid "full"
-msgstr "pełny"
-
-#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
 #, c-format
 msgid ", %d %s(%4.2f%%)/hour, %s until %s"
 msgstr ", %d %s(%4.2f%%)/godz., %s do %s"
@@ -46656,6 +46669,22 @@ msgstr "Wyświetla potwory niezależnie od ich stosunku."
 #: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
 msgid "-- Notes: --"
 msgstr "-- Notatki: --"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Safe"
+msgstr "Bezpieczny"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Power"
+msgstr "Moc"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Battery"
+msgstr "Akumulator"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Fuel"
+msgstr "Paliwo"
 
 #: src/legacy_frontends/uistate_serialization.cpp
 msgid "uistate data"

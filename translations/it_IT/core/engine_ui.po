@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 21:09+0000\n"
-"PO-Revision-Date: 2026-12-23 22:46\n"
+"POT-Creation-Date: 2026-12-24 11:15+0000\n"
+"PO-Revision-Date: 2026-12-24 13:37\n"
 "Last-Translator: None\n"
 "Language-Team: Italian\n"
 "Language: it\n"
@@ -2125,11 +2125,6 @@ msgctxt "Label for the weariness bar graph"
 msgid "W"
 msgstr "O"
 
-#: data/json/ui/vehicle.data.lua
-#: data/mods/dda/materials/polymers_and_composites.lua
-msgid "Battery"
-msgstr "Batteria"
-
 #: data/json/ui/weariness.data.lua
 msgid "Weary Malus"
 msgstr "Malus Riposo"
@@ -3580,6 +3575,7 @@ msgstr "Neve"
 
 #: src/domains/character/char_movement.cpp
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Stamina"
 msgstr "Stamina"
 
@@ -3635,6 +3631,7 @@ msgstr "DES"
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/player_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Pain"
 msgstr "Dolore"
 
@@ -3643,6 +3640,7 @@ msgstr "Dolore"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Thirst"
 msgstr "Sete"
 
@@ -4525,6 +4523,7 @@ msgstr "Blocco"
 
 #: src/domains/combat/bonuses.cpp src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/player_display_skills_tabs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Speed"
 msgstr "Velocità"
 
@@ -8915,6 +8914,7 @@ msgstr " (sciolto)"
 #: src/domains/systems/options_reg_interface.cpp
 #: src/domains/systems/scenario_checks_and_queries.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/armor_layers.cpp
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
@@ -10680,7 +10680,7 @@ msgstr "Fracassabile."
 msgid "Flammable."
 msgstr "Infiammabile."
 
-#: src/domains/map/mapbuffer.cpp
+#: src/domains/map/mapbuffer_io.cpp
 #, c-format
 msgid "Please wait as the map saves [%d/%d]"
 msgstr "Per favore attendi mentre la mappa viene salvata [%d/%d]"
@@ -10851,12 +10851,12 @@ msgstr "Ti sei immerso sott'acqua!"
 msgid "You surface."
 msgstr "Sei riemerso in superfice."
 
-#: src/domains/movement/movement_vertical.cpp
+#: src/domains/movement/movement_vertical_landing.cpp
 #: src/domains/movement/vertical_movement.cpp
 msgid "You can't go down here!"
 msgstr "Non puoi scendere li!"
 
-#: src/domains/movement/movement_vertical.cpp
+#: src/domains/movement/movement_vertical_landing.cpp
 msgid "You can't go up here!"
 msgstr "Non puoi salire li!"
 
@@ -11688,6 +11688,7 @@ msgid "Engorged"
 msgstr "Strapieno"
 
 #: src/domains/systems/display_body.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
 msgid "Full"
 msgstr "Pieno"
 
@@ -14318,13 +14319,13 @@ msgstr "(perdita)"
 
 #: src/domains/vehicles/vehicle_power_battery.cpp
 #, c-format
-msgid "The %s's reactor dies!"
-msgstr "Il reattore del veicolo %s si è spento!"
+msgid "The %s's battery dies!"
+msgstr "La batteria di %s è morta!"
 
 #: src/domains/vehicles/vehicle_power_battery.cpp
 #, c-format
-msgid "The %s's battery dies!"
-msgstr "La batteria di %s è morta!"
+msgid "The %s's reactor dies!"
+msgstr "Il reattore del veicolo %s si è spento!"
 
 #: src/domains/vehicles/vehicle_theft_faction.cpp
 msgid "no owner"
@@ -14507,6 +14508,7 @@ msgstr "NO"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "North"
 msgstr "Nord"
 
@@ -14516,6 +14518,7 @@ msgstr "Nord-Est"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "East"
 msgstr "Est"
 
@@ -14525,6 +14528,7 @@ msgstr "Sud-Est"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "South"
 msgstr "Sud"
 
@@ -14534,6 +14538,7 @@ msgstr "Sud-Ovest"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "West"
 msgstr "Ovest"
 
@@ -14860,25 +14865,31 @@ msgid "Date"
 msgstr "Data"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Time"
 msgstr "Orario"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weather"
 msgstr "Meteo"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Wind"
 msgstr "Vento"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Light"
 msgstr "Accendi"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/safemode_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Sound"
 msgstr "Rumore"
 
@@ -14911,20 +14922,24 @@ msgstr "Ossigeno"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Hunger"
 msgstr "Fame"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/morale_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Morale"
 msgstr "Umore"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Focus"
 msgstr "Focus"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weariness"
 msgstr "Stanchezza"
 
@@ -14963,6 +14978,17 @@ msgstr "predefinito"
 #: src/legacy_frontends/zone_manager_ui.cpp
 msgid "Save changes?"
 msgstr "Salvare i cambiamenti?"
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid "Clear"
+msgstr "Sereno"
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
+msgid "full"
+msgstr "pieno"
 
 #: src/legacy_frontends/input/action_dispatch.cpp
 msgid "Drop where?"
@@ -15287,10 +15313,6 @@ msgstr "Muovi cursore giù"
 #, c-format
 msgid "Press %c to execute action\n"
 msgstr "Premi %c per eseguire l'azione\n"
-
-#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
-msgid "Clear"
-msgstr "Sereno"
 
 #: src/legacy_frontends/input/input_context_menu.cpp
 #, c-format
@@ -15930,10 +15952,12 @@ msgid "Faction"
 msgstr "Fazione"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Torso"
 msgstr "Torso"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Head"
 msgstr "Testa"
 
@@ -16662,6 +16686,7 @@ msgstr "Caricamento del tileset fallito: %s"
 #: src/legacy_frontends/menus/gunmod_ui.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weight"
 msgstr "Peso"
 
@@ -18603,10 +18628,6 @@ msgid "Label: %s"
 msgstr "Etichetta: %s"
 
 #: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
-msgid "full"
-msgstr "pieno"
-
-#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
 #, c-format
 msgid ", %d %s(%4.2f%%)/hour, %s until %s"
 msgstr ", %d %s(%4.2f%%)/ora, %s tra %s"
@@ -18830,6 +18851,10 @@ msgstr "Abile alla guida"
 #: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
 msgid "-- Notes: --"
 msgstr "-- Note: --"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Battery"
+msgstr "Batteria"
 
 #: src/legacy_frontends/veh_interact.cpp
 msgid "Select part"

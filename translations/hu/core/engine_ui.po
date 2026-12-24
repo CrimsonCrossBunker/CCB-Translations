@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 21:09+0000\n"
-"PO-Revision-Date: 2026-12-23 22:46\n"
+"POT-Creation-Date: 2026-12-24 11:15+0000\n"
+"PO-Revision-Date: 2026-12-24 13:37\n"
 "Last-Translator: None\n"
 "Language-Team: Hungarian\n"
 "Language: hu\n"
@@ -2275,10 +2275,6 @@ msgctxt "UI sidebar"
 msgid "Place"
 msgstr "Elhelyezés"
 
-#: data/json/ui/power.data.lua data/json/ui/zenfs/bionic_power.data.lua
-msgid "Power"
-msgstr "Varázserő"
-
 #: data/json/ui/radiation.data.lua
 msgid " green "
 msgstr "zöld"
@@ -2586,15 +2582,6 @@ msgstr "Napóra"
 #: data/json/ui/vehicle.data.lua
 msgid "Azimuth"
 msgstr "Aszimut"
-
-#: data/json/ui/vehicle.data.lua data/mods/dda/item_categories.lua
-msgid "Fuel"
-msgstr "Üzemanyagok"
-
-#: data/json/ui/vehicle.data.lua
-#: data/mods/dda/materials/polymers_and_composites.lua
-msgid "Battery"
-msgstr "Elem"
 
 #. ~ Key binding name
 #: data/json/ui/wield.data.lua data/raw/keybindings.json
@@ -5739,6 +5726,7 @@ msgstr "ököl"
 
 #: src/domains/character/char_inv_hauling_items.cpp
 #: src/domains/items/item_pocket_presets_favorites.cpp
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
 msgid "(empty)"
 msgstr "(üres)"
 
@@ -6036,6 +6024,7 @@ msgstr "Snow"
 
 #: src/domains/character/char_movement.cpp
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Stamina"
 msgstr "Állóképesség"
 
@@ -6139,6 +6128,7 @@ msgstr "Hordozott súly"
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/player_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Pain"
 msgstr "Fájdalom"
 
@@ -6147,6 +6137,7 @@ msgstr "Fájdalom"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Thirst"
 msgstr "Szomjúság"
 
@@ -8109,6 +8100,7 @@ msgstr "Blokkolás hatékonysága"
 
 #: src/domains/combat/bonuses.cpp src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/player_display_skills_tabs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Speed"
 msgstr "Sebesség"
 
@@ -12640,16 +12632,16 @@ msgid "Overmap terrain"
 msgstr "Nagytérkép felszín"
 
 #: src/domains/game/init_finalize.cpp
+msgid "Overmap locations"
+msgstr "Nagytérkép helyek"
+
+#: src/domains/game/init_finalize.cpp
 msgid "Overmap connections"
 msgstr "Nagytérkép kapcsolatok"
 
 #: src/domains/game/init_finalize.cpp
 msgid "Overmap specials"
 msgstr "Nagytérkép spec. helyszínei"
-
-#: src/domains/game/init_finalize.cpp
-msgid "Overmap locations"
-msgstr "Nagytérkép helyek"
 
 #: src/domains/game/init_finalize.cpp
 msgid "Cities"
@@ -15896,6 +15888,7 @@ msgstr "Mit ürítesz ki?"
 #: src/domains/systems/options_reg_interface.cpp
 #: src/domains/systems/scenario_checks_and_queries.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/armor_layers.cpp
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
@@ -18283,15 +18276,15 @@ msgstr "súly %1$s"
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "A(z) %1$s %2$se összeütközik ezzel: %3$s %4$s."
 
-#: src/domains/map/mapbuffer.cpp
-#, c-format
-msgid "Please wait as the map saves [%d/%d]"
-msgstr "Várd meg a térkép mentését [%d/%d]"
-
 #: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
 #, c-format
 msgid "Failed to read from \"%1$s\": %2$s"
 msgstr "Nem sikerült a(z) %1$s olvasása innen: %2$s"
+
+#: src/domains/map/mapbuffer_io.cpp
+#, c-format
+msgid "Please wait as the map saves [%d/%d]"
+msgstr "Várd meg a térkép mentését [%d/%d]"
 
 #: src/domains/map/mapdata_common.cpp
 msgid "You could harvest the following things from it:"
@@ -18494,12 +18487,12 @@ msgstr "A felszínre emelkedsz."
 msgid "You try to surface but can't!"
 msgstr "Megpróbálsz a felszínre emelkedni, de nem tudsz!"
 
-#: src/domains/movement/movement_vertical.cpp
+#: src/domains/movement/movement_vertical_landing.cpp
 #: src/domains/movement/vertical_movement.cpp
 msgid "You can't go down here!"
 msgstr "Oda nem tudsz lemenni!"
 
-#: src/domains/movement/movement_vertical.cpp
+#: src/domains/movement/movement_vertical_landing.cpp
 msgid "You can't go up here!"
 msgstr "Oda nem tudsz felmenni!"
 
@@ -20081,15 +20074,6 @@ msgid "custom colors"
 msgstr "egyedi színek"
 
 #: src/domains/systems/debug_messages.cpp
-#, c-format
-msgid "See %s for a full stack backtrace"
-msgstr "A teljes előzményekhez lásd %s"
-
-#: src/domains/systems/debug_messages.cpp
-msgid "An error has occurred!  Written below is the error report:"
-msgstr "Hiba történt! A hibanaplót lásd lenn:"
-
-#: src/domains/systems/debug_messages.cpp
 msgid "Press <color_white>space bar</color> to continue the game."
 msgstr "A játék folytatásához nyomd le a <color_white>szóköz</color>t."
 
@@ -20100,6 +20084,15 @@ msgstr "Ugyanezen hiba jövőbeli figyelmen kívül hagyásához nyomd le az <co
 #: src/domains/systems/debug_messages.cpp
 msgid "Press <color_white>C</color> (or <color_white>c</color>) to copy this message to the clipboard."
 msgstr "A hibaüzenet vágólapra másolásához nyomd le a <color_white>C</color> (vagy <color_white>c</color>) gombot."
+
+#: src/domains/systems/debug_messages.cpp
+#, c-format
+msgid "See %s for a full stack backtrace"
+msgstr "A teljes előzményekhez lásd %s"
+
+#: src/domains/systems/debug_messages.cpp
+msgid "An error has occurred!  Written below is the error report:"
+msgstr "Hiba történt! A hibanaplót lásd lenn:"
 
 #: src/domains/systems/display.cpp
 msgid "Around midnight"
@@ -20289,6 +20282,7 @@ msgid "Engorged"
 msgstr "Pukkanásig tele"
 
 #: src/domains/systems/display_body.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
 msgid "Full"
 msgstr "Teli has"
 
@@ -24314,13 +24308,13 @@ msgstr "Nincsen elég energia a(z) %s bekapcsolásához"
 
 #: src/domains/vehicles/vehicle_power_battery.cpp
 #, c-format
-msgid "The %s's reactor dies!"
-msgstr "A(z) %s reaktora leáll!"
+msgid "The %s's battery dies!"
+msgstr "A(z) %s akkumulátora lemerült!"
 
 #: src/domains/vehicles/vehicle_power_battery.cpp
 #, c-format
-msgid "The %s's battery dies!"
-msgstr "A(z) %s akkumulátora lemerült!"
+msgid "The %s's reactor dies!"
+msgstr "A(z) %s reaktora leáll!"
 
 #: src/domains/vehicles/vehicle_theft_faction.cpp
 msgid "no owner"
@@ -24639,6 +24633,7 @@ msgstr "ÉNy"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "North"
 msgstr "Észak"
 
@@ -24648,6 +24643,7 @@ msgstr "Északkelet"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "East"
 msgstr "Kelet"
 
@@ -24657,6 +24653,7 @@ msgstr "Délkelet"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "South"
 msgstr "Dél"
 
@@ -24666,6 +24663,7 @@ msgstr "Délnyugat"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "West"
 msgstr "Nyugat"
 
@@ -25225,6 +25223,7 @@ msgid "Combat"
 msgstr "Harc"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Vehicle"
 msgstr "Jármű"
 
@@ -25233,25 +25232,31 @@ msgid "Date"
 msgstr "Dátum"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Time"
 msgstr "Idő"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weather"
 msgstr "Időjárás"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Wind"
 msgstr "Szél"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Light"
 msgstr "Meggyújt"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/safemode_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Sound"
 msgstr "Hang"
 
@@ -25284,15 +25289,18 @@ msgstr "Oxigén"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Hunger"
 msgstr "Éhség"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/morale_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Morale"
 msgstr "Hangulat"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Focus"
 msgstr "Fókusz"
 
@@ -25304,6 +25312,7 @@ msgstr "Álmosság"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weariness"
 msgstr "Kimerülts"
 
@@ -25388,6 +25397,17 @@ msgstr "Egyedi %s szín:"
 #: src/legacy_frontends/zone_manager_ui.cpp
 msgid "Save changes?"
 msgstr "Mented a változtatásokat?"
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid "Clear"
+msgstr "Tiszta"
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
+msgid "full"
+msgstr "teli"
 
 #: src/legacy_frontends/imgui/imgui_demo.cpp
 msgid "ImGui Demo Screen"
@@ -25804,10 +25824,6 @@ msgstr "[<color_yellow>%c</color>] Bill. kombináció visszaállítása"
 #: data/raw/keybindings.json
 msgid "Search"
 msgstr "Keres"
-
-#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
-msgid "Clear"
-msgstr "Tiszta"
 
 #: src/legacy_frontends/input/input_context_menu.cpp
 msgid "Continue?"
@@ -26557,6 +26573,7 @@ msgstr "Test állapot"
 
 #: src/legacy_frontends/menus/bodygraph.cpp
 #: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Health"
 msgstr "Egészségi állapot"
 
@@ -27472,10 +27489,12 @@ msgid "Debug Functions"
 msgstr "Hibakereső funkciók"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Torso"
 msgstr "Törzs"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Head"
 msgstr "Fej"
 
@@ -28442,13 +28461,13 @@ msgstr "zseb beállítások"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
-msgid "favorite"
-msgstr "kedvencnek jelölés"
+msgid "unfavorite"
+msgstr "kedvencjelölés törlése"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
-msgid "unfavorite"
-msgstr "kedvencjelölés törlése"
+msgid "favorite"
+msgstr "kedvencnek jelölés"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
@@ -28729,6 +28748,7 @@ msgstr "Hiba történt a képernyőkép mentésekor."
 #: src/legacy_frontends/menus/gunmod_ui.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weight"
 msgstr "Súly"
 
@@ -31007,12 +31027,12 @@ msgstr ""
 "(%s)"
 
 #: src/legacy_frontends/menus/overmap_ui_draw.cpp
-#: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
+#: src/legacy_frontends/sdl/overmap_render_snapshot.cpp
 msgid "WEATHER MODE"
 msgstr "IDŐJÁRÁS MÓD"
 
 #: src/legacy_frontends/menus/overmap_ui_draw.cpp
-#: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
+#: src/legacy_frontends/sdl/overmap_render_snapshot.cpp
 msgid "DANGEROUS AREA!"
 msgstr "VESZÉLYES TERÜLET!"
 
@@ -32396,10 +32416,6 @@ msgid "Label: %s"
 msgstr "Címke: %s"
 
 #: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
-msgid "full"
-msgstr "teli"
-
-#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
 #, c-format
 msgid ", %d %s(%4.2f%%)/hour, %s until %s"
 msgstr ", %d %s(%4.2f%%)/óra, %s múlva %s"
@@ -32796,6 +32812,18 @@ msgstr "A szörnyeket a hozzáállásuktól függetlenül listázza ki."
 #: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
 msgid "-- Notes: --"
 msgstr "-- Jegyzetek: --"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Power"
+msgstr "Varázserő"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Battery"
+msgstr "Elem"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Fuel"
+msgstr "Üzemanyagok"
 
 #: src/legacy_frontends/uistate_serialization.cpp
 msgid "uistate data"

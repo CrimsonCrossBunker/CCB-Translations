@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 21:09+0000\n"
-"PO-Revision-Date: 2026-12-23 22:47\n"
+"POT-Creation-Date: 2026-12-24 11:15+0000\n"
+"PO-Revision-Date: 2026-12-24 13:38\n"
 "Last-Translator: None\n"
 "Language-Team: Dutch\n"
 "Language: nl\n"
@@ -632,11 +632,6 @@ msgctxt "Label for the weariness bar graph"
 msgid "W"
 msgstr "W"
 
-#: data/json/ui/vehicle.data.lua
-#: data/mods/dda/materials/polymers_and_composites.lua
-msgid "Battery"
-msgstr "Batterij"
-
 #: data/json/ui/zenfs/sun_moon.data.lua
 msgid "Sky"
 msgstr "Lucht"
@@ -876,6 +871,7 @@ msgstr "Niks"
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/player_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Pain"
 msgstr "Pijn"
 
@@ -884,6 +880,7 @@ msgstr "Pijn"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Thirst"
 msgstr "Dorst"
 
@@ -2186,6 +2183,7 @@ msgstr "(koel)"
 #: src/domains/systems/options_reg_interface.cpp
 #: src/domains/systems/scenario_checks_and_queries.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/armor_layers.cpp
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
@@ -2656,6 +2654,7 @@ msgid "Thirsty"
 msgstr "Dorstig"
 
 #: src/domains/systems/display_body.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
 msgid "Full"
 msgstr "Vol"
 
@@ -3435,6 +3434,7 @@ msgstr "NW"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "North"
 msgstr "Noord"
 
@@ -3444,6 +3444,7 @@ msgstr "Noordoosten"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "East"
 msgstr "Oost"
 
@@ -3453,6 +3454,7 @@ msgstr "Zuidoosten"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "South"
 msgstr "Zuid"
 
@@ -3657,6 +3659,7 @@ msgstr "Oké"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Light"
 msgstr "Licht"
 
@@ -3669,15 +3672,18 @@ msgstr "Intelligentie"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Hunger"
 msgstr "Honger"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/morale_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Morale"
 msgstr "Moraal"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Focus"
 msgstr "Focus"
 
@@ -3691,6 +3697,11 @@ msgstr "ALLE"
 #: src/legacy_frontends/imgui/color_ui.cpp
 msgid "default"
 msgstr "standaard"
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
+msgid "full"
+msgstr "vol"
 
 #: src/legacy_frontends/input/action_menus.cpp
 msgid "Food"
@@ -3859,6 +3870,7 @@ msgstr "PASSIEF (%i)"
 
 #: src/legacy_frontends/menus/bodygraph.cpp
 #: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Health"
 msgstr "Gezondheid"
 
@@ -3988,6 +4000,7 @@ msgid "Only affects the monsters: %1$s"
 msgstr "Heeft enkel effect op volgende monsters: %1$s"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Head"
 msgstr "Hoofd"
 
@@ -4216,6 +4229,7 @@ msgstr "-----MEUBILAIR-----"
 #: src/legacy_frontends/menus/gunmod_ui.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weight"
 msgstr "Gewicht"
 
@@ -4624,10 +4638,6 @@ msgstr "Interieur"
 msgid "Exterior"
 msgstr "Exterieur"
 
-#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
-msgid "full"
-msgstr "vol"
-
 #: src/legacy_frontends/menus/wish_effects_monsters.cpp
 msgid "Show only active"
 msgstr "Toon enkel actief"
@@ -4739,6 +4749,10 @@ msgstr "Optie:"
 #: src/legacy_frontends/safemode_ui.cpp
 msgid "No monsters loaded.  Please start a game first."
 msgstr "Geen monsters geladen. Start alsjeblieft eerst het spel."
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Battery"
+msgstr "Batterij"
 
 #: src/legacy_frontends/uistate_serialization.cpp
 msgid "Rectangle"

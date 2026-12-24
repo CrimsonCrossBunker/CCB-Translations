@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 21:09+0000\n"
-"PO-Revision-Date: 2026-12-23 22:46\n"
+"POT-Creation-Date: 2026-12-24 11:15+0000\n"
+"PO-Revision-Date: 2026-12-24 13:36\n"
 "Last-Translator: None\n"
 "Language-Team: Ukrainian\n"
 "Language: uk\n"
@@ -1159,10 +1159,6 @@ msgctxt "UI sidebar"
 msgid "Place"
 msgstr "Місце"
 
-#: data/json/ui/safe_mode.data.lua
-msgid "Safe"
-msgstr "Безп"
-
 #: data/json/ui/sidebar-legacy-classic.data.lua
 msgid "Date/Time"
 msgstr "Дата/Час"
@@ -1270,10 +1266,6 @@ msgstr "З"
 #: data/json/ui/vehicle.data.lua
 msgid "Azimuth"
 msgstr "Азимут"
-
-#: data/json/ui/vehicle.data.lua data/mods/dda/item_categories.lua
-msgid "Fuel"
-msgstr "Паливо"
 
 #. ~ Key binding name
 #: data/json/ui/wield.data.lua data/raw/keybindings.json
@@ -3218,6 +3210,7 @@ msgstr "Повзком"
 
 #: src/domains/character/char_movement.cpp
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Stamina"
 msgstr "Витривалість"
 
@@ -3269,6 +3262,7 @@ msgstr "СПРИЙНЯТТЯ"
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/player_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Pain"
 msgstr "Біль"
 
@@ -3277,6 +3271,7 @@ msgstr "Біль"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Thirst"
 msgstr "Спрага"
 
@@ -3845,6 +3840,7 @@ msgstr "Ухилення"
 
 #: src/domains/combat/bonuses.cpp src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/player_display_skills_tabs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Speed"
 msgstr "Швидк"
 
@@ -5785,6 +5781,7 @@ msgstr " (заморожене)"
 #: src/domains/systems/options_reg_interface.cpp
 #: src/domains/systems/scenario_checks_and_queries.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/armor_layers.cpp
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
@@ -6696,6 +6693,7 @@ msgid "Engorged"
 msgstr "Насичений"
 
 #: src/domains/systems/display_body.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
 msgid "Full"
 msgstr "Ситий"
 
@@ -7564,13 +7562,13 @@ msgstr " містить %s"
 
 #: src/domains/vehicles/vehicle_power_battery.cpp
 #, c-format
-msgid "The %s's reactor dies!"
-msgstr "Реактор (%s) вмирає!"
+msgid "The %s's battery dies!"
+msgstr "Аккумулятори транспорту (%s) розрядилися!"
 
 #: src/domains/vehicles/vehicle_power_battery.cpp
 #, c-format
-msgid "The %s's battery dies!"
-msgstr "Аккумулятори транспорту (%s) розрядилися!"
+msgid "The %s's reactor dies!"
+msgstr "Реактор (%s) вмирає!"
 
 #. ~ Key binding name
 #: src/domains/vehicles/vehicle_turret_control.cpp
@@ -7697,6 +7695,7 @@ msgstr "ПнЗ"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "North"
 msgstr "Північ"
 
@@ -7706,6 +7705,7 @@ msgstr "Північний-Схід"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "East"
 msgstr "Схід"
 
@@ -7715,6 +7715,7 @@ msgstr "Південний Схід"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "South"
 msgstr "Південь"
 
@@ -7724,6 +7725,7 @@ msgstr "Південний Захід"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "West"
 msgstr "Захід"
 
@@ -7984,6 +7986,7 @@ msgid "Combat"
 msgstr "Бій"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Vehicle"
 msgstr "Транспорт"
 
@@ -7992,25 +7995,31 @@ msgid "Date"
 msgstr "Дата"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Time"
 msgstr "Час"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weather"
 msgstr "Погода"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Wind"
 msgstr "Вітер"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Light"
 msgstr "Освітленість"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/safemode_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Sound"
 msgstr "Шум"
 
@@ -8039,20 +8048,24 @@ msgstr "Інтелект"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Hunger"
 msgstr "Голод"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/morale_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Morale"
 msgstr "Моральний дух"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Focus"
 msgstr "Фокус"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weariness"
 msgstr "Втома"
 
@@ -8075,6 +8088,17 @@ msgstr "стандартний"
 #: src/legacy_frontends/zone_manager_ui.cpp
 msgid "Save changes?"
 msgstr "Зберегти зміни?"
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid "Clear"
+msgstr "Ясно"
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
+msgid "full"
+msgstr "повний"
 
 #: src/legacy_frontends/input/action_combat.cpp
 msgid "You can't disassemble items while driving."
@@ -8248,10 +8272,6 @@ msgstr "Швидка прокрутка вниз"
 msgid "Search"
 msgstr "Пошук"
 
-#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
-msgid "Clear"
-msgstr "Ясно"
-
 #: src/legacy_frontends/input/input_queries.cpp
 #, c-format
 msgid "unknown key %ld"
@@ -8417,6 +8437,7 @@ msgstr "Стан тіла"
 
 #: src/legacy_frontends/menus/bodygraph.cpp
 #: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Health"
 msgstr "Здоров'я"
 
@@ -8559,10 +8580,12 @@ msgid "Quit to main menu"
 msgstr "Вийти в головне меню"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Torso"
 msgstr "Торс"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Head"
 msgstr "Голова"
 
@@ -8892,13 +8915,13 @@ msgstr "налаштування кишень"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
-msgid "favorite"
-msgstr "улюблений"
+msgid "unfavorite"
+msgstr "неулюблений"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
-msgid "unfavorite"
-msgstr "неулюблений"
+msgid "favorite"
+msgstr "улюблений"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
@@ -9013,6 +9036,7 @@ msgstr "Не вдалося завантажити набір тайлів дл�
 #: src/legacy_frontends/menus/gunmod_ui.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weight"
 msgstr "Вага"
 
@@ -9593,10 +9617,6 @@ msgid "mL"
 msgstr "мл"
 
 #: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
-msgid "full"
-msgstr "повний"
-
-#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
 #, c-format
 msgid ", %d %s(%4.2f%%)/hour, %s until %s"
 msgstr ", %d %s(%4.2f%%)/год., %s до %s"
@@ -9805,6 +9825,14 @@ msgstr "Менеджер безпечного режиму наразі неак
 #: src/legacy_frontends/safemode_ui.cpp data/raw/keybindings.json
 msgid "Safe mode manager"
 msgstr "Менеджер безпечного режиму"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Safe"
+msgstr "Безп"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Fuel"
+msgstr "Паливо"
 
 #: src/legacy_frontends/wish.cpp
 msgid "Category:"

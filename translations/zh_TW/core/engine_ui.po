@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 21:09+0000\n"
-"PO-Revision-Date: 2026-12-23 22:47\n"
+"POT-Creation-Date: 2026-12-24 11:15+0000\n"
+"PO-Revision-Date: 2026-12-24 13:38\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh\n"
@@ -2741,10 +2741,6 @@ msgstr "位置"
 msgid "Bionic Power"
 msgstr "生化能量"
 
-#: data/json/ui/power.data.lua data/json/ui/zenfs/bionic_power.data.lua
-msgid "Power"
-msgstr "能量"
-
 #: data/json/ui/power.data.lua
 msgid "PwBal"
 msgstr "平衡"
@@ -2772,10 +2768,6 @@ msgstr " 紅 "
 #: data/json/ui/radiation.data.lua
 msgid " black "
 msgstr " 黑 "
-
-#: data/json/ui/safe_mode.data.lua
-msgid "Safe"
-msgstr "安全模式"
 
 #: data/json/ui/separator.data.lua
 msgid "Separator"
@@ -3552,15 +3544,6 @@ msgstr "日晷"
 #: data/json/ui/vehicle.data.lua
 msgid "Azimuth"
 msgstr "方位角"
-
-#: data/json/ui/vehicle.data.lua data/mods/dda/item_categories.lua
-msgid "Fuel"
-msgstr "燃料"
-
-#: data/json/ui/vehicle.data.lua
-#: data/mods/dda/materials/polymers_and_composites.lua
-msgid "Battery"
-msgstr "電池"
 
 #: data/json/ui/warmth.data.lua
 msgid "w:H"
@@ -9413,6 +9396,7 @@ msgstr "拳頭"
 
 #: src/domains/character/char_inv_hauling_items.cpp
 #: src/domains/items/item_pocket_presets_favorites.cpp
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
 msgid "(empty)"
 msgstr "（空）"
 
@@ -9911,6 +9895,7 @@ msgstr "效果"
 
 #: src/domains/character/char_movement.cpp
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Stamina"
 msgstr "耐力"
 
@@ -10170,6 +10155,7 @@ msgstr "負重"
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/player_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Pain"
 msgstr "疼痛"
 
@@ -10178,6 +10164,7 @@ msgstr "疼痛"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Thirst"
 msgstr "口渴"
 
@@ -13570,6 +13557,7 @@ msgstr "格擋效率"
 
 #: src/domains/combat/bonuses.cpp src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/player_display_skills_tabs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Speed"
 msgstr "速度"
 
@@ -22578,16 +22566,16 @@ msgid "Overmap terrain"
 msgstr "大地圖地形"
 
 #: src/domains/game/init_finalize.cpp
+msgid "Overmap locations"
+msgstr "大地圖地點"
+
+#: src/domains/game/init_finalize.cpp
 msgid "Overmap connections"
 msgstr "大地圖連結"
 
 #: src/domains/game/init_finalize.cpp
 msgid "Overmap specials"
 msgstr "大地圖特殊"
-
-#: src/domains/game/init_finalize.cpp
-msgid "Overmap locations"
-msgstr "大地圖地點"
 
 #: src/domains/game/init_finalize.cpp
 msgid "Cities"
@@ -28181,10 +28169,6 @@ msgid "can't put a stackable container stack with contents in a pocket"
 msgstr "無法將裝有物品的可堆疊容器放入口袋中"
 
 #: src/domains/items/item_pocket_presets_favorites.cpp
-msgid "pocket preset configuration"
-msgstr "口袋預設設定"
-
-#: src/domains/items/item_pocket_presets_favorites.cpp
 msgid "Items <bad>won't be inserted</bad> into this pocket unless you manually insert them."
 msgstr "物品<bad>無法自動放入</bad>該口袋，除非你手動放入。"
 
@@ -28492,6 +28476,7 @@ msgstr "清空什麼?"
 #: src/domains/systems/options_reg_interface.cpp
 #: src/domains/systems/scenario_checks_and_queries.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/armor_layers.cpp
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
@@ -34122,7 +34107,7 @@ msgstr "移動氣象站的儀器無聲地旋轉"
 msgid "The mobile weather station has finished its recording.  The printer whirs and the report sits ready to be torn away."
 msgstr "移動氣象站已完成記錄。打印機嗡嗡作響，報告已準備就緒，只待撕下。"
 
-#: src/domains/map/map_memory.cpp
+#: src/domains/map/map_memory_save.cpp
 #, c-format
 msgid "memory map region for (%d,%d,%d)"
 msgstr "地圖記憶座標：（%d，%d，%d，）"
@@ -34174,10 +34159,10 @@ msgstr "%1$s 的重量"
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "%1$s 的 %2$s 碰撞到 %3$s 的 %4$s。"
 
-#: src/domains/map/mapbuffer.cpp
+#: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
 #, c-format
-msgid "Please wait as the map saves [%d/%d]"
-msgstr "正在儲存地圖, 請稍候 [%d/%d]"
+msgid "Failed to read from \"%1$s\": %2$s"
+msgstr "無法讀取 \"%1$s\": %2$s"
 
 #: src/domains/map/mapbuffer.cpp
 #, c-format
@@ -34188,10 +34173,10 @@ msgstr "無法解析預讀的子地圖 %1$s：%2$s"
 msgid "Failed to load submaps from {0}, could not open zzip."
 msgstr "從 {0}加載子地圖失敗，不能打開zzip。"
 
-#: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
+#: src/domains/map/mapbuffer_io.cpp
 #, c-format
-msgid "Failed to read from \"%1$s\": %2$s"
-msgstr "無法讀取 \"%1$s\": %2$s"
+msgid "Please wait as the map saves [%d/%d]"
+msgstr "正在儲存地圖, 請稍候 [%d/%d]"
 
 #: src/domains/map/mapdata_common.cpp src/domains/map/mapdata_props.cpp
 #, c-format
@@ -35396,15 +35381,6 @@ msgstr "你推開擋路的 %s。 "
 
 #: src/domains/movement/movement_vertical.cpp
 #: src/domains/movement/vertical_movement.cpp
-msgid "You can't go down here!"
-msgstr "你無法下去那裡!"
-
-#: src/domains/movement/movement_vertical.cpp
-msgid "You can't go up here!"
-msgstr "你無法上去那裡!"
-
-#: src/domains/movement/movement_vertical.cpp
-#: src/domains/movement/vertical_movement.cpp
 #: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
 msgid "Select a direction to push grabbed object towards."
 msgstr "選擇一個方向推動抓住的物體："
@@ -35412,6 +35388,15 @@ msgstr "選擇一個方向推動抓住的物體："
 #: src/domains/movement/movement_vertical.cpp
 msgid "Halfway up, the way up becomes blocked off."
 msgstr "才上去了一半，結果路都堵住了。"
+
+#: src/domains/movement/movement_vertical_landing.cpp
+#: src/domains/movement/vertical_movement.cpp
+msgid "You can't go down here!"
+msgstr "你無法下去那裡!"
+
+#: src/domains/movement/movement_vertical_landing.cpp
+msgid "You can't go up here!"
+msgstr "你無法上去那裡!"
 
 #: src/domains/movement/movement_walk.cpp
 msgid "You can't fit there."
@@ -37584,15 +37569,6 @@ msgid "custom colors"
 msgstr "自訂顏色"
 
 #: src/domains/systems/debug_messages.cpp
-#, c-format
-msgid "See %s for a full stack backtrace"
-msgstr "查看 %s 完整的堆疊追蹤"
-
-#: src/domains/systems/debug_messages.cpp
-msgid "An error has occurred!  Written below is the error report:"
-msgstr "發生錯誤！以下是錯誤報告:"
-
-#: src/domains/systems/debug_messages.cpp
 msgid "Press <color_white>space bar</color> to continue the game."
 msgstr "按 <color_white>空白鍵</color> 繼續遊戲。"
 
@@ -37603,6 +37579,15 @@ msgstr "按 <color_white>I</color> (或 <color_white>i</color>) 將從此忽略�
 #: src/domains/systems/debug_messages.cpp
 msgid "Press <color_white>C</color> (or <color_white>c</color>) to copy this message to the clipboard."
 msgstr "按 <color_white>C</color> (或 <color_white>c</color>) 將此訊息複製到剪貼板。"
+
+#: src/domains/systems/debug_messages.cpp
+#, c-format
+msgid "See %s for a full stack backtrace"
+msgstr "查看 %s 完整的堆疊追蹤"
+
+#: src/domains/systems/debug_messages.cpp
+msgid "An error has occurred!  Written below is the error report:"
+msgstr "發生錯誤！以下是錯誤報告:"
 
 #: src/domains/systems/debug_setup_ops.cpp
 msgid "Failed to create minimized archive"
@@ -37861,6 +37846,7 @@ msgid "Engorged"
 msgstr "腹脹"
 
 #: src/domains/systems/display_body.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
 msgid "Full"
 msgstr "吃飽"
 
@@ -40585,6 +40571,7 @@ msgid "Unit"
 msgstr "單位"
 
 #: src/domains/systems/options_reg_interface.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 msgid "Count"
 msgstr "數量"
 
@@ -44678,13 +44665,13 @@ msgstr "電力不足以啟動 %s"
 
 #: src/domains/vehicles/vehicle_power_battery.cpp
 #, c-format
-msgid "The %s's reactor dies!"
-msgstr "%s 的反應爐熄火了!"
+msgid "The %s's battery dies!"
+msgstr "%s 的電池耗盡了!"
 
 #: src/domains/vehicles/vehicle_power_battery.cpp
 #, c-format
-msgid "The %s's battery dies!"
-msgstr "%s 的電池耗盡了!"
+msgid "The %s's reactor dies!"
+msgstr "%s 的反應爐熄火了!"
 
 #: src/domains/vehicles/vehicle_racks_merge.cpp
 #, c-format
@@ -45363,6 +45350,7 @@ msgstr "西北"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "North"
 msgstr "北"
 
@@ -45372,6 +45360,7 @@ msgstr "東北"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "East"
 msgstr "東"
 
@@ -45381,6 +45370,7 @@ msgstr "東南"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "South"
 msgstr "南"
 
@@ -45390,6 +45380,7 @@ msgstr "西南"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "West"
 msgstr "西"
 
@@ -46652,6 +46643,7 @@ msgid "Combat"
 msgstr "戰鬥"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Vehicle"
 msgstr "載具"
 
@@ -46660,25 +46652,31 @@ msgid "Date"
 msgstr "日期"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Time"
 msgstr "時間"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weather"
 msgstr "天氣"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Wind"
 msgstr "風速"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Light"
 msgstr "點燃"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/safemode_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Sound"
 msgstr "聲響"
 
@@ -46719,6 +46717,7 @@ msgstr "氧氣"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Hunger"
 msgstr "飢餓"
 
@@ -46728,10 +46727,12 @@ msgstr "體重"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/morale_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Morale"
 msgstr "士氣"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Focus"
 msgstr "專注"
 
@@ -46741,6 +46742,7 @@ msgstr "承載重量"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/ranged_target_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Moves"
 msgstr "行動點數"
 
@@ -46760,6 +46762,7 @@ msgstr "活動水平"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weariness"
 msgstr "疲憊"
 
@@ -46889,7 +46892,18 @@ msgstr "儲存變更?"
 msgid "Select an item to inspect"
 msgstr "選擇一件物品來觀察"
 
-#: src/legacy_frontends/imgui/debug_console_trace_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid "Clear"
+msgstr "晴朗"
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
+msgid "full"
+msgstr "滿"
+
+#: src/legacy_frontends/imgui/debug_console_monitors.cpp
 msgid "Snapshots fire every turn / on change / manually and are written to the Trace tab under the DF_MONITOR category (and JSONL when enabled)."
 msgstr "每回合/切換時/手動觸發快照，寫入DF_MONITOR類別下的追蹤標籤頁（若啟用則寫入 JSONL）。"
 
@@ -47667,10 +47681,6 @@ msgstr "[<color_yellow>%c</color>] 重置按鍵綁定"
 #: data/raw/keybindings.json
 msgid "Search"
 msgstr "搜尋"
-
-#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
-msgid "Clear"
-msgstr "晴朗"
 
 #: src/legacy_frontends/input/input_context_menu.cpp
 msgid "Conflict.  The following keybinding(s) will be removed from the respective action(s):\n"
@@ -48762,6 +48772,7 @@ msgstr "歸屬"
 
 #: src/legacy_frontends/menus/bodygraph.cpp
 #: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Health"
 msgstr "健康值"
 
@@ -51811,10 +51822,12 @@ msgid "Debug Functions"
 msgstr "除錯功能"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Torso"
 msgstr "軀幹"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Head"
 msgstr "頭部"
 
@@ -53466,13 +53479,13 @@ msgstr "口袋設定"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
-msgid "favorite"
-msgstr "設為最愛"
+msgid "unfavorite"
+msgstr "取消最愛"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
-msgid "unfavorite"
-msgstr "取消最愛"
+msgid "favorite"
+msgstr "設為最愛"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
@@ -53581,6 +53594,10 @@ msgstr "你確定要清除%d口袋的設定嗎？"
 #, c-format
 msgid "Modify pocket settings and move items between pockets.  [<color_yellow>%s</color>] Context menu"
 msgstr "修改口袋設置、在口袋之間移動物品。[<color_yellow>%s</color>]顯示菜單"
+
+#: src/legacy_frontends/menus/game_inventory_pockets_actions.cpp
+msgid "pocket preset configuration"
+msgstr "口袋預設設定"
 
 #: src/legacy_frontends/menus/game_inventory_pockets_actions.cpp
 msgid "Enter Priority"
@@ -54065,6 +54082,7 @@ msgstr "儲存螢幕擷取畫面時發生錯誤。"
 #: src/legacy_frontends/menus/gunmod_ui.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weight"
 msgstr "重量"
 
@@ -58109,17 +58127,17 @@ msgid "HUD layout"
 msgstr "HUD 佈局"
 
 #: src/legacy_frontends/menus/overmap_ui_draw.cpp
-#: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
+#: src/legacy_frontends/sdl/overmap_render_snapshot.cpp
 msgid "WEATHER MODE"
 msgstr "天氣模組"
 
 #: src/legacy_frontends/menus/overmap_ui_draw.cpp
-#: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
+#: src/legacy_frontends/sdl/overmap_render_snapshot.cpp
 msgid "DANGEROUS AREA!"
 msgstr "危險區域！"
 
 #: src/legacy_frontends/menus/overmap_ui_draw.cpp
-#: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
+#: src/legacy_frontends/sdl/overmap_render_snapshot.cpp
 msgid "AUTO TRAVELING"
 msgstr "自動旅行"
 
@@ -60527,10 +60545,6 @@ msgid "mL"
 msgstr "毫升"
 
 #: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
-msgid "full"
-msgstr "滿"
-
-#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
 #, c-format
 msgid ", %d %s(%4.2f%%)/hour, %s until %s"
 msgstr ", %d %s(%4.2f%%)/小時, %s 直到 %s"
@@ -61253,6 +61267,22 @@ msgstr "列出所有怪物, 不論態度如何"
 #: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
 msgid "-- Notes: --"
 msgstr "-- 備註：--"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Safe"
+msgstr "安全模式"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Power"
+msgstr "能量"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Battery"
+msgstr "電池"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Fuel"
+msgstr "燃料"
 
 #: src/legacy_frontends/uistate_serialization.cpp
 msgctxt "inventory ui mode"

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-23 21:09+0000\n"
-"PO-Revision-Date: 2026-12-23 22:46\n"
+"POT-Creation-Date: 2026-12-24 11:15+0000\n"
+"PO-Revision-Date: 2026-12-24 13:37\n"
 "Last-Translator: None\n"
 "Language-Team: Turkish\n"
 "Language: tr\n"
@@ -2659,10 +2659,6 @@ msgstr "Yer"
 msgid "Bionic Power"
 msgstr "Biyonik Güç"
 
-#: data/json/ui/power.data.lua data/json/ui/zenfs/bionic_power.data.lua
-msgid "Power"
-msgstr "Güç"
-
 #: data/json/ui/power.data.lua
 msgid "PwBal"
 msgstr "PwBal"
@@ -2690,10 +2686,6 @@ msgstr "kırmızı"
 #: data/json/ui/radiation.data.lua
 msgid " black "
 msgstr "siyah"
-
-#: data/json/ui/safe_mode.data.lua
-msgid "Safe"
-msgstr "Güvenli"
 
 #: data/json/ui/separator.data.lua
 msgid "Separator"
@@ -3470,15 +3462,6 @@ msgstr "Güneş Saati"
 #: data/json/ui/vehicle.data.lua
 msgid "Azimuth"
 msgstr "Açısal Konum"
-
-#: data/json/ui/vehicle.data.lua data/mods/dda/item_categories.lua
-msgid "Fuel"
-msgstr "Yakıt"
-
-#: data/json/ui/vehicle.data.lua
-#: data/mods/dda/materials/polymers_and_composites.lua
-msgid "Battery"
-msgstr "Batarya"
 
 #: data/json/ui/warmth.data.lua
 msgid "w:H"
@@ -8790,6 +8773,7 @@ msgstr "yumruklar"
 
 #: src/domains/character/char_inv_hauling_items.cpp
 #: src/domains/items/item_pocket_presets_favorites.cpp
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
 msgid "(empty)"
 msgstr "(boş)"
 
@@ -9249,6 +9233,7 @@ msgstr "Büyüler"
 
 #: src/domains/character/char_movement.cpp
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Stamina"
 msgstr "Dayanıklılık"
 
@@ -9442,6 +9427,7 @@ msgstr "Taşınan Ağırlık"
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/player_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Pain"
 msgstr "Ağrı"
 
@@ -9450,6 +9436,7 @@ msgstr "Ağrı"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Thirst"
 msgstr "Susuzluk"
 
@@ -12573,6 +12560,7 @@ msgstr "Blok etkinliği"
 
 #: src/domains/combat/bonuses.cpp src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/player_display_skills_tabs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Speed"
 msgstr "Hız"
 
@@ -20600,16 +20588,16 @@ msgid "Overmap terrain"
 msgstr "Harita arazisi"
 
 #: src/domains/game/init_finalize.cpp
+msgid "Overmap locations"
+msgstr "Harita konumları"
+
+#: src/domains/game/init_finalize.cpp
 msgid "Overmap connections"
 msgstr "Harita bağlantıları"
 
 #: src/domains/game/init_finalize.cpp
 msgid "Overmap specials"
 msgstr "Harita özelikleri"
-
-#: src/domains/game/init_finalize.cpp
-msgid "Overmap locations"
-msgstr "Harita konumları"
 
 #: src/domains/game/init_finalize.cpp
 msgid "Cities"
@@ -25515,10 +25503,6 @@ msgid "Liquid leaked out from the %s and dripped onto the ground!"
 msgstr "%s'den sıvı sızdı ve yere damladı!"
 
 #: src/domains/items/item_pocket_presets_favorites.cpp
-msgid "pocket preset configuration"
-msgstr "pocket önceden ayarlanmış yapılandırması"
-
-#: src/domains/items/item_pocket_presets_favorites.cpp
 msgid "Items <bad>won't be inserted</bad> into this pocket unless you manually insert them."
 msgstr "Eşyalar <bad>bu pocket'e yerleştirilmeyecek</bad> eğer manuel olarak yerleştirmezseniz."
 
@@ -25820,6 +25804,7 @@ msgstr "Ne boşaltılacak?"
 #: src/domains/systems/options_reg_interface.cpp
 #: src/domains/systems/scenario_checks_and_queries.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/armor_layers.cpp
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
@@ -31088,14 +31073,14 @@ msgstr "%1$s'nın ağırlığı"
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "%1$s'nın %2$s'si %3$s'nın %4$s'si ile çarpışıyor."
 
-#: src/domains/map/mapbuffer.cpp
-msgid "Failed to load submaps from {0}, could not open zzip."
-msgstr "{0} içindeki alt haritalar yüklenemedi, zzip açılamadı."
-
 #: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
 #, c-format
 msgid "Failed to read from \"%1$s\": %2$s"
 msgstr "\"%1$s\" içinden okuma başarısız oldu: %2$s"
+
+#: src/domains/map/mapbuffer.cpp
+msgid "Failed to load submaps from {0}, could not open zzip."
+msgstr "{0} içindeki alt haritalar yüklenemedi, zzip açılamadı."
 
 #: src/domains/map/mapdata_common.cpp
 msgid "You could harvest the following things from it:"
@@ -32167,15 +32152,6 @@ msgstr "Zaten suyun altındasın ve yukarı yüzmek için üstünde su yok!"
 
 #: src/domains/movement/movement_vertical.cpp
 #: src/domains/movement/vertical_movement.cpp
-msgid "You can't go down here!"
-msgstr "Buradan aşağı inemezsin!"
-
-#: src/domains/movement/movement_vertical.cpp
-msgid "You can't go up here!"
-msgstr "Buradan yukarı çıkamazsın!"
-
-#: src/domains/movement/movement_vertical.cpp
-#: src/domains/movement/vertical_movement.cpp
 #: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
 msgid "Select a direction to push grabbed object towards."
 msgstr "Tutulan nesneyi itmek için bir yön seç."
@@ -32183,6 +32159,15 @@ msgstr "Tutulan nesneyi itmek için bir yön seç."
 #: src/domains/movement/movement_vertical.cpp
 msgid "Halfway up, the way up becomes blocked off."
 msgstr "Yarısına kadar çıkınca, yukarı yol kapalı hale geliyor."
+
+#: src/domains/movement/movement_vertical_landing.cpp
+#: src/domains/movement/vertical_movement.cpp
+msgid "You can't go down here!"
+msgstr "Buradan aşağı inemezsin!"
+
+#: src/domains/movement/movement_vertical_landing.cpp
+msgid "You can't go up here!"
+msgstr "Buradan yukarı çıkamazsın!"
 
 #: src/domains/movement/movement_walk.cpp
 msgid "You can't fit there."
@@ -34208,15 +34193,6 @@ msgid "custom colors"
 msgstr "özel renkler"
 
 #: src/domains/systems/debug_messages.cpp
-#, c-format
-msgid "See %s for a full stack backtrace"
-msgstr "Tam bir yığın geri izleme için %s'ye bakın"
-
-#: src/domains/systems/debug_messages.cpp
-msgid "An error has occurred!  Written below is the error report:"
-msgstr "Bir hata oluştu! Aşağıda hata raporu yazılı:"
-
-#: src/domains/systems/debug_messages.cpp
 msgid "Press <color_white>space bar</color> to continue the game."
 msgstr "Oyuna devam etmek için <color_white>boşluk tuşuna</color> basın."
 
@@ -34227,6 +34203,15 @@ msgstr "Gelecekte bu özel mesajı da göz ardı etmek için <color_white>I</col
 #: src/domains/systems/debug_messages.cpp
 msgid "Press <color_white>C</color> (or <color_white>c</color>) to copy this message to the clipboard."
 msgstr "Bu mesajı panoya kopyalamak için <color_white>C</color> (veya <color_white>c</color>) tuşuna basın."
+
+#: src/domains/systems/debug_messages.cpp
+#, c-format
+msgid "See %s for a full stack backtrace"
+msgstr "Tam bir yığın geri izleme için %s'ye bakın"
+
+#: src/domains/systems/debug_messages.cpp
+msgid "An error has occurred!  Written below is the error report:"
+msgstr "Bir hata oluştu! Aşağıda hata raporu yazılı:"
 
 #: src/domains/systems/debug_setup_ops.cpp
 msgid "Failed to create minimized archive"
@@ -34457,6 +34442,7 @@ msgid "Engorged"
 msgstr "Doymuş"
 
 #: src/domains/systems/display_body.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
 msgid "Full"
 msgstr "Dolu"
 
@@ -40334,13 +40320,13 @@ msgstr "%s'yi etkinleştirmek için yetersiz güç"
 
 #: src/domains/vehicles/vehicle_power_battery.cpp
 #, c-format
-msgid "The %s's reactor dies!"
-msgstr "%s'nin reaktörü bozuldu!"
+msgid "The %s's battery dies!"
+msgstr "%s'nin bataryası bozuldu!"
 
 #: src/domains/vehicles/vehicle_power_battery.cpp
 #, c-format
-msgid "The %s's battery dies!"
-msgstr "%s'nin bataryası bozuldu!"
+msgid "The %s's reactor dies!"
+msgstr "%s'nin reaktörü bozuldu!"
 
 #: src/domains/vehicles/vehicle_racks_merge.cpp
 #, c-format
@@ -40933,6 +40919,7 @@ msgstr "Kuzey Batı"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "North"
 msgstr "Kuzey"
 
@@ -40942,6 +40929,7 @@ msgstr "Kuzey-Doğu"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "East"
 msgstr "Doğu"
 
@@ -40951,6 +40939,7 @@ msgstr "Güney-Doğu"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "South"
 msgstr "Güney"
 
@@ -40960,6 +40949,7 @@ msgstr "Güney-Batı"
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "West"
 msgstr "Batı"
 
@@ -41657,6 +41647,7 @@ msgid "Combat"
 msgstr "Mücadele"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Vehicle"
 msgstr "Araç"
 
@@ -41665,25 +41656,31 @@ msgid "Date"
 msgstr "Tarih"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Time"
 msgstr "Zaman"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weather"
 msgstr "Hava durumu"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Wind"
 msgstr "Rüzgar"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Light"
 msgstr "Işık"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/safemode_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Sound"
 msgstr "Ses"
 
@@ -41716,20 +41713,24 @@ msgstr "Oksijen"
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Hunger"
 msgstr "Açlık"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/morale_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Morale"
 msgstr "Moral"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Focus"
 msgstr "Odak"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/ranged_target_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Moves"
 msgstr "Hareketler"
 
@@ -41741,6 +41742,7 @@ msgstr "Uykululuk"
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weariness"
 msgstr "Bitkinlik"
 
@@ -41825,6 +41827,17 @@ msgstr "Özel %s rengi:"
 #: src/legacy_frontends/zone_manager_ui.cpp
 msgid "Save changes?"
 msgstr "Değişiklikleri kaydetmek istiyor musunuz?"
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid "Clear"
+msgstr "Açık"
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
+msgid "full"
+msgstr "tam"
 
 #: src/legacy_frontends/imgui/imgui_demo.cpp
 msgid "ImGui Demo Screen"
@@ -42494,10 +42507,6 @@ msgstr "[<color_yellow>%c</color>] Tuş atamasını sıfırla"
 #: data/raw/keybindings.json
 msgid "Search"
 msgstr "Ara"
-
-#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
-msgid "Clear"
-msgstr "Açık"
 
 #: src/legacy_frontends/input/input_context_menu.cpp
 msgid "Conflict.  The following keybinding(s) will be removed from the respective action(s):\n"
@@ -43631,6 +43640,7 @@ msgstr "Alt parça"
 
 #: src/legacy_frontends/menus/bodygraph.cpp
 #: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Health"
 msgstr "Sağlık"
 
@@ -45995,10 +46005,12 @@ msgid "Debug Functions"
 msgstr "Hata Ayıklama Fonksiyonları"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Torso"
 msgstr "Gövde"
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Head"
 msgstr "Baş"
 
@@ -47360,13 +47372,13 @@ msgstr "cep ayarları"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
-msgid "favorite"
-msgstr "favori yap"
+msgid "unfavorite"
+msgstr "favorilerden çıkar"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
-msgid "unfavorite"
-msgstr "favorilerden çıkar"
+msgid "favorite"
+msgstr "favori yap"
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
@@ -47471,6 +47483,10 @@ msgstr "cebi %d için ayarları temizlemek istediğinizden emin misiniz?"
 #, c-format
 msgid "Modify pocket settings and move items between pockets.  [<color_yellow>%s</color>] Context menu"
 msgstr "Ceb ayarlarını değiştirin ve eşyaları cepler arasında taşıyın.  [<color_yellow>%s</color>] Bağlam menüsü"
+
+#: src/legacy_frontends/menus/game_inventory_pockets_actions.cpp
+msgid "pocket preset configuration"
+msgstr "pocket önceden ayarlanmış yapılandırması"
 
 #: src/legacy_frontends/menus/game_inventory_pockets_actions.cpp
 msgid "Enter Priority"
@@ -47851,6 +47867,7 @@ msgstr "Ekran görüntüsünü kaydetmeye çalışırken bir hata oluştu."
 #: src/legacy_frontends/menus/gunmod_ui.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weight"
 msgstr "Ağırlık"
 
@@ -50978,12 +50995,12 @@ msgstr ""
 "Seçenek değişiklikleri uygulanıyor…"
 
 #: src/legacy_frontends/menus/overmap_ui_draw.cpp
-#: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
+#: src/legacy_frontends/sdl/overmap_render_snapshot.cpp
 msgid "WEATHER MODE"
 msgstr "HAVA MODU"
 
 #: src/legacy_frontends/menus/overmap_ui_draw.cpp
-#: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
+#: src/legacy_frontends/sdl/overmap_render_snapshot.cpp
 msgid "DANGEROUS AREA!"
 msgstr "TEHLİKELİ ALAN!"
 
@@ -53052,10 +53069,6 @@ msgid "  Part of a %s carried on a rack.\n"
 msgstr "Bir raf üzerinde taşınan %s'nın bir parçası.\n"
 
 #: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
-msgid "full"
-msgstr "tam"
-
-#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
 #, c-format
 msgid ", %d %s(%4.2f%%)/hour, %s until %s"
 msgstr ", %d %s(%4.2f%%)/saat, %s kadar %s"
@@ -53700,6 +53713,22 @@ msgstr "Tavırlarından bağımsız olarak canavarları listeler."
 #: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
 msgid "-- Notes: --"
 msgstr "-- Notlar: --"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Safe"
+msgstr "Güvenli"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Power"
+msgstr "Güç"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Battery"
+msgstr "Batarya"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Fuel"
+msgstr "Yakıt"
 
 #: src/legacy_frontends/uistate_serialization.cpp
 msgctxt "inventory ui mode"
