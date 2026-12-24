@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-dda 0.J\n"
-"POT-Creation-Date: 2026-12-23 21:09+0000\n"
-"PO-Revision-Date: 2026-12-23 21:09+0000\n"
+"POT-Creation-Date: 2026-12-24 11:15+0000\n"
+"PO-Revision-Date: 2026-12-24 11:15+0000\n"
 "Last-Translator: None\n"
 "Language-Team: None\n"
 "Language: en\n"
@@ -64,10 +64,6 @@ msgstr ""
 
 #: data/core/help.lua
 msgid "Movement is performed using the numpad, the arrow keys, or vikeys."
-msgstr ""
-
-#: data/core/help.lua
-msgid "<HELP_DRAW_DIRECTIONS>"
 msgstr ""
 
 #: data/core/help.lua
@@ -1435,10 +1431,6 @@ msgstr ""
 
 #: data/core/help.lua
 msgid "            There are many others out there… search for them!"
-msgstr ""
-
-#: data/core/help.lua
-msgid "<DRAW_NOTE_COLORS>"
 msgstr ""
 
 #: data/core/help.lua
@@ -3699,10 +3691,6 @@ msgstr ""
 msgid "Bionic Power"
 msgstr ""
 
-#: data/json/ui/power.data.lua data/json/ui/zenfs/bionic_power.data.lua
-msgid "Power"
-msgstr ""
-
 #: data/json/ui/power.data.lua
 msgid "PwBal"
 msgstr ""
@@ -3729,10 +3717,6 @@ msgstr ""
 
 #: data/json/ui/radiation.data.lua
 msgid " black "
-msgstr ""
-
-#: data/json/ui/safe_mode.data.lua
-msgid "Safe"
 msgstr ""
 
 #: data/json/ui/separator.data.lua
@@ -4498,15 +4482,6 @@ msgstr ""
 
 #: data/json/ui/vehicle.data.lua
 msgid "Azimuth"
-msgstr ""
-
-#: data/json/ui/vehicle.data.lua data/mods/dda/item_categories.lua
-msgid "Fuel"
-msgstr ""
-
-#: data/json/ui/vehicle.data.lua
-#: data/mods/dda/materials/polymers_and_composites.lua
-msgid "Battery"
 msgstr ""
 
 #: data/json/ui/warmth.data.lua
@@ -11029,6 +11004,7 @@ msgstr ""
 
 #: src/domains/character/char_inv_hauling_items.cpp
 #: src/domains/items/item_pocket_presets_favorites.cpp
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
 msgid "(empty)"
 msgstr ""
 
@@ -11537,6 +11513,7 @@ msgstr ""
 
 #: src/domains/character/char_movement.cpp
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Stamina"
 msgstr ""
 
@@ -11806,6 +11783,7 @@ msgstr ""
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/player_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Pain"
 msgstr ""
 
@@ -11814,6 +11792,7 @@ msgstr ""
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Thirst"
 msgstr ""
 
@@ -15464,6 +15443,7 @@ msgstr ""
 
 #: src/domains/combat/bonuses.cpp src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/player_display_skills_tabs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Speed"
 msgstr ""
 
@@ -19690,7 +19670,20 @@ msgstr ""
 
 #: src/domains/crafting/smoking_rack.cpp
 msgid ""
+"This dryer has some dried food that might be ruined by processing it again."
+msgstr ""
+
+#: src/domains/crafting/smoking_rack.cpp
+msgid ""
 "This rack has some smoked food that might be dehydrated by smoking it again."
+msgstr ""
+
+#: src/domains/crafting/smoking_rack.cpp
+msgid "This grain dryer already contains dried food."
+msgstr ""
+
+#: src/domains/crafting/smoking_rack.cpp
+msgid "Remove it before firing the grain dryer again."
 msgstr ""
 
 #: src/domains/crafting/smoking_rack.cpp
@@ -19703,7 +19696,22 @@ msgstr ""
 
 #, c-format
 #: src/domains/crafting/smoking_rack.cpp
+msgid "This dryer contains %s, which can't be dried!"
+msgstr ""
+
+#, c-format
+#: src/domains/crafting/smoking_rack.cpp
 msgid "This rack contains %s, which can't be smoked!"
+msgstr ""
+
+#, c-format
+#: src/domains/crafting/smoking_rack.cpp
+msgid "You remove %s from the grain dryer."
+msgstr ""
+
+#: src/domains/crafting/smoking_rack.cpp
+msgid ""
+"This grain dryer is empty.  Fill it with grain or food to dry and try again."
 msgstr ""
 
 #: src/domains/crafting/smoking_rack.cpp
@@ -19712,7 +19720,17 @@ msgid ""
 msgstr ""
 
 #: src/domains/crafting/smoking_rack.cpp
+msgid "There is no charcoal or coal in the grain dryer."
+msgstr ""
+
+#: src/domains/crafting/smoking_rack.cpp
 msgid "There is no charcoal in the rack."
+msgstr ""
+
+#: src/domains/crafting/smoking_rack.cpp
+msgid ""
+"This dryer is overloaded and blocks airflow.  Remove some contents and try "
+"again."
 msgstr ""
 
 #: src/domains/crafting/smoking_rack.cpp
@@ -19727,6 +19745,18 @@ msgid "You think that you can load about %s %s in it."
 msgstr ""
 
 #: src/domains/crafting/smoking_rack.cpp
+msgid ""
+"There is not enough charcoal or coal in the dryer to dry this much food."
+msgstr ""
+
+#, c-format
+#: src/domains/crafting/smoking_rack.cpp
+msgid ""
+"You need at least %1$s charges of charcoal or coal, and the grain dryer has "
+"%2$s inside."
+msgstr ""
+
+#: src/domains/crafting/smoking_rack.cpp
 msgid "There is not enough charcoal in the rack to smoke this much food."
 msgstr ""
 
@@ -19735,6 +19765,10 @@ msgstr ""
 msgid ""
 "You need at least %1$s pieces of charcoal, and the smoking rack has %2$s "
 "inside."
+msgstr ""
+
+#: src/domains/crafting/smoking_rack.cpp
+msgid "You extinguish the grain dryer."
 msgstr ""
 
 #: src/domains/crafting/smoking_rack.cpp
@@ -24259,8 +24293,27 @@ msgid "Loading files"
 msgstr ""
 
 #, c-format
-#: src/domains/game/game_io_save.cpp
+#: src/domains/game/game_io_async_save.cpp src/domains/game/game_io_save.cpp
 msgid "Game saved, but Lua-first Platform state could not be saved: %s"
+msgstr ""
+
+#, c-format
+#: src/domains/game/game_io_async_save.cpp
+msgid "Previous background save failed: %s"
+msgstr ""
+
+#, c-format
+#: src/domains/game/game_io_async_save.cpp
+msgid "Background save completed with errors: %s"
+msgstr ""
+
+#: src/domains/game/game_io_async_save.cpp
+msgid "Quick save complete."
+msgstr ""
+
+#, c-format
+#: src/domains/game/game_io_async_save.cpp
+msgid "Background save failed: %s"
 msgstr ""
 
 #: src/domains/game/game_io_save.cpp
@@ -24300,6 +24353,14 @@ msgstr ""
 
 #: src/domains/game/game_io_save.cpp
 msgid "Loading the save…"
+msgstr ""
+
+#, c-format
+#: src/domains/game/game_io_save.cpp
+msgid ""
+"Save files have mismatched generations (master=%llu, player=%llu, "
+"dimension=%llu); the previous save may have been interrupted before "
+"completing."
 msgstr ""
 
 #: src/domains/game/game_io_save.cpp
@@ -24346,6 +24407,10 @@ msgstr ""
 
 #: src/domains/game/game_io_snapshots.cpp
 msgid "Saving game, this may take a while."
+msgstr ""
+
+#: src/domains/game/game_io_snapshots.cpp
+msgid "Saving game in background…"
 msgstr ""
 
 #: src/domains/game/game_io_snapshots.cpp
@@ -24397,6 +24462,10 @@ msgstr ""
 msgid "Permanently delete snapshot \"%s\"?"
 msgstr ""
 
+#: src/domains/game/game_io_snapshots.cpp
+msgid "Background save failed while flushing before deleting snapshot."
+msgstr ""
+
 #, c-format
 #: src/domains/game/game_io_snapshots.cpp
 msgid "Load snapshot \"%s\"?  Unsaved progress will be lost."
@@ -24431,6 +24500,10 @@ msgid ""
 msgstr ""
 
 #: src/domains/game/game_io_snapshots.cpp
+msgid "Background save failed before creating the dimension rollback snapshot."
+msgstr ""
+
+#: src/domains/game/game_io_snapshots.cpp
 msgid "Could not preserve the last save before dimension travel."
 msgstr ""
 
@@ -24458,6 +24531,10 @@ msgstr ""
 
 #: src/domains/game/game_look_around.cpp
 msgid "You can't travel there."
+msgstr ""
+
+#: src/domains/game/game_map_shift.cpp
+msgid "Could not flush pending saves before dimension travel."
 msgstr ""
 
 #: src/domains/game/game_map_shift.cpp
@@ -25466,15 +25543,15 @@ msgid "Overmap terrain"
 msgstr ""
 
 #: src/domains/game/init_finalize.cpp
+msgid "Overmap locations"
+msgstr ""
+
+#: src/domains/game/init_finalize.cpp
 msgid "Overmap connections"
 msgstr ""
 
 #: src/domains/game/init_finalize.cpp
 msgid "Overmap specials"
-msgstr ""
-
-#: src/domains/game/init_finalize.cpp
-msgid "Overmap locations"
 msgstr ""
 
 #: src/domains/game/init_finalize.cpp
@@ -27689,7 +27766,15 @@ msgid "…that it is empty."
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Inspect grain dryer"
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "Inspect smoking rack"
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Light up and dry food… insert some food for drying first"
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
@@ -27698,7 +27783,16 @@ msgstr ""
 
 #, c-format
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Light up and dry food… need extra %d charges of charcoal or coal"
+msgstr ""
+
+#, c-format
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "Light up and smoke food… need extra %d charges of charcoal"
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Light up and dry food"
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
@@ -27706,7 +27800,16 @@ msgid "Light up and smoke food"
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Insert food for drying… grain dryer is full"
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "Insert food for smoking… smoking rack is full"
+msgstr ""
+
+#, c-format
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Insert food for drying… remaining capacity is %s %s"
 msgstr ""
 
 #, c-format
@@ -27719,11 +27822,23 @@ msgid "Disassemble the smoking rack"
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Remove food from grain dryer"
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "Remove food from smoking rack"
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Reload with charcoal or coal… you don't have any"
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "Reload with charcoal… you don't have any"
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Reload with charcoal or coal… at maximum capacity"
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
@@ -27735,7 +27850,20 @@ msgid "Reload with charcoal"
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Reload with charcoal or coal"
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "Quench burning charcoal"
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Quench burning fuel"
+msgstr ""
+
+#, c-format
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Rake out %d excess charges of fuel from grain dryer"
 msgstr ""
 
 #, c-format
@@ -27745,12 +27873,28 @@ msgstr ""
 
 #, c-format
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Remove %d charges of fuel from grain dryer"
+msgstr ""
+
+#, c-format
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "Remove %d charges of charcoal from smoking rack"
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "There's a grain dryer here.  It is lit and drying."
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "There's a smoking rack here.  It is lit and smoking."
 msgstr ""
+
+#, c-format
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "It will finish drying in about %d hour."
+msgid_plural "It will finish drying in about %d hours."
+msgstr[0] ""
+msgstr[1] ""
 
 #, c-format
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
@@ -27760,8 +27904,19 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "It will finish drying in less than an hour."
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "It will finish smoking in less than an hour."
 msgstr ""
+
+#, c-format
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "It should take about %d minute to finish drying."
+msgid_plural "It should take about %d minutes to finish drying."
+msgstr[0] ""
+msgstr[1] ""
 
 #, c-format
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
@@ -27769,6 +27924,10 @@ msgid "It should take about %d minute to finish smoking."
 msgid_plural "It should take about %d minutes to finish smoking."
 msgstr[0] ""
 msgstr[1] ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "There's a grain dryer here."
+msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "There's a smoking rack here."
@@ -27779,7 +27938,7 @@ msgid "You see some smoldering embers there."
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
-msgid "What to do with the smoking rack:"
+msgid "Select food to dry"
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
@@ -27787,7 +27946,19 @@ msgid "Select food to smoke"
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "You have no food to dry."
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "You have no food to smoke."
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "What to do with the grain dryer:"
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "What to do with the smoking rack:"
 msgstr ""
 
 #: src/domains/iexamine/iexamine_scifi_devices.cpp
@@ -31689,10 +31860,6 @@ msgid "can't put a stackable container stack with contents in a pocket"
 msgstr ""
 
 #: src/domains/items/item_pocket_presets_favorites.cpp
-msgid "pocket preset configuration"
-msgstr ""
-
-#: src/domains/items/item_pocket_presets_favorites.cpp
 msgid ""
 "Items <bad>won't be inserted</bad> into this pocket unless you manually "
 "insert them."
@@ -32053,6 +32220,7 @@ msgstr ""
 #: src/domains/systems/options_reg_interface.cpp
 #: src/domains/systems/scenario_checks_and_queries.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/armor_layers.cpp
 #: src/legacy_frontends/menus/construction_ui_menu.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
@@ -37995,7 +38163,7 @@ msgid ""
 msgstr ""
 
 #, c-format
-#: src/domains/map/map_memory.cpp
+#: src/domains/map/map_memory_save.cpp
 msgid "memory map region for (%d,%d,%d)"
 msgstr ""
 
@@ -38051,8 +38219,8 @@ msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr ""
 
 #, c-format
-#: src/domains/map/mapbuffer.cpp
-msgid "Please wait as the map saves [%d/%d]"
+#: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
+msgid "Failed to read from \"%1$s\": %2$s"
 msgstr ""
 
 #, c-format
@@ -38065,8 +38233,8 @@ msgid "Failed to load submaps from {0}, could not open zzip."
 msgstr ""
 
 #, c-format
-#: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
-msgid "Failed to read from \"%1$s\": %2$s"
+#: src/domains/map/mapbuffer_io.cpp
+msgid "Please wait as the map saves [%d/%d]"
 msgstr ""
 
 #, c-format
@@ -39342,15 +39510,6 @@ msgstr ""
 
 #: src/domains/movement/movement_vertical.cpp
 #: src/domains/movement/vertical_movement.cpp
-msgid "You can't go down here!"
-msgstr ""
-
-#: src/domains/movement/movement_vertical.cpp
-msgid "You can't go up here!"
-msgstr ""
-
-#: src/domains/movement/movement_vertical.cpp
-#: src/domains/movement/vertical_movement.cpp
 #: src/legacy_frontends/input/action_dispatch.cpp
 msgid "The way is blocked off."
 msgstr ""
@@ -39368,6 +39527,15 @@ msgstr ""
 
 #: src/domains/movement/movement_vertical.cpp
 msgid "Halfway up, the way up becomes blocked off."
+msgstr ""
+
+#: src/domains/movement/movement_vertical_landing.cpp
+#: src/domains/movement/vertical_movement.cpp
+msgid "You can't go down here!"
+msgstr ""
+
+#: src/domains/movement/movement_vertical_landing.cpp
+msgid "You can't go up here!"
 msgstr ""
 
 #: src/domains/movement/movement_walk.cpp
@@ -42078,13 +42246,12 @@ msgstr ""
 msgid "custom colors"
 msgstr ""
 
-#, c-format
 #: src/domains/systems/debug_messages.cpp
-msgid "See %s for a full stack backtrace"
+msgid "A Lua mod error has occurred!  Written below is the error report:"
 msgstr ""
 
 #: src/domains/systems/debug_messages.cpp
-msgid "An error has occurred!  Written below is the error report:"
+msgid "Open the debug console's Lua Errors tab for full history and filtering."
 msgstr ""
 
 #: src/domains/systems/debug_messages.cpp
@@ -42101,6 +42268,15 @@ msgstr ""
 msgid ""
 "Press <color_white>C</color> (or <color_white>c</color>) to copy this "
 "message to the clipboard."
+msgstr ""
+
+#, c-format
+#: src/domains/systems/debug_messages.cpp
+msgid "See %s for a full stack backtrace"
+msgstr ""
+
+#: src/domains/systems/debug_messages.cpp
+msgid "An error has occurred!  Written below is the error report:"
 msgstr ""
 
 #: src/domains/systems/debug_setup_ops.cpp
@@ -42367,6 +42543,7 @@ msgid "Engorged"
 msgstr ""
 
 #: src/domains/systems/display_body.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
 msgid "Full"
 msgstr ""
 
@@ -45232,6 +45409,7 @@ msgid "Unit"
 msgstr ""
 
 #: src/domains/systems/options_reg_interface.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 msgid "Count"
 msgstr ""
 
@@ -46557,6 +46735,32 @@ msgstr ""
 
 #: src/domains/systems/options_reg_world.cpp
 msgid "If enabled, debug message won't popup on the screen."
+msgstr ""
+
+#: src/domains/systems/options_reg_world.cpp
+msgid "Lua error notification mode"
+msgstr ""
+
+#: src/domains/systems/options_reg_world.cpp
+msgid ""
+"Controls how Lua mod errors are surfaced in-game: popup shows a deduplicated "
+"alert dialog, notice posts a sidebar warning and console badge, silent "
+"records to the Lua Errors tab only."
+msgstr ""
+
+#: src/domains/systems/options_reg_world.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "Popup alert (deduplicated)"
+msgstr ""
+
+#: src/domains/systems/options_reg_world.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "Notice + console badge"
+msgstr ""
+
+#: src/domains/systems/options_reg_world.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "Record only"
 msgstr ""
 
 #: src/domains/systems/output_bars_sct.cpp
@@ -48699,6 +48903,14 @@ msgid "The electric cooker has no power."
 msgstr ""
 
 #: src/domains/vehicles/vehicle_appliance.cpp
+msgid "The food dryer cabinet has no food that can be dried."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "The food dryer cabinet has no power."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_appliance.cpp
 #: src/domains/vehicles/vehicle_control_access.cpp
 msgid "Use installed appliance"
 msgstr ""
@@ -48737,6 +48949,10 @@ msgid "You switch off the sensor array before it is finished its recording."
 msgstr ""
 
 #: src/domains/vehicles/vehicle_appliance.cpp
+msgid "You turn off the food dryer cabinet."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_appliance.cpp
 msgid "You turn off the electric cooker."
 msgstr ""
 
@@ -48770,6 +48986,10 @@ msgstr ""
 msgid ""
 "The printer whirs and the instruments start to spin as you switch on the "
 "sensor array."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "You turn on the food dryer cabinet."
 msgstr ""
 
 #: src/domains/vehicles/vehicle_appliance.cpp
@@ -48814,6 +49034,14 @@ msgstr ""
 
 #: src/domains/vehicles/vehicle_appliance.cpp
 msgid "Deactivate the electric cooker"
+msgstr ""
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "Activate the food dryer cabinet"
+msgstr ""
+
+#: src/domains/vehicles/vehicle_appliance.cpp
+msgid "Deactivate the food dryer cabinet"
 msgstr ""
 
 #: src/domains/vehicles/vehicle_appliance.cpp
@@ -50285,12 +50513,12 @@ msgstr ""
 
 #, c-format
 #: src/domains/vehicles/vehicle_power_battery.cpp
-msgid "The %s's reactor dies!"
+msgid "The %s's battery dies!"
 msgstr ""
 
 #, c-format
 #: src/domains/vehicles/vehicle_power_battery.cpp
-msgid "The %s's battery dies!"
+msgid "The %s's reactor dies!"
 msgstr ""
 
 #, c-format
@@ -50504,6 +50732,10 @@ msgstr ""
 
 #: src/domains/vehicles/vehicle_turrets_appliances.cpp
 msgid "The electric cooker has finished and turns off."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_turrets_appliances.cpp
+msgid "The food dryer cabinet has finished and turns off."
 msgstr ""
 
 #. ~ Key binding name
@@ -51303,6 +51535,7 @@ msgstr ""
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "North"
 msgstr ""
 
@@ -51312,6 +51545,7 @@ msgstr ""
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "East"
 msgstr ""
 
@@ -51321,6 +51555,7 @@ msgstr ""
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "South"
 msgstr ""
 
@@ -51330,6 +51565,7 @@ msgstr ""
 
 #: src/domains/worldgen/weather_display_wind.cpp
 #: src/legacy_frontends/advanced_inv.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "West"
 msgstr ""
 
@@ -51776,6 +52012,15 @@ msgid ""
 "first."
 msgstr ""
 
+#, c-format
+#: src/legacy_frontends/debug_console.cpp
+msgid "Lua Errors: %zu"
+msgstr ""
+
+#: src/legacy_frontends/debug_console.cpp
+msgid "Open Lua Errors tab"
+msgstr ""
+
 #: src/legacy_frontends/debug_menu.cpp
 msgid "Write timed events"
 msgstr ""
@@ -52070,6 +52315,7 @@ msgid "ImGui demo"
 msgstr ""
 
 #: src/legacy_frontends/debug_menu.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
 #: src/legacy_frontends/menus/debug_menu_uilists.cpp
 msgid "Reload Lua Mod scripts"
 msgstr ""
@@ -52673,6 +52919,7 @@ msgid "Finish"
 msgstr ""
 
 #: src/legacy_frontends/imgui/adaptive_character_creator.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
 #: src/legacy_frontends/menus/options_show_imgui.cpp
 #: src/legacy_frontends/menus/worldfactory_mods_imgui.h
 msgid "Next"
@@ -52723,6 +52970,7 @@ msgid "Combat"
 msgstr ""
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Vehicle"
 msgstr ""
 
@@ -52739,25 +52987,31 @@ msgid "Date"
 msgstr ""
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
 #: src/legacy_frontends/menus/crafting_gui_reqs.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Time"
 msgstr ""
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weather"
 msgstr ""
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Wind"
 msgstr ""
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Light"
 msgstr ""
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/safemode_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Sound"
 msgstr ""
 
@@ -52802,6 +53056,7 @@ msgstr ""
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
 #: src/legacy_frontends/menus/distraction_manager.cpp
 #: src/legacy_frontends/menus/faction_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Hunger"
 msgstr ""
 
@@ -52811,10 +53066,12 @@ msgstr ""
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/morale_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Morale"
 msgstr ""
 
 #: src/legacy_frontends/imgui/android_hud.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Focus"
 msgstr ""
 
@@ -52828,6 +53085,7 @@ msgstr ""
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/ranged_target_ui.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Moves"
 msgstr ""
 
@@ -52847,6 +53105,7 @@ msgstr ""
 
 #: src/legacy_frontends/imgui/android_hud.cpp
 #: src/legacy_frontends/menus/debug_menu_character_stats.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weariness"
 msgstr ""
 
@@ -53069,11 +53328,359 @@ msgstr ""
 msgid "Color themes"
 msgstr ""
 
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Hook Details"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Filter in Trace"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Hook ID"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Kind"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "owner_mod_id"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "when_owner_mod_id"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "run_owner_mod_id"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Sibling Conflicts"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Provider Chain"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Step"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Mod"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Wrappers"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "(none)"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Listeners"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Params"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Hooks"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Eval"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "(no mods)"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Target Mod lua_State for Eval expressions"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Lua expression, e.g. 1 + 2"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Evaluate Lua expression in the selected Mod state"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "auto/turn"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Re-evaluate the expression every game turn"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "No active Lua hooks registered; load a world or use the Lua tab."
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Filter hook ID or mod..."
+msgstr ""
+
+#, c-format
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "%zu registered"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "Winner"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "!"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid ""
+"Select a hook to inspect ownership, chain, wrappers, listeners, conflicts, "
+"and params."
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+#: src/legacy_frontends/menus/debug_menu_actions.cpp
+msgid "Lua Platform is disabled in this build."
+msgstr ""
+
 #: src/legacy_frontends/imgui/debug_console_items_tab.cpp
 msgid "Select an item to inspect"
 msgstr ""
 
-#: src/legacy_frontends/imgui/debug_console_trace_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "Notify"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid ""
+"Choose how Lua mod errors are surfaced during gameplay.  Headless and "
+"automated tests never block on popups."
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "Error Details"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "Copy This Error"
+msgstr ""
+
+#, c-format
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "Mod: %s | Stage: %s | Handler: %s | Turns: %lld -> %lld | Count: x%llu"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "(No Lua traceback captured)"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "Copy Report"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "Copy JSON"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid "Clear"
+msgstr ""
+
+#, c-format
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "%zu unique / %llu total"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Turn"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "Stage"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Handler"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "Error"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "Lua Errors"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "Search mod, handler, error, or traceback..."
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "No Lua errors recorded in this session."
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_errors_tab.cpp
+msgid "No Lua errors match the current filter."
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Avatar"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "GC Info"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Print Demo"
+msgstr ""
+
+#, c-format
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Queued turn tasks: %zu (world/avatar=%zu, character=%zu)"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Scope"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Due Turn"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Data Keys"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "avatar"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "character"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Lua"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Prev"
+msgstr ""
+
+#, c-format
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "History (%zu)"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Runtime Health & Tasks"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "GC Full (All Mods)"
+msgstr ""
+
+#, c-format
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "GC full (all): %s -> %s"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Memory"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Handlers"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Tasks"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "GC"
+msgstr ""
+
+#, c-format
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "GC %s [%s]: %s -> %s"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
+msgid "full"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "step"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Lua Mod scripts reloaded successfully."
+msgstr ""
+
+#, c-format
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "View Lua Errors (%zu)"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Lua Platform is not enabled in this build."
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "No Lua Mods are loaded in this world."
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid ""
+"Re-execute active Lua entry scripts when static definitions are unchanged."
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid ""
+"Static .data.lua definitions changed; a full data/world reload is required."
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid ""
+"Runs in the selected Mod's existing Lua state.  Changes are not rolled back "
+"on error.  Press Ctrl+Enter to run, Ctrl+Up/Down for history.  print(...) "
+"output and return values appear below."
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "The selected Mod is no longer loaded.  Choose another Mod explicitly."
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Run Lua"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_lua_tab.cpp
+msgid "Copy Output"
+msgstr ""
+
+#: src/legacy_frontends/imgui/debug_console_monitors.cpp
 msgid ""
 "Snapshots fire every turn / on change / manually and are written to the "
 "Trace tab under the DF_MONITOR category (and JSONL when enabled)."
@@ -53994,10 +54601,6 @@ msgstr ""
 #, c-format
 #: src/legacy_frontends/input/input_context_keybindings_ui.cpp
 msgid "Search: %s"
-msgstr ""
-
-#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
-msgid "Clear"
 msgstr ""
 
 #: src/legacy_frontends/input/input_context_keybindings_ui.cpp
@@ -55664,6 +56267,7 @@ msgstr ""
 
 #: src/legacy_frontends/menus/bodygraph.cpp
 #: src/legacy_frontends/menus/debug_menu_character_edit.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Health"
 msgstr ""
 
@@ -56768,10 +57372,6 @@ msgstr ""
 #, c-format
 #: src/legacy_frontends/menus/debug_menu_actions.cpp
 msgid "Wrote %zu Lua hook(s) to hooks.output"
-msgstr ""
-
-#: src/legacy_frontends/menus/debug_menu_actions.cpp
-msgid "Lua Platform is disabled in this build."
 msgstr ""
 
 #: src/legacy_frontends/menus/debug_menu_actions.cpp
@@ -58838,10 +59438,12 @@ msgid "Debug Functions"
 msgstr ""
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Torso"
 msgstr ""
 
 #: src/legacy_frontends/menus/debug_menu_world.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Head"
 msgstr ""
 
@@ -60584,12 +61186,12 @@ msgstr ""
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
-msgid "favorite"
+msgid "unfavorite"
 msgstr ""
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
 msgctxt "action"
-msgid "unfavorite"
+msgid "favorite"
 msgstr ""
 
 #: src/legacy_frontends/menus/game_inventory_item_menu.cpp
@@ -60700,6 +61302,10 @@ msgstr ""
 msgid ""
 "Modify pocket settings and move items between pockets.  [<color_yellow>%s</"
 "color>] Context menu"
+msgstr ""
+
+#: src/legacy_frontends/menus/game_inventory_pockets_actions.cpp
+msgid "pocket preset configuration"
 msgstr ""
 
 #: src/legacy_frontends/menus/game_inventory_pockets_actions.cpp
@@ -61247,6 +61853,7 @@ msgstr ""
 #: src/legacy_frontends/menus/gunmod_ui.cpp
 #: src/legacy_frontends/menus/medical_ui.cpp
 #: src/legacy_frontends/menus/veh_interact_display.cpp
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Weight"
 msgstr ""
 
@@ -62529,6 +63136,13 @@ msgstr ""
 
 #: src/legacy_frontends/menus/main_menu_tabs.cpp
 msgid "Sorry, something went wrong."
+msgstr ""
+
+#, c-format
+#: src/legacy_frontends/menus/main_menu_tabs.cpp
+msgid ""
+"Unable to flush pending saves for world \"%s\" before deleting it.  Try "
+"again after resolving disk errors."
 msgstr ""
 
 #, c-format
@@ -66206,6 +66820,50 @@ msgstr ""
 msgid "4x"
 msgstr ""
 
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Frame rate limit"
+msgstr ""
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid ""
+"Target frame rate for smooth animations and camera panning.  Auto matches "
+"the current display refresh rate on desktop."
+msgstr ""
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "60 FPS"
+msgstr ""
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "30 FPS (power saver)"
+msgstr ""
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Auto (display refresh)"
+msgstr ""
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "120 FPS"
+msgstr ""
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Unlimited"
+msgstr ""
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "30 FPS"
+msgstr ""
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Performance overlay"
+msgstr ""
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid ""
+"Show FPS, frame time bar, phase breakdown, and recent stutter spikes in the "
+"top-right corner."
+msgstr ""
+
 #. ~ Key binding name
 #: src/legacy_frontends/menus/options_show.cpp
 #: src/legacy_frontends/zone_manager_ui.cpp data/raw/keybindings.json
@@ -66362,12 +67020,12 @@ msgid "= Highway  - Road  ~ Water  o City  [%s] Elevation"
 msgstr ""
 
 #: src/legacy_frontends/menus/overmap_ui_draw.cpp
-#: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
+#: src/legacy_frontends/sdl/overmap_render_snapshot.cpp
 msgid "WEATHER MODE"
 msgstr ""
 
 #: src/legacy_frontends/menus/overmap_ui_draw.cpp
-#: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
+#: src/legacy_frontends/sdl/overmap_render_snapshot.cpp
 msgid "DANGEROUS AREA!"
 msgstr ""
 
@@ -66377,7 +67035,7 @@ msgid "%s (last known position)"
 msgstr ""
 
 #: src/legacy_frontends/menus/overmap_ui_draw.cpp
-#: src/legacy_frontends/sdl/sdltiles_overmap_draw.cpp
+#: src/legacy_frontends/sdl/overmap_render_snapshot.cpp
 msgid "AUTO TRAVELING"
 msgstr ""
 
@@ -69211,10 +69869,6 @@ msgstr ""
 msgid "mL"
 msgstr ""
 
-#: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
-msgid "full"
-msgstr ""
-
 #, c-format
 #: src/legacy_frontends/menus/vehicle_display_powertrain.cpp
 msgid ", %d %s(%4.2f%%)/hour, %s until %s"
@@ -70215,6 +70869,50 @@ msgstr ""
 msgid "-- Notes: --"
 msgstr ""
 
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Safe"
+msgstr ""
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Fatigue"
+msgstr ""
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "L Arm"
+msgstr ""
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "R Arm"
+msgstr ""
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "L Leg"
+msgstr ""
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Power"
+msgstr ""
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "R Leg"
+msgstr ""
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Battery"
+msgstr ""
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Fuel"
+msgstr ""
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Temp"
+msgstr ""
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Press ? for help"
+msgstr ""
+
 #: src/legacy_frontends/uistate_serialization.cpp
 msgctxt "inventory ui mode"
 msgid "hierarchy"
@@ -70837,14 +71535,6 @@ msgstr ""
 
 #: src/scripting/lua_platform/lua_platform_runtime_services.cpp
 msgid "Lua-first item handler is no longer registered."
-msgstr ""
-
-#: src/scripting/lua_platform/lua_platform_runtime_services.cpp
-msgid "Lua-first item handler must return an integer or nil."
-msgstr ""
-
-#: src/scripting/lua_platform/lua_platform_runtime_services.cpp
-msgid "Lua-first item handler result is outside the native range."
 msgstr ""
 
 #, c-format
