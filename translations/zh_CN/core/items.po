@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-25 09:43+0000\n"
-"PO-Revision-Date: 2026-12-25 09:54\n"
+"PO-Revision-Date: 2026-12-25 13:28\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -29,6 +29,13 @@ msgstr "大麻"
 msgid "diazepam"
 msgid_plural "diazepam"
 msgstr[0] "地西泮"
+
+#: data/json/furniture_and_terrain/appliances.data.lua
+#: data/json/furniture_and_terrain/furniture-appliances.data.lua
+#: data/mods/dda/inherited_items/items/fake.lua
+msgid "oven"
+msgid_plural "ovens"
+msgstr[0] "烤箱"
 
 #: data/json/furniture_and_terrain/appliances.data.lua
 #: data/json/furniture_and_terrain/furniture-tools.data.lua
@@ -4192,6 +4199,10 @@ msgstr "锟厄焚火炮 发泡胶载荷"
 msgid "Pressurized chemical payload for the Khuunäöfaai.  An incredibly powerful binding agent and sealant, removing it from the tank would be a bad idea."
 msgstr "锟厄焚火炮的加压化学载荷。内含强度非凡的粘合剂和密封剂，将其从罐中取出会是个坏主意。"
 
+#: data/json/items/ammo/exodii.data.lua data/mods/dda/ammunition_types.lua
+msgid "Khuunäöfaai fungicidal payload"
+msgstr "Khuunäöfaai抗真菌载荷"
+
 #: data/json/items/ammo/exodii.data.lua
 msgid "Pressurized chemical payload for the Khuunäöfaai.  A concentrated fungicide aerosol that is deadly to fungal life and poisonous to anyone who breathes it without gas-proof gear.  Removing it from the tank would be a bad idea."
 msgstr "Khuunäöfaai的加压化学载荷。一种浓缩的杀菌剂气雾剂，对真菌生命具有致命性，对未佩戴防毒装备而吸入者有毒性。将其从储罐中取出将是一个糟糕的主意。"
@@ -4415,6 +4426,10 @@ msgid_plural "sling-ready Molotov cocktails"
 msgstr[0] "投石杖用燃烧瓶"
 
 #: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "A bottle of flammable liquid with a long fuse inserted, ready to be used in a staff sling.  To throw this item without a sling, use it to light the fuse.  You will, of course, need a lighter or matches in your inventory to do this.  After lighting it, throw it to cause fires."
+msgstr "一瓶易燃液体，装有长引信，可配合投石索使用。当不使用投石索时，使用该物品即可点燃引信，需要物品栏里有打火机或火柴。点燃后投掷即可引发火灾。"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
 #: data/json/items/tool/explosives.data.lua
 msgid "You light the Molotov cocktail!"
 msgstr "你点燃了燃烧瓶。"
@@ -4428,6 +4443,10 @@ msgstr "点燃布条"
 msgid "sling-ready grenade"
 msgid_plural "sling-ready grenades"
 msgstr[0] "投石杖用手雷"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "A military-grade fragmentary hand grenade, modified with a retaining fuse for use in a staff sling.  To throw this item without a sling, use it to snap the fuse and activate the grenade.  You will then have five seconds before it explodes; throwing it would be a good idea."
+msgstr "军用破片手雷，装有固定引信以配合投石索使用。当不用投石索时，使用该物品即可触发引信以激活手雷；激活后将在五秒内爆炸，你最好赶紧把它扔出去。"
 
 #: data/json/items/ammo/sling-ready_grenade.data.lua
 msgid "You snap the retaining fuse on the grenade."
@@ -12482,6 +12501,10 @@ msgstr[0] "羊毛绗缝连指手套（一对）"
 #: data/json/items/armor/gambesons.data.lua
 msgid "Very thick wool gauntlets worn in lieu of metal or leather armor.  Though they make it hard to do anything other than swing a weapon, and they're very warm, they offer excellent protection."
 msgstr "非常厚实的羊毛手套，是金属或皮革材质的替代品。也是因为太过厚实，除了挥动武器，做其他任何事情都不方便。它很暖和，提供不俗的防御。"
+
+#: data/json/items/armor/gambesons.data.lua
+msgid "HEMA gambeson"
+msgstr "HEMA软铠"
 
 #: data/json/items/armor/gambesons.data.lua
 msgid "A thick cloth jacket intended to be worn as standalone armor, as it's a little too thick to comfortably add chainmail or a cuirass on top.  Made of thick nylon with padded foam inserts, this armor is designed to protect you during HEMA competitions."
@@ -21935,6 +21958,10 @@ msgid "A full barding for horses consisting of boiled leather and cloth undercov
 msgstr "一套全身马铠，由鞣制皮革和布制内衬构成。马铠上的装饰看起来由核心发电科技公司赞助，包含公司的广告词：“提供从烹饪到平面设计的电源解决方案，有难题找我们！”。你可以将这套马铠穿在一匹友好的马身上。"
 
 #: data/json/items/armor/pets_horse_armor.data.lua
+msgid "padded horse barding"
+msgstr "衬垫马铠"
+
+#: data/json/items/armor/pets_horse_armor.data.lua
 msgid "A quilted cloth covering with leather straps, fitted to protect a horse from bites and glancing blows.  It offers little protection against powerful attacks."
 msgstr "一种带有皮革绑带的棉质覆盖物，用于保护马匹免受咬伤和轻击。但它对强力攻击几乎无法提供保护。"
 
@@ -22070,6 +22097,72 @@ msgstr[0] "相位浸渡型通讯承载组件（已开启）"
 #: data/json/items/armor/phase_immersion_suit.data.lua
 msgid "A DARPA communications carrier assembly - a bundle of electronics, including a battery, microphone, headphones with active noise suppression, and slimmed down ground panoramic night vision goggles.  The assembly cannot be worn on its own.  It must be attached to an appropriate helmet.  Activate it to turn it off."
 msgstr "这是一套 DARPA 研发的通讯承载组件，集成电池、麦克风、带主动降噪功能的耳机，以及轻量化地面全景夜视镜。该组件无法单独佩戴，必须安装在适配头盔上。激活以关闭设备。"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "CADPAT combat blouse"
+msgstr "CADPAT迷彩作战上衣"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "A combat blouse in the CADPAT camouflage pattern."
+msgstr "一件作战上衣，采用加拿大数码分裂型迷彩（CADPAT）。"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "CADPAT combat shirt"
+msgstr "CADPAT迷彩作战衬衫"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "A breathable combat shirt with sleeves in CADPAT camouflage."
+msgstr "一件作战衬衫，采用加拿大数码分裂型迷彩（CADPAT）。"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "CADPAT combat trousers"
+msgid_plural "CADPAT combat trousers"
+msgstr[0] "CADPAT迷彩作战长裤"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "A pair of military cargo trousers in CADPAT camouflage."
+msgstr "一条作战长裤，采用加拿大数码分裂型迷彩（CADPAT）。"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "Canadian Armed Forces cold-weather jacket"
+msgstr "加拿大防寒军装夹克"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "An insulated military jacket patterned in CADPAT camouflage."
+msgstr "一件防寒军装夹克，采用加拿大数码分裂型迷彩（CADPAT）。"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "Canadian Armed Forces cold-weather trousers"
+msgid_plural "Canadian Armed Forces cold-weather trousers"
+msgstr[0] "加拿大防寒军装长裤"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "Insulated trousers patterned in CADPAT camouflage."
+msgstr "一条防寒军装长裤，采用加拿大数码分裂型迷彩（CADPAT）。"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "Canadian Armed Forces plate carrier"
+msgstr "加拿大军用携板背心"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "A plate carrier in CADPAT camouflage, with pockets for front, back, and side plates."
+msgstr "一件加拿大数码分裂型迷彩（CADPAT）携板背心，有用于安装前方、后方和侧方装甲板的口袋。"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "RCMP patrol vest"
+msgstr "RCMP巡逻背心"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "A dark duty vest with pockets for protective inserts, marked for RCMP service."
+msgstr "一件深色勤务背心，有用于安装防护插板的口袋，印有加拿大皇家骑警（RCMP）勤务。"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "RCMP tactical plate carrier"
+msgstr "RCMP战术携板背心"
+
+#: data/json/items/armor/regional_service.data.lua
+msgid "A dark plate carrier fitted with attachment points and marked for RCMP tactical teams."
+msgstr "一件深色携板背心，配有挂载点，印有加拿大皇家骑警（RCMP）战术小队。"
 
 #: data/json/items/armor/regional_service.data.lua
 msgid "A plate carrier in Mexican woodland digital camouflage, with pockets for front, back, and side plates."
