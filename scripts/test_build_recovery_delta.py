@@ -237,6 +237,50 @@ class BuildRecoveryDeltaTest(unittest.TestCase):
             ok_ar, msg_ar = vt.validate_po(ar_po)
             self.assertTrue(ok_ar, msg_ar)
 
+    def test_recovers_entry_moved_between_split_files(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            sources = root / "sources"
+            (sources / "core").mkdir(parents=True)
+            (sources / "mods").mkdir(parents=True)
+            (sources / "core" / "items.pot").write_text(
+                TR_HEADER
+                + '\n\nmsgid "survival bow"\nmsgstr ""\n'
+                + '\nmsgid "already core"\nmsgstr ""\n',
+                encoding="utf-8",
+            )
+            translations = root / "translations"
+            old_po = translations / "tr" / "mods" / "Old.po"
+            old_po.parent.mkdir(parents=True)
+            old_po.write_text(
+                TR_HEADER + '\n\nmsgid "survival bow"\nmsgstr "yay"\n',
+                encoding="utf-8",
+            )
+            core_po = translations / "tr" / "core" / "items.po"
+            core_po.parent.mkdir(parents=True)
+            core_po.write_text(
+                TR_HEADER + '\n\nmsgid "already core"\nmsgstr "mevcut"\n',
+                encoding="utf-8",
+            )
+            mo_path = root / "mo" / "tr" / "LC_MESSAGES" / "cataclysm-dda.mo"
+            _compile_mo(
+                TR_HEADER
+                + '\n\nmsgid "survival bow"\nmsgstr "hayatta kalma yayi"\n'
+                + '\nmsgid "already core"\nmsgstr "OLD"\n',
+                mo_path,
+            )
+            out_dir = root / "out"
+            pot_index = brd.load_pot_index(sources)
+            fw, ek, st = brd.build_locale_delta(
+                "tr", mo_path, pot_index, translations, out_dir
+            )
+            self.assertEqual((fw, ek, st), (1, 1, 0))
+            items_out = (
+                out_dir / "tr" / "core" / "items.po"
+            ).read_text(encoding="utf-8")
+            self.assertIn('msgid "survival bow"', items_out)
+            self.assertNotIn('msgid "already core"', items_out)
+
 
 if __name__ == "__main__":
     unittest.main()

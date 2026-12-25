@@ -164,11 +164,12 @@ def load_pot_index(sources_dir: Path) -> dict[PotKey, PotMeta]:
     return index
 
 
-def load_existing_keys(locale_dir: Path) -> set[PotKey]:
-    existing: set[PotKey] = set()
+def load_existing_keys(locale_dir: Path) -> set[tuple[str, PotKey]]:
+    existing: set[tuple[str, PotKey]] = set()
     if not locale_dir.is_dir():
         return existing
     for po_path in sorted(locale_dir.rglob("*.po")):
+        rel = po_path.relative_to(locale_dir).as_posix()
         text = po_path.read_text(encoding="utf-8").replace("\r\n", "\n")
         for raw in text.split("\n\n"):
             parsed = parse_block(raw.strip())
@@ -180,7 +181,7 @@ def load_existing_keys(locale_dir: Path) -> set[PotKey]:
                 or not parsed.has_translation
             ):
                 continue
-            existing.add(parsed.key)
+            existing.add((rel, parsed.key))
     return existing
 
 
@@ -255,12 +256,14 @@ def build_locale_delta(
             continue
         if parsed.msgid == "" or not parsed.has_translation:
             continue
-        if parsed.key in existing or parsed.key in seen:
+        if parsed.key in seen:
             continue
         meta = pot_index.get(parsed.key)
         if meta is None:
             continue
         rel, pot_is_plural, format_flags = meta
+        if (rel, parsed.key) in existing:
+            continue
         if parsed.is_plural != pot_is_plural:
             if not (parsed.is_plural and not pot_is_plural):
                 continue
