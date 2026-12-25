@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:24\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:54\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -20,6 +20,13 @@ msgstr ""
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Settings"
 msgstr "設定"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Do nothing for now."
+msgstr "何も行いません。"
 
 #: data/mods/MindOverMatter/achievements.data.lua
 msgid "Calm Mind"
@@ -4138,8 +4145,44 @@ msgid "Your telepathy attempt failed!"
 msgstr "テレパシーに失敗しました！"
 
 #: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You touch <npc_name> and reach out with your powers, looking for the illness within them.  You soon find it, a shadow over their lungs, and draw it into yourself."
+msgstr "<npc_name>に触れ、内なる力の感覚を伸ばし、病巣を探りました。肺を覆う影がすぐに見つかり、それを自らの体内に引き込みました。"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You touch <npc_name> and reach out with your powers, looking for the illness within them.  You soon find it, a shadow over their eyes, and draw it into yourself."
+msgstr "<npc_name>に触れ、内なる力の感覚を伸ばし、病巣を探りました。瞳を覆う影がすぐに見つかり、それを自らの体内に引き込みました。"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
 msgid "You touch <npc_name> and reach out with your powers, looking for the illness within them.  You soon find it, a shadow over their lungs, and draw it into yourself.  It tries to find purchase in your lungs, but it can't; plastic and steel are immune to the weaknesses of the flesh.  Denied purchase there, it settles into the surrounding tissue."
 msgstr "<npc_name>に触れ、内なる力の感覚を伸ばし、病巣を探りました。肺を覆う影がすぐに見つかり、それを自らの体内に引き込もうとしました。しかし、プラスチックや鋼鉄でできた肺には、影を定着させることができません。影は肺ではなく、周囲の組織に染み付きました。"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "Your telekinesis attempt failed!"
+msgstr "テレキネシスに失敗しました！"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "<npc_name> looks away as the air erupts in a burst of light!"
+msgstr "何もない空間が急に激しく光り、<npc_name>は目を瞑りました！"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You failed to affect <npc_name>'s senses!"
+msgstr "<npc_name>の感覚に影響を与えられませんでした！"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You failed to paralyze <npc_name>!"
+msgstr "<npc_name>を痺れさせることができませんでした！"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "<npc_name> repelled your attack on their mind!"
+msgstr "<npc_name>は精神攻撃を跳ね退けました！"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You failed to teleport <npc_name>'s weapon!"
+msgstr "<npc_name>の武器をテレポートできませんでした！"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You failed to teleport <npc_name>!"
+msgstr "<npc_name>をテレポートできませんでした！"
 
 #: data/mods/MindOverMatter/dialogue/handlers.lua
 msgid ""
@@ -9819,6 +9862,14 @@ msgstr "装置がキュルキュルと音を発し、プラスチックが焼け
 msgid "Without a matrix crystal to power it, flipping the toggle does nothing."
 msgstr "動力を供給するマトリクス結晶がないと何も起こりません。"
 
+#: data/mods/MindOverMatter/logic/matrix_awakening.lua
+msgid "As you unleash your powers, you feel a strange fluctuation in the energies, but the matrix crystal you're holding seems to dissipate it.  Still, there's something odd about this place."
+msgstr "力を解放すると、エネルギーに奇妙な変化があったように感じましたが、所持しているマトリクス結晶がその変化を打ち消したようです。それにしても、この場所はどこか妙です。"
+
+#: data/mods/MindOverMatter/logic/matrix_awakening.lua
+msgid "As you unleash your powers, you feel a strange fluctuation in the energies.  There's something odd about this place."
+msgstr "力を解放すると、エネルギーに奇妙な変化を感じました。この場所はどこか妙です。"
+
 #: data/mods/MindOverMatter/logic/nether_attunement_core.lua
 msgid "As you unleash your powers, you feel a burning sensation in your veins!"
 msgstr "力を解放すると、血管が焼けるように痛みました！"
@@ -10015,6 +10066,14 @@ msgstr "ウェーブ<global_val:wave_number>に突入！"
 #: data/mods/MindOverMatter/logic/psionic_learning.lua
 msgid "You feel a multitude of foes coming for you, bleary-eyed and full of bloodlust.  Steel yourself, for the horde is coming."
 msgstr "虚ろな目に殺意を湛えた多数の敵がこちらを狙っているのを感じます。大群がやってきます。覚悟を決めましょう。"
+
+#: data/mods/MindOverMatter/logic/psionic_learning.lua
+msgid "You feel hostile eyes watching you and rapidly getting closer.  Someone has it in for you."
+msgstr "敵対的な視線がこちらを監視し、急速に近付いてくるような気がします。何かに狙われているようです。"
+
+#: data/mods/MindOverMatter/logic/psionic_learning.lua
+msgid "You feel several sets of hostile eyes watching you and rapidly getting closer.  Someone has it in for you."
+msgstr "複数の敵対的な視線がこちらを監視し、急速に近付いてくるような気がします。何かに狙われているようです。"
 
 #: data/mods/MindOverMatter/logic/psionic_learning.lua
 msgid "Some <npc_name> tries to intrude into your thoughts, but your telepathic shield reflects it!"
@@ -10781,6 +10840,13 @@ msgstr "毒を受けていないため、解毒の必要もありません。"
 #: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
 msgid "You have no radiation in your body, and so no need to do anything."
 msgstr "被曝していないため、浄化する必要はありません。"
+
+#: data/mods/MindOverMatter/mapgen/biokinesis_mutation_lab/lab_core.data.lua
+#: data/mods/MindOverMatter/mapgen/microlab_rooms.data.lua
+#: data/mods/MindOverMatter/mapgen/nested/hospital_lab_basement_modular.data.lua
+#: data/mods/MindOverMatter/mapgen/nested/skyscraper_lab_modular.data.lua
+msgid "Project OBSIDIAN RING access"
+msgstr "OBSIDIAN RING計画アクセス"
 
 #: data/mods/MindOverMatter/mapgen/hospital_lab/hospital_lab_basement_normal.data.lua
 msgid "Centrifuge"
@@ -12087,6 +12153,26 @@ msgstr ""
 "\n"
 "\"Ligma balls\"(俺のタマを舐めろ)ってこと。"
 
+#: data/mods/MindOverMatter/mod_interactions/crazy_cataclysm/monsters.data.lua
+msgid "%1$s touches you and you feel a moment of acute terror!"
+msgstr "%1$sに触れられた瞬間、激しい恐怖の感情に満たされました！"
+
+#: data/mods/MindOverMatter/mod_interactions/crazy_cataclysm/monsters.data.lua
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+msgid "%1$s touches you but only hits your armor."
+msgstr "%1$sに触れられそうになりましたが、装甲で防ぎました。"
+
+#: data/mods/MindOverMatter/mod_interactions/crazy_cataclysm/monsters.data.lua
+msgid "%1$s touches <npcname> and an expression of horror passes across their face!"
+msgstr "%1$sが触れると、<npcname>は恐怖の表情を浮かべました！"
+
+#: data/mods/MindOverMatter/mod_interactions/crazy_cataclysm/monsters.data.lua
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+msgid "%1$s touches <npcname> but only hits their armor."
+msgstr "<npcname>が%1$sに触れられそうになりましたが、装甲で防ぎました。"
+
 #: data/mods/MindOverMatter/mod_interactions/defense_mode/monsters.data.lua
 #: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
@@ -12097,6 +12183,14 @@ msgstr "%1$sが%3$sを睨みつけると、%3$sが持ち上がり、引き寄せ
 #: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 msgid "%1$s makes a throwing motion and one of the rocks around them suddenly launches like a bullet!"
 msgstr "%1$sが何かを投げる身振りをすると、突然、周囲にあった石の一つが弾丸のように発射されました！"
+
+#: data/mods/MindOverMatter/mod_interactions/defense_mode/runtime_interaction.lua
+msgid "You feel a multitude of hostile eyes watching you and rapidly getting closer.  The masses have it in for you."
+msgstr "たくさんの敵対的な視線がこちらへ急速に近付いてくるのを感じます。大群に狙われているようです。"
+
+#: data/mods/MindOverMatter/mod_interactions/defense_mode/runtime_interaction.lua
+msgid "You feel greedy, insidious eyes watching you and rapidly getting closer.  Someone has it out for your stuff."
+msgstr "貪欲で陰湿な視線がこちらへ急速に近付いてくるのを感じます。狙われているようです。"
 
 #: data/mods/MindOverMatter/mod_interactions/defense_mode/scenarios.data.lua
 msgid "Office?"
@@ -12361,11 +12455,13 @@ msgid "An elongated body moving irregularly on five legs, with two flexible tent
 msgstr "細長い胴からは不規則に動く五本の脚と、揺れ動く二本の柔軟な触手が生えています。顔は見当たらず、頭頂部と思しき位置には感覚器官らしき黒色の点が輪の形に並んでいます。滑らかな灰白色の表皮には染みや傷が全くありません。"
 
 #: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s touches you and you feel weaker!"
 msgstr "%1$sに触れられ、身体が弱っているように感じました！"
 
 #: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s touches <npcname> and they flinch!"
 msgstr "%1$sに触れられ、<npcname>は怯みました！"
@@ -12597,6 +12693,7 @@ msgid "A brown-coated cottontail rabbit, with a fluffy white tail.  Its small si
 msgstr "フワフワの白い尻尾をもつ、毛並みの茶色いワタオウサギです。小柄で温厚なため、捕食者にひとたび捕まると簡単に食べられてしまいます。この地域に生息している2種のワタオウサギのうちどちらなのかは分かりません。しかし、突然姿を消したと思ったらまた近くに現れる様子は普通ではありません。"
 
 #: data/mods/MindOverMatter/monsters/animal_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 msgid "%1$s vanishes and reappears elsewhere!"
 msgstr "%1$sは突然消え、すぐ近くの別の場所に現れました。"
 
@@ -12610,11 +12707,13 @@ msgid "A tiny and very cute hopalong kit."
 msgstr "小さくとても可愛らしいテンイウサギの子供です。"
 
 #: data/mods/MindOverMatter/monsters/bosses.data.lua
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s glances at %3$s and the world lurches."
 msgstr "%1$sが%3$sを見つめると、世界が揺らぎました。"
 
 #: data/mods/MindOverMatter/monsters/bosses.data.lua
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 #: data/mods/MindOverMatter/monsters/triffids.data.lua
 msgid "The space around %1$s distorts."
 msgstr "%1$sの周囲の空間が歪みました。"
@@ -12631,6 +12730,86 @@ msgstr[0] "演算者A57"
 #: data/mods/MindOverMatter/monsters/bosses.data.lua
 msgid "No one could mistake this person for a human; they move with astonishing speed and grace, but every motion is precisely controlled.  As they catch sight of you, a momentary grimace mars the perfection of their unnaturally beautiful face, and as they move quickly toward you, they make a quick gesture and some debris on the floor moves out of their way."
 msgstr "これを人間と見間違える者はまずいないでしょう。驚くべき速度と優雅さで動き、肉体のあらゆる挙動が精密に制御されています。こちらと目が合うと一瞬だけ顔をしかめ、不自然なほど端正な顔が台無しになります。目にも止まらぬ速度で接近する動きに合わせて、周囲の瓦礫が脇へ避けていきます。"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 hits your %2$s with a pipe in a blur of motion!"
+msgstr "演算者A57が目にも止まらぬ速度で%2$sを殴りました！"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 tries to hit you, but you barely dodge!"
+msgstr "演算者A57の繰り出す攻撃をかろうじて回避しました！"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 hits your %2$s without penetrating your armor."
+msgstr "演算者A57は装甲を無視して%2$sの内部を攻撃しました。"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 hits <npcname>'s %2$s with a pipe in a blur of motion!"
+msgstr "演算者A57が目にも止まらぬ速度で<npcname>の%2$sを殴りました！"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 tries to hit <npcname>, but they barely dodge!"
+msgstr "演算者A57の繰り出す攻撃を、<npcname>はかろうじて回避しました！"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 hits <npcname>'s %2$s without penetrating their armor."
+msgstr "演算者A57は装甲を無視して<npcname>の%2$sを攻撃しました。"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57's skin takes on a slightly waxen appearance."
+msgstr "演算者A57の表皮が蝋のように滑らかになりました。"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 begins moving much more quickly."
+msgstr "演算者A57は更に素早く動き始めました。"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 blurs as they explode into motion!"
+msgstr "演算者A57は目にも止まらぬ速度で移動しました！"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 stares at %3$s and %3$s is lifted up and pulled towards them!"
+msgstr "演算者A57が%3$sを睨みつけると、%3$sが持ち上がり、引き寄せられました！"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "The air around Mathematician A57 distorts."
+msgstr "A57の周囲の空気が歪みました。"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 touches you and wounds open on your flesh!"
+msgstr "演算者A57に触れられると、突然傷口が現れました！"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 tries to touch you, but you dodge!"
+msgstr "演算者A57が伸ばした手を回避しました！"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 touches you but only hits your armor."
+msgstr "演算者A57は手を伸ばしましたが、装甲が接触を阻みました。"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 touches <npcname> and wounds open on their flesh!"
+msgstr "演算者A57が<npcname>に触れると、突然傷口が現れました！"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 tries to touch <npcname>, but they dodge!"
+msgstr "演算者A57が伸ばした手を、<npcname>は回避しました！"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 touches <npcname> but only hits their armor."
+msgstr "演算者A57は<npcname>に手を伸ばしましたが、装甲が接触を阻みました。"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 touches you and you feel weaker!"
+msgstr "演算者A57に触れられると、身体が弱っているように感じました！"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 touches <npcname> and they flinch!"
+msgstr "演算者A57に触れられた<npcname>はびくりと震えました！"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "Mathematician A57 closes their eyes and their wounds begin healing at a rapid pace!"
+msgstr "演算者A57が目を閉じると、その傷が急速に塞がり始めました！"
 
 #: data/mods/MindOverMatter/monsters/civilian_psychics.data.lua
 msgid "bellicose brawler"
@@ -13144,6 +13323,40 @@ msgid "Hovering half a meter off the ground, this feral human is surrounded by a
 msgstr "岩、ごみ、木材、様々な家具などが渦巻く雲の中心で、地面から0.5mほど浮かんで立っている狂人です。動く度に地面が小刻みに揺れています。"
 
 #: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+msgid "%1$s stares at you and a powerful force hurls you through the air!"
+msgstr "%1$sに睨まれ、突然強い力で吹き飛ばされました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+#, lua-format
+msgid "%s stares at you, and you feel a crushing pressure for a moment before the feeling vanishes!"
+msgstr "%sに睨まれ、押し潰されそうな圧力を一瞬だけ感じました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+msgid "%1$s stares at <npcname> and a powerful force hurls them through the air!"
+msgstr "<npcname>は%1$sに睨まれ、突然強い力で吹き飛ばされました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+#, lua-format
+msgid "%s stares at <npcname> but nothing happens!"
+msgstr "%sは<npcname>を睨みつけましたが、何も起きませんでした！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s gestures and the ground bursts apart!"
+msgstr "%1$sが手を振りかざすと地面が割れました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s throws their arms wide!"
+msgstr "%1$sは腕を大きく広げました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s closes their eyes and the ground shakes!"
+msgstr "%1$sが目を閉じると地面が揺れました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 msgid "feral slider"
 msgid_plural "feral sliders"
 msgstr[0] "狂った強化転移能力者"
@@ -13151,6 +13364,54 @@ msgstr[0] "狂った強化転移能力者"
 #: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 msgid "Every time you blink, this debris-wielding feral is in a different place.  They are always in motion without actually crossing the intervening space."
 msgstr "破片を周囲にまとうこの狂人は、瞬きする度に別の場所へ移動しています。実際に走っているようには見えませんが、常に動き続けています。"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "The air around %1$s's hands distorts and they hit your %2$s with their weapon!"
+msgstr "%1$sの手の周囲の空気が歪み、武器による攻撃が%2$sまで届きました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s tries to hit you as the air around their hands warps, but you dodge!"
+msgstr "%1$sが周囲の空気を歪ませて繰り出した攻撃を、回避しました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "The air around %1$s's hands distorts and they hit your %2$s without penetrating your armor."
+msgstr "%1$sの手の周囲の空気が歪み、武器が%2$sに当たりましたが、装甲に阻まれました。"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "The air around %1$s's hands distorts and they hit <npcname>'s %2$s with their weapon!"
+msgstr "%1$sの手の周囲の空気が歪み、武器による攻撃が<npcname>の%2$sまで届きました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s tries to hit <npcname> as the air around their hands warps, but they dodge!"
+msgstr "%1$sは手の周囲の空気を歪ませて攻撃を繰り出そうとしましたが、<npcname>は上手く回避しました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "The air around %1$s's hands distorts and they hit <npcname>'s %2$s without penetrating their armor."
+msgstr "%1$sの手の周囲の空気が歪み、武器が<npcname>の%2$sに当たりましたが、装甲に阻まれました。"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s touches you and the world shifts around you!"
+msgstr "%1$sに触れられ、周囲の光景が一変しました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
+#, lua-format
+msgid "%s reaches for you but you avoid their touch!"
+msgstr "掴み掛ろうとする%sを回避しました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s touches <npcname> and the world shifts around them!"
+msgstr "%1$sが触れると、<npcname>の周囲の光景が一変しました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
+#, lua-format
+msgid "%s reaches for <npcname> but they dodge!"
+msgstr "%sが<npcname>に手を伸ばしましたが、回避されました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "The air around %1$s's hands wavers."
+msgstr "%1$sの手の周囲の空気が揺れました。"
 
 #: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 msgid "ephemeral riftwalker"
@@ -13162,6 +13423,36 @@ msgid "This feral barely seems to exist in the real world.  They constantly vani
 msgstr "この狂人は、現実世界に現れることは滅多にありません。絶えず消えたり現れたりしており、奇妙な光と霧だけが消失地点に残されます。"
 
 #: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "The air around %1$s's hands distorts and they hit your %2$s seemingly out of nowhere!"
+msgstr "%1$sの手の周囲の空気が歪み、突然%2$sに攻撃を受けました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "The air around %1$s's hands distorts and they hit <npcname>'s %2$s seemingly out of nowhere!"
+msgstr "%1$sの手の周囲の空気が歪み、突然<npcname>の%2$sに攻撃を受けました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
+msgid "%1$s touches you and the world warps around you!"
+msgstr "%1$sに触れられ、転移しました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
+msgid "%1$s touches <npcname> and the world warps around them!"
+msgstr "<npcname>は%1$sに触れられ、転移しました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "The air wavers around %1$s as they reach for %3$s."
+msgstr "%1$sが%3$sに接触すると、周囲の空気が揺らめきました。"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "The lights around %1$s waver and shapes appear near %3$s."
+msgstr "%3$sの近くで空気が揺らぎ、%1$sが現れました。"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s touches %3$s and the air around %3$s warps."
+msgstr "%1$sが%3$sに触れると、%3$sの周囲の空気が歪みました。"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 msgid "feral mender"
 msgid_plural "feral menders"
 msgstr[0] "狂った治癒能力者"
@@ -13171,6 +13462,10 @@ msgid "Other than the intense expression, this feral human looks to be the pictu
 msgstr "顔つきはすこし妙ですが、この狂人は健康そのものに見えます。大変動以前であれば、ヘルスケアの広告に出演できたかもしれません。その手に握りしめられた凶悪そうな木材だけが、何かがおかしいことを示しています。"
 
 #: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s reaches for you you and you feel weaker!"
+msgstr "%1$sに触れられ、肉体が弱っているように感じました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 msgid "feral regenerator"
 msgid_plural "feral regenerators"
 msgstr[0] "狂った強化治癒能力者"
@@ -13178,6 +13473,18 @@ msgstr[0] "狂った強化治癒能力者"
 #: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 msgid "This feral human doesn't even have bloodshot eyes.  Their skin shines, their eyes are clear, and they move with a relaxed confidence among the apocalypse.  Only the indifference of the nearby zombies indicates something is deeply wrong."
 msgstr "この狂人の目はまったく血走っていません。肌は艶やかで瞳は澄み渡り、大変動の真っただ中でも自信に満ち溢れリラックスしています。周囲のゾンビに襲われていないことだけが、何かが完全におかしくなっている事実を示しています。"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s touches you and wounds open on your flesh!"
+msgstr "%1$sに触れられ、突然傷口が現れました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s touches <npcname> and wounds open on their flesh!"
+msgstr "%1$sが触れると、<npcname>の身体に突然傷口が現れました！"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s closes their eyes and their wounds begin healing at a rapid pace!"
+msgstr "%1$sが目を閉じると、その傷が急速に塞がりました！"
 
 #: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 msgid "font of vitality"
@@ -13239,52 +13546,8 @@ msgid "%1$s looks at %3$s and the static on the edge of your vision flickers."
 msgstr "%1$sが%3$sを見ると、視界の端がちらつきました。"
 
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-msgid "%1$s stares at you and a powerful force hurls you through the air!"
-msgstr "%1$sに睨まれ、突然強い力で吹き飛ばされました！"
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-msgid "%1$s stares at <npcname> and a powerful force hurls them through the air!"
-msgstr "<npcname>は%1$sに睨まれ、突然強い力で吹き飛ばされました！"
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-#, lua-format
-msgid "%s stares at you, and you feel a crushing pressure for a moment before the feeling vanishes!"
-msgstr "%sに睨まれ、押し潰されそうな圧力を一瞬だけ感じました！"
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-#, lua-format
-msgid "%s stares at <npcname> but nothing happens!"
-msgstr "%sは<npcname>を睨みつけましたが、何も起きませんでした！"
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-msgid "%1$s touches you but only hits your armor."
-msgstr "%1$sに触れられそうになりましたが、装甲で防ぎました。"
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-msgid "%1$s touches <npcname> but only hits their armor."
-msgstr "<npcname>が%1$sに触れられそうになりましたが、装甲で防ぎました。"
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "Lightning crackles around %1$s!"
 msgstr "%1$sの周囲で電撃が音を立てました！"
-
-#: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
-msgid "%1$s touches you and the world warps around you!"
-msgstr "%1$sに触れられ、転移しました！"
-
-#: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
-msgid "%1$s touches <npcname> and the world warps around them!"
-msgstr "<npcname>は%1$sに触れられ、転移しました！"
-
-#: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
-#, lua-format
-msgid "%s reaches for you but you avoid their touch!"
-msgstr "掴み掛ろうとする%sを回避しました！"
-
-#: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
-#, lua-format
-msgid "%s reaches for <npcname> but they dodge!"
-msgstr "%sが<npcname>に手を伸ばしましたが、回避されました！"
 
 #: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
 msgid "%1$s shrieks at your %2$s!"
@@ -13553,6 +13816,30 @@ msgstr "ランダムに変異します。"
 #: data/mods/MindOverMatter/mutations.lua
 msgid "Your crystal-fueled powers activate!"
 msgstr "結晶を燃料にして、力が活性化しました！"
+
+#: data/mods/MindOverMatter/mutations.lua
+msgid "You begin to take more care in channeling your powers."
+msgstr "更に緻密にチャネリングして超能力を発動できるよう心掛けました。"
+
+#: data/mods/MindOverMatter/mutations.lua
+msgid "You return to your previous speed in channeling your powers."
+msgstr "チャネリングの速度が元に戻りました。"
+
+#: data/mods/MindOverMatter/mutations.lua
+msgid "You begin drawing deeply on the Nether."
+msgstr "異界と深く繋がれるよう心掛けました。"
+
+#: data/mods/MindOverMatter/mutations.lua
+msgid "No matter how you try, you cannot draw more deeply on the Nether than you already are."
+msgstr "現在の状態よりも更に深く異界と繋がることはできません。"
+
+#: data/mods/MindOverMatter/mutations.lua
+msgid "You cut off the overflow of Nether power."
+msgstr "異界から溢れ出す力を断ち切りました。"
+
+#: data/mods/MindOverMatter/mutations.lua
+msgid "You attempt to cut off the flow of Nether power but it's locked open!"
+msgstr "異界からの力の流れの遮断に失敗しました！"
 
 #: data/mods/MindOverMatter/mutations/path_mutations.data.lua
 msgid "Noetic Flexibility"

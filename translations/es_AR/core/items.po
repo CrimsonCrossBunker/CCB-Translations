@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:25\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:55\n"
 "Last-Translator: None\n"
 "Language-Team: Spanish, Argentina\n"
 "Language: es_AR\n"
@@ -404,6 +404,13 @@ msgid "makeshift brazier"
 msgid_plural "makeshift braziers"
 msgstr[0] "brasero improvisado"
 msgstr[1] "braseros improvisados"
+
+#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
+#: data/json/items/tool/deployable.data.lua
+msgid "hobo stove"
+msgid_plural "hobo stoves"
+msgstr[0] "cocina de indigente"
+msgstr[1] "cocinas de indigente"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 #: data/mods/dda/inherited_items/items/tool/deployable.lua
@@ -23911,6 +23918,11 @@ msgid "A large hiking backpack with plenty of storage space."
 msgstr "Es una mochila grande para excursiones, con mucha capacidad de almacenamiento."
 
 #: data/json/items/armor/storage.data.lua
+#: data/mods/Magiclysm/items/enchanted_belts.data.lua
+msgid "Sheath blade"
+msgstr "Enfundar cuchilla"
+
+#: data/json/items/armor/storage.data.lua
 msgid "hunting backpack"
 msgid_plural "hunting backpacks"
 msgstr[0] "mochila de caza"
@@ -30194,6 +30206,13 @@ msgstr "Un adhesivo fuerte para usar en reparaciones estructurales u otras aplic
 #: data/mods/aftershock_exoplanet/items/gun/shot.data.lua
 msgid "single"
 msgstr "simple"
+
+#: data/json/items/classes/magazine.data.lua
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "ammo belt"
+msgid_plural "ammo belts"
+msgstr[0] "cinta cargadora"
+msgstr[1] "cintas cargadoras"
 
 #: data/json/items/classes/magazine.data.lua
 msgid "An ammo belt consisting of metal linkages which disintegrate upon firing."
@@ -44767,6 +44786,13 @@ msgid "Some bottle gourd seeds."
 msgstr "Algunas semillas de calabaza botella."
 
 #: data/json/items/comestibles/seed.data.lua
+#: data/json/items/containers/containers.data.lua
+msgid "bottle gourd"
+msgid_plural "bottle gourds"
+msgstr[0] "calabaza botella"
+msgstr[1] "calabazas botella"
+
+#: data/json/items/comestibles/seed.data.lua
 msgid "eggplant seeds"
 msgid_plural "eggplant seeds"
 msgstr[0] "semilla de berenjena"
@@ -46924,6 +46950,16 @@ msgstr[1] "WearMan Radios"
 #: data/json/items/fake.data.lua
 msgid "A set of speakers implanted into your skull, that can receive local radiowaves and play downloaded music at a concert hall quality.  It is currently listening to the radio."
 msgstr "Un conjunto de altavoces implantados en el cráneo, capaces de recibir ondas locales y reproducir música descargada con calidad de sala de conciertos. Actualmente se esta escuchando la radio."
+
+#: data/json/items/fake.data.lua data/mods/dda/bionics.lua
+msgid "Integrated AR System"
+msgid_plural "Integrated AR Systems"
+msgstr[0] "Sistema Integrado RA"
+msgstr[1] "Sistemas Integrados RA"
+
+#: data/json/items/fake.data.lua data/mods/dda/bionics.lua
+msgid "Extremely thin lenses provide user with augmented reality overlay allowing the user to zoom, and it displays handy information about local topology."
+msgstr "Unos lentes extremadamente finos le brindan al usuario una superposición de realidad aumentada, que le permite hacer zoom y mostrar información útil sobre la topología local."
 
 #: data/json/items/fluff.data.lua
 msgid "pom poms (pair)"
@@ -55321,8 +55357,22 @@ msgid "This arrow has a flaming rag wrapped around the shaft near the head.  You
 msgstr "Esta flecha tiene un trapo prendido fuego cerca de su punta. Tenés que dispararla rápido antes de que consuma el trapo y el combustible."
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "survival bow"
+msgid_plural "survival bows"
+msgstr[0] "arco de supervivencia"
+msgstr[1] "arcos de supervivencia"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "A weak bow crudely crafted from a single uncured wood stave.  Weak and wildly inaccurate, but easy to make."
 msgstr "Es un arco débil fabricado rudimentariamente con una sola vara de madera sin curar. Débil y poco preciso pero fácil de fabricar."
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "short bow"
+msgid_plural "short bows"
+msgstr[0] "arco corto"
+msgstr[1] "arcos cortos"
 
 #: data/json/items/ranged/archery.data.lua
 msgid "Emphasizing portability and agility over power, this all-wood bow is suitable for small game and harassing enemies."
@@ -55441,12 +55491,33 @@ msgid "disassembled"
 msgstr "desarmado"
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "longbow"
+msgid_plural "longbows"
+msgstr[0] "arco largo"
+msgstr[1] "arcos largos"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "A six-foot wooden hunting bow in the English style.  It can be used effectively by those of above-average strength."
 msgstr "Es un arco de madera de casi dos metros para caza, de estilo inglés. Puede ser usado efectivamente por aquellos que tengan un poco más de fuerza que lo normal."
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "wooden greatbow"
+msgid_plural "wooden greatbows"
+msgstr[0] "gran arco de madera"
+msgstr[1] "grandes arcos de madera"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "An extremely large, stiff longbow, made with enormous limbs and a thick string to take an immense amount of energy.  Takes incredible strength to draw."
 msgstr "Es un arco largo extremadamente grande y rígido, hecho con palas enormes y una cuerda gruesa que puede soportar inmensas cantidades de energía. Se necesita una fuerza increíble para poder usarlo."
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "blackwood greatbow"
+msgid_plural "blackwood greatbows"
+msgstr[0] "gran arco de madera negra"
+msgstr[1] "grandes arcos de madera negra"
 
 #: data/json/items/ranged/archery.data.lua
 msgid "A tall bow made from very finely grained black wood.  Its large asymmetrical limbs are improperly shaped to fire arrows of regular length, and they require incredible strength to pull back."
@@ -57695,6 +57766,12 @@ msgstr[1] "sillas de ruedas plegables"
 #: data/json/items/tool/unfoldable.data.lua
 msgid "A folded Wheelchair."
 msgstr "Es una Silla de ruedas plegada."
+
+#: data/json/items/tool/unfoldable.data.lua data/json/vehicles/boats.data.lua
+msgid "inflatable boat"
+msgid_plural "inflatable boats"
+msgstr[0] "bote inflable"
+msgstr[1] "botes inflables"
 
 #: data/json/items/tool/unfoldable.data.lua
 msgid "This rubber rowboat (with oars included) is deflated for storage.  Activate it with an air pump in your inventory to inflate and launch it."

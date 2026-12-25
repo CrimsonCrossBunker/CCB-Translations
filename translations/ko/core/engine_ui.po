@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:26\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:55\n"
 "Last-Translator: None\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
@@ -1600,6 +1600,11 @@ msgid "You are very unlikely to encounter random NPCs."
 msgstr "무작위 NPC를 만날 가능성은 매우 낮습니다."
 
 #: data/core/world_option_sliders.lua
+#: data/mods/dda/native_effects/vision_and_hallucinations.lua
+msgid "Lonely"
+msgstr "외톨이"
+
+#: data/core/world_option_sliders.lua
 msgid "The default: NPCs are rare, but as expected in this ruined world."
 msgstr "기본 설정입니다. NPC는 보기 드물지만, 망해버린 세상에 뭘 더 바라겠나요."
 
@@ -1610,6 +1615,11 @@ msgstr "축제 분위기"
 #: data/core/world_option_sliders.lua
 msgid "You are twice as likely to encounter random NPCs."
 msgstr "무작위 NPC를 만날 확률이 두 배로 증가합니다."
+
+#: data/core/world_option_sliders.lua
+#: data/mods/dda/native_effects/vision_and_hallucinations.lua
+msgid "Crowded"
+msgstr "혼잡"
 
 #: data/core/world_option_sliders.lua
 msgid "Random NPCs are fairly common.  Go meet some friends!"
@@ -17863,6 +17873,39 @@ msgstr "그리고 그것을 땅에 던집니다!"
 #: src/domains/creatures/monattack_bots_medical_ops.cpp
 msgid "but you break its grip!"
 msgstr "하지만 당신이 그 손아귀를 뗴어냅니다!"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  Human officer on scene."
+msgstr "%s(은)는 LED를 비추고 날아가 버립니다. 인간 경찰관이 현장에 온다."
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s acknowledges you as an officer responding, but hangs around to watch."
+msgstr "%s(은)는 신분증을 확인하고 주변경계 업무로 돌아갑니다."
+
+#: src/domains/creatures/monattack_bots_security.cpp
+msgid "Probably some now-obsolete Internal Affairs subroutine…"
+msgstr "현재는 구식화된 내사 서브루틴 때문일 것ㅇ비니다…"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+msgid "Ops used to do that in case you needed backup…"
+msgstr "작전팀은 백업이 필요할 경우 그렇게 했습니다…"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  SWAT's working the area."
+msgstr "%s(은)는 LED를 비추고 날아가 버립니다. 이 지역에서 SWAT가 활동하고 있었던 것 같습니다."
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s acknowledges you as SWAT onsite, but hangs around to watch."
+msgstr "%s는 SWAT의 신분증을 확인해, 주변 경계의 업무로 돌아왔습니다."
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  The Feds got this."
+msgstr "%s(은)는 LED를 비추고 떠나버립니다. 연방 수사관이 이를 확인했을 것입니다."
 
 #: src/domains/creatures/monattack_bots_security.cpp
 #, c-format
@@ -50496,6 +50539,14 @@ msgstr "%s 스프라이트 가시성 토글, "
 #, c-format
 msgid "%s Change keybindings."
 msgstr "%s 단축키 변경. "
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid " thirst"
+msgstr " 갈증"
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid " sleepiness"
+msgstr " 졸음"
 
 #: src/legacy_frontends/menus/mutation_ui.cpp
 msgid " mana"

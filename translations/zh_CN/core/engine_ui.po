@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:24\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:54\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -1767,6 +1767,11 @@ msgid "You are very unlikely to encounter random NPCs."
 msgstr "你不太可能遇到随机的动态NPC。"
 
 #: data/core/world_option_sliders.lua
+#: data/mods/dda/native_effects/vision_and_hallucinations.lua
+msgid "Lonely"
+msgstr "寥寥无几"
+
+#: data/core/world_option_sliders.lua
 msgid "The default: NPCs are rare, but as expected in this ruined world."
 msgstr "默认设置：NPC很少见，但正如在这个被摧毁的世界中所预期的那样。"
 
@@ -1777,6 +1782,11 @@ msgstr "鱼贯而出"
 #: data/core/world_option_sliders.lua
 msgid "You are twice as likely to encounter random NPCs."
 msgstr "你遇到随机NPC的可能性是默认设置的两倍。"
+
+#: data/core/world_option_sliders.lua
+#: data/mods/dda/native_effects/vision_and_hallucinations.lua
+msgid "Crowded"
+msgstr "人潮汹涌"
 
 #: data/core/world_option_sliders.lua
 msgid "Random NPCs are fairly common.  Go meet some friends!"
@@ -18803,6 +18813,39 @@ msgstr "并且把它扔在地上！"
 #: src/domains/creatures/monattack_bots_medical_ops.cpp
 msgid "but you break its grip!"
 msgstr "但你挣脱了它的束缚！"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  Human officer on scene."
+msgstr "%s的LED灯闪烁了一下，然后解除了部署。人类警官已经到场。"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s acknowledges you as an officer responding, but hangs around to watch."
+msgstr "%s确认了你作为现场响应警官的身份，但依旧在附近暗中观察。"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+msgid "Probably some now-obsolete Internal Affairs subroutine…"
+msgstr "可能是因为一些已经过时的内部事务处理程序吧……"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+msgid "Ops used to do that in case you needed backup…"
+msgstr "过去你的行动组员经常在你需要支援时那么做……"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  SWAT's working the area."
+msgstr "%s的LED灯闪烁了一下，然后解除了部署。SWAT要入场咯。"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s acknowledges you as SWAT onsite, but hangs around to watch."
+msgstr "%s确认了你是名SWAT，但依旧停在周围观察。"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  The Feds got this."
+msgstr "%s的LED灯闪烁了一下，然后解除了部署。果然还是条子好使。"
 
 #: src/domains/creatures/monattack_bots_security.cpp
 #, c-format
@@ -56078,6 +56121,18 @@ msgid " kcal"
 msgstr "大卡"
 
 #: src/legacy_frontends/menus/mutation_ui.cpp
+msgid " thirst"
+msgstr "口渴"
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid " sleepiness"
+msgstr "睡意"
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid " stamina"
+msgstr "耐力"
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
 msgid " mana"
 msgstr "魔力"
 
@@ -58269,6 +58324,14 @@ msgstr "选择大地图贴图包："
 #: src/legacy_frontends/menus/options_graphics.cpp
 msgid "Choose the overmap tileset you want to use."
 msgstr "选择你想要的大地图贴图包。"
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "3D renderer options"
+msgstr "3D 渲染器"
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Display options for the experimental 3D renderer.  Advanced visual effect toggles are shown only in 3D debug mode."
+msgstr "实验性 3D 渲染器的显示选项。高级视觉效果切换仅在 3D 调试模式下显示。"
 
 #: src/legacy_frontends/menus/options_graphics.cpp
 msgid "Experimental 3D renderer"

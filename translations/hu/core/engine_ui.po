@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:23\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:53\n"
 "Last-Translator: None\n"
 "Language-Team: Hungarian\n"
 "Language: hu\n"
@@ -1565,6 +1565,11 @@ msgid "You are very unlikely to encounter random NPCs."
 msgstr "Nagyon valószínűtlen, hogy véletlenszerű NPC-kkel találkozol."
 
 #: data/core/world_option_sliders.lua
+#: data/mods/dda/native_effects/vision_and_hallucinations.lua
+msgid "Lonely"
+msgstr "Magányos"
+
+#: data/core/world_option_sliders.lua
 msgid "The default: NPCs are rare, but as expected in this ruined world."
 msgstr "Az alapértelmezett: Az NPC-k ritkák, de ahogy az várható volt ebben a romos világban."
 
@@ -1575,6 +1580,11 @@ msgstr "Buli van"
 #: data/core/world_option_sliders.lua
 msgid "You are twice as likely to encounter random NPCs."
 msgstr "Kétszer nagyobb valószínűséggel találkozol véletlenszerű NPC-kkel."
+
+#: data/core/world_option_sliders.lua
+#: data/mods/dda/native_effects/vision_and_hallucinations.lua
+msgid "Crowded"
+msgstr "Zsúfolt"
 
 #: data/core/world_option_sliders.lua
 msgid "Random NPCs are fairly common.  Go meet some friends!"
@@ -11006,6 +11016,21 @@ msgstr "egy lágy robothang azt mondta: \"Gyere csak nyugodtan, nem harapok. Íg
 #: src/domains/creatures/monattack_bots_medical_ops.cpp
 msgid "a soft robotic voice say, \"Here we go.  Just hold still.\""
 msgstr "egy lágy robothang azt mondta: \"Így bizony. Most egy kicsit ne mocorogj.\""
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  Human officer on scene."
+msgstr "A(z) %s villant egyet a LED-jével, majd elhagyja a környéket. A helyszínt emberi rendőrtiszt biztosítja."
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  SWAT's working the area."
+msgstr "A(z) %s villant egyet a LED-jével, majd elhagyja a környéket. A helyszínt a SWAT kommandósa biztosítja."
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  The Feds got this."
+msgstr "A(z) %s villant egyet a LED-jével, majd elhagyja a környéket. A helyszínt a szövetségiek biztosítják."
 
 #: src/domains/creatures/monattack_bots_security.cpp
 msgid "gun"
@@ -29676,6 +29701,14 @@ msgstr "%s Sprite-láthatóság váltása, "
 #, c-format
 msgid "%s Change keybindings."
 msgstr "%s A billentyűkombinációk módosítása."
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid " thirst"
+msgstr " szomjúság"
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid " sleepiness"
+msgstr " álmosság"
 
 #: src/legacy_frontends/menus/mutation_ui.cpp
 msgid " - Active"

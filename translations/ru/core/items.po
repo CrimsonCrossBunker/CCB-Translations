@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:23\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:52\n"
 "Last-Translator: None\n"
 "Language-Team: Russian\n"
 "Language: ru\n"
@@ -516,6 +516,15 @@ msgstr[0] "самодельная жаровня"
 msgstr[1] "самодельные жаровни"
 msgstr[2] "самодельных жаровен"
 msgstr[3] "самодельные жаровни"
+
+#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
+#: data/json/items/tool/deployable.data.lua
+msgid "hobo stove"
+msgid_plural "hobo stoves"
+msgstr[0] "печь бродяги"
+msgstr[1] "печи бродяги"
+msgstr[2] "печей бродяги"
+msgstr[3] "печи бродяги"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 #: data/mods/dda/inherited_items/items/tool/deployable.lua
@@ -8654,6 +8663,7 @@ msgid "You turn the PAPR blower on the %s off."
 msgstr "Вы выключили нагнетатель PAPR на %s."
 
 #: data/json/items/armor/bespoke_armor/utility.data.lua
+#: data/json/items/tool_armor.data.lua
 msgid "whooooo…"
 msgstr "вуууууу…"
 
@@ -28286,6 +28296,11 @@ msgid "A large hiking backpack with plenty of storage space."
 msgstr "Большой походный рюкзак с уймой свободного места."
 
 #: data/json/items/armor/storage.data.lua
+#: data/mods/Magiclysm/items/enchanted_belts.data.lua
+msgid "Sheath blade"
+msgstr "Вложить клинок в ножны"
+
+#: data/json/items/armor/storage.data.lua
 msgid "hunting backpack"
 msgid_plural "hunting backpacks"
 msgstr[0] "охотничий рюкзак"
@@ -35725,6 +35740,15 @@ msgstr "Сильный клей для ремонта и прочего, где 
 #: data/mods/aftershock_exoplanet/items/gun/shot.data.lua
 msgid "single"
 msgstr "одиночный"
+
+#: data/json/items/classes/magazine.data.lua
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "ammo belt"
+msgid_plural "ammo belts"
+msgstr[0] "патронная лента"
+msgstr[1] "патронные ленты"
+msgstr[2] "патронных лент"
+msgstr[3] "патронные ленты"
 
 #: data/json/items/classes/magazine.data.lua
 msgid "An ammo belt consisting of metal linkages which disintegrate upon firing."
@@ -53736,6 +53760,15 @@ msgid "Some bottle gourd seeds."
 msgstr "Немного семян бутылочной тыквы."
 
 #: data/json/items/comestibles/seed.data.lua
+#: data/json/items/containers/containers.data.lua
+msgid "bottle gourd"
+msgid_plural "bottle gourds"
+msgstr[0] "бутылочная тыква"
+msgstr[1] "бутылочные тыквы"
+msgstr[2] "бутылочных тыкв"
+msgstr[3] "бутылочные тыквы"
+
+#: data/json/items/comestibles/seed.data.lua
 msgid "eggplant seeds"
 msgid_plural "eggplant seeds"
 msgstr[0] "семена баклажанов"
@@ -56497,6 +56530,18 @@ msgstr[3] "Пространственные якоря"
 #: data/json/items/fake.data.lua
 msgid "Your body has been wired with advanced technology that locks you into your native dimensionality, protecting you from unwanted teleportation and some other phase altering effects.  It is currently active and draining bionic power."
 msgstr "В ваше тело внедрена передовая технология, удерживающая вас в вашей родной пространственности, защищая от нежелательной телепортации и некоторых других эффектов изменения фазы.  Он сейчас активен и расходует бионическую энергию."
+
+#: data/json/items/fake.data.lua data/mods/dda/bionics.lua
+msgid "Integrated AR System"
+msgid_plural "Integrated AR Systems"
+msgstr[0] "Встроенная AR-система"
+msgstr[1] "Встроенной AR-системы"
+msgstr[2] "Встроенных AR-систем"
+msgstr[3] "Встроенные AR-системы"
+
+#: data/json/items/fake.data.lua data/mods/dda/bionics.lua
+msgid "Extremely thin lenses provide user with augmented reality overlay allowing the user to zoom, and it displays handy information about local topology."
+msgstr "Чрезвычайно тонкие линзы предоставляют пользователю слой дополненной реальности, позволяющий изменять масштаб изображения, и отображают удобную информацию о местной топологии."
 
 #: data/json/items/fake.data.lua
 msgid "Infolink: Call Pat"
@@ -67936,8 +67981,26 @@ msgid "Extinguish arrow"
 msgstr "Погасить стрелу"
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "survival bow"
+msgid_plural "survival bows"
+msgstr[0] "лук выживальщика"
+msgstr[1] "лука выживальщика"
+msgstr[2] "луков выживальщика"
+msgstr[3] "луки выживальщика"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "A weak bow crudely crafted from a single uncured wood stave.  Weak and wildly inaccurate, but easy to make."
 msgstr "Слабый лук, грубо изготовленный из одной необработанной деревянной планки.  Слабый и очень неточный, но простой в изготовлении."
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "short bow"
+msgid_plural "short bows"
+msgstr[0] "короткий лук"
+msgstr[1] "коротких лука"
+msgstr[2] "коротких луков"
+msgstr[3] "короткие луки"
 
 #: data/json/items/ranged/archery.data.lua
 msgid "Emphasizing portability and agility over power, this all-wood bow is suitable for small game and harassing enemies."
@@ -68080,12 +68143,39 @@ msgid "disassembled"
 msgstr "разобранный"
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "longbow"
+msgid_plural "longbows"
+msgstr[0] "длинный лук"
+msgstr[1] "длинных лука"
+msgstr[2] "длинных луков"
+msgstr[3] "длинные луки"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "A six-foot wooden hunting bow in the English style.  It can be used effectively by those of above-average strength."
 msgstr "Двухметровый деревянный охотничий лук в английском стиле.  Его могут эффективно использовать те, у кого сила выше среднего."
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "wooden greatbow"
+msgid_plural "wooden greatbows"
+msgstr[0] "деревянный длинный лук"
+msgstr[1] "деревянных длинных лука"
+msgstr[2] "деревянных длинных луков"
+msgstr[3] "деревянные длинные луки"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "An extremely large, stiff longbow, made with enormous limbs and a thick string to take an immense amount of energy.  Takes incredible strength to draw."
 msgstr "Очень большой и жёсткий длинный лук с огромными плечами и толстой тетивой, способными запасать невероятное количество энергии.  Для натяжения требуется огромная сила."
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "blackwood greatbow"
+msgid_plural "blackwood greatbows"
+msgstr[0] "эбеновый длинный лук"
+msgstr[1] "эбеновых длинных лука"
+msgstr[2] "эбеновых длинных луков"
+msgstr[3] "эбеновые длинные луки"
 
 #: data/json/items/ranged/archery.data.lua
 msgid "A tall bow made from very finely grained black wood.  Its large asymmetrical limbs are improperly shaped to fire arrows of regular length, and they require incredible strength to pull back."
@@ -71070,6 +71160,14 @@ msgstr[3] "сложенные инвалидные кресла"
 #: data/json/items/tool/unfoldable.data.lua
 msgid "A folded Wheelchair."
 msgstr "Сложенное инвалидное кресло."
+
+#: data/json/items/tool/unfoldable.data.lua data/json/vehicles/boats.data.lua
+msgid "inflatable boat"
+msgid_plural "inflatable boats"
+msgstr[0] "надувная лодка"
+msgstr[1] "надувные лодки"
+msgstr[2] "надувных лодок"
+msgstr[3] "надувные лодки"
 
 #: data/json/items/tool/unfoldable.data.lua
 msgid "This rubber rowboat (with oars included) is deflated for storage.  Activate it with an air pump in your inventory to inflate and launch it."

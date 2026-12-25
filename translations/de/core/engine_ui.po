@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:24\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:53\n"
 "Last-Translator: None\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -1446,6 +1446,11 @@ msgid "You are very unlikely to encounter random NPCs."
 msgstr "Es ist sehr unwahrscheinlich, dass du zufälligen NPCs begegnest."
 
 #: data/core/world_option_sliders.lua
+#: data/mods/dda/native_effects/vision_and_hallucinations.lua
+msgid "Lonely"
+msgstr "Einsam"
+
+#: data/core/world_option_sliders.lua
 msgid "The default: NPCs are rare, but as expected in this ruined world."
 msgstr "Der Standard: NPCs sind selten, aber wie erwartet in dieser zerstörten Welt."
 
@@ -1456,6 +1461,11 @@ msgstr "Party Time"
 #: data/core/world_option_sliders.lua
 msgid "You are twice as likely to encounter random NPCs."
 msgstr "Die Wahrscheinlichkeit, dass du auf zufällige NPCs triffst, ist doppelt so hoch."
+
+#: data/core/world_option_sliders.lua
+#: data/mods/dda/native_effects/vision_and_hallucinations.lua
+msgid "Crowded"
+msgstr "Überfüllt"
 
 #: data/core/world_option_sliders.lua
 msgid "Random NPCs are fairly common.  Go meet some friends!"
@@ -12361,6 +12371,26 @@ msgstr "… und wirft dich zu Boden für %d Schaden!"
 #, c-format
 msgid "and slams you for %d damage!"
 msgstr "… und schlägt dich für %d Schaden!"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  Human officer on scene."
+msgstr "%s blinkt eine LED auf und geht weg. Ein menschlicher Polizist ist am Schauplatz."
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s acknowledges you as an officer responding, but hangs around to watch."
+msgstr "%s erkennt dich als reagierenden Polizisten an, aber bleibt hier, um zuzusehen."
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  SWAT's working the area."
+msgstr "%s blinkt eine LED auf und geht weg. SWAT-Einheiten sind eingetroffen."
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s acknowledges you as SWAT onsite, but hangs around to watch."
+msgstr "%s erkennt dich als reagierende SWAT-Einheit an, aber bleibt hier, um zuzusehen."
 
 #: src/domains/creatures/monattack_bots_security.cpp
 #, c-format

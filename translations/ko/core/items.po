@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:26\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:55\n"
 "Last-Translator: None\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
@@ -358,6 +358,12 @@ msgstr[0] "화로"
 msgid "makeshift brazier"
 msgid_plural "makeshift braziers"
 msgstr[0] "간이 브래지어"
+
+#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
+#: data/json/items/tool/deployable.data.lua
+msgid "hobo stove"
+msgid_plural "hobo stoves"
+msgstr[0] "간이 조리기구"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 #: data/mods/dda/inherited_items/items/tool/deployable.lua
@@ -6675,6 +6681,7 @@ msgid "You turn the PAPR blower on the %s off."
 msgstr "%s의 전동식 호흡보호구를 끕니다."
 
 #: data/json/items/armor/bespoke_armor/utility.data.lua
+#: data/json/items/tool_armor.data.lua
 msgid "whooooo…"
 msgstr "우우우우…"
 
@@ -22901,6 +22908,11 @@ msgid "A large hiking backpack with plenty of storage space."
 msgstr "산악이나 아웃도어 활동을 위한 커다란 백팩. 수납 공간이 넓습니다."
 
 #: data/json/items/armor/storage.data.lua
+#: data/mods/Magiclysm/items/enchanted_belts.data.lua
+msgid "Sheath blade"
+msgstr "칼 집어넣기"
+
+#: data/json/items/armor/storage.data.lua
 msgid "hunting backpack"
 msgid_plural "hunting backpacks"
 msgstr[0] "사냥용 백팩"
@@ -28996,6 +29008,12 @@ msgstr "구조물 수리 또는 기타 고응력 작업에 사용할 수 있는 
 #: data/mods/aftershock_exoplanet/items/gun/shot.data.lua
 msgid "single"
 msgstr "단발"
+
+#: data/json/items/classes/magazine.data.lua
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "ammo belt"
+msgid_plural "ammo belts"
+msgstr[0] "탄약 벨트"
 
 #: data/json/items/classes/magazine.data.lua
 msgid "An ammo belt consisting of metal linkages which disintegrate upon firing."
@@ -42673,6 +42691,12 @@ msgid "Some bottle gourd seeds."
 msgstr "병박씨앗 몇 개."
 
 #: data/json/items/comestibles/seed.data.lua
+#: data/json/items/containers/containers.data.lua
+msgid "bottle gourd"
+msgid_plural "bottle gourds"
+msgstr[0] "조롱박"
+
+#: data/json/items/comestibles/seed.data.lua
 msgid "eggplant seeds"
 msgid_plural "eggplant seeds"
 msgstr[0] "가지 씨앗"
@@ -44660,6 +44684,15 @@ msgstr[0] "두개골내 EMF 차폐"
 msgid "Dimensional Anchor"
 msgid_plural "Dimensional Anchors"
 msgstr[0] "차원 앵커"
+
+#: data/json/items/fake.data.lua data/mods/dda/bionics.lua
+msgid "Integrated AR System"
+msgid_plural "Integrated AR Systems"
+msgstr[0] "내장형 증강현실 시스템"
+
+#: data/json/items/fake.data.lua data/mods/dda/bionics.lua
+msgid "Extremely thin lenses provide user with augmented reality overlay allowing the user to zoom, and it displays handy information about local topology."
+msgstr "눈에 장착된 매우 얇은 렌즈가 증강 현실 오버레이를 띄웁니다. 망원경처럼 시야를 확대하여 오버맵의 시야가 넓어집니다."
 
 #: data/json/items/fake.data.lua
 msgid "Custom software installed on your Infolink CBM for connecting to Pat's radio frequency.  If you have an integrated AR system CBM, or a compatible AR headset, activating this will put you in constant contact with Pat.  It is currently inactive.  Activate it to turn it on."
@@ -55080,8 +55113,20 @@ msgid "Extinguish arrow"
 msgstr "화살 끄기"
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "survival bow"
+msgid_plural "survival bows"
+msgstr[0] "간이 활"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "A weak bow crudely crafted from a single uncured wood stave.  Weak and wildly inaccurate, but easy to make."
 msgstr "경화되지 않은 나무 막대 하나로 대충 만든 허약한 활. 약하고 정확도가 매우 낮지만, 만들기는 쉽습니다."
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "short bow"
+msgid_plural "short bows"
+msgstr[0] "단궁"
 
 #: data/json/items/ranged/archery.data.lua
 msgid "Emphasizing portability and agility over power, this all-wood bow is suitable for small game and harassing enemies."
@@ -55200,12 +55245,30 @@ msgid "disassembled"
 msgstr "분해됨"
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "longbow"
+msgid_plural "longbows"
+msgstr[0] "장궁"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "A six-foot wooden hunting bow in the English style.  It can be used effectively by those of above-average strength."
 msgstr "영국식 6피트 길이의 나무 사냥용 활입니다. 평균 이상의 근력을 가진 사람들이 효과적으로 사용할 수 있습니다."
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "wooden greatbow"
+msgid_plural "wooden greatbows"
+msgstr[0] "나무 그레이트보우"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "An extremely large, stiff longbow, made with enormous limbs and a thick string to take an immense amount of energy.  Takes incredible strength to draw."
 msgstr "엄청나게 크고 단단한 장궁으로, 엄청난 팔다리와 굵은 줄로 만들어져 엄청난 에너지를 소모합니다. 활을 당기려면 엄청난 힘이 필요합니다."
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "blackwood greatbow"
+msgid_plural "blackwood greatbows"
+msgstr[0] "블랙우드 그레이트보우"
 
 #: data/json/items/ranged/archery.data.lua
 msgid "A tall bow made from very finely grained black wood.  Its large asymmetrical limbs are improperly shaped to fire arrows of regular length, and they require incredible strength to pull back."
@@ -57544,6 +57607,11 @@ msgstr[0] "접힌 휠체어"
 #: data/json/items/tool/unfoldable.data.lua
 msgid "A folded Wheelchair."
 msgstr "접힌 휠체어."
+
+#: data/json/items/tool/unfoldable.data.lua data/json/vehicles/boats.data.lua
+msgid "inflatable boat"
+msgid_plural "inflatable boats"
+msgstr[0] "고무보트"
 
 #: data/json/items/tool/unfoldable.data.lua
 msgid "This rubber rowboat (with oars included) is deflated for storage.  Activate it with an air pump in your inventory to inflate and launch it."

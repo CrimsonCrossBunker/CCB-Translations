@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:24\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:54\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -378,6 +378,12 @@ msgstr[0] "火盆"
 msgid "makeshift brazier"
 msgid_plural "makeshift braziers"
 msgstr[0] "简易火盆"
+
+#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
+#: data/json/items/tool/deployable.data.lua
+msgid "hobo stove"
+msgid_plural "hobo stoves"
+msgstr[0] "流浪汉火炉"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 #: data/mods/dda/inherited_items/items/tool/deployable.lua
@@ -6917,6 +6923,7 @@ msgid "You turn the PAPR blower on the %s off."
 msgstr "你关闭了你的%s上的PAPR送风机。"
 
 #: data/json/items/armor/bespoke_armor/utility.data.lua
+#: data/json/items/tool_armor.data.lua
 msgid "whooooo…"
 msgstr "呜呜呜呜…"
 
@@ -23924,6 +23931,11 @@ msgid "A large hiking backpack with plenty of storage space."
 msgstr "一个大容量的登山背包，提供了很大的存储空间。"
 
 #: data/json/items/armor/storage.data.lua
+#: data/mods/Magiclysm/items/enchanted_belts.data.lua
+msgid "Sheath blade"
+msgstr "收刀"
+
+#: data/json/items/armor/storage.data.lua
 msgid "hunting backpack"
 msgid_plural "hunting backpacks"
 msgstr[0] "狩猎背包"
@@ -30329,6 +30341,12 @@ msgstr "一种强力粘合剂，适用于结构修复或其他高应力场景。
 #: data/mods/aftershock_exoplanet/items/gun/shot.data.lua
 msgid "single"
 msgstr "单发"
+
+#: data/json/items/classes/magazine.data.lua
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "ammo belt"
+msgid_plural "ammo belts"
+msgstr[0] "弹链"
 
 #: data/json/items/classes/magazine.data.lua
 msgid "An ammo belt consisting of metal linkages which disintegrate upon firing."
@@ -45212,6 +45230,12 @@ msgid "Some bottle gourd seeds."
 msgstr "一些葫芦种子。"
 
 #: data/json/items/comestibles/seed.data.lua
+#: data/json/items/containers/containers.data.lua
+msgid "bottle gourd"
+msgid_plural "bottle gourds"
+msgstr[0] "葫芦"
+
+#: data/json/items/comestibles/seed.data.lua
 msgid "eggplant seeds"
 msgid_plural "eggplant seeds"
 msgstr[0] "茄子种子"
@@ -47329,6 +47353,15 @@ msgstr[0] "维度锚"
 #: data/json/items/fake.data.lua
 msgid "Your body has been wired with advanced technology that locks you into your native dimensionality, protecting you from unwanted teleportation and some other phase altering effects.  It is currently active and draining bionic power."
 msgstr "你的身体内置了先进技术，能将你锁定在原生维度中，从而保护你免受意外传送以及某些其他会改变相位的影响。它目前处于激活状态并正在消耗生化能量。"
+
+#: data/json/items/fake.data.lua data/mods/dda/bionics.lua
+msgid "Integrated AR System"
+msgid_plural "Integrated AR Systems"
+msgstr[0] "集成AR系统"
+
+#: data/json/items/fake.data.lua data/mods/dda/bionics.lua
+msgid "Extremely thin lenses provide user with augmented reality overlay allowing the user to zoom, and it displays handy information about local topology."
+msgstr "为用户提供叠加增强显示的超薄镜头，可以缩放视野，展示一些有用的信息。"
 
 #: data/json/items/fake.data.lua
 msgid "Infolink: Call Pat"
@@ -58096,8 +58129,20 @@ msgid "Extinguish arrow"
 msgstr "熄灭箭矢"
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "survival bow"
+msgid_plural "survival bows"
+msgstr[0] "幸存者简易弓"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "A weak bow crudely crafted from a single uncured wood stave.  Weak and wildly inaccurate, but easy to make."
 msgstr "一把用木棍未经处理直接制成的简易弓。威力很弱，准头也非常差，但制作起来很容易。"
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "short bow"
+msgid_plural "short bows"
+msgstr[0] "短弓"
 
 #: data/json/items/ranged/archery.data.lua
 msgid "Emphasizing portability and agility over power, this all-wood bow is suitable for small game and harassing enemies."
@@ -58216,12 +58261,30 @@ msgid "disassembled"
 msgstr "已被拆解"
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "longbow"
+msgid_plural "longbows"
+msgstr[0] "长弓"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "A six-foot wooden hunting bow in the English style.  It can be used effectively by those of above-average strength."
 msgstr "一把弓身长达6英尺的英式木制长弓，在有点力气的弓手手中有着不错的效果。"
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "wooden greatbow"
+msgid_plural "wooden greatbows"
+msgstr[0] "木制巨弓"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "An extremely large, stiff longbow, made with enormous limbs and a thick string to take an immense amount of energy.  Takes incredible strength to draw."
 msgstr "一把巨大且固实的长弓，通过巨型弓臂和极粗的弓弦来储存大量能量。需要超乎想象的力量才能将它拉开。"
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "blackwood greatbow"
+msgid_plural "blackwood greatbows"
+msgstr[0] "黑木巨弓"
 
 #: data/json/items/ranged/archery.data.lua
 msgid "A tall bow made from very finely grained black wood.  Its large asymmetrical limbs are improperly shaped to fire arrows of regular length, and they require incredible strength to pull back."
@@ -60692,6 +60755,11 @@ msgstr[0] "折叠轮椅"
 msgid "A folded Wheelchair."
 msgstr "一架被折叠起来的轮椅车。"
 
+#: data/json/items/tool/unfoldable.data.lua data/json/vehicles/boats.data.lua
+msgid "inflatable boat"
+msgid_plural "inflatable boats"
+msgstr[0] "折叠充气船"
+
 #: data/json/items/tool/unfoldable.data.lua
 msgid "This rubber rowboat (with oars included) is deflated for storage.  Activate it with an air pump in your inventory to inflate and launch it."
 msgstr "这艘橡胶皮划艇被放掉气，折叠夹带船桨方便存放。你带着有打气筒时，可以激活将其充气并展开。"
@@ -62781,6 +62849,12 @@ msgid "A light, flammable gas compressed for use as fuel.  Requires a lot of ene
 msgstr "一种经过压缩、用作燃料的轻质易燃气体，其生产需消耗大量电能，若缺少灾变前的工业设备，则需消耗更多的电能。其能量密度虽然较高，但体积效率并不高。"
 
 #: data/json/items/vehicle/airship.data.lua
+#: data/json/vehicleparts/airship.data.lua
+msgid "airship balloon"
+msgid_plural "airship balloons"
+msgstr[0] "飞艇气球"
+
+#: data/json/items/vehicle/airship.data.lua
 msgid "A big plastic airbag filled with hydrogen gas.  Provides lift if installed on a vehicle, but you'll need a propeller to do anything more than float up and down."
 msgstr "一个充有氢气的大塑料气囊。如果安装在载具上，可以提供升力，但若想实现除了上下浮动之外的其他动作，还需要安装螺旋桨。"
 
@@ -62865,6 +62939,12 @@ msgstr[0] "蓄电池（小型）"
 #: data/json/items/vehicle/battery.data.lua
 msgid "A small storage battery created with pre-Cataclysm lithium-ion technology.  Useful for crafting.  Can be plugged into a static power grid."
 msgstr "一个小型蓄电池，由大灾变前的锂离子技术制造而成。可以用来制造物品，或者接入到家电电网中。"
+
+#: data/json/items/vehicle/battery.data.lua
+#: data/json/vehicleparts/battery.data.lua
+msgid "portable power station"
+msgid_plural "portable power stations"
+msgstr[0] "便携户外电源"
 
 #: data/json/items/vehicle/battery.data.lua
 msgid "A ready-to-deploy portable rechargeable battery unit that comes with an inverter for powering home appliances and outlet ports for your electronic devices.  Useful for camping, power outage, and surviving the apocalypse."

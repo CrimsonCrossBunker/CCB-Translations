@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:26\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:55\n"
 "Last-Translator: None\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
@@ -175,6 +175,13 @@ msgstr "정신타격"
 #: data/mods/aftershock_exoplanet/psi_shared_effects.lua
 msgid "Telepathic Shield"
 msgstr "텔레파시 실드"
+
+#: data/mods/MindOverMatter/effects/effects_monster.lua
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+#: data/mods/XedraWood/effects/psi_effects.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "Your skin tingles."
+msgstr "피부가 따끔거립니다."
 
 #: data/mods/MindOverMatter/effects/effects_penalty.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
@@ -438,6 +445,12 @@ msgid "You open your senses to the flow of current."
 msgstr "당신은 전류의 흐름에 감각을 엽니다."
 
 #: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+#: data/mods/MindOverMatter/psychic_concentration.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "It's taking you a lot of concentration to maintain your powers.  You're not sure you'll be able to do it for very long."
+msgstr "힘을 유지하려면 엄청난 집중력이 필요해요. 오래 버틸 수 있을지 확신할 수 없어요."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
 #: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
 msgid "Your concentration breaks!"
 msgstr "집중력이 흐트러졌어요!"
@@ -466,6 +479,11 @@ msgstr "푸시"
 #: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
 msgid "Push a set of items away from you."
 msgstr "여러 개의 물건을 당신에게서 멀리 밀어냅니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "Select direction."
+msgstr "방향을 선택하세요."
 
 #: data/mods/MindOverMatter/logic/telekinesis.lua
 #: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
@@ -566,6 +584,41 @@ msgstr ""
 
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 #: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "[Ψ]Static Touch"
+msgstr "[Ψ]정적 터치"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "Unleash a shock when touching a target, doing a small amount of damage and dazing them."
+msgstr "타겟에게 닿으면 전기 충격을 가해 소량의 피해를 입히고 기절시킵니다."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "Your hands crackle with sparks!"
+msgstr "당신의 손에서 불꽃이 튀어요!"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "zzzaaaaapp!"
+msgstr "짜자아아아앙!"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "[Ψ]Re-energize"
+msgstr "[Ψ]재활용"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "Turn your own energy into power for a vehicle or appliance.  You need merely touch the vehicle or any part of the power grid to recharge the batteries."
+msgstr "자신의 에너지를 차량이나 가전기기에 필요한 전력으로 전환하세요. 차량이나 전력망의 어느 부분이든 터치하기만 하면 배터리가 충전됩니다."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "Power flows into your target."
+msgstr "힘이 당신의 목표에 흐릅니다."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
 msgid "[Ψ]Hacking Interface (C)"
 msgstr "[Ψ]해킹 인터페이스(C)"
 
@@ -619,6 +672,26 @@ msgstr ""
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 #: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "[Ψ]Mindhammer"
+msgstr "[Ψ]마인드해머"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "Smash a single target or small area with a fist of telekinetic force."
+msgstr "염력의 주먹으로 단일 타겟이나 작은 지역을 박살냅니다."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "You smash your target with a fist of force."
+msgstr "당신은 강력한 주먹으로 목표물을 박살냅니다."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "a heavy thud!"
+msgstr "쿵 하는 소리가 났다!"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
 msgid "[Ψ]Wave of Force"
 msgstr "[Ψ]힘의 파동"
 
@@ -649,6 +722,32 @@ msgstr "[Ψ]파 핸드"
 
 #: data/mods/MindOverMatter/powers/telepathy.data.lua
 #: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "[Ψ]Synaptic Overload"
+msgstr "[Ψ]시냅스 과부하"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "You assault the mind of your target!"
+msgstr "당신은 타겟의 정신을 공격합니다!"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "[Ψ]Sensory Deprivation"
+msgstr "[Ψ]감각 박탈"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/XedraWood/magic/monster_magic/mi-go.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "Disconnect a target's brain from its senses, leaving it blinded and confused."
+msgstr "대상의 뇌와 감각을 분리시켜 실명시키고 혼란스럽게 만듭니다."
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "You lock your target's mind away!"
+msgstr "당신은 타겟의 마음을 가두어 버립니다!"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
 msgid "[Ψ]Telepathic Shield (C)"
 msgstr "[Ψ]텔레파시 실드 (C)"
 
@@ -667,6 +766,32 @@ msgstr ""
 "당신은 당신의 능력을 사용하여 아무리 이상하고 외계적일지라도 살아 있는 지성체의 숨길 수 없는 웅웅거림을 감지할 수 있습니다.\n"
 "\n"
 "이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/psychic_concentration.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/classless.data.lua
+msgid "[Ψ]Stop Concentrating"
+msgstr "[Ψ]집중을 멈추세요"
+
+#: data/mods/MindOverMatter/psychic_concentration.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/classless.data.lua
+msgid ""
+"End your concentration on all of your maintained powers.\n"
+"\n"
+"Channeling this power <color_green>always succeeds</color>."
+msgstr ""
+"유지 중인 모든 능력에 대한 집중을 멈추세요.\n"
+"\n"
+"이 능력을 사용하면 <color_green>항상 성공합니다</color>."
+
+#: data/mods/MindOverMatter/psychic_concentration.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "As your head rings and your mind reels, you lose control of your powers!"
+msgstr "머리가 울리고 정신이 어지러워지면서 당신은 자신의 힘을 제어할 수 없게 됩니다!"
+
+#: data/mods/MindOverMatter/psychic_concentration.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "You are almost too tired to think, and can't concentrate on maintaining your powers"
+msgstr "당신은 생각할 수 없을 정도로 피곤하고, 당신의 힘을 유지하는 데 집중할 수 없습니다."
 
 #: data/mods/MindOverMatter/psychic_contemplation_activity.lua
 #: data/mods/aftershock_exoplanet/esper_contemplation.lua
@@ -985,6 +1110,11 @@ msgstr "방어 자세"
 #: data/mods/aftershock_exoplanet/ui.data.lua
 msgid "SHIELD"
 msgstr "방패"
+
+#: data/mods/Sky_Island/upgrade_items.lua
+#: data/mods/aftershock_exoplanet/maps/overmap_specials.data.lua
+msgid "Landing Pad"
+msgstr "착륙장"
 
 #: data/mods/TropiCataclysm/items/comestibles/seed.data.lua
 #: data/mods/aftershock_exoplanet/items/seed.data.lua
@@ -9218,6 +9348,30 @@ msgstr "이것은 정밀하게 조율된 측정 장비를 갖춘 거대한 전�
 msgid "This is a centrifuge, a liquid separating device with an automated analyzer unit.  For some reason, this one has an attached battery pack.  It could be used to analyze a medical fluid sample, such as blood, if a test tube was placed in it."
 msgstr "이건 원심분리기입니다. 자동 분석 장치가 장착된 액체 분리 장치입니다. 무슨 이유에선지 배터리 팩이 장착되어 있습니다. 시험관을 넣으면 혈액과 같은 의료용 액체 샘플을 분석하는 데 사용할 수 있습니다."
 
+#: data/mods/aftershock_exoplanet/maps/mapgen/crashing_ship.data.lua
+msgid "Escape Pod"
+msgstr "탈출 포드"
+
+#: data/mods/aftershock_exoplanet/maps/mapgen/crashing_ship.data.lua
+msgid "Barracks"
+msgstr "막사"
+
+#: data/mods/aftershock_exoplanet/maps/mapgen/crashing_ship.data.lua
+msgid "Cargo Bay 01"
+msgstr "화물칸 01"
+
+#: data/mods/aftershock_exoplanet/maps/mapgen/crashing_ship.data.lua
+msgid "Workshop"
+msgstr "작업장"
+
+#: data/mods/aftershock_exoplanet/maps/mapgen/crashing_ship.data.lua
+msgid "Shuttle Bay 01"
+msgstr "셔틀 베이 01"
+
+#: data/mods/aftershock_exoplanet/maps/mapgen/crashing_ship.data.lua
+msgid "Escape Pods & Vehicle Bay"
+msgstr "탈출 포드 및 차량실"
+
 #: data/mods/aftershock_exoplanet/maps/mapgen/freight_transport.data.lua
 msgid "MALAMUTE REACTOR CONTROL"
 msgstr "말라뮤트 반응기 제어"
@@ -9284,6 +9438,7 @@ msgid "Interior Gate Controls"
 msgstr "내부 게이트 제어"
 
 #: data/mods/aftershock_exoplanet/maps/overmap_locations.data.lua
+#: data/mods/aftershock_exoplanet/maps/overmap_specials.data.lua
 #: data/mods/aftershock_exoplanet/maps/overmap_terrain/overmap_terrain_port_augustmoon.data.lua
 msgid "Port Augustmoon"
 msgstr "어거스트문 항구"
@@ -9319,6 +9474,15 @@ msgstr "건쉽 추락 사고"
 #: data/mods/aftershock_exoplanet/maps/overmap_map_extras.data.lua
 msgid "Gunship crashed here."
 msgstr "건쉽이 여기에 추락했습니다."
+
+#: data/mods/aftershock_exoplanet/maps/overmap_specials.data.lua
+msgid "PrepNet"
+msgstr "프렙넷"
+
+#: data/mods/aftershock_exoplanet/maps/overmap_specials.data.lua
+#: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
+msgid "UICA Shuttle Base"
+msgstr "UICA 셔틀 기지"
 
 #: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
 msgid "municipal reactor"
@@ -9475,10 +9639,6 @@ msgstr "집행관 스테이션"
 #: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
 msgid "Exosuit Garage"
 msgstr "외골격 차고"
-
-#: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
-msgid "UICA Shuttle Base"
-msgstr "UICA 셔틀 기지"
 
 #: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
 msgid "Salvor Encampment"
@@ -10538,6 +10698,14 @@ msgstr "멸종되었습니다."
 #: data/mods/aftershock_exoplanet/mutations.lua
 msgid "You are too exhausted to focus your immune system."
 msgstr "면역 체계에 집중하기에는 너무 지쳐있습니다."
+
+#: data/mods/aftershock_exoplanet/mutations.lua
+msgid "You think about activating your immune system and your body warms with exertion."
+msgstr "면역 체계를 활성화하는 것에 대해 생각하고, 운동으로 몸이 따뜻해집니다."
+
+#: data/mods/aftershock_exoplanet/mutations.lua
+msgid "You think quite pointedly about activating your immune system and your body hums with exertion."
+msgstr "당신은 면역 체계를 활성화하는 것에 대해 매우 의도적으로 생각하고, 당신의 몸은 노력으로 웅웅거립니다."
 
 #: data/mods/aftershock_exoplanet/mutations/esper.data.lua
 msgid "Esper"

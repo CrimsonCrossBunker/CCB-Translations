@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:24\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:54\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -372,6 +372,12 @@ msgstr[0] "火鉢"
 msgid "makeshift brazier"
 msgid_plural "makeshift braziers"
 msgstr[0] "簡易火鉢"
+
+#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
+#: data/json/items/tool/deployable.data.lua
+msgid "hobo stove"
+msgid_plural "hobo stoves"
+msgstr[0] "ホーボーストーブ"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 #: data/mods/dda/inherited_items/items/tool/deployable.lua
@@ -6750,6 +6756,7 @@ msgid "You turn the PAPR blower on the %s off."
 msgstr "%sのPAPR送風ユニットを停止しました。"
 
 #: data/json/items/armor/bespoke_armor/utility.data.lua
+#: data/json/items/tool_armor.data.lua
 msgid "whooooo…"
 msgstr "ブゥゥゥン..."
 
@@ -23559,6 +23566,11 @@ msgid "A large hiking backpack with plenty of storage space."
 msgstr "収納力がある大型のハイキング用バックパックです。"
 
 #: data/json/items/armor/storage.data.lua
+#: data/mods/Magiclysm/items/enchanted_belts.data.lua
+msgid "Sheath blade"
+msgstr "武器を収納する"
+
+#: data/json/items/armor/storage.data.lua
 msgid "hunting backpack"
 msgid_plural "hunting backpacks"
 msgstr[0] "ハンティングバックパック"
@@ -29888,6 +29900,12 @@ msgstr "補修や高い負荷がかかる構造の工作に適した、強力な
 #: data/mods/aftershock_exoplanet/items/gun/shot.data.lua
 msgid "single"
 msgstr "シングル"
+
+#: data/json/items/classes/magazine.data.lua
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "ammo belt"
+msgid_plural "ammo belts"
+msgstr[0] "弾帯"
 
 #: data/json/items/classes/magazine.data.lua
 msgid "An ammo belt consisting of metal linkages which disintegrate upon firing."
@@ -43864,6 +43882,12 @@ msgid "Some bottle gourd seeds."
 msgstr "ヒョウタンの種です。"
 
 #: data/json/items/comestibles/seed.data.lua
+#: data/json/items/containers/containers.data.lua
+msgid "bottle gourd"
+msgid_plural "bottle gourds"
+msgstr[0] "ヒョウタン水筒(2.25L)"
+
+#: data/json/items/comestibles/seed.data.lua
 msgid "eggplant seeds"
 msgid_plural "eggplant seeds"
 msgstr[0] "種(ナス)"
@@ -45971,6 +45995,15 @@ msgstr[0] "次元アンカー"
 #: data/json/items/fake.data.lua
 msgid "Your body has been wired with advanced technology that locks you into your native dimensionality, protecting you from unwanted teleportation and some other phase altering effects.  It is currently active and draining bionic power."
 msgstr "体内に組み込まれた装置の高度な技術によって肉体を本来の次元に固定し、不意の転移やその他の位相変化から身を守ります。現在は起動しており、CBM電力を消費し続けています。"
+
+#: data/json/items/fake.data.lua data/mods/dda/bionics.lua
+msgid "Integrated AR System"
+msgid_plural "Integrated AR Systems"
+msgstr[0] "内蔵ARシステム"
+
+#: data/json/items/fake.data.lua data/mods/dda/bionics.lua
+msgid "Extremely thin lenses provide user with augmented reality overlay allowing the user to zoom, and it displays handy information about local topology."
+msgstr "超薄型レンズによって自由に拡大できる拡張現実映像を視界に重ね、地形に関する便利な情報を表示できます。"
 
 #: data/json/items/fake.data.lua
 msgid "Infolink: Call Pat"
@@ -56733,8 +56766,20 @@ msgid "Extinguish arrow"
 msgstr "火を消す"
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "survival bow"
+msgid_plural "survival bows"
+msgstr[0] "サバイバルボウ"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "A weak bow crudely crafted from a single uncured wood stave.  Weak and wildly inaccurate, but easy to make."
 msgstr "焼き固めていない木の棒で作った簡素な弓です。威力は弱く照準も不正確ですが、簡単に作れます。"
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "short bow"
+msgid_plural "short bows"
+msgstr[0] "ショートボウ"
 
 #: data/json/items/ranged/archery.data.lua
 msgid "Emphasizing portability and agility over power, this all-wood bow is suitable for small game and harassing enemies."
@@ -56853,12 +56898,30 @@ msgid "disassembled"
 msgstr "折畳"
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "longbow"
+msgid_plural "longbows"
+msgstr[0] "ロングボウ"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "A six-foot wooden hunting bow in the English style.  It can be used effectively by those of above-average strength."
 msgstr "平均以上の筋力があれば効果的に扱える、イギリス式の長さ約1.8mの木製狩猟弓です。"
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "wooden greatbow"
+msgid_plural "wooden greatbows"
+msgstr[0] "木製グレートボウ"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "An extremely large, stiff longbow, made with enormous limbs and a thick string to take an immense amount of energy.  Takes incredible strength to draw."
 msgstr "扱うには強い力が必要な、巨大なリムと太い弦からなる非常に大きく硬いロングボウです。弓を引くにはとてつもなく高い筋力が必要です。"
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "blackwood greatbow"
+msgid_plural "blackwood greatbows"
+msgstr[0] "黒檀のグレートボウ"
 
 #: data/json/items/ranged/archery.data.lua
 msgid "A tall bow made from very finely grained black wood.  Its large asymmetrical limbs are improperly shaped to fire arrows of regular length, and they require incredible strength to pull back."
@@ -59289,6 +59352,11 @@ msgstr[0] "折り畳み車椅子"
 #: data/json/items/tool/unfoldable.data.lua
 msgid "A folded Wheelchair."
 msgstr "折り畳まれた車椅子です。"
+
+#: data/json/items/tool/unfoldable.data.lua data/json/vehicles/boats.data.lua
+msgid "inflatable boat"
+msgid_plural "inflatable boats"
+msgstr[0] "ゴムボート"
 
 #: data/json/items/tool/unfoldable.data.lua
 msgid "This rubber rowboat (with oars included) is deflated for storage.  Activate it with an air pump in your inventory to inflate and launch it."

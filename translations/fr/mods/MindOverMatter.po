@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:24\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:54\n"
 "Last-Translator: None\n"
 "Language-Team: French\n"
 "Language: fr\n"
@@ -20,6 +20,13 @@ msgstr ""
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Settings"
 msgstr "Réglages"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Do nothing for now."
+msgstr "Ne rien faire pour l'instant."
 
 #: data/mods/MindOverMatter/achievements.data.lua
 msgid "Calm Mind"
@@ -3389,6 +3396,34 @@ msgstr "énervant"
 #: data/mods/MindOverMatter/dialogue/handlers.lua
 msgid "Your telepathy attempt failed!"
 msgstr "Votre tentative de télépathie échoue!"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You touch <npc_name> and reach out with your powers, looking for the illness within them.  You soon find it, a shadow over their eyes, and draw it into yourself."
+msgstr "Vous touchez <npc_name> et étendez vos pouvoirs, cherchant la maladie à l'intérieur. Vous la trouvez en peu de temps, une ombre couvrant ses yeux, et vous vous retirez en la transférant vers vous."
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "Your telekinesis attempt failed!"
+msgstr "Votre tentative de télékinésie échoue!"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You failed to affect <npc_name>'s senses!"
+msgstr "Vous avez échoué à manipuler les sens de <npc_name>!"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You failed to paralyze <npc_name>!"
+msgstr "Vous n'arrivez pas à paralyser <npc_name>!"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "<npc_name> repelled your attack on their mind!"
+msgstr "<npc_name> repousse votre attaque sur son esprit!"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You failed to teleport <npc_name>'s weapon!"
+msgstr "Votre téléportation de l'arme de <npc_name> échoue!"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You failed to teleport <npc_name>!"
+msgstr "Votre téléportation de <npc_name> échoue!"
 
 #: data/mods/MindOverMatter/dimensions/mycus_world/comestibles.data.lua
 msgid "fungal water"
@@ -8089,6 +8124,13 @@ msgstr "Vos yeux vous brûlent et votre nez est bouché par du mucus."
 msgid "You're not suffering from poisoning and have nothing to detoxify."
 msgstr "Vous ne souffrez d'aucun empoisonnement et n'avez rien à detoxifier."
 
+#: data/mods/MindOverMatter/mapgen/biokinesis_mutation_lab/lab_core.data.lua
+#: data/mods/MindOverMatter/mapgen/microlab_rooms.data.lua
+#: data/mods/MindOverMatter/mapgen/nested/hospital_lab_basement_modular.data.lua
+#: data/mods/MindOverMatter/mapgen/nested/skyscraper_lab_modular.data.lua
+msgid "Project OBSIDIAN RING access"
+msgstr "Accès Projet ANNEAU D'OBSIDIENNE"
+
 #: data/mods/MindOverMatter/mapgen/hospital_lab/hospital_lab_basement_normal.data.lua
 msgid "Analyze blood"
 msgstr "Analyser le sang"
@@ -8720,6 +8762,18 @@ msgstr "Vos pouvoirs télépathiques dérapent occasionnellement lorsque vous ê
 msgid "Phoenix Rising"
 msgstr "Phénix Ascendant"
 
+#: data/mods/MindOverMatter/mod_interactions/crazy_cataclysm/monsters.data.lua
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+msgid "%1$s touches you but only hits your armor."
+msgstr "%1$s vous touche mais n'arrive pas à ignorer votre armure."
+
+#: data/mods/MindOverMatter/mod_interactions/crazy_cataclysm/monsters.data.lua
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+msgid "%1$s touches <npcname> but only hits their armor."
+msgstr "%1$s touche <npcname> mais n'arrive pas à ignorer son armure."
+
 #: data/mods/MindOverMatter/mod_interactions/defense_mode/scenarios.data.lua
 msgid "Office?"
 msgstr "Bureau?"
@@ -8838,6 +8892,7 @@ msgstr[0] "amalgame énervant"
 msgstr[1] "amalgames énervants"
 
 #: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s touches you and you feel weaker!"
 msgstr "%1$s vous touche est vous vous sentez faible!"
@@ -8971,6 +9026,7 @@ msgstr[0] "prince de la forêt"
 msgstr[1] "princes de la forêt"
 
 #: data/mods/MindOverMatter/monsters/bosses.data.lua
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s glances at %3$s and the world lurches."
 msgstr "%1$s jette un regard à %3$set le monde tangue."
@@ -9287,6 +9343,34 @@ msgstr[0] "force inarrêtable"
 msgstr[1] "forces inarrêtables"
 
 #: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s gestures and the ground bursts apart!"
+msgstr "%1$s agite ses mains et la terre s'ouvre en deux !"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s touches you and the world shifts around you!"
+msgstr "%1$s vous touche et le monde se tords autour de vous!"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
+#, lua-format
+msgid "%s reaches for you but you avoid their touch!"
+msgstr "%s essaie de vous atteindre mais vous évitez son contact!"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s touches <npcname> and the world shifts around them!"
+msgstr "%1$s touche <npcname> et le monde se tords autour de lui/d'elle!"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+#: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
+#, lua-format
+msgid "%s reaches for <npcname> but they dodge!"
+msgstr "%s essaie de toucher <npcname>, mais il/elle esquive!"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "The air around %1$s's hands wavers."
+msgstr "L'air autour des mains de %1$s tremble."
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 msgid "ephemeral riftwalker"
 msgid_plural "ephemeral riftwalkers"
 msgstr[0] "voyageur éphémère"
@@ -9307,6 +9391,14 @@ msgid "feral regenerator"
 msgid_plural "feral regenerators"
 msgstr[0] "régénérateur féral"
 msgstr[1] "régénérateurs féraux"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s touches you and wounds open on your flesh!"
+msgstr "%1$s vous touche et votre peau commence à craqueler autour du point de contact!"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "%1$s touches <npcname> and wounds open on their flesh!"
+msgstr "%1$s touche <npcname> et sa peau commence à craqueler autour du point de contact!"
 
 #: data/mods/MindOverMatter/monsters/mi_go.data.lua
 #: data/mods/XedraWood/monsters/migo.data.lua
@@ -9348,24 +9440,6 @@ msgstr[1] "prédateurs psychiques"
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s's touches %3$s with a jolt!"
 msgstr "Le toucher de %1$s choque %3$s!"
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-msgid "%1$s touches you but only hits your armor."
-msgstr "%1$s vous touche mais n'arrive pas à ignorer votre armure."
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-msgid "%1$s touches <npcname> but only hits their armor."
-msgstr "%1$s touche <npcname> mais n'arrive pas à ignorer son armure."
-
-#: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
-#, lua-format
-msgid "%s reaches for you but you avoid their touch!"
-msgstr "%s essaie de vous atteindre mais vous évitez son contact!"
-
-#: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
-#, lua-format
-msgid "%s reaches for <npcname> but they dodge!"
-msgstr "%s essaie de toucher <npcname>, mais il/elle esquive!"
 
 #: data/mods/MindOverMatter/monsters/monster_special_attacks.data.lua
 msgid "%1$s shrieks at your %2$s!"

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:24\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:54\n"
 "Last-Translator: None\n"
 "Language-Team: French\n"
 "Language: fr\n"
@@ -1674,6 +1674,11 @@ msgid "You are very unlikely to encounter random NPCs."
 msgstr "Il est extrêmement improbable que vous croisiez un PNJ aléatoire."
 
 #: data/core/world_option_sliders.lua
+#: data/mods/dda/native_effects/vision_and_hallucinations.lua
+msgid "Lonely"
+msgstr "Isolé"
+
+#: data/core/world_option_sliders.lua
 msgid "The default: NPCs are rare, but as expected in this ruined world."
 msgstr "Le paramètre standard, les PNJ aléatoires sont assez rares, mais cela est normal après une apocalypse."
 
@@ -1684,6 +1689,11 @@ msgstr "Peuplé"
 #: data/core/world_option_sliders.lua
 msgid "You are twice as likely to encounter random NPCs."
 msgstr "Il est 50% plus probable que vous croisiez un PNJ aléatoire."
+
+#: data/core/world_option_sliders.lua
+#: data/mods/dda/native_effects/vision_and_hallucinations.lua
+msgid "Crowded"
+msgstr "Surpeuplé"
 
 #: data/core/world_option_sliders.lua
 msgid "Random NPCs are fairly common.  Go meet some friends!"
@@ -16767,6 +16777,39 @@ msgstr "et le jette par terre !"
 #: src/domains/creatures/monattack_bots_medical_ops.cpp
 msgid "but you break its grip!"
 msgstr "mais vous parvenez à le repousser!"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  Human officer on scene."
+msgstr "Le %s fait clignoter une LED et part. Officier humain sur la scène."
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s acknowledges you as an officer responding, but hangs around to watch."
+msgstr "Le %s vous identifie comme un agent en intervention, mais reste dans les parages pour observer la situation."
+
+#: src/domains/creatures/monattack_bots_security.cpp
+msgid "Probably some now-obsolete Internal Affairs subroutine…"
+msgstr "Probablement une sous-routine des Affaires internes aujourd’hui obsolète…"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+msgid "Ops used to do that in case you needed backup…"
+msgstr "Les ops faisaient ça au cas où tu aurais besoin d'un coup de main…"
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  SWAT's working the area."
+msgstr "Le %s fait clignoter une LED puis s'en va. Le SWAT est en train de fouiller la zone."
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s acknowledges you as SWAT onsite, but hangs around to watch."
+msgstr "Le %s vous identifie comme membre du SWAT sur place, mais reste dans les parages pour observer la situation."
+
+#: src/domains/creatures/monattack_bots_security.cpp
+#, c-format
+msgid "The %s flashes a LED and departs.  The Feds got this."
+msgstr "Le %s fait clignoter une LED puis s'en va. Les fédéraux s'en sont chargés."
 
 #: src/domains/creatures/monattack_bots_security.cpp
 #, c-format
@@ -50386,6 +50429,18 @@ msgstr "%s Changer les raccourcis clavier."
 #: src/legacy_frontends/menus/mutation_ui.cpp
 msgid " kcal"
 msgstr "kcal"
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid " thirst"
+msgstr "soif"
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid " sleepiness"
+msgstr " somnolence"
+
+#: src/legacy_frontends/menus/mutation_ui.cpp
+msgid " stamina"
+msgstr " endurance"
 
 #: src/legacy_frontends/menus/mutation_ui.cpp
 msgid " - Active"

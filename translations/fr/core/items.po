@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 07:01+0000\n"
-"PO-Revision-Date: 2026-12-25 07:24\n"
+"POT-Creation-Date: 2026-12-25 09:43+0000\n"
+"PO-Revision-Date: 2026-12-25 09:54\n"
 "Last-Translator: None\n"
 "Language-Team: French\n"
 "Language: fr\n"
@@ -420,6 +420,13 @@ msgid "makeshift brazier"
 msgid_plural "makeshift braziers"
 msgstr[0] "brasero improvisé"
 msgstr[1] "braseros improvisés"
+
+#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
+#: data/json/items/tool/deployable.data.lua
+msgid "hobo stove"
+msgid_plural "hobo stoves"
+msgstr[0] "poêle de clochard"
+msgstr[1] "poêles de clochard"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 #: data/mods/dda/inherited_items/items/tool/deployable.lua
@@ -7387,6 +7394,7 @@ msgid "You turn the PAPR blower on the %s off."
 msgstr "Vous éteignez le ventilateur du PAPR sur le %s."
 
 #: data/json/items/armor/bespoke_armor/utility.data.lua
+#: data/json/items/tool_armor.data.lua
 msgid "whooooo…"
 msgstr "whooooo…"
 
@@ -23022,6 +23030,11 @@ msgid "A large hiking backpack with plenty of storage space."
 msgstr "Un sac à dos de randonnée spacieux et assez bien équilibré."
 
 #: data/json/items/armor/storage.data.lua
+#: data/mods/Magiclysm/items/enchanted_belts.data.lua
+msgid "Sheath blade"
+msgstr "Rengainer lame"
+
+#: data/json/items/armor/storage.data.lua
 msgid "hunting backpack"
 msgid_plural "hunting backpacks"
 msgstr[0] "sac à dos de chasse"
@@ -28598,6 +28611,13 @@ msgstr[1] "colle forte"
 #: data/json/items/chemicals_and_resources.data.lua
 msgid "A strong adhesive to use for structural repairs or other high stress applications.  You can't sniff it, but you can use it to close up wounds in a pinch."
 msgstr "Un agent adhésif fort que vous pouvez utiliser pour coller des choses que vous ne voulez pas décoller.  Utile pour réparer ou assembler quelque chose de solide.  Vous n'avez pas le droit de renifler les vapeurs."
+
+#: data/json/items/classes/magazine.data.lua
+#: data/mods/Generic_Guns/magazines/rifle.data.lua
+msgid "ammo belt"
+msgid_plural "ammo belts"
+msgstr[0] "ceinture de munitions"
+msgstr[1] "ceintures de munitions"
 
 #: data/json/items/classes/magazine.data.lua
 msgid "An ammo belt consisting of metal linkages which disintegrate upon firing."
@@ -41579,6 +41599,13 @@ msgid "Some bottle gourd seeds."
 msgstr "Des graines de calebasse."
 
 #: data/json/items/comestibles/seed.data.lua
+#: data/json/items/containers/containers.data.lua
+msgid "bottle gourd"
+msgid_plural "bottle gourds"
+msgstr[0] "gourde calebasse"
+msgstr[1] "gourdes calebasses"
+
+#: data/json/items/comestibles/seed.data.lua
 msgid "eggplant seeds"
 msgid_plural "eggplant seeds"
 msgstr[0] "graines d'aubergine"
@@ -43471,6 +43498,16 @@ msgstr[1] "Ancres Dimensionelles"
 #: data/json/items/fake.data.lua
 msgid "Your body has been wired with advanced technology that locks you into your native dimensionality, protecting you from unwanted teleportation and some other phase altering effects.  It is currently active and draining bionic power."
 msgstr "Votre corps a reçu un implant capable de le fixer dans sa dimension d'origine, vous protégeant contre les téléportations forcées et autres dangers affectant la réalité physique.  Celui-ci est actuellement activé et en train de consommer de la charge bionique."
+
+#: data/json/items/fake.data.lua data/mods/dda/bionics.lua
+msgid "Integrated AR System"
+msgid_plural "Integrated AR Systems"
+msgstr[0] "Système de Réalité Augmentée Intégré"
+msgstr[1] "Systèmes de Réalité Augmentée Intégrés"
+
+#: data/json/items/fake.data.lua data/mods/dda/bionics.lua
+msgid "Extremely thin lenses provide user with augmented reality overlay allowing the user to zoom, and it displays handy information about local topology."
+msgstr "Des lentilles extrêmement fines fournissant à l'utilisateur un affichage en réalité augmentée interactive avec lequel il est possible de zoomer et fournissant une grande quantité d'informations utiles sur la topologie locale."
 
 #: data/json/items/fake.data.lua
 msgid "Infolink: Call Pat"
@@ -51803,6 +51840,20 @@ msgid "Extinguish arrow"
 msgstr "Éteindre la flèche"
 
 #: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "survival bow"
+msgid_plural "survival bows"
+msgstr[0] "arc de survie"
+msgstr[1] "arcs de survie"
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "short bow"
+msgid_plural "short bows"
+msgstr[0] "arc court"
+msgstr[1] "arcs courts"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "Emphasizing portability and agility over power, this all-wood bow is suitable for small game and harassing enemies."
 msgstr "Un petit arc en bois privilégiant un poids léger et un encombrement minime, cela le faisant sacrifier beaucoup de puissance de tir. Bien adapté pour chasser du petit gibier ou harceler des ennemis."
 
@@ -51853,6 +51904,27 @@ msgstr "Assembler"
 #: data/json/items/ranged/archery.data.lua
 msgid "disassembled"
 msgstr "démonté"
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "longbow"
+msgid_plural "longbows"
+msgstr[0] "arc long"
+msgstr[1] "arcs longs"
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "wooden greatbow"
+msgid_plural "wooden greatbows"
+msgstr[0] "grand arc en bois"
+msgstr[1] "grands arcs en bois"
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
+msgid "blackwood greatbow"
+msgid_plural "blackwood greatbows"
+msgstr[0] "grand arc en bois d'ébène"
+msgstr[1] "grands arcs en bois d'ébène"
 
 #: data/json/items/ranged/atlatl.data.lua
 msgid "steel tipped atlatl spear"
@@ -53850,6 +53922,12 @@ msgstr[1] "fauteuils roulants pliés"
 #: data/json/items/tool/unfoldable.data.lua
 msgid "A folded Wheelchair."
 msgstr "Un fauteuil roulant plié."
+
+#: data/json/items/tool/unfoldable.data.lua data/json/vehicles/boats.data.lua
+msgid "inflatable boat"
+msgid_plural "inflatable boats"
+msgstr[0] "bateau gonflable"
+msgstr[1] "bateaux gonflables"
 
 #: data/json/items/tool/unfoldable.data.lua
 msgid "This rubber rowboat (with oars included) is deflated for storage.  Activate it with an air pump in your inventory to inflate and launch it."
