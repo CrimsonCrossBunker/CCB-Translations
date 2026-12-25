@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:37\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:23\n"
 "Last-Translator: None\n"
 "Language-Team: Russian\n"
 "Language: ru\n"
@@ -27,6 +27,7 @@ msgstr "Затхлый золотой свет заливает мир, а ре�
 #: data/mods/Magiclysm/Spells/stormshaper.data.lua
 #: data/mods/Magiclysm/monster_attacks.data.lua
 #: data/mods/MindOverMatter/monsters/monsters_spells.data.lua
+#: data/mods/Xedra_Evolved/mutations/paraclesians/sylph_mutation_spells.data.lua
 #: data/mods/aftershock_exoplanet/spells/spells.data.lua
 msgid "a crackle"
 msgstr "потрескивание"
@@ -152,6 +153,7 @@ msgstr "Эта стена раскладывается в мозаику, ког
 #: data/mods/Sky_Island/map_tiles.lua
 #: data/mods/Xedra_Evolved/mapgen/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "open air"
 msgstr "открытое пространство"
 
@@ -2012,10 +2014,6 @@ msgstr "Металлическая тарелка на ножках для бе�
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A metal bucket with holes, in which you can safely start a fire.  It's too small to fit any fuel item larger than some splintered wood."
 msgstr "Металлическое ведро с дырочками, в котором можно безопасно разжечь огонь.  Оно слишком мало, чтобы вместить какое-либо топливо размером больше, чем щепки."
-
-#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
-msgid "hobo stove"
-msgstr "печь бродяги"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A small improvised wood stove, made from a metal can.  It's too small to fit any fuel much larger than splintered wood."
@@ -3916,6 +3914,14 @@ msgstr "Деревянный паллет с грузом и разорванн�
 msgid "An imposing kiln produced by the Exodii, used to produce their ceramic armor."
 msgstr "Внушительная печь, изготовленная Экзоди, используется для производства их керамических доспехов."
 
+#: data/json/furniture_and_terrain/furniture-storage.data.lua
+msgid "map board"
+msgstr "доска с картой"
+
+#: data/json/furniture_and_terrain/furniture-storage.data.lua
+msgid "A secure metal board with a locked glass panel used to display a map."
+msgstr "Металлическая пластина с запертой стеклянной панелью для показа карты."
+
 #: data/json/furniture_and_terrain/furniture-surfaces.data.lua
 msgid "counter"
 msgstr "прилавок"
@@ -5211,14 +5217,6 @@ msgid "A wall of tangled roots blocks the path here, you'd have destroy it to ge
 msgstr "Стена из запутанных корней преграждает путь сюда, вам придется разрушить её, чтобы пройти."
 
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
-#: data/json/furniture_and_terrain/terrain-fungal.data.lua
-#: data/mods/Magiclysm/furniture_and_terrain/furniture.data.lua
-#: data/mods/XedraWood/furniture_and_terrain/furniture_plants.data.lua
-#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture-plants.data.lua
-msgid "smash"
-msgstr "разбито"
-
-#: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "composting midden"
 msgstr "компостная яма"
 
@@ -5269,6 +5267,14 @@ msgstr "Большой и мощный генератор, окрашенный 
 #: data/json/furniture_and_terrain/furniture_generators.data.lua
 msgid "Big and powerful, yet portable generator."
 msgstr "Большой и мощный, но всё ещё портативный генератор."
+
+#: data/json/furniture_and_terrain/furniture_military.data.lua
+msgid "M224 mortar"
+msgstr "миномёт M224"
+
+#: data/json/furniture_and_terrain/furniture_military.data.lua
+msgid "Deployed and ready to be used 60 mm mortar.  You are lucky you don't need to scavenge actual firing tables, as they are clipped tightly to the mortar itself.  However you can use it only for indirect fire, with a substantial precision loss."
+msgstr "Развёрнутый и готовый к использованию 60-мм миномёт.  Вам повезло, что вам не нужно искать расчётные таблицы для стрельбы, так как они плотно прикреплены к самому миномёту.  Однако вы можете использовать его только для непрямой стрельбы, с существенной потерей точности."
 
 #: data/json/furniture_and_terrain/furniture_misc.data.lua
 msgid "ATM"
@@ -6840,6 +6846,7 @@ msgstr "Поломанная деревянная дверь с частично
 
 #: data/json/furniture_and_terrain/terrain-doors.data.lua
 #: data/mods/Isolation-Protocol/Map/furniture-terrain/terrain.data.lua
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/terrain_habitat_doors.data.lua
 msgid "closed metal door"
 msgstr "закрытая металлическая дверь"
 
@@ -8168,6 +8175,7 @@ msgid "A large area mulched with shredded rubber.  It's a softer place to land t
 msgstr "Большой участок поверзности, покрытый измельченной резиной.  Сюда более мягко приземляться, чем в обычную грязь."
 
 #: data/json/furniture_and_terrain/terrain-floors-outdoors.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 #: data/mods/innawood/furniture_and_terrain/terrain-floors-outdoors.data.lua
 msgid "pavement"
 msgstr "асфальт"
@@ -15421,6 +15429,7 @@ msgstr "<npcname> уклоняется от удара %1$s!"
 #: data/mods/Magiclysm/monsters/orcs.data.lua
 #: data/mods/XedraWood/monsters/undead.data.lua
 #: data/mods/Xedra_Evolved/monster_special_attacks/monster_special_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "%1$s hits your %2$s without penetrating your armor."
 msgstr "%1$s бьёт вас в %2$s, но не пробивает броню."
 
@@ -15432,6 +15441,7 @@ msgstr "%1$s бьёт вас в %2$s, но не пробивает броню."
 #: data/mods/Magiclysm/monsters/orcs.data.lua
 #: data/mods/XedraWood/monsters/undead.data.lua
 #: data/mods/Xedra_Evolved/monster_special_attacks/monster_special_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "%1$s hits <npcname>'s %2$s without penetrating their armor."
 msgstr "%1$s бьёт <npcname> в %2$s, но не пробивает броню."
 
@@ -15779,11 +15789,15 @@ msgid "%1$s bites <npcname>'s %2$s and latches on tightly!"
 msgstr "%1$s кусает <npcname> и намертво впивается в %2$s!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
 msgid "%1$s tries to bite you, but you dodge!"
 msgstr "%1$s пытается укусить вас, но вы уворачиваетесь!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/json/monsters/nether.data.lua
 #: data/mods/Xedra_Evolved/monster_special_attacks/monster_special_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
 msgid "%1$s tries to bite <npcname>, but they dodge!"
 msgstr "<npcname> уклоняется от укуса %1$s!"
 
@@ -16150,29 +16164,35 @@ msgid "%s slashes at <npcname>, but they duck!"
 msgstr "<npcname> успешно пригибается от выпада %s!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "%1$s takes a powerful swing at your %2$s, pulverizing it!"
 msgstr "%1$s замахивается и наносит сильный удар, раздробляя вам %2$s!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "%1$s takes a powerful swing at <npcname>!"
 msgstr "%1$s замахивается и наносит сильный удар по <npcname>!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 #, lua-format
 msgid "%s takes a swing at you, but it's blunted by your armor."
 msgstr "%s наносит вам сильный удар, но он полностью поглощается бронёй!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 #, lua-format
 msgid "%s takes a swing at <npcname>, but they appear unharmed."
 msgstr "%s наносит по <npcname> сильный удар, но он полностью поглощается бронёй!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 #, lua-format
 msgid "%s takes a powerful swing at you, but you dodge it!"
 msgstr "%s сильно замахивается, но вы уклоняетесь!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 #, lua-format
 msgid "%s takes a powerful swing at <npcname>, who dodges it!"
 msgstr "<npcname> уклоняется от мощного замаха %s!"
@@ -16615,11 +16635,13 @@ msgid "%1$s touches <npcname>'s %2$s and unleashes a massive burst of electricit
 msgstr "%1$s хватает <npcname> за %2$s и выпускает мощный электрический разряд!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s tries to touch you, but you dodge!"
 msgstr "%1$s пытается коснуться вас, но вы уворачиваетесь!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s tries to touch <npcname>, but they dodge!"
 msgstr "<npcname> уклоняется от касания %1$s!"
@@ -16648,6 +16670,14 @@ msgstr "Луч лабиринтного разрушения"
 #: data/json/monster_special_attacks/netherum_labyrinth.data.lua
 msgid "Destruction ray for turret in labyrinthine structures."
 msgstr "Разрушительный луч для турелей в лабиринтных сооружениях."
+
+#: data/json/monster_special_attacks/netherum_labyrinth.data.lua
+msgid "Nether Phase Goo"
+msgstr "Потусторонняя фазовая слизь"
+
+#: data/json/monster_special_attacks/netherum_labyrinth.data.lua
+msgid "Phase Goo effect in labyrinthine structures."
+msgstr "Эффект фазовой слизи в лабиринтных сооружениях."
 
 #: data/json/monster_special_attacks/spells.data.lua
 msgid "a loud tearing!"
@@ -22477,6 +22507,10 @@ msgstr[1] "чешуйницы-переростка"
 msgstr[2] "чешуйниц-переростков"
 msgstr[3] "чешуйницы-переростки"
 
+#: data/json/monsters/insect_spider.data.lua
+msgid "An oversized mutated silverfish the size of a small dog."
+msgstr "Переросшая мутировавшая чешуйница размером с небольшую собаку."
+
 #: data/json/monsters/jabberwock.data.lua
 msgid "fleshy shambler"
 msgid_plural "fleshy shamblers"
@@ -22577,6 +22611,10 @@ msgstr "Маленький дрон-квадрокоптер, на нём вид
 #: data/json/monsters/lab_security_drones.data.lua
 msgid "Remain still.  Scanning for authorization."
 msgstr "Оставайтесь на месте.  Сканирование для авторизации."
+
+#: data/json/monsters/lab_security_drones.data.lua
+msgid "the drone scans for your ID badge."
+msgstr "дрон сканирует ваш пропуск."
 
 #: data/json/monsters/lab_security_drones.data.lua
 msgid "OM security drone"
@@ -24879,6 +24917,30 @@ msgid "The distortion fades as the %s crumbles."
 msgstr "Искажение исчезает по мере того, как %s крошится."
 
 #: data/json/monsters/nether.data.lua
+msgid "hanging maw"
+msgid_plural "hanging maws"
+msgstr[0] "висящая пасть"
+msgstr[1] "висящие пасти"
+msgstr[2] "висящих пастей"
+msgstr[3] "висящие пасти"
+
+#: data/json/monsters/nether.data.lua
+msgid "An explosion of glistening fangs, itself a small fragment of a greater horror."
+msgstr "Взрыв из сияющих клыков, сам являющийся крошечным осколком куда большего ужаса."
+
+#: data/json/monsters/nether.data.lua
+msgid "hanging limb"
+msgid_plural "hanging limbs"
+msgstr[0] "висящая конечность"
+msgstr[1] "висящие конечности"
+msgstr[2] "висящих конечностей"
+msgstr[3] "висящие конечности"
+
+#: data/json/monsters/nether.data.lua
+msgid "Strands of shadow snap from their ordained positions, briefly reaching out before recoiling back into the darkness."
+msgstr "Пряди тени со щелчком срываются с положенных им мест, на миг протягиваясь вперёд, лишь чтобы тотчас отпрянуть обратно во тьму."
+
+#: data/json/monsters/nether.data.lua
 msgid "weaver juvenile"
 msgid_plural "weaver juveniles"
 msgstr[0] "юный пустотный паучок"
@@ -25176,6 +25238,117 @@ msgstr[3] "скрученные тела"
 #: data/json/monsters/nether.data.lua
 msgid "A human body, but with its limbs, neck, and hair impossibly twisted.  It clambers around swiftly, making awful screeching sounds."
 msgstr "Человеческое тело, но с невероятно перекрученными конечностями, шеей и волосами.  Быстро карабкается, издавая визгливые звуки."
+
+#: data/json/monsters/nether.data.lua
+msgid "star vampire"
+msgid_plural "star vampires"
+msgstr[0] "звёздный вампир"
+msgstr[1] "звёздных вампира"
+msgstr[2] "звёздных вампиров"
+msgstr[3] "звёздные вампиры"
+
+#: data/json/monsters/nether.data.lua
+msgid "Originally invisible, you can now see the myriad thin tentacles tipped with gnashing maws that make up this creature.  The small central body is dominated by an enormous fanged mouth from which emerges a near-constant high-pitched tittering."
+msgstr "Первоначально невидимый, теперь вы можете видеть мириады тонких щупалец со скрежещущими пастями на концах, из которых состоит это существо.  В маленьком центральном теле преобладает огромная клыкастая пасть, из которой вырывается почти непрерывное пронзительное хихиканье."
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s bites your %2$s with its fang-filled maw!"
+msgstr "%1$s кусает клыкастой пастью вас в %2$s!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to bite your %2$s, but can't penetrate your armor."
+msgstr "%1$s пытается укусить вас в %2$s, но не может пробить броню!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s bites <npcname>'s %2$s with its fang-filled maw!"
+msgstr "%1$s кусает клыкастой пастью <npcname> в %2$s!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to bite <npcname>'s %2$s, but can't penetrate their armor."
+msgstr "%1$s пытается укусить <npcname> в %2$s, но не может пробить броню!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s fastens onto your %2$s and greedily drinks your blood!"
+msgstr "%1$s присасывается к вам в %2$s и жадно пьёт вашу кровь!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto you, but you dodge!"
+msgstr "%1$s пытается присосаться к вам, но вы уклоняетесь!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto your %2$s, but can't penetrate your armor."
+msgstr "%1$s пытается присосаться к вам в %2$s, но не может пробить броню!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s fastens onto <npcname>'s %2$s and greedily drinks their blood!"
+msgstr "%1$s присасывается к <npcname> в %2$s и жадно пьёт кровь!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto you <npcname>, but they dodge!"
+msgstr "<npcname> уклоняется от кровососа %1$s!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto <npcname>'s %2$s, but can't penetrate their armor."
+msgstr "%1$s пытается присосаться к <npcname> в %2$s, но не может пробить броню!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto <npcname>, but they dodge!"
+msgstr "<npcname> уклоняется от кровососа %1$s!"
+
+#: data/json/monsters/nether.data.lua
+msgid "Originally invisible, you can now see the thick coiling tentacles tipped with rather flat maws that make up this creature.  The small central body is dominated by an enormous mouth from which emerges a near-constant high-pitched tittering."
+msgstr "Первоначально невидимый, теперь вы можете увидеть толстые извивающиеся щупальца с довольно плоскими пастями на концах, из которых состоит это существо.  В маленьком центральном теле преобладает огромная пасть, из которой вырывается почти непрерывное пронзительное хихиканье."
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s bites your %2$s with its maw!"
+msgstr "%1$s кусает вас в %2$s своей челюстью!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s bites <npcname>'s %2$s with its maw!"
+msgstr "%1$s кусает <npcname> в %2$s своей челюстью!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s clutches onto your %2$s and starts sucking up your blood!"
+msgstr "%1$s впивается вам в %2$s и начинает высасывать кровь!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s tries to clutch onto you, but you dodge!"
+msgstr "%1$s пытается вцепиться в вас, но вы уклоняетесь!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s tries to clutch onto your %2$s, but can't penetrate your armor."
+msgstr "%1$s пытается вцепиться вам в %2$s, но не может пробить броню!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s clutches onto <npcname>'s %2$s and starts sucking up their blood!"
+msgstr "%1$s впивается в %2$s <npcname> и начинает высасывать кровь!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s tries to clutch onto you <npcname>, but they dodge!"
+msgstr "<npcname> уклоняется от челюстей %1$s!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s tries to clutch onto <npcname>'s %2$s, but can't penetrate their armor."
+msgstr "%1$s пытается вцепиться в %2$s <npcname>, но не может пробить броню!"
+
+#: data/json/monsters/nether.data.lua
+msgid "A huge, slimy worm-like creature.  Its pale, flattened head drips an oily mucus as it breaches the ground, searching for prey.  Its pinkish mouth opens and closes, revealing long fangs glistening with ropey strands of saliva, which leave smoldering stains wherever they drip."
+msgstr "Огромное, склизкое, похожее на червя существо.  С его бледной, приплюснутой головы капает маслянистая слизь, когда оно прорывается сквозь землю в поисках добычи.  Его розоватая пасть открывается и закрывается, обнажая длинные клыки, блестящие от вязких нитей слюны, оставляющих тлеющие пятна везде, куда она капает."
+
+#: data/json/monsters/nether.data.lua
+msgid "The yugg launches a viscous barb!"
+msgstr "Югг стреляет вязким шипом!"
 
 #: data/json/monsters/nether.data.lua
 msgid "vortex"
@@ -25703,6 +25876,18 @@ msgid "A writhing mass of strange flesh and something that oddly resembles tenta
 msgstr "Извивающаяся масса странной плоти и чего-то, странно напоминающего щупальца.  С каждой минутой она становится всё бледнее."
 
 #: data/json/monsters/nether.data.lua
+msgid "waterbed skulker"
+msgid_plural "waterbed skulkers"
+msgstr[0] "донный омутник"
+msgstr[1] "донных омутника"
+msgstr[2] "донных омутников"
+msgstr[3] "донные омутники"
+
+#: data/json/monsters/nether.data.lua
+msgid "Pink and translucent, with all of its otherworldly organs visible through its skin, this meter-high conical creature creeps along the seabed with its stubby, furry legs.  It retracts some sort of barbed filaments into an orifice at its rear as it aims at potential prey."
+msgstr "Коническое существо около метра длиной, розовое и полупрозрачное, его неземные органы видны через кожу.  Оно пробирается вдоль морского дна на коротких пушистых ногах.  Оно сжимает какие-то втянутые колючие жгутики в отверстии на спине, нацеливаясь на потенциальную добычу."
+
+#: data/json/monsters/nether.data.lua
 msgid "glowing mass of strings"
 msgid_plural "glowing masses of strings"
 msgstr[0] "светящаяся масса нитей"
@@ -25735,6 +25920,30 @@ msgstr "Масса бесчисленных, сияющих ореолов, ка
 #, lua-format
 msgid "The %s implodes upon itself with a deafening crack!"
 msgstr "%s схлопывается сам в себя с оглушительным треском!"
+
+#: data/json/monsters/nether.data.lua
+msgid "dish-head"
+msgid_plural "dish-heads"
+msgstr[0] "тарелкоголовый"
+msgstr[1] "тарелкоголовых"
+msgstr[2] "тарелкоголовых"
+msgstr[3] "тарелкоголовые"
+
+#: data/json/monsters/nether.data.lua
+msgid "This creature would look almost like a small human, except for its proportions.  Its emaciated body sits below a massive, bloated head.  In place of a face is a deep divot, almost like a satellite dish - surrounding it is a thin line of razor sharp, fang-like teeth.  When stopped, it stands eerily still.  When it moves, it takes several small measured steps at a time, rotating slowly to scan its surroundings, as if it were performing a practiced dance."
+msgstr "Это существо выглядело бы почти как маленький человек, если бы не его пропорции.  Его истощённое тело венчает огромная, раздутая голова.  Вместо лица — глубокая впадина, почти как спутниковая тарелка, окружённая тонким рядом острых как бритва, похожих на клыки зубов.  Оно замирает зловеще неподвижно.  Когда же движется, то делает несколько маленьких размеренных шажков, медленно поворачиваясь, чтобы сканировать окружение, будто исполняя заученный танец."
+
+#: data/json/monsters/nether.data.lua
+msgid "amigara horror"
+msgid_plural "amigara horrors"
+msgstr[0] "ужас амигары"
+msgstr[1] "ужаса амигары"
+msgstr[2] "ужасов амигары"
+msgstr[3] "ужасы амигары"
+
+#: data/json/monsters/nether.data.lua
+msgid "A hellish, vaguely humanoid horror, two stories tall.  Its face is grotesquely stretched out, its limbs deformed to unrecognizable outgrowths."
+msgstr "Адский ужас ростом с двухэтажный дом, отдалённо похожий на человека.  Его лицо гротескно вытянуто, а конечности деформированы до неузнаваемых отростков."
 
 #: data/json/monsters/nether_animal.data.lua
 msgid "iridescent cat"
@@ -27638,6 +27847,25 @@ msgstr[2] "клинокорон Иеракс"
 msgstr[3] "клинокороны Иеракс"
 
 #: data/json/monsters/yrax.data.lua
+msgid "Manipulator arrays seamlessly protract from asymmetric facets, their testing spaces undisturbed by the forces affixing it to the sky."
+msgstr "Массивы манипуляторов плавно выдвигаются из асимметричных граней, их рабочие пространства не нарушаются силами, удерживающими его в воздухе."
+
+#: data/json/monsters/yrax.data.lua
+#, lua-format
+msgid "The %s abruptly falls to the ground!"
+msgstr "%s резко падает на землю!"
+
+#: data/json/monsters/yrax.data.lua
+#, lua-format
+msgid "Shards of gleaming alloy detach from the %s's surface!"
+msgstr "Осколки блестящего сплава отделяются от поверхности %s!"
+
+#: data/json/monsters/yrax.data.lua
+#, lua-format
+msgid "The %s unfolds into an alien robot!"
+msgstr "%s раскладывается в инопланетного робота!"
+
+#: data/json/monsters/yrax.data.lua
 msgid "Yrax apeirohedron"
 msgid_plural "Yrax apeirohedra"
 msgstr[0] "апейроэдр Иеракс"
@@ -27671,6 +27899,38 @@ msgstr "Металлическое лезвие в форме воздушног
 #, lua-format
 msgid "A bolt of electricity arcs from %s!"
 msgstr "Электрический разряд вылетает из %s!"
+
+#: data/json/monsters/yrax.data.lua
+msgid "Yrax quadraphract"
+msgid_plural "Yrax quadraphracts"
+msgstr[0] "квадрафракт Иеракс"
+msgstr[1] "квадрафракта Иеракс"
+msgstr[2] "квадрафрактов Иеракс"
+msgstr[3] "квадрафракты Иеракс"
+
+#: data/json/monsters/yrax.data.lua
+msgid "A gleaming, burnished gold, four legged structure the size of a small vehicle, but much taller; this looks vaguely robotic, but too smooth and perfect to fit in this world.  Its legs are smooth faceted figures, with no visible joints, and hold its gem-like body aloft with an eery, sculpted grace.  At the peak of the gem-body is a deep, goblet-shaped crown that slowly swivels about, pointing at nothing in specific.  Though nothing about its appearance is familiar to you, it nevertheless strikes you with a mixture of awe and dread."
+msgstr "Блестящая четырёхногая конструкция из полированного золота, размером с небольшой автомобиль, но намного выше; смутно напоминает робота, но слишком гладкая и идеальная для этого мира.  Его ноги представляют собой гладкие гранёные фигуры без видимых суставов, которые держат похожее на драгоценный камень тело с жуткой скульптурной грацией.  На вершине тела находится глубокая корона в форме кубка, которая медленно вращается, не указывая ни на что конкретное.  Хотя в его внешнем виде вам ничего не знакомо, он тем не менее вызывает у вас смесь благоговения и страха."
+
+#: data/json/monsters/yrax.data.lua
+msgid "reality seems to warp around the quadraphract's crown as it fires."
+msgstr "реальность, кажется, искажается вокруг короны квадрафракта, когда он стреляет."
+
+#: data/json/monsters/yrax.data.lua
+msgid "a deep thrumming sound."
+msgstr "глубокий гудящий звук."
+
+#: data/json/monsters/yrax.data.lua
+msgid "quadraphract leg"
+msgid_plural "quadraphract legs"
+msgstr[0] "нога квадрафракта"
+msgstr[1] "ноги квадрафракта"
+msgstr[2] "ног квадрафракта"
+msgstr[3] "ноги квадрафракта"
+
+#: data/json/monsters/yrax.data.lua
+msgid "A morphing lune of burnished gold attached to the greater structure.  Seemingly jointless it moves with a fluid grace, allowing the quadraphract to glide aboveground with a speed and agility that belies its size."
+msgstr "Изменяющийся полумесяц из полированного золота, прикреплённый к большей конструкции.  На первый взгляд лишённый суставов, он движется с плавной грацией, позволяя квадрафракту скользить над землёй со скоростью и ловкостью, которые не соответствуют его размерам."
 
 #: data/json/monsters/zanimal_upgrade.data.lua
 msgid "skeletal dog"
@@ -28159,6 +28419,21 @@ msgstr[3] "зомби-олени"
 #: data/json/monsters/zed-animal.data.lua
 msgid "Once a majestic caribou, this undead creature barely resembles Santa's helpful reindeer and seems to only be interested in human flesh."
 msgstr "Когда-то величественный карибу, эта нежить мало похожа на услужливого северного оленя Санты и, похоже, интересуется только человеческой плотью."
+
+#: data/json/monsters/zed-classic.data.lua
+#: data/json/monsters/zed_dormant.data.lua
+#: data/mods/classic_zombies/monsters/zombies.data.lua
+#: data/mods/dda/snippets_tarot_butchery_farewells.lua
+msgid "zombie"
+msgid_plural "zombies"
+msgstr[0] "зомби"
+msgstr[1] "зомби"
+msgstr[2] "зомби"
+msgstr[3] "зомби"
+
+#: data/json/monsters/zed-classic.data.lua
+msgid "A human body, swaying as it moves, an unstoppable rage visible in its oily black eyes."
+msgstr "Человеческое тело, качающееся при ходьбе.  Чёрные блестящие глаза полны неудержимой ярости."
 
 #: data/json/monsters/zed-classic.data.lua
 msgid "scarred zombie"
@@ -29110,16 +29385,6 @@ msgid "A twisted visage of the human body decked in bone from head to toe.  Its 
 msgstr "Извращённый облик человеческого тела, покрытого костями с головы до ног.  Его расплывчатая форма напоминает какого-то настольного монстра, он ходит и наблюдает за вашими действиями с холодным и расчётливым видом."
 
 #: data/json/monsters/zed_dormant.data.lua
-#: data/mods/classic_zombies/monsters/zombies.data.lua
-#: data/mods/dda/snippets_tarot_butchery_farewells.lua
-msgid "zombie"
-msgid_plural "zombies"
-msgstr[0] "зомби"
-msgstr[1] "зомби"
-msgstr[2] "зомби"
-msgstr[3] "зомби"
-
-#: data/json/monsters/zed_dormant.data.lua
 msgid "a zombie moaning!"
 msgstr "стон зомби!"
 
@@ -29333,6 +29598,18 @@ msgstr[3] "ржавые кулачники"
 msgid "This brute of a zombie is covered in rusted metal detritus.  Chunks of metal smashed through its arms have deformed them into hammers."
 msgstr "Зомби-громила, покрытый ржавым металлическим мусором.  Куски металла, пробившие его руки, деформировали их в подобие кувалд."
 
+#: data/json/monsters/zed_ferrous.data.lua
+msgid "rust urchin"
+msgid_plural "rust urchins"
+msgstr[0] "ржавый ёж"
+msgstr[1] "ржавых ежа"
+msgstr[2] "ржавых ежей"
+msgstr[3] "ржавые ежи"
+
+#: data/json/monsters/zed_ferrous.data.lua
+msgid "A spiked horror of a zombie covered in long, rusty spikes.  A walking tetanus infection waiting to happen."
+msgstr "Колючий оживший кошмар, покрытый длинными, ржавыми шипами.  Ходячая эпидемия столбняка, ждущая своего часа."
+
 #: data/json/monsters/zed_fusion.data.lua
 msgid "crawler"
 msgid_plural "crawlers"
@@ -29376,6 +29653,23 @@ msgstr[3] "пожиратели-гекатонхейры"
 #: data/json/monsters/zed_fusion.data.lua
 msgid "Zombified human bodies fused together into a colossus, with a multitude of heads and limbs sticking out of its bloated body ready to break free.  Dozens of arms grab at anything nearby and pull it apart once within the grip of multiple hands."
 msgstr "Зомбифицированные человеческие тела, слившиеся в колосса — из его раздутого тела торчит множество голов и конечностей, готовых вырваться на свободу.  Десятки рук хватают всё вокруг и разрывают на части, стоит жертве оказаться в их хватке."
+
+#: data/json/monsters/zed_fusion.data.lua
+msgid "daitya devourer"
+msgid_plural "daitya devourers"
+msgstr[0] "пожиратель-дайтья"
+msgstr[1] "пожирателя-дайтьи"
+msgstr[2] "пожирателей-дайтей"
+msgstr[3] "пожиратели-дайтьи"
+
+#: data/json/monsters/zed_fusion.data.lua
+msgid "This devourer type zombie is made from a mass of human and animal parts assembled by a katamari god or other thoughtless creator being.  When paused it seems as though small versions of this gigantic monstrous abomination strain to birth themselves from its bulk, while other limbs push the straining masses back inside.  Every so often you see one climb free and take a few steps away from the creature before getting snatched back inside."
+msgstr "Этот зомби типа «пожиратель» состоит из массы человеческих и звериных частей тела, собранных воедино неким богом-катамари или другим бездумным существом-создателем.  Когда он замирает, кажется, будто уменьшенные копии этого гигантского чудовищного отродья пытаются выбраться из его туши, а другие конечности заталкивают их обратно.  Время от времени одной из копий удаётся вырваться на свободу и сделать несколько шагов, прежде чем её утянет обратно внутрь."
+
+#: data/json/monsters/zed_fusion.data.lua
+#, lua-format
+msgid "An orifice on the side of %s swells and splits open, and a gore-smeared smaller version of this abomination hurls itself free!"
+msgstr "Отверстие на боку %s вздувается и раскрывается, и окровавленная уменьшенная версия этого отродья вырывается на свободу!"
 
 #: data/json/monsters/zed_fusion.data.lua
 msgid "daitya clone"
@@ -29485,6 +29779,23 @@ msgstr "Огромная гора сросшихся тел и мутирова�
 msgid "A great lump of mutated flesh.  It resembles the innards of some gigantic creature, and is covered in a grid of diminutive veins."
 msgstr "Огромный кусок мутировавшей плоти.  Это внутренности какого-то гигантского существа, покрытые сеткой крошечных сосудов."
 
+#: data/json/monsters/zed_fusion.data.lua
+msgid "dissoluted devourer"
+msgid_plural "dissoluted devourers"
+msgstr[0] "растворённый пожиратель"
+msgstr[1] "растворённых пожирателя"
+msgstr[2] "растворённых пожирателей"
+msgstr[3] "растворённые пожиратели"
+
+#: data/json/monsters/zed_fusion.data.lua
+msgid "Human bodies fused together into a colossus, with heads and limbs sticking out of its bloated body.  The nature of the thing makes it difficult to estimate how close it is to dying, and its capabilities might change if it manages to assimilate more zombies into itself."
+msgstr "Человеческие тела, слившиеся в одну огромную массу с головами и конечностями, вылезающими из раздутого тела.  Сложно определить, насколько близко оно к смерти и как могут измениться его способности, если оно сольётся с ещё большим числом зомби."
+
+#: data/json/monsters/zed_fusion.data.lua
+#, lua-format
+msgid "A bubo on the side of %s swells and bursts, and gore-smeared winged beasts hurl themselves into the air!"
+msgstr "На боку %s вздувается и лопается пузырь, и оттуда взмывают в воздух окровавленные крылатые твари!"
+
 #: data/json/monsters/zed_lab.data.lua
 #: data/mods/MindOverMatter/monsters/zombies.data.lua
 msgid "zombie scientist"
@@ -29534,6 +29845,18 @@ msgstr "То, что осталось от исследователя, поте�
 #: data/json/monsters/zed_lab.data.lua
 msgid "The shrike shifts and disappears amidst an electric surge!"
 msgstr "Сорокопут сдвигается и исчезает во вспышке электричества!"
+
+#: data/json/monsters/zed_lab.data.lua
+msgid "zombie security guard"
+msgid_plural "zombie security guards"
+msgstr[0] "зомби-охранник"
+msgstr[1] "зомби-охранника"
+msgstr[2] "зомби-охранников"
+msgstr[3] "зомби-охранники"
+
+#: data/json/monsters/zed_lab.data.lua
+msgid "A shambling human corpse wearing a gray uniform and a bulletproof vest with \"SECURITY\" emblazoned across the front.  It looks like this guard was quite physically fit before its death; it moves quickly and powerfully, albeit clumsily."
+msgstr "Шатающийся человеческий труп в серой униформе и бронежилете с надписью «ОХРАНА».  Похоже, при жизни этот охранник был довольно сильным; он движется быстро и мощно, хотя немного неуклюже."
 
 #: data/json/monsters/zed_misc.data.lua
 msgid "slavering biter"
@@ -29613,6 +29936,18 @@ msgid "Somehow, this brute hides in the dark like some kind of boogeyman.  Very 
 msgstr "Каким-то образом этот громила умудряется прятаться в темноте, словно какой-то бугимен.  Очень ловок для своих размеров."
 
 #: data/json/monsters/zed_misc.data.lua
+msgid "zombie brute"
+msgid_plural "zombie brutes"
+msgstr[0] "зомби-амбал"
+msgstr[1] "зомби-амбала"
+msgstr[2] "зомби-амбалов"
+msgstr[3] "зомби-амбалы"
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "This zombie's entire body bulges with distended muscles and swollen, festering wounds."
+msgstr "Всё тело этого зомби бугрится раздутыми мышцами и опухшими гнойными ранами."
+
+#: data/json/monsters/zed_misc.data.lua
 msgid "zombie prowler"
 msgid_plural "zombie prowlers"
 msgstr[0] "зомби-бродяга"
@@ -29673,6 +30008,18 @@ msgid "This zombie's hollow black eyes survey its surroundings as it stretches a
 msgstr "Чёрные провалы глазниц обозревают окрестности, пока зомби растягивается и сгибается в такие положения, которые его прошлое тело в жизни бы не вынесло.  Единственной твёрдой вещью в этом гибком теле с чёрными венами кажется ряд острых чёрных зубов.  У вас ощущение, что всё, что в нём осталось человеческого — это кожа, которую этот зомби носит как костюм."
 
 #: data/json/monsters/zed_misc.data.lua
+msgid "relentless hulk"
+msgid_plural "relentless hulks"
+msgstr[0] "неостановимый халк"
+msgstr[1] "неостановимых халка"
+msgstr[2] "неостановимых халков"
+msgstr[3] "неостановимые халки"
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "A hulking zombie swollen to the size of six men.  Its inky black eyes are locked on you.  No matter how far you run, it always seems to find you."
+msgstr "Громадный зомби размером с шесть человек.  Его чернильно-чёрные глаза смотрят на вас, не отрываясь.  Независимо от того, как далеко вы убежите, он всегда вас найдёт."
+
+#: data/json/monsters/zed_misc.data.lua
 msgid "zombie hunter"
 msgid_plural "zombie hunters"
 msgstr[0] "зомби-охотник"
@@ -29695,6 +30042,18 @@ msgstr[3] "зомби-кусачи"
 #: data/json/monsters/zed_misc.data.lua
 msgid "With a crocodile-like snout and rows of protruding teeth, this swimwear-clad zombie lurks in the water."
 msgstr "С мордой, как у крокодила, и рядами торчащих зубов, этот одетый в плавательный костюм зомби скрывается в воде."
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "zombie hulk"
+msgid_plural "zombie hulks"
+msgstr[0] "зомби-халк"
+msgstr[1] "зомби-халка"
+msgstr[2] "зомби-халков"
+msgstr[3] "зомби-халки"
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "A human corpse swollen to the size of six men, with arms as wide as trash cans."
+msgstr "Труп, раздутый до размеров шести человек, с руками шириной с мусорный бак."
 
 #: data/json/monsters/zed_misc.data.lua
 msgid "zombie master"
@@ -30393,6 +30752,18 @@ msgstr[3] "опытные зомби-выживальщики"
 msgid "This zombie once was a survivor like you, and a pretty good one at that.  Unfortunately they didn't make it, despite the custom-made, heavy armor pieces they wear and the gear that they are still lugging around."
 msgstr "Этот зомби когда-то был выжившим, как и вы, и довольно умелым.  К сожалению, он всё же погиб, несмотря на тяжёлую самодельную броню и снаряжение, которое он всё ещё таскает на себе."
 
+#: data/json/monsters/zed_survivor.data.lua
+msgid "survivor zombie"
+msgid_plural "survivor zombies"
+msgstr[0] "зомби-выживальщик"
+msgstr[1] "зомби-выживальщика"
+msgstr[2] "зомби-выживальщиков"
+msgstr[3] "зомби-выживальщики"
+
+#: data/json/monsters/zed_survivor.data.lua
+msgid "Still wearing the tattered remnants of improvised armor and weaponry, it is plain to see that this zombie was once a survivor like you."
+msgstr "Этот зомби носит рваные остатки самодельной брони и оружия, похоже, он когда-то был таким же выжившим, как и вы."
+
 #: data/json/monsters/zed_tentacle.data.lua
 msgid "lashing zombie"
 msgid_plural "lashing zombies"
@@ -31001,6 +31372,7 @@ msgstr "потустороннее изъеденное поле"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain.data.lua
 #: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "city building"
 msgstr "городское здание"
 
@@ -31056,6 +31428,7 @@ msgstr "маленький маяк"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "island"
 msgstr "остров"
 
@@ -31129,6 +31502,7 @@ msgstr "подвал охотничьего домика"
 #: data/json/overmap/overmap_terrain/overmap_terrain_special.data.lua
 #: data/mods/Magiclysm/worldgen/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "forest"
 msgstr "лес"
 
@@ -31315,6 +31689,7 @@ msgstr "разбившийся авиалайнер"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "wreckage"
 msgstr "крушение"
 
@@ -31444,6 +31819,7 @@ msgstr "коттедж гончара"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_agricultural.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "farm field"
 msgstr "пашня"
 
@@ -32858,6 +33234,7 @@ msgstr "крыша дома"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_hardcoded.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "swamp"
 msgstr "болото"
 
@@ -33011,6 +33388,12 @@ msgstr "крыша входа в шахту"
 #: data/mods/alt_map_key/overmap_terrain.data.lua
 msgid "mine shaft"
 msgstr "ствол шахты"
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_industrial.data.lua
+#: data/json/overmap/overmap_terrain/overmap_terrain_microlab.data.lua
+#: data/mods/alt_map_key/overmap_terrain.data.lua
+msgid "subway station?"
+msgstr "станция метро?"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_industrial.data.lua
 #: data/mods/Magiclysm/worldgen/overmap_terrain.data.lua
@@ -33232,11 +33615,6 @@ msgstr "крыша строения ми-го"
 #: data/mods/alt_map_key/overmap_terrain.data.lua
 msgid "science lab"
 msgstr "научная лаборатория"
-
-#: data/json/overmap/overmap_terrain/overmap_terrain_microlab.data.lua
-#: data/mods/alt_map_key/overmap_terrain.data.lua
-msgid "subway station?"
-msgstr "станция метро?"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_microlab.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
@@ -34112,6 +34490,7 @@ msgstr "лабиринт из живой изгороди"
 #: data/json/overmap/overmap_terrain/overmap_terrain_retirement_community.data.lua
 #: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "basement"
 msgstr "подвал"
 
@@ -36265,10 +36644,6 @@ msgstr "электрический гидроцикл"
 #: data/json/vehicles/boats.data.lua
 msgid "raft"
 msgstr "плот"
-
-#: data/json/vehicles/boats.data.lua
-msgid "inflatable boat"
-msgstr "надувная лодка"
 
 #: data/json/vehicles/boats.data.lua
 msgid "motor boat"

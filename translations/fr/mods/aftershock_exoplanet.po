@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:38\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:24\n"
 "Last-Translator: None\n"
 "Language-Team: French\n"
 "Language: fr\n"
@@ -35,11 +35,6 @@ msgstr "Oui.  Parlons de quelque chose d'autre."
 #: data/mods/aftershock_exoplanet/items/mutagen.data.lua
 msgid "An extremely rare mutagen cocktail, it seeks to cure what's deep inside."
 msgstr "Un cocktail mutagène extrêmement rare, il cherche à guérir ce qui se trouve au plus profond de soi."
-
-#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
-#: data/mods/aftershock_exoplanet/npcs/Salvor_Market/salvor_fabricator_talk.data.lua
-msgid "Nevermind"
-msgstr "Laissez tomber"
 
 #: data/mods/MindOverMatter/contemplation_recipes/clairsentient_practice.lua
 #: data/mods/MindOverMatter/contemplation_recipes/psychic_knacks.lua
@@ -136,6 +131,11 @@ msgstr "contemplation: privation sensorielle"
 
 #: data/mods/MindOverMatter/damage_types.lua
 #: data/mods/aftershock_exoplanet/damage_types.lua
+msgid "Your mind reels!"
+msgstr "Votre esprit vacille!"
+
+#: data/mods/MindOverMatter/damage_types.lua
+#: data/mods/aftershock_exoplanet/damage_types.lua
 msgctxt "damage_type"
 msgid "telekinetic"
 msgstr "télékinétique"
@@ -148,6 +148,7 @@ msgstr "télépathique"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 #: data/mods/aftershock_exoplanet/psi_shared_effects.lua
 msgid "Telepathic Shield"
@@ -210,6 +211,7 @@ msgid "Your mind is reeling."
 msgstr "Votre esprit vacille."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 msgid "Premonition"
 msgstr "Prémonition"
@@ -236,6 +238,7 @@ msgid "Intuitive Artistry"
 msgstr "L'art intuitif"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 msgid "Spark Sight"
 msgstr "Vision Électrique"
@@ -261,6 +264,7 @@ msgid "The tingling on your skin fades."
 msgstr "Le picotement effleurant votre peau disparait."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 msgid "Hacking Interface"
 msgstr "Interface de Hackage"
@@ -271,6 +275,7 @@ msgid "You can no longer manipulate the circuitry of nearby devices."
 msgstr "Vous n'êtes plus capable de manipuler les circuits des appareils dans les environs."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 msgid "Electron Overflow"
 msgstr "Surcharge d'Électrons"
@@ -341,6 +346,31 @@ msgstr[1] "[Ψ]interfaces de hackage"
 msgid "You can hack nearby devices."
 msgstr "Vous pouvez hacker les appareils environnants."
 
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You open your senses to the flow of current."
+msgstr "Vous ouvrez vos sens au flot des électrons."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "Your concentration breaks!"
+msgstr "Votre concentration est brisée!"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "You hurl your target."
+msgstr "Vous projetez votre cible."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You reach out with your powers, looking for nearby minds."
+msgstr "Vous étendez vos pouvoirs à la recherche de consciences dans les environs."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You begin shielding your thoughts."
+msgstr "Vous commencez à protéger vos pensées."
+
 #: data/mods/MindOverMatter/nested_recipes.lua
 #: data/mods/aftershock_exoplanet/nested_recipes.lua
 msgid "contemplation: electrokinesis"
@@ -370,6 +400,83 @@ msgstr "contemplation: télépathie"
 #: data/mods/aftershock_exoplanet/nested_recipes.lua
 msgid "Recipes related to practicing telepathy."
 msgstr "Toutes les recettes concernant l'entraînement à la télépathie."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Intuitive Artisan (C)"
+msgstr "[Ψ]Artisanat Intuitif (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Marksman's Eye (C)"
+msgstr "[Ψ]Œil d'Aigle (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Premonition (C)"
+msgstr "[Ψ]Prémonition (C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "[Ψ]Hacking Interface (C)"
+msgstr "[Ψ]Interface de Hackage (C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "[Ψ]Electron Overflow (C)"
+msgstr "[Ψ]Surcharge d'Électrons (C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid ""
+"Open your senses to the flow of electricity, revealing nearby electrical creatures or robots.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Ouvrez vos sens au flot des électrons, révélant tout robot ou créature électrique dans les environs.\n"
+"\n"
+"Ce pouvoir est <color_yellow>maintenu par votre concentration</color> et <color_red>pourrait cesser de faire effet</color> si <color_yellow>celle-ci est interrompue</color>."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "[Ψ]Momentum Alteration (C)"
+msgstr "[Ψ]Altération de Momentum (C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "[Ψ]Wave of Force"
+msgstr "[Ψ]Vague de Force"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "[Ψ]Force Shove"
+msgstr "[Ψ]Bourrade Kinétique"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "[Ψ]Far Hand"
+msgstr "[Ψ]Manipulation Distante"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "[Ψ]Telepathic Shield (C)"
+msgstr "[Ψ]Bouclier Télépathique (C)"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "[Ψ]Sense Minds (C)"
+msgstr "[Ψ]Percevoir Consciences (C)"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid ""
+"You can use your powers to detect the tell-tale hum of a living, sapient mind, no matter how strange or alien it may be.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Vous pouvez utiliser vos pouvoirs pour distinguer la trace caractéristique d'une conscience intelligente possédée par un être vivant, peu importe son étrangeté.\n"
+"\n"
+"Ce pouvoir est <color_yellow>maintenu par votre concentration</color> et <color_red>pourrait cesser de faire effet</color> si <color_yellow>celle-ci est interrompue</color>."
 
 #: data/mods/MindOverMatter/recipes/proficiencies.data.lua
 #: data/mods/aftershock_exoplanet/player/proficiencies.data.lua
@@ -950,6 +1057,10 @@ msgstr "perçant toxique"
 #: data/mods/aftershock_exoplanet/damage_types.lua
 msgid "toxic ballistic"
 msgstr "balistique toxique"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "It's your birthday.  But everyone has given you these hideous metal and plastic objects."
+msgstr "C'est votre anniversaire, mais pour une raison quelconque tout le monde ne vous donne que des objets en métal et en plastique hideux."
 
 #: data/mods/aftershock_exoplanet/effects.lua
 msgid "Mastodon Mutation"
@@ -2665,6 +2776,18 @@ msgstr "Un bolero blanc nacre accentué par du fil d'or.  Un classique de la col
 msgid "Spawn Riemann Shield"
 msgstr "Invoquer Bouclier Riemann"
 
+#: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
+msgid "Riemann shell"
+msgid_plural "Riemann shells"
+msgstr[0] "coquille Riemann"
+msgstr[1] "coquilles Riemann"
+
+#: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
+msgid "SHD-1k Riemann Shield Generator"
+msgid_plural "SHD-1k Riemann Shield Generators"
+msgstr[0] "Générateur de Bouclier Riemann SHD-1k"
+msgstr[1] "Générateurs de Bouclier Riemann SHD-1k"
+
 #: data/mods/aftershock_exoplanet/items/armor/exosuit/exosuit_ammo.data.lua
 msgid "mining rod"
 msgstr "tige minière"
@@ -3747,6 +3870,12 @@ msgid_plural "suit batteries"
 msgstr[0] "batterie de combinaison"
 msgstr[1] "batteries de combinaison"
 
+#: data/mods/aftershock_exoplanet/items/cast_spell_items.data.lua
+msgid "translocator"
+msgid_plural "translocators"
+msgstr[0] "translocateur"
+msgstr[1] "translocateurs"
+
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
 msgid "Archeotech Grav Chute CBM"
 msgid_plural "Archeotech Grav Chute CBMs"
@@ -3754,6 +3883,7 @@ msgstr[0] "MBC - Parachute Gravitationnel Archéotech "
 msgstr[1] "MBCs - Parachute Gravitationnel Archéotech "
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid "Bioweapon Thermal Conduits"
 msgid_plural "Bioweapon Thermal Conduits"
 msgstr[0] "Conduits Thermiques de Bio-arme"
@@ -4184,6 +4314,12 @@ msgstr[1] "crèmes xtreme pour la rétention de chaleur"
 #: data/mods/aftershock_exoplanet/items/ethereal.data.lua
 msgid "The last word in cold snap protection designed to give short term protection in the event of a suit breach in vacuum."
 msgstr "Le dernier rempart contre le froid, conçu pour offrir une protection à court terme en cas de rupture de la combinaison dans le vide spatial."
+
+#: data/mods/aftershock_exoplanet/items/frankenstein_items.data.lua
+msgid "inactive Frankenstein"
+msgid_plural "inactive Frankensteins"
+msgstr[0] "frankenstein désactivé"
+msgstr[1] "frankensteins désactivés"
 
 #: data/mods/aftershock_exoplanet/items/furniture.data.lua
 msgid "diamond press on a stand"
@@ -4650,6 +4786,18 @@ msgid_plural "mastodon mutagen"
 msgstr[0] "mutagène mastodonte"
 msgstr[1] "mutagène mastodonte"
 
+#: data/mods/aftershock_exoplanet/items/nanofab_templates.data.lua
+msgid "Wraitheon production chip"
+msgid_plural "Wraitheon production chips"
+msgstr[0] "puce de production Wraitheon"
+msgstr[1] "puces de production Wraitheon"
+
+#: data/mods/aftershock_exoplanet/items/nanofab_templates.data.lua
+msgid "bioprinter chip"
+msgid_plural "bioprinter chips"
+msgstr[0] "puce d'imprimante biologique"
+msgstr[1] "puces d'imprimante biologique"
+
 #: data/mods/aftershock_exoplanet/items/seed.data.lua
 msgid "pineapple roots"
 msgid_plural "pineapple roots"
@@ -4725,12 +4873,112 @@ msgid "These gloves are designed for handling organisms that live in extremely c
 msgstr "Ces gants sont conçus pour manipuler des organismes vivant à des températures extrêmement froides. Ils peuvent également être utilisés pour geler vos ennemis à mort."
 
 #: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "Aztlani bow"
+msgid_plural "Aztlani bows"
+msgstr[0] "arc atzlan"
+msgstr[1] "arcs atzlans"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "You connect the bow to your UPS."
+msgstr "Vous connectez votre arc à l'ondulateur."
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "You disconnect the UPS."
+msgstr "Vous déconnectez l'ondulateur."
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "salvage bow"
+msgid_plural "salvage bows"
+msgstr[0] "arc de récupération"
+msgstr[1] "arcs de récupération"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
 msgid "salvage crossbow"
 msgstr "arbalète de récupération"
 
 #: data/mods/aftershock_exoplanet/items/weapons.data.lua
 msgid "A crossbow constructed of readily available materials, and quickly and cheaply put together.  While it isn't very pretty, it gets the job done, and its drawing mechanism is motorized allowing quick reloading."
 msgstr "Un arbalète fabriquée à partir de matériaux de récupération ayant été assemblée rapidement et sans trop de frais. Pas vraiment belle, mais accomplit son boulot adéquatement et son mécanisme de tirage motorisé permet de la recharger assez rapidement."
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Speed Injection System"
+msgstr "Système d'Injection (Vitesse)"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Pain Suppression Injection System"
+msgstr "Système d'Injection (Antidouleur)"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Strength Injection System"
+msgstr "Système d'Injection (Force)"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "HawkingCorps Mark I Shield"
+msgstr "Bouclier HawkingCorps Mark I"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "HawkingCorps Mark V Shield"
+msgstr "Bouclier HawkingCorps Mark V"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Kinetic Annulment System"
+msgstr "Système d'Annulation Cinétique"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "You set off the devices alarm!"
+msgstr "Vous déclenchez l'alarme de l'appareil!"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "Alarm Bleeping"
+msgstr "Bip d'Alarme"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "The device shocks you!"
+msgstr "L'appareil vous choque!"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "Select a Hacking tool"
+msgstr "Sélectionnez outil de hackage"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_shields.lua
+msgid "You start using the rocket pack to boost your running speed."
+msgstr "Vous commencez à utiliser le jetpack pour booster votre vitesse de course."
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "As you stop concentrating, your mind clears a bit.  It's easier to think now."
+msgstr "Vous arrêtez de vous concentrer et la brume inondant votre cerveau commence à se dissiper, vous permettant de penser un peu plus clairement."
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "As you unleash your powers, your head begins to throb."
+msgstr "Vous déchainez vos pouvoirs et votre crâne commence à pulser douloureusement."
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "As you unleash your powers, you feel enervated."
+msgstr "Vous déchaînez vos pouvoirs et vous vous sentez soudainement énervé."
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "As you unleash your powers, blood drips from your nose."
+msgstr "Vous déchainez vos pouvoirs, et du sang goutte de votre nez."
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "Your head is swimming.  You can no longer maintain your powers!"
+msgstr "Votre cerveau nage complètement. Vous n'arrivez plus à maintenir vos pouvoirs!"
+
+#: data/mods/aftershock_exoplanet/logic/missions_encounters.lua
+msgid "The computer shuts down for a final time."
+msgstr "L'ordinateur s'éteint pour sa dernière fois."
+
+#: data/mods/aftershock_exoplanet/logic/missions_encounters.lua
+msgid "Data salvaged from the drive has been copied to your inventory."
+msgstr "Les données récupérées ont été transférées dans votre inventaire."
+
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You now have the ability to hack into nearby electronics."
+msgstr "Vous possédez maintenant la capacité de hacker les appareils électroniques environnants."
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "Select Destination:"
+msgstr "Sélectionnez la Destination:"
 
 #: data/mods/aftershock_exoplanet/maps/furniture.data.lua
 msgid "escape pod seat"
@@ -4852,6 +5100,10 @@ msgstr "générateur atomique de secours"
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat_machinery.data.lua
 msgid "An imposing brick of circuitry inlaid tubing adorned with a single console.  It might still half-work, even after all this time."
 msgstr "Une imposante brique de circuits incrustés de tubes, ornée d'une seule console. Elle pourrait encore fonctionner à moitié, même après tout ce temps."
+
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat_machinery.data.lua
+msgid "cryogenic storage unit"
+msgstr "unité de stockage cryogénique"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_spaceship.data.lua
 msgid "hydraulic cylinder"
@@ -5303,11 +5555,6 @@ msgstr "verger PrepNet"
 #: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
 msgid "crashed escape pod"
 msgstr "capsule de sauvetage crashée"
-
-#: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
-#: data/mods/alt_map_key/overmap_terrain.data.lua
-msgid "warehouse"
-msgstr "entrepôt"
 
 #: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
 msgid "waste storage"
@@ -6004,6 +6251,16 @@ msgstr[1] "Limiers MoxPhore"
 #: data/mods/aftershock_exoplanet/mutation_categories.lua
 msgid "Strange memories of another world overwhelm you…  they fade, but not before you change your genetic structure to suit them."
 msgstr "D'étranges souvenirs d'une autre monde vous envahissent.. puis s'évanouissent, mais pas avant d'avoir changé de structure génétique pour y correspondre."
+
+#: data/mods/aftershock_exoplanet/mutation_categories.lua
+msgctxt "memorial_female"
+msgid "Went extinct."
+msgstr "Extinction."
+
+#: data/mods/aftershock_exoplanet/mutation_categories.lua
+msgctxt "memorial_male"
+msgid "Went extinct."
+msgstr "Extinction."
 
 #: data/mods/aftershock_exoplanet/mutations/esper.data.lua
 msgid "Esper Legacy"
@@ -8517,6 +8774,40 @@ msgstr "Leurre Holographique"
 msgid "Holographic Flash"
 msgstr "Flash Holographique"
 
+#: data/mods/aftershock_exoplanet/spells/psionics/classless.data.lua
+msgid "You stop concentrating."
+msgstr "Vous arrêtez de vous concentrer."
+
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "[Ψ]Electrical Discharge"
+msgstr "[Ψ]Décharge Électrique"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid ""
+"Generate power for UPS compatible devices on your person.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Générez une charge électrique pour tout appareil compatible avec un ondulateur présent sur votre personne.\n"
+"\n"
+"Ce pouvoir est <color_yellow>maintenu par votre concentration</color> et <color_red>pourrait cesser de faire effet</color> si <color_yellow>celle-ci est interrompue</color>."
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Forewarned (C)"
+msgstr "[Ψ]Averti⋅e (C)"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Prescient Evasion (C)"
+msgstr "[Ψ]Esquive Presciente (C)"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Martial Trance (C)"
+msgstr "[Ψ]Transe Martiale (C)"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "[Ψ]Telepathic Suggestion (C)"
+msgstr "[Ψ]Suggestion Télépathique (C)"
+
 #: data/mods/aftershock_exoplanet/start_locations.data.lua
 msgid "Robot Dispatch Center"
 msgstr "Centrale Robotique"
@@ -8524,6 +8815,36 @@ msgstr "Centrale Robotique"
 #: data/mods/aftershock_exoplanet/start_locations.data.lua
 msgid "Exploring a tunnel"
 msgstr "En train d'explorer un tunnel"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "crashed ship visited"
+msgid_plural "crashed ships visited"
+msgstr[0] "crash de vaisseau visité"
+msgstr[1] "crash de vaisseau visités"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "ruin visited"
+msgid_plural "ruins visited"
+msgstr[0] "ruine visitée"
+msgstr[1] "ruines visitées"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "moxie killed"
+msgid_plural "moxies killed"
+msgstr[0] "moxie tué"
+msgstr[1] "moxies tués"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "uplift killed"
+msgid_plural "uplifts killed"
+msgstr[0] "sophonte tué"
+msgstr[1] "sophontes tués"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "biomachine killed"
+msgid_plural "biomachines killed"
+msgstr[0] "biomachine tuée"
+msgstr[1] "biomachines tuées"
 
 #: data/mods/aftershock_exoplanet/terrain_transforms.lua
 msgid "The doors unlock."

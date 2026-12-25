@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-25 05:29\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:24\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -15,6 +15,20 @@ msgstr ""
 "X-Crowdin-Language: zh-CN\n"
 "X-Crowdin-File: /sources/core/items.pot\n"
 "X-Crowdin-File-ID: 14\n"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/med.data.lua
+msgid "cocaine"
+msgid_plural "cocaine"
+msgstr[0] "可卡因"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/seed.data.lua
+msgid "cannabis"
+msgstr "大麻"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/med.data.lua
+msgid "diazepam"
+msgid_plural "diazepam"
+msgstr[0] "地西泮"
 
 #: data/json/furniture_and_terrain/appliances.data.lua
 #: data/json/furniture_and_terrain/furniture-tools.data.lua
@@ -987,6 +1001,7 @@ msgstr "点燃"
 
 #: data/json/item_actions.data.lua data/json/items/gunmod/stock.data.lua
 #: data/json/items/gunmod/underbarrel.data.lua
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
 msgid "Unfold"
 msgstr "展开"
 
@@ -1366,9 +1381,62 @@ msgid_plural "mixed smokeless gunpowder"
 msgstr[0] "混合无烟型火药"
 
 #: data/json/items/ammo.data.lua
+msgid "Firearm-quality gunpowder, mixed without concern for composition, burn rate, or shape, making it thoroughly useless for reloading ammunition.  It has been slightly ground to make its properties more uniform."
+msgstr "将各种枪用规格火药，在完全不考虑成分、燃烧速率、火药形状的情况下进行混合。基本无法再用于弹药复装；有进行稍稍碾碎处理，使其性质更加统一。"
+
+#: data/json/items/ammo.data.lua
 msgid "oxidizer powder"
 msgid_plural "oxidizer powder"
 msgstr[0] "氧化剂粉"
+
+#: data/json/items/ammo.data.lua
+msgid "Volatile powdered chemical oxidizer."
+msgstr "粉末状的不稳定化学氧化剂。"
+
+#: data/json/items/ammo.data.lua
+msgid "shotgun primer"
+msgid_plural "shotgun primers"
+msgstr[0] "底火（霰弹）"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a shotgun shell."
+msgstr "一颗霰弹使用的底火。"
+
+#: data/json/items/ammo.data.lua
+msgid "small pistol primer"
+msgid_plural "small pistol primers"
+msgstr[0] "底火（小口径手枪弹）"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a small-caliber pistol round."
+msgstr "一颗小口径手枪弹使用的底火。"
+
+#: data/json/items/ammo.data.lua
+msgid "large pistol primer"
+msgid_plural "large pistol primers"
+msgstr[0] "底火（大口径手枪弹）"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a large-caliber pistol round."
+msgstr "一颗大口径手枪弹使用的底火。"
+
+#: data/json/items/ammo.data.lua
+msgid "small rifle primer"
+msgid_plural "small rifle primers"
+msgstr[0] "底火（小口径步枪弹）"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a small-caliber rifle round."
+msgstr "一颗小口径步枪弹使用的底火。"
+
+#: data/json/items/ammo.data.lua
+msgid "large rifle primer"
+msgid_plural "large rifle primers"
+msgstr[0] "底火（大口径步枪弹）"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a large-caliber rifle round."
+msgstr "一颗大口径步枪弹使用的底火。"
 
 #: data/json/items/ammo.data.lua data/mods/dda/ammunition_types.lua
 msgid "charcoal"
@@ -1449,6 +1517,7 @@ msgid "Potassium superoxide powder, used as oxygen regenerating agent in rebreat
 msgstr "超氧化钾粉末，用于在呼吸器中再生氧气，请勿让其靠近任何水体。"
 
 #: data/json/items/ammo.data.lua data/json/items/magazine/filter.data.lua
+#: data/mods/Migrated_Core/core_json_flags.lua
 #: data/mods/dda/ammunition_types.lua data/mods/dda/flags/world_and_ui.lua
 msgid "filter mask cartridge"
 msgstr "过滤面罩滤芯"
@@ -1567,9 +1636,17 @@ msgid_plural "RPG dice"
 msgstr[0] "RPG 骰子"
 
 #: data/json/items/ammo.data.lua
+msgid "A plastic die used to play various role-playing games."
+msgstr "一个用来玩各类桌游的塑料骰子。"
+
+#: data/json/items/ammo.data.lua
 msgid "metal RPG die"
 msgid_plural "metal RPG dice"
 msgstr[0] "金属 RPG 骰子"
+
+#: data/json/items/ammo.data.lua
+msgid "A metal die used to play various role-playing games."
+msgstr "一个用来玩各类桌游的金属骰子。"
 
 #: data/json/items/ammo.data.lua data/mods/dda/ammunition_types.lua
 msgid "glowstick juice"
@@ -1649,6 +1726,10 @@ msgstr "一罐用于气枪的圆锥形小弹丸，一般用于狩猎小型动物
 msgid "match"
 msgid_plural "matches"
 msgstr[0] "火柴"
+
+#: data/json/items/ammo.data.lua
+msgid "A small stick with a red part at the end.  Strike it against a matchbook to light it."
+msgstr "一根红头小木棍。在火柴盒上划一下可以点燃它。"
 
 #: data/json/items/ammo/10mm.data.lua
 msgid "10mm Auto FMJ"
@@ -4322,10 +4403,75 @@ msgstr "信号弹"
 msgid "A heavy plastic cartridge made for use in flare guns.  It appears to be a modified 12 gauge shotgun shell."
 msgstr "一个沉重的塑料信号弹。似乎是由12号口径霰弹改造而成。"
 
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready Molotov cocktail"
+msgid_plural "sling-ready Molotov cocktails"
+msgstr[0] "投石杖用燃烧瓶"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the Molotov cocktail!"
+msgstr "你点燃了燃烧瓶。"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "Light rag"
+msgstr "点燃布条"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready grenade"
+msgid_plural "sling-ready grenades"
+msgstr[0] "投石杖用手雷"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "You snap the retaining fuse on the grenade."
+msgstr "你拔掉了手雷的插销。"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready small homemade grenade"
+msgid_plural "sling-ready small homemade grenades"
+msgstr[0] "投石杖用小型自制手雷"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "An improvised explosive device cobbled together from spare parts and modified with a retaining fuse for use in a staff sling.  To throw this item without a sling, use it to snap the fuse and activate the grenade.  You will then have 5 seconds before it explodes; throwing it would be a good idea."
+msgstr "一个用各种零件拼凑成的自制手雷，用延时引信改装，随时可以使用弹弓发射。没有弹弓时，激活此物品以点燃引信，之后你有五秒钟的时间将它投掷出去。"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "You light the retaining fuse on the improvised grenade.  Throw it before it blows in your face!"
+msgstr "你点燃了自制手雷的引信。赶在它在你的脸上炸开之前扔出去！"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "Light fuse"
+msgstr "点燃"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready homemade grenade"
+msgid_plural "sling-ready homemade grenades"
+msgstr[0] "投石杖用自制手雷"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready military explosive small homemade grenade"
+msgid_plural "sling-ready military explosive small homemade grenades"
+msgstr[0] "投石杖用军用炸药小型自制手雷"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "An improvised explosive device cobbled together from parts and modified with a retaining fuse for use in a staff sling.  To throw this item without a sling, use it to snap the fuse and activate the grenade.  You will then have some amount of time before it explodes; throwing it would be a good idea."
+msgstr "一个用各种零件拼凑成的自制手雷，用延时引信改装，随时可以使用弹弓发射。没有弹弓时，激活此物品以点燃引信，之后你有一小段的时间将它投掷出去。"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready military explosive homemade grenade"
+msgid_plural "sling-ready military explosive homemade grenades"
+msgstr[0] "投石杖用军用炸药自制手雷"
+
 #: data/json/items/ammo/weldgas.data.lua
 msgid "oxyacetylene"
 msgid_plural "oxyacetylene"
 msgstr[0] "氧乙炔"
+
+#: data/json/items/ammo/weldgas.data.lua
+msgid "Pressurized, dangerous acetylene gas.  Can be used for welding or cutting with a torch."
+msgstr "危险的加压乙炔气，可以用于焊接或焊柜切割。"
 
 #: data/json/items/appliances/atlas_hvac.data.lua
 #: data/json/vehicleparts/atlas_hvac.data.lua
@@ -6221,6 +6367,7 @@ msgid "You turn the climate control on."
 msgstr "你打开了恒温装置。"
 
 #: data/json/items/armor/bespoke_armor/custom_bodysuits.data.lua
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
 #: data/json/items/armor/suits_protection.data.lua
 msgid "Your internal reservoir is empty."
 msgstr "你的连体水袋是空的。"
@@ -6529,6 +6676,46 @@ msgid "nomad harness"
 msgid_plural "nomad harnesses"
 msgstr[0] "游牧携行具"
 
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "A custom-built lightweight set of weight distributing pouches over your entire body.  Its cunningly placed and stabilized pockets can store a remarkable amount of useful stuff without getting in the way or sacrificing balance.  Has a flashlight mounted on the shoulder and an internal reservoir for water purification in the field, both exclusively powered by your internal bionic energy."
+msgstr "一套轻便的自制全身背负系统。其巧妙设置的耐用口袋可以储存大量有用的东西，而不会显得累赘或是牺牲平衡性。肩上安装了一个由身体供电的手电筒，还有一个用于野外净水的集成蓄水袋。两者都完全由你的生化插件能量供能。"
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "Liquid storage compartment."
+msgstr "水袋"
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "Archaic holster."
+msgstr "老式枪套"
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "You turn the shoulder mounted flashlight on."
+msgstr "你打开了肩部的手电筒。"
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "armored backpack"
+msgid_plural "armored backpacks"
+msgstr[0] "装甲背包"
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "A medium backpack armored with leather and fabric to make it resistant to being torn up by zombies.  Bulkier, but sturdier."
+msgstr "一个中型背包，采用皮革与织物复合装甲，可抵御丧尸撕扯。更笨重，但更为坚固。"
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+#: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
+msgid "Attached with a carabiner or strap."
+msgstr "安在登山扣带上"
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "armored rucksack"
+msgid_plural "armored rucksacks"
+msgstr[0] "装甲旅行背包"
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "A large rucksack armored with leather and fabric to make it resistant to being torn up by zombies.  Bulkier, but sturdier."
+msgstr "一个大型旅行背包，采用皮革与织物复合装甲，可抵御丧尸撕扯。更笨重，但更为坚固。"
+
 #: data/json/items/armor/bespoke_armor/custom_underwear.data.lua
 msgid "nomad bodyglove"
 msgstr "游牧紧身衣"
@@ -6541,6 +6728,10 @@ msgstr "一套十分简单但薄而透气的贴身面料制成的紧身衣，保
 msgid "nomad bodymesh"
 msgid_plural "nomad bodymeshes"
 msgstr[0] "强化游牧紧身衣"
+
+#: data/json/items/armor/bespoke_armor/custom_underwear.data.lua
+msgid "A simple, thin, skintight layer of breathable fabric that protects your skin.  It has integrated feet and precisely placed rubberized pads to protect critical points from impact and abrasion, and has been reinforced with a loose mesh of advanced polymer threads."
+msgstr "一套十分简单但薄而透气的贴身面料制成的紧身衣，保护你的皮肤。它内置脚套和精确放置的橡胶垫，以保护要害免受伤害和电击，并且用一层松散的高级聚合物纤维网加固过了。"
 
 #: data/json/items/armor/bespoke_armor/cuttingroom.data.lua
 msgid "survivor fireboots (pair)"
@@ -7460,6 +7651,7 @@ msgstr[0] "长筒袜（红色）（一对）"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored red."
 msgstr "它是红色的。"
 
@@ -7489,6 +7681,7 @@ msgstr[0] "长筒袜（黄色）（一对）"
 #: data/json/items/armor/boots.data.lua
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored yellow."
 msgstr "它是黄色的。"
 
@@ -7501,6 +7694,7 @@ msgstr[0] "长筒袜（绿色）（一对）"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored green."
 msgstr "它是绿色的。"
 
@@ -7522,6 +7716,7 @@ msgstr[0] "长筒袜（蓝色）（一对）"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored blue."
 msgstr "它是蓝色的。"
 
@@ -7600,6 +7795,7 @@ msgstr[0] "长筒袜（粉色）（一对）"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored pink."
 msgstr "它是可爱的粉色。"
 
@@ -9967,6 +10163,19 @@ msgid "distorted air"
 msgid_plural "distorted air"
 msgstr[0] "扭曲空气"
 
+#: data/json/items/armor/cloaks.data.lua
+msgid "The empty air around you vibrates faintly."
+msgstr "你周围的空气在微微颤动。"
+
+#: data/json/items/armor/cloaks.data.lua
+msgid "weak energy shield"
+msgid_plural "weak energy shields"
+msgstr[0] "弱能量护盾"
+
+#: data/json/items/armor/cloaks.data.lua
+msgid "A weak energy shield that protects against ballistic damage."
+msgstr "一个能够阻挡子弹的弱能量护盾。"
+
 #: data/json/items/armor/coats.data.lua
 msgid "turnout coat"
 msgstr "消防外套"
@@ -11094,6 +11303,65 @@ msgstr "穆斯林长袍"
 msgid "A loose-fitting, full-length outer garment generally worn over clothing by Muslim women."
 msgstr "穆斯林妇女通常穿在衣服外面的一种宽松的长外衣。"
 
+#: data/json/items/armor/coats.data.lua
+msgid "shell jacket"
+msgid_plural "shell jackets"
+msgstr[0] "无衬夹克"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A lightweight waterproof shell jacket designed to block wind and rain.  It has deep pockets and provides a moderate amount of warmth."
+msgstr "一款轻便的防水外套，专为阻挡风雨而设计。它配有深口袋，并能提供适度的保暖效果。"
+
+#: data/json/items/armor/coats.data.lua
+msgid "jean jacket"
+msgid_plural "jean jackets"
+msgstr[0] "牛仔夹克"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim."
+msgstr "一件用牛仔布制成的夹克。"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim.  This one is haphazardly covered with patches featuring metal band logos."
+msgstr "一件用牛仔布制成的夹克。这件上面草草绣着一块带有重金属乐队标志的补丁。"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim, dyed black."
+msgstr "一件由牛仔布制成并染成黑色的夹克。"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A denim jacket ornamented with yellow filament patterns."
+msgstr "一件装饰有黄色丝线图案的牛仔夹克。"
+
+#: data/json/items/armor/coats.data.lua
+msgid "An old denim jacket.  It has wears in several places and has lost its blue color, but its overall integrity is preserved."
+msgstr "一件旧牛仔夹克。它在多处有磨损，蓝色已褪去，但整体结构完好无损。"
+
+#: data/json/items/armor/coats.data.lua
+msgid "jean vest"
+msgid_plural "jean vests"
+msgstr[0] "牛仔背心"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim."
+msgstr "一件由牛仔布制成的背心。"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim.  This one is haphazardly covered with patches featuring metal band logos."
+msgstr "一件由牛仔布制成的背心，上面随意贴满了金属乐队标志的补丁。"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim, dyed black."
+msgstr "一件由牛仔布制成并染成黑色的背心。"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A stone washed blue vest made from denim."
+msgstr "一件由牛仔布制成的石洗蓝色背心。"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim.  Its armholes have filament and torn fabric sticking out, as if someone just ripped the sleeves off."
+msgstr "一件由牛仔布制成的背心，其袖孔处伸出纤维及撕裂的布料，仿佛是有人刚将其袖子粗暴扯下一般。"
+
 #: data/json/items/armor/combat_exoskeleton.data.lua
 msgid "Compartment for a tool battery."
 msgstr "工具电池的储存箱。"
@@ -11460,6 +11728,10 @@ msgid_plural "plates of scarred flesh"
 msgstr[0] "血肉甲壳板（伤痕累累）"
 
 #: data/json/items/armor/exotic.data.lua
+msgid "A chunk of otherworldly flesh that seems to have been forced into the shape of a ballistic plate with a slightly concave profile.  There is no armor left on this plate, just a mass of writhing alien flesh oozing in pain.  However, it looks like it is slowly growing back."
+msgstr "一块来自异界的血肉，看起来被整形成防弹装甲板的模样，稍稍有些弧度。装甲板上以及完全没有甲壳了，只剩下一大团不断抽搐着渗出黏液的异界血肉。然而它看起来正在慢慢恢复。"
+
+#: data/json/items/armor/exotic.data.lua
 msgid "second skin"
 msgid_plural "second skins"
 msgstr[0] "第二皮肤"
@@ -11477,6 +11749,8 @@ msgstr "护喉嗡嗡作响，液体被吸了回去。"
 #: data/mods/aftershock_exoplanet/inherited_items/items/weapons.lua
 #: data/mods/aftershock_exoplanet/items/armor/exosuit/exosuit_modules.data.lua
 #: data/mods/aftershock_exoplanet/items/armor/jetpacks.data.lua
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+#: data/mods/aftershock_exoplanet/logic/items.lua
 msgid "Deactivate"
 msgstr "关闭"
 
@@ -18474,6 +18748,141 @@ msgid "An expensive silver toe ring."
 msgstr "一个十分昂贵的银脚环。"
 
 #: data/json/items/armor/jewelry.data.lua
+msgid "handgun-cartridge necklace"
+msgid_plural "handgun-cartridge necklaces"
+msgstr[0] "手枪弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant."
+msgstr "一件造型简约但做工相当粗糙的大灾变后的首饰：用手枪弹或其他类似弹药中取出的完整弹壳，串在一段绳子、草绳或麻绳上，组成了一个自制吊坠。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant.  The shell's neck has been daintily drilled through with two tiny holes on opposite sides, through which the cord has been fed and tied off to form a poor man's excuse for a chain, and from where the cartridge hangs, dimpled primer-down."
+msgstr "一件造型简约但做工相当粗糙的大灾变后的首饰：用手枪弹或其他类似弹药中取出的完整弹壳，串在一段绳子、草绳或麻绳上，组成了一个自制吊坠。在弹壳颈部相对的两侧被精巧地钻了两个小洞，绳子从孔中穿过后绑紧，作为丐版项链，挂着的弹壳底部，有个击发过的子弹底火。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant.  The dimpled section of the shell's primer has been punched out, and a second hole has been drilled through the casing's side just shy of the base, with the ballistic accoutrement hanging from a section of tied-off cord that has been threaded through both entry points."
+msgstr "一件造型简约但做工相当粗糙的大灾变后的首饰：用手枪弹或其他类似弹药中取出的完整弹壳，串在一段绳子、草绳或麻绳上，组成了一个自制吊坠。弹壳底火的凹陷部分已经被打通，第二个孔钻在弹壳侧面，紧挨着基座，弹壳整体挂在一段绑住的绳子上，绳子穿过了两个孔。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant.  The shell's throat has been twisted closed by a set of pliers, creating a spiraled taper where the neck would be, while a hole has been drilled on opposite hemispheres of the pendant's sides, through which a length of string has been threaded.  The cord's loose ends have been wrapped several times around the casing before being tied off, forming a sort of little bullet cocoon."
+msgstr "一件造型简约但做工相当粗糙的大灾变后的首饰：用手枪弹或其他类似弹药中取出的完整弹壳，串在一段绳子、草绳或麻绳上，组成了一个自制吊坠。弹壳喉部被钳子拧紧，在颈部形成一个螺旋锥，而在吊坠两侧的相反半球上各钻了一个洞，一段绳子从中穿过。绳子在外壳上缠了好几圈之后才被系紧，像个小小的子弹茧壳。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "light rifle-cartridge necklace"
+msgid_plural "light rifle-cartridge necklaces"
+msgstr[0] "轻步枪弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "revolver-cartridge necklace"
+msgid_plural "revolver-cartridge necklaces"
+msgstr[0] "左轮弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "automatic-cartridge necklace"
+msgid_plural "automatic-cartridge necklaces"
+msgstr[0] "自动步枪弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "magnum-cartridge necklace"
+msgid_plural "magnum-cartridge necklaces"
+msgstr[0] "马格南弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "rifle-cartridge necklace"
+msgid_plural "rifle-cartridge necklaces"
+msgstr[0] "步枪弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace."
+msgstr "这款首饰相当粗陋，显然在预算有限的情况下拼凑而成，是所谓的后灾变时代的“珠宝”——实际上不过是一枚未经打磨的步枪弹壳，被穿在一条绳索、细线或麻线上，形成了一条吊坠项链。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace.  The cartridge's neck has been carefully drilled through, leaving behind a tiny hole on either side of the shell's throat through which the cord has been fed and tied off, forming a pedestrian facsimile of a chain from where the round hangs, primer-down."
+msgstr "这款首饰相当粗陋，显然在预算有限的情况下拼凑而成，是所谓的后灾变时代的“珠宝”——实际上不过是一枚未经打磨的步枪弹壳，被穿在一条绳索、细线或麻线上，形成了一条吊坠项链。弹壳颈部经过精心钻孔，子弹壳口两侧各留下一个小洞，绳索从中穿过并系紧，形成了一个简陋的链条状结构，使弹丸得以悬挂，底火朝下。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace.  The primer's indented portion has been drilled away, with a second hole situated in the casing's side just shy of the base and a length of tied-off cordage looping through both entry points to form a makeshift chain for the apparel."
+msgstr "这款首饰相当粗陋，显然是在预算有限的情况下拼凑而成，算是所谓的后灾变时代“珠宝”——实际上不过是一枚未经打磨的步枪弹壳，被穿在一条绳索、细线或麻线上，形成了一条吊坠项链。底火凹陷部分已被钻掉，弹壳侧壁接近底部处另开一小孔，一段绳索穿过两个入口形成临时链环，用于悬挂这件饰品。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace.  The jaws of a set of pliers have twisted closed the cartridge's throat with a spiral flourish, while a hole has been drilled through opposite sides of the pendant's shoulder, through which a loop of cord has been threaded.  The string's loose ends have been wrapped several times around the casing in a vague X-pattern before being tied off, creating a form of mini-bullet cocoon."
+msgstr "这款首饰相当粗陋，显然在预算有限的情况下拼凑而成，是所谓的后灾变时代的“珠宝”——实际上不过是一枚未经打磨的单独步枪弹壳，被穿在一条绳索、细线或麻线上，形成了一条吊坠项链。钳子的钳口以螺旋状紧紧扭闭了弹壳口，同时在挂坠的肩部相对两侧各钻了一个孔，一根绳圈从中穿过。绳子两端在弹壳上松散地绕成大致的X形后被系紧，形成了一个微型子弹茧状结构。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "brush gun-cartridge necklace"
+msgid_plural "brush gun-cartridge necklaces"
+msgstr[0] "步枪弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "carbine-cartridge necklace"
+msgid_plural "carbine-cartridge necklaces"
+msgstr[0] "卡宾枪弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "alien-cartridge necklace"
+msgid_plural "alien-cartridge necklaces"
+msgstr[0] "怪异弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Thumper-cartridge necklace"
+msgid_plural "Thumper-cartridge necklaces"
+msgstr[0] "机枪弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "ordnance-cartridge necklace"
+msgid_plural "ordnance-cartridge necklaces"
+msgstr[0] "弹壳项链"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent."
+msgstr "这种手工艺品首饰是一种权宜之计，用来炫耀某人的射击技能，或者是一种粗陋的尝试，用来加倍补偿那些最好不提的事情。本质上，这件首饰是由一条绳索和三颗大弹壳组成的：这种大弹壳，要么是来自某种榴弹，要么是来自其他重型弹药，被绳索串起挂在胸前作为吊坠。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent.  The shell's neck has been carefully tapped, leaving a hole on either side of the casing's throat through which the makeshift neck chain has been fed and tied off."
+msgstr "这种手工艺品首饰是一种权宜之计，用来炫耀某人的射击技能，或者是一种粗陋的尝试，用来加倍补偿那些最好不提的事情。本质上，这件首饰是由一条绳索和三颗大弹壳组成的：这种大弹壳，要么是来自某种榴弹，要么是来自其他重型弹药，被绳索串起挂在胸前作为吊坠。弹壳的颈部两侧被小心地凿开，留下了孔洞，绳子穿过孔洞并打结固定，就做成了这件自制项链。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent.  The center of the shell's struck primer has been punched out, and a second hole has been drilled shy of the rim, with a section of tied-off cordage stringing through both entry points to form a makeshift neck chain."
+msgstr "这种手工艺品首饰是一种权宜之计，用来炫耀某人的射击技能，或者是一种粗陋的尝试，用来加倍补偿那些最好不提的事情。本质上，是由一条绳索和三颗大弹壳组成：这种大弹壳，要么是来自某种榴弹，要么是来自其他重型弹药，被绳索串起挂在胸前作为吊坠。弹壳中央的撞击底火已被冲出，同时在边缘附近钻了一个孔，通过这两个入口点穿入一段打结的绳索，就做成了这件自制项链。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent.  The jaws of a set of pliers have been laid to work, with the shell's neck twisted closed in a tapered spiral, while a hole has been bored through opposite sides of the cartridge's base, through which a loop of cord has been tugged.  The string's loose ends have been wrapped around the casing in a serpentine pattern before being tied off, creating a manner of bullet cocoon."
+msgstr "这种手工艺品首饰是一种权宜之计，用来炫耀某人的射击技能，或者是一种粗陋的尝试，用来加倍补偿那些最好不提的事情。它主要由一条绳索和三颗大弹壳组成：这种大弹壳，要么是来自某种榴弹，要么是来自其他重型弹药，被绳索串起挂在胸前作为吊坠。用钳子的钳口将弹壳的颈部以锥形螺旋状扭曲闭合，同时在弹壳底座的对面两侧钻出一个孔，穿过一根绳索的环。绳索的松散末端以蛇形图案缠绕在弹壳上，然后系紧，形成了一个子弹茧的样式。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "grenade-cartridge necklace"
+msgid_plural "grenade-cartridge necklaces"
+msgstr[0] "榴弹弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "shotgun-cartridge necklace"
+msgid_plural "shotgun-cartridge necklaces"
+msgstr[0] "霰弹弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "alien-ordnance necklace"
+msgid_plural "alien-ordnance necklaces"
+msgstr[0] "怪异弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "refined pistol-cartridge necklace"
+msgid_plural "refined pistol-cartridge necklaces"
+msgstr[0] "精致手枪弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "The product of a gun nut and a fashionista proverbially shaking one another's hand, this plain, though elegant, necklace has been strung with a solitary, sparklingly polished casing from a handgun cartridge or other such form of ammunition."
+msgstr "象征着枪械迷与时尚达人的交汇融合，这条简单而优雅的项链由一枚闪亮的，经过抛光的手枪弹药或其他种类的弹药制成。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "The product of a gun nut and a fashionista proverbially shaking one another's hand, this plain, though elegant, necklace has been strung with a solitary, sparklingly polished casing from a handgun cartridge or other such form of ammunition.  The shell's primer and rim have been neatly sawed away, and in place of the projectile, a little gemstone has been wrapped with a length of fine-gauge wire and bedded into the casing's throat.  The rest of the wire's length trails back through the cartridge's body, feeding out the base and entwining with a link in the chain."
+msgstr "象征着枪械迷与时尚达人的交汇融合，这条简单而优雅的项链由一枚闪亮的，经过抛光的手枪弹药或其他种类的弹药制成。弹壳的底火和边缘已经被整齐地锯掉，在弹壳的内部，一根细钢丝缠绕着一颗小宝石，并嵌入到弹壳的口部。其余的钢丝穿过子弹的主体，从底部拉出并与链条中的一个环相交织在一起。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "The product of a gun nut and a fashionista proverbially shaking one another's hand, this plain, though elegant, necklace has been strung with a solitary, sparklingly polished casing from a handgun cartridge or other such form of ammunition.  The teeth of a saw have been put to work upon this shell, whose base and primer have been neatly cut away, and in the throat of which has been seated a small, shining gem.  A length of fine wire has been tightly wrapped around both the cartridge and gemstone in a top-down pattern, with the cord's loose ends eventually tugged through a small drill hole at the cartridge's base and finally wrapped among the neck chain's links."
+msgstr "这款项链是枪械爱好者和时尚达人相结合的产物，虽简约却又不失优雅。它串着一颗熠熠生辉、打磨得闪闪发光的手枪弹药壳或其他弹药形式的弹壳。这个弹壳经过锯子的精心处理，其底部和底火被整齐地切去，并在其喉部镶嵌了一颗小巧闪亮的宝石。一段细线紧密地自上而下地缠绕在弹壳和宝石上，而线的松散末端则最终被拉过弹壳底部的一个小钻孔，并最终缠绕在项链的链环中。"
+
+#: data/json/items/armor/jewelry.data.lua
 msgid "Varmints' Bane"
 msgid_plural "Varmints' Bane"
 msgstr[0] "“除害灾星”"
@@ -18574,6 +18983,120 @@ msgid_plural "Fatman"
 msgstr[0] "“胖老爹”"
 
 #: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s diamond necklace"
+msgid_plural "%s diamond necklaces"
+msgstr[0] "%s钻石吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s garnet necklace"
+msgid_plural "%s garnet necklaces"
+msgstr[0] "%s石榴石吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s amethyst necklace"
+msgid_plural "%s amethyst necklaces"
+msgstr[0] "%s紫水晶吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s aquamarine"
+msgid_plural "%s aquamarines"
+msgstr[0] "%s海蓝宝石吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s emerald necklace"
+msgid_plural "%s emerald necklaces"
+msgstr[0] "%s祖母绿吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s alexandrite necklace"
+msgid_plural "%s alexandrite necklaces"
+msgstr[0] "%s紫翠玉吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s malachite necklace"
+msgid_plural "%s malachite necklaces"
+msgstr[0] "%s孔雀石吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s pearl necklace"
+msgid_plural "%s pearl necklaces"
+msgstr[0] "%s珍珠吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s ruby necklace"
+msgid_plural "%s ruby necklaces"
+msgstr[0] "%s红宝石吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s peridot necklace"
+msgid_plural "%s peridot necklaces"
+msgstr[0] "%s橄榄石吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s sapphire necklace"
+msgid_plural "%s sapphire necklaces"
+msgstr[0] "%s蓝宝石吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s opal necklace"
+msgid_plural "%s opal necklaces"
+msgstr[0] "%s蛋白石吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s tourmaline necklace"
+msgid_plural "%s tourmaline necklaces"
+msgstr[0] "%s电气石吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s citrine necklace"
+msgid_plural "%s citrine necklaces"
+msgstr[0] "%s黄水晶吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s topaz necklace"
+msgid_plural "%s topaz necklaces"
+msgstr[0] "%s蓝黄玉吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s onyx necklace"
+msgid_plural "%s onyx necklaces"
+msgstr[0] "%s玛瑙吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "refined rifle-cartridge necklace"
+msgid_plural "refined rifle-cartridge necklaces"
+msgstr[0] "精致步枪弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A gentlemanly article of craft-produced jewelry for the most spiffy ladies and gentlemen of the post-apocalypse, this plain chain of precious metal has been retrofitted with a fired rifle cartridge that hangs from it as a pendant."
+msgstr "这件很有派头的手工首饰是为后启示录时代最时髦的女士和先生们制作的，一条纯贵金属链，装上一枚发射过的步枪弹药作为坠子。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A gentlemanly article of craft-produced jewelry for the most spiffy ladies and gentlemen of the post-apocalypse, this plain chain of precious metal has been retrofitted with a fired rifle cartridge that hangs from it as a pendant.  With its brass polished to a mirror-like sheen, the shell's primer and rim have been neatly extricated at the edge of a saw, with a little gemstone peeking out the casing's throat.  The gem's wrapped within the embrace of a length of fine-gauge wire, whose remaining length has been tugged back through the cartridge's body, fed out the base, and entwined with a link in the chain."
+msgstr "这件很有派头的手工首饰是为后启示录时代最时髦的女士和先生们制作的，一条纯贵金属链，装上一枚发射过的步枪弹药作为坠子。它的黄铜部分被打磨得像镜子一样光泽，弹壳的底火和底缘被整齐地锯下，一小颗宝石从壳颈中伸出。宝石被一段裁得正好的线仔细包缠，多出的线经过弹壳后部，从底座穿出，缠在项链的环上。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A gentlemanly article of craft-produced jewelry for the most spiffy ladies and gentlemen of the post-apocalypse, this plain chain of precious metal has been retrofitted with a fired rifle cartridge that hangs from it as a pendant.  With its brass polished to a mirror-like sheen, the shell has grown shorter by virtue of its base having been sawed away, and a glittering jewel has been seated comfortably within the throat.  A length of wire is tightly wrapped around both cartridge and gemstone in a top-down pattern, forming an X-grid as it wines, with the cord's loose ends trailing through a small drill hole at the cartridge's base and tied to the chain's links."
+msgstr "这件很有派头的手工首饰是为后启示录时代最时髦的女士和先生们制作的，一条纯贵金属链，装上一枚发射过的步枪弹药作为坠子。它的黄铜部分被打磨得像镜子一样光泽，底部锯掉后弹壳更短了，一块闪闪发光的珠宝完美地嵌在壳颈中。一段线自上而下紧紧缠在弹壳与宝石上，形成一个x形网格，绳子松散的末端穿过弹药底部的一个小孔，系在项链的环上。"
+
+#: data/json/items/armor/jewelry.data.lua
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
 msgid "Rising Sun"
 msgid_plural "Rising Sun"
 msgstr[0] "升阳刀"
@@ -18657,6 +19180,23 @@ msgstr[0] "“精确射手”"
 msgid "Illegal Alien"
 msgid_plural "Illegal Alien"
 msgstr[0] "“非法移民”"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "refined ordnance-cartridge necklace"
+msgid_plural "refined ordnance-cartridge necklaces"
+msgstr[0] "精致榴弹弹壳吊坠"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An article of hand-produced apparel that George Washington himself could look down upon with an approving smile, the daintiness of this necklace's precious metal chain looks rather comical when compared against the gargantuan pendant that hangs from it: an expended casing from a grenade round, shotgun cartridge, or some other form of sizable munition."
+msgstr "这款手工制作的饰品，乔治·华盛顿本人若是看到，想必也会带着赞许的微笑低头审视。与这条项链的精致金属链条相比，挂在其上的巨型吊坠显得颇为滑稽：它是一个来自榴弹、霰弹枪弹药筒或其他大型弹药形式的弹壳。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An article of hand-produced apparel that George Washington himself could look down upon with an approving smile, the daintiness of this necklace's precious metal chain looks rather comical when compared against the gargantuan pendant that hangs from it: an expended casing from a grenade round, shotgun cartridge, or some other form of sizable munition.  With its brass polished to a mirror-like sheen and its rim cleanly extricated by the saw, a well-sized gemstone peers at the world from out of this shell's throat.  The jewel's wrapped within a length of fine-gauge wire, whose remaining length has been tugged through the cartridge's body, fed out the base, and entwined with a link in the chain."
+msgstr "这款手工制作的饰品，即便是乔治·华盛顿本人也会带着赞许的微笑低头审视。与其精致的金属链条相比，挂在其上的巨型吊坠显得颇为滑稽：它是一个巨大的弹壳，可能来自榴弹、霰弹枪弹药筒或其他大型弹药。弹壳的黄铜被打磨得如同镜子般光亮，边缘被锯子整齐地切去，一颗大小适中的宝石从弹壳的喉部探出，注视着这个世界。宝石被一段细线包裹着，细线的剩余部分被拉过弹壳的主体，从底部穿出，并与链条上的一个环扣缠绕在一起。"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An article of hand-produced apparel that George Washington himself could look down upon with an approving smile, the daintiness of this necklace's precious metal chain looks rather comical when compared against the gargantuan pendant that hangs from it: an expended casing from a grenade round, shotgun cartridge, or some other form of sizable munition.  The shell has, essentially, been rendered into a tiny brass pipe: its base and primer are neatly sawed off, and its head is capped by a large, glittering gemstone that regards the Cataclysm from its seat within the throat.  A length of wire is tightly wrapped around both the cartridge and jewel, with the cord's loose ends trailing through a small drill hole at the shell's base and linked to the neck chain."
+msgstr "这款手工制作的饰品，即便是乔治·华盛顿本人看到也会带着赞许的微笑。与其精致的金属链条相比，挂在其上的巨型吊坠显得颇为滑稽：这是一个巨大的弹壳，可能来自榴弹、霰弹枪弹药筒或其他大型弹药。这个弹壳基本上被制成了一个小小的黄铜管：其底部和底火被整齐地锯去，其顶部镶嵌着一颗硕大、闪闪发光的宝石，它坐在弹壳的喉部，凝视着大灾变。一段细线紧紧地缠绕在弹壳和宝石上，细线的松散末端穿过弹壳底部的一个小钻孔，并与项链链环相连。"
 
 #: data/json/items/armor/jewelry.data.lua
 msgid "Grenadier's"
@@ -19584,9 +20124,45 @@ msgid_plural "vintage jeans"
 msgstr[0] "复古牛仔裤"
 
 #: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of vintage jeans that has started to lose its color.  It appears to be slightly heavier and thicker; but hey, don't let that stop you from wearing the fashion of the olden days!"
+msgstr "一条已经开始褪色的复古牛仔裤。看起来稍微重一点，厚一点；不要因此拒绝这复古的时尚！"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of vintage jeans that has been around for so long that very little remains of its once vibrant blue color.  Otherwise it's surprisingly well preserved though."
+msgstr "这是一条非常旧的复古牛仔裤，曾经的鲜亮蓝色已所剩无几。然而令人惊讶的是，它保存得相当完好。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A very old pair of black vintage jeans.  From paint marks here and there you assume this belonged to a painter."
+msgstr "这是一条很旧的黑色复古牛仔裤。上面随处可见的颜料痕迹让人猜测，它曾经属于一位画家。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A groovy pair of stone washed denim jeans from the 80s.  It gets baggy around the ankles.  Perfect for pretending as if Cataclysm never happened and you are on your way to dance floor."
+msgstr "这是一条来自80年代的时髦水洗牛仔裤，裤腿在脚踝处略显宽松。穿上它，仿佛可以假装大灾变从未发生，你正迈向舞池。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of vintage blue jeans that has been preserved perfectly.  You can see the leather brand on its behind of company that hasn't been around for a long while, even before the Cataclysm.  This would have made a fortune if; well, you know, it wasn't apocalypse."
+msgstr "这是一条保存完好的复古蓝色牛仔裤。你可以看到其臀部的一个皮革品牌标签，那个品牌已经消失很久了，甚至在大灾变发生之前就已不存在。如果现在不是末世的话，这条裤子一定能卖出个好价钱。"
+
+#: data/json/items/armor/legs_clothes.data.lua
 msgid "skinny jeans"
 msgid_plural "skinny jeans"
 msgstr[0] "窄脚裤"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of skinny jeans with four pockets."
+msgstr "一条有四个口袋的紧身牛仔裤。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of blue skinny jeans with four pockets."
+msgstr "一条有四个口袋的蓝色紧身牛仔裤。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of black skinny jeans with four pockets."
+msgstr "一条有四个口袋的黑色紧身牛仔裤。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of red skinny jeans with four pockets."
+msgstr "一条有四个口袋的红色紧身牛仔裤。"
 
 #: data/json/items/armor/legs_clothes.data.lua
 msgid "kilt"
@@ -20004,6 +20580,34 @@ msgid_plural "army pants"
 msgstr[0] "军装长裤"
 
 #: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of pants lined with pockets.  Favored by the military."
+msgstr "一条结实的长裤，外面有许多口袋。深受军人喜爱。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of pants.  Favored by the military.  This pair sports the US Army's gray, green and tan Universal Camouflage Pattern.  The pattern is notable for its lack of black."
+msgstr "一条结实的军用长裤。这条上面印着灰色、绿色和棕褐色的迷彩。这种迷彩图案的特点是没有黑色。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants patterned in desert camouflage.  They are lined with deep pockets."
+msgstr "一条结实的军用长裤。这条是沙漠迷彩款式。上面缝着结实的口袋。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants with a black, green and tan pixel camouflage pattern.  Commonly seen worn by US Marines."
+msgstr "一条结实的军用长裤。这条上面印着黑色、绿色和棕褐色的像素迷彩。通常是由美国海军陆战队使用。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants with the black, brown, green and tan Battle Dress camouflage pattern.  They look old."
+msgstr "一条结实的军用长裤。这条上面印着黑色、棕色、绿色和褐色的迷彩。看上去已经很旧了。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough and breathable pair of military pants in Operational Camouflage Pattern."
+msgstr "一条绘有作战迷彩图案的军用长裤，坚韧耐磨，透气舒适。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants with a predominantly dark blue camouflage.  Favored by the US Navy."
+msgstr "一条结实的军用长裤。这条上面印着深蓝色的迷彩。看上去已经很旧了。通常是由美国海军使用。"
+
+#: data/json/items/armor/legs_clothes.data.lua
 #: data/mods/hunvre/json/items/clothing/pants.data.lua
 msgid "cargo pants"
 msgid_plural "cargo pants"
@@ -20130,6 +20734,22 @@ msgid_plural "jorts"
 msgstr[0] "牛仔短裤"
 
 #: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of denim shorts."
+msgstr "一条牛仔短裤。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of stone wash denim shorts."
+msgstr "一条石磨水洗的牛仔短裤。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "An old pair of denim jeans that have been cut down into shorts."
+msgstr "一条被裁成短裤的旧牛仔裤。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of brand-name black denim shorts."
+msgstr "一条名牌黑色牛仔短裤。"
+
+#: data/json/items/armor/legs_clothes.data.lua
 msgid "jean skirt"
 msgstr "牛仔裙"
 
@@ -20227,6 +20847,18 @@ msgstr "一条带有水平黑白相间条纹的裤子。"
 msgid "work pants"
 msgid_plural "work pants"
 msgstr[0] "工作裤"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of gray canvas work pants."
+msgstr "一条灰色的帆布工作裤。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of blue canvas work pants."
+msgstr "一条蓝色的帆布工作裤。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of light-blue canvas work pants."
+msgstr "一条浅蓝色的帆布工作裤。"
 
 #: data/json/items/armor/legs_clothes.data.lua
 msgid "army winter pants"
@@ -20372,6 +21004,26 @@ msgstr "一双用胶带缠绕棉花制成的临时绑腿。虽不时尚，但能
 msgid "jeans"
 msgid_plural "jeans"
 msgstr[0] "牛仔裤"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of jeans with two deep pockets."
+msgstr "一条有两个深口袋的牛仔裤。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of blue jeans with two deep pockets."
+msgstr "一条带有两个深口袋的蓝色牛仔裤。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of black jeans with two deep pockets."
+msgstr "一条有两个口袋的黑色牛仔裤。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A stylish pair of bleached denim jeans."
+msgstr "一条时髦的漂白牛仔裤。"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of old baggy jeans.  The heels are all ripped up."
+msgstr "一条破旧的布袋牛仔裤。裤脚都被撕裂了。"
 
 #: data/json/items/armor/masks.data.lua
 msgid "balaclava"
@@ -21244,6 +21896,38 @@ msgid_plural "boiled leather horse bardings with caparison"
 msgstr[0] "华丽皮革马铠"
 
 #: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a battle between a monstrous dragon and regal griffin.  You could put this on a friendly horse."
+msgstr "一套全身马铠，由鞣制皮革和布制内衬构成。马铠上的装饰描述了一只恶龙与一匹皇家狮鹫之间的战斗。你可以将这套马铠穿在一匹友好的马身上。"
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a red dragon breathing fire on cities.  You could put this on a friendly horse."
+msgstr "一套全身马铠，由鞣制皮革和布制内衬构成。马铠上的装饰描述了一只红龙向城市喷吐烈火。你可以将这套马铠穿在一匹友好的马身上。"
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a bear standing on its hind legs, forelegs outstretched in a menacing manner.  You could put this on a friendly horse."
+msgstr "一套全身马铠，由鞣制皮革和布制内衬构成。马铠上的装饰描述了一只熊用后腿直立起来，并威胁性地伸展它的前腿，准备扑击。你可以将这套马铠穿在一匹友好的马身上。"
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts an assortment of fruits and vegetables with a very large orange featured in the foreground.  You could put this on a friendly horse."
+msgstr "一套全身马铠，由鞣制皮革和布制内衬构成。马铠上的装饰描绘了一个巨大的橘子，背景中还有各种水果蔬菜。你可以将这套马铠穿在一匹友好的马身上。"
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a massive vulture perched on a mountain.  You could put this on a friendly horse."
+msgstr "一套全身马铠，由鞣制皮革和布制内衬构成。马铠上的装饰描绘了一只栖息在高山上的秃鹫。你可以将这套马铠穿在一匹友好的马身上。"
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts the mythical Erymanthian boar in various artistic forms.  You could put this on a friendly horse."
+msgstr "一套全身马铠，由鞣制皮革和布制内衬构成。马铠上的装饰以多种艺术形式描绘了希腊神话中凶恶的厄律曼托斯野猪。你可以将这套马铠穿在一匹友好的马身上。"
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison seems to be sponsored by Rycon Construction, with a tag line of \"From down under to your home, we play all the roles from start to finish!\".  You could put this on a friendly horse."
+msgstr "一套全身马铠，由鞣制皮革和布制内衬构成。马铠上的装饰看起来由瑞康建筑公司赞助，包含公司的广告词：“从澳大利亚到你的家中，从动土到封顶，我们什么活都接！”。你可以将这套马铠穿在一匹友好的马身上。"
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison seems to be sponsored by Core Generator Tech, with a tag line of \"Providing power solutions from culinary to graphic design, we have the magic touch for your problems!\".  You could put this on a friendly horse."
+msgstr "一套全身马铠，由鞣制皮革和布制内衬构成。马铠上的装饰看起来由核心发电科技公司赞助，包含公司的广告词：“提供从烹饪到平面设计的电源解决方案，有难题找我们！”。你可以将这套马铠穿在一匹友好的马身上。"
+
+#: data/json/items/armor/pets_horse_armor.data.lua
 msgid "A quilted cloth covering with leather straps, fitted to protect a horse from bites and glancing blows.  It offers little protection against powerful attacks."
 msgstr "一种带有皮革绑带的棉质覆盖物，用于保护马匹免受咬伤和轻击。但它对强力攻击几乎无法提供保护。"
 
@@ -21406,9 +22090,60 @@ msgid_plural "RM13 combat armors (on)"
 msgstr[0] "RM XIII 战斗装甲（开）"
 
 #: data/json/items/armor/rm13_combat_armor.data.lua
+msgid "A full-body suit of sleek black military armor representing the pinnacle of powered armor technology.  As you move your fingers over the surface, the armor tenses, almost as though it were alive.  <color_light_red>The rebreather system is currently disabled</color>.  Use it to turn it off."
+msgstr "一套通体哑光黑的全身军用护甲，代表动力装甲技术的顶尖水准。当你的手指抚过甲面，护甲会绷紧，仿佛拥有生命。循环呼吸器系统当前处于关闭状态。激活以关闭护甲。"
+
+#: data/json/items/armor/rm13_combat_armor.data.lua
+msgid ""
+"You deactivate your RM13 combat armor.\n"
+"Shutdown sequence initiated.\n"
+"Shutting down.\n"
+"Your RM13 combat armor turns off."
+msgstr "你关闭了 RM13 作战护甲。关闭流程启动。正在关机。你的 RM13 作战护甲已断电。"
+
+#: data/json/items/armor/rm13_combat_armor.data.lua
 msgid "RM13 combat armor (on) (rebreather)"
 msgid_plural "RM13 combat armors (on) (rebreather)"
 msgstr[0] "RM13 作战护甲（已启动・循环呼吸器开启）"
+
+#: data/json/items/armor/rm13_combat_armor.data.lua
+msgid "A full-body suit of sleek black military armor representing the pinnacle of powered armor technology.  As you move your fingers over the surface, the armor tenses, almost as though it were alive.  The rebreather system is enabled, protecting you from the outside atmosphere (or lack thereof).  Use it to turn it off."
+msgstr "一套通体哑光黑的全身军用护甲，代表动力装甲技术的顶尖水准。当你的手指抚过甲面，护甲会绷紧，仿佛拥有生命。循环呼吸器系统已启用，可隔绝外界大气（或是真空环境）。激活以关闭护甲。"
+
+#: data/json/items/armor/rm13_combat_armor.data.lua
+msgid "RM13 combat armor"
+msgid_plural "RM13 combat armors"
+msgstr[0] "RM XIII 战斗装甲"
+
+#: data/json/items/armor/rm13_combat_armor.data.lua
+msgid "A full-body suit of sleek black military armor representing the pinnacle of powered armor technology.  A battery pack is slotted into the lower back, while the upper back houses connections for the built-in rebreather system.  Use it to turn it on."
+msgstr "一套通体哑光黑的全身军用护甲，代表动力装甲技术的顶尖水准。电池组安装于后腰位置，背部上段设有内置循环呼吸器系统的接驳接口。激活以启动护甲。"
+
+#: data/json/items/armor/rm13_combat_armor.data.lua
+msgid ""
+"You activate your RM13 combat armor.\n"
+"Cyclonic air scrubber:          ONLINE.\n"
+"Rebreather system:              ONLINE.\n"
+"Acoustic dampening system:      ONLINE.\n"
+"Dimensional dampening system:   ONLINE.\n"
+"Thermal regulation system:      ONLINE.\n"
+"Vision enhancement system:      ONLINE.\n"
+"Electro-reactive armor system:  ONLINE.\n"
+"All systems normal."
+msgstr ""
+"你启动了 RM13 战斗护甲。\n"
+"旋风空气净化组件：   在线.\n"
+"循环呼吸器系：           在线\n"
+"声学抑制系统：           在线.\n"
+"维度抑制系统：           在线.\n"
+"温控调节系统：           在线.\n"
+"视觉增强系统：           在线.\n"
+"电反应装甲系统：       在线.\n"
+"所有系统运行正常..."
+
+#: data/json/items/armor/rm13_combat_armor.data.lua
+msgid "Activate armor + rebreather (requires rebreather cartridge)"
+msgstr "激活 战斗装甲 + 循环呼吸器（需装配循环呼吸器滤罐）"
 
 #: data/json/items/armor/robofac_armor.data.lua
 msgid "Hub 01 modular defense system"
@@ -21844,9 +22579,31 @@ msgid "Your LENS system and cybernetic HUD switch off, leaving you in darkness."
 msgstr "你的LENS系统和控制HUD显示系统关闭了，你陷入了一片黑暗。"
 
 #: data/json/items/armor/robofac_armor.data.lua
+msgid "Hub 01 LENS helmet"
+msgid_plural "Hub 01 LENS helmets"
+msgstr[0] "Hub 01 LENS头盔"
+
+#: data/json/items/armor/robofac_armor.data.lua
+msgid "The Low-latency ExoNeural Sensory helmet, also known as the LENS - headgear for the true frontier cyborg.  Somewhat resembling a sleek and reflective fighter pilot's helmet, this combat headgear completely shields the head, eyes, and ears, totally obscuring vision and deafening the wearer.  While the nose and mouth are uncovered, the helmet is mounted with clips for accessory masks.  If powered by batteries and connected to a compatible LENS cybernetic implant, the user's nervous system can directly interface with external cameras dotting the headgear, providing a full field of view, and all of the benefits of more common consumer and military AR systems, including adaptive light correction, light amplification and thermal imaging, and an HUD equipped with various gadgets, including a rangefinder and adaptive targeting system, making target acquisition quicker.  Activate it to toggle power."
+msgstr "低延迟体外神经感知头盔，或称LENS-头戴式装备是为真正的尖端改造人准备的。有点类似于时髦的反射式战斗机飞行员头盔，这款战斗头戴式装备为头眼耳提供了全面保护，彻底遮挡视线并阻断听觉。尽管鼻子和嘴未被覆盖，这款头盔有加装连接面罩的固定夹具。如果由电池驱动并与可兼容的LENS控制植入体相连，用户的神经系统可以直接与头盔上星罗密布的外部摄像头相连，以提供全向视野和消费级与军用级AR系统的全部便利，包括自适应光线矫正、亮度增强、热感成像以及一个带有多样化便携装置的HUD显示系统——附带一台测距仪和一个自动追踪系统(更快获取目标)。启动它来切换电源开关。"
+
+#: data/json/items/armor/robofac_armor.data.lua
+msgid "modified Hub 01 LENS helmet"
+msgid_plural "modified Hub 01 LENS helmets"
+msgstr[0] "定制版Hub 01 LENS头盔"
+
+#: data/json/items/armor/robofac_armor.data.lua
+msgid "The Low-latency ExoNeural Sensory helmet, also known as the LENS - headgear for the true frontier cyborg.  Somewhat resembling a sleek and reflective fighter pilot's helmet, this combat headgear completely shields the head, eyes, and ears, totally obscuring vision and deafening the wearer.  While the nose and mouth are uncovered, the helmet is mounted with clips for accessory masks.  If powered by batteries and connected to a compatible LENS cybernetic implant, the user's nervous system can directly interface with external cameras dotting the headgear, providing a full field of view, and all of the benefits of more common consumer and military AR systems, including adaptive light correction, light amplification and thermal imaging, and an HUD equipped with various gadgets, including a rangefinder and adaptive targeting system, making target acquisition quicker.  This one has custom software so you can communicate with your pal, Pat.  Activate it to toggle power."
+msgstr "低延迟体外神经感知头盔，或称LENS-头戴式装备是为真正的尖端改造人准备的。有点类似于时髦的反射式战斗机飞行员头盔，这款战斗头戴式装备为头眼耳提供了全面保护，彻底遮挡视线并阻断听觉。尽管鼻子和嘴未被覆盖，这款头盔有加装连接面罩的固定夹具。如果由电池驱动并与可兼容的LENS控制植入体相连，用户的神经系统可以直接与头盔上星罗密布的外部摄像头相连，以提供全向视野和消费级与军用级AR系统的全部便利，包括自适应光线矫正、亮度增强、热感成像以及一个带有多样化便携装置的HUD显示系统——附带一台测距仪和一个自动追踪系统(更快获取目标)。这件头盔带有定制的软件让你联系你的合作伙伴，帕特。启动它来切换电源开关。"
+
+#: data/json/items/armor/robofac_armor.data.lua
 msgid "modified Hub 01 LENS helmet (on)"
 msgid_plural "modified Hub 01 LENS helmet (on)"
 msgstr[0] "定制版Hub 01 LENS头盔（开）"
+
+#: data/json/items/armor/robofac_armor.data.lua
+msgid "The Low-latency ExoNeural Sensory helmet, also known as the LENS - headgear for the true frontier cyborg.  Somewhat resembling a sleek and reflective fighter pilot's helmet, this combat headgear completely shields the head, eyes, and ears, totally obscuring vision and deafening the wearer.  While the nose and mouth are uncovered, the helmet is mounted with clips for accessory masks.  If powered by batteries and connected to a compatible LENS cybernetic implant, the user's nervous system can directly interface with external cameras dotting the headgear, providing a full field of view, and all of the benefits of more common consumer and military AR systems, including adaptive light correction, light amplification and thermal imaging, and an HUD equipped with various gadgets, including a rangefinder and adaptive targeting system, making target acquisition quicker.  This one has custom software so you can communicate with your pal, Pat.  You are currently connected to Pat's system.  Activate it to toggle power."
+msgstr "低延迟体外神经感知头盔，或称LENS-头戴式装备是为真正的尖端改造人准备的。有点类似于时髦的反射式战斗机飞行员头盔，这款战斗头戴式装备为头眼耳提供了全面保护，彻底遮挡视线并阻断听觉。尽管鼻子和嘴未被覆盖，这款头盔有加装连接面罩的固定夹具。如果由电池驱动并与可兼容的LENS控制植入体相连，用户的神经系统可以直接与头盔上星罗密布的外部摄像头相连，以提供全向视野和消费级与军用级AR系统的全部便利，包括自适应光线矫正、亮度增强、热感成像以及一个带有多样化便携装置的HUD显示系统——附带一台测距仪和一个自动追踪系统(更快获取目标)。这件头盔带有定制的软件让你联系你的合作伙伴，帕特。你现在与帕特的系统连接上了。按A关闭电源。"
 
 #: data/json/items/armor/robofac_armor.data.lua
 msgid "Hub 01 LENS ballistic mask"
@@ -21902,6 +22659,11 @@ msgid "You deactivate your Hub 01 XM-ARM system."
 msgstr "你关闭你的 Hub 01 XM-ARM 系统。"
 
 #: data/json/items/armor/robofac_bionics.data.lua
+msgid "Hub 01 BACK exoskeleton"
+msgid_plural "Hub 01 BACK exoskeletons"
+msgstr[0] "Hub 01 BACK 背部外骨骼"
+
+#: data/json/items/armor/robofac_bionics.data.lua
 msgid "Hub 01 BACK exoskeleton (on)"
 msgid_plural "Hub 01 BACK exoskeleton (on)"
 msgstr[0] "Hub 01 BACK 背部外骨骼（开）"
@@ -21909,6 +22671,24 @@ msgstr[0] "Hub 01 BACK 背部外骨骼（开）"
 #: data/json/items/armor/robofac_bionics.data.lua
 msgid "You deactivate your Hub 01 XM-BACK system."
 msgstr "你关闭你的 Hub 01 XM-BACK 系统。"
+
+#: data/json/items/armor/robofac_bionics.data.lua
+msgid "Hub 01 ARM exoskeleton"
+msgid_plural "Hub 01 ARM exoskeletons"
+msgstr[0] "Hub 01 ARM 上肢外骨骼"
+
+#: data/json/items/armor/robofac_bionics.data.lua
+msgid "Clips for armored vambraces."
+msgstr "装甲护腕扣。"
+
+#: data/json/items/armor/robofac_bionics.data.lua
+msgid "Hub 01 LEG exoskeleton"
+msgid_plural "Hub 01 LEG exoskeletons"
+msgstr[0] "Hub 01 LEG 下肢外骨骼"
+
+#: data/json/items/armor/robofac_bionics.data.lua
+msgid "Clips for armored greaves."
+msgstr "装甲护腿扣。"
 
 #: data/json/items/armor/scarfs.data.lua
 msgid "knit cowl"
@@ -22400,7 +23180,7 @@ msgstr "一个可调式剑鞘，尺寸足以容纳绝大多数剑类武器。激
 msgid "Sheath sword"
 msgstr "收刀"
 
-#: data/json/items/armor/sheath.data.lua
+#: data/json/items/armor/sheath.data.lua data/json/items/armor/storage.data.lua
 #: data/json/items/melee/swords_and_blades.data.lua
 #: data/mods/Magiclysm/items/enchanted_belts.data.lua
 #, lua-format
@@ -22472,6 +23252,7 @@ msgid "A small leather backpack.  Good storage for a little encumbrance."
 msgstr "一个小型皮制背包，用一点点累赘换取可观的存储空间，相比普通背包更加耐用。"
 
 #: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
 msgid "Tucked between your back and the backpack."
 msgstr "夹在背部和背包之间"
 
@@ -22482,6 +23263,15 @@ msgstr "牛仔布背包"
 #: data/json/items/armor/storage.data.lua
 msgid "A denim backpack.  Solid storage for few encumbrance.  The texture feels nice."
 msgstr "牛仔布背包。用少量的累赘换取存储空间。质感很好。"
+
+#: data/json/items/armor/storage.data.lua
+msgid "large tactical backpack"
+msgid_plural "large tactical backpacks"
+msgstr[0] "大型战术背包"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large tactical multi-compartment backpack that has great lower back support."
+msgstr "一个大型战术背包，内设多个隔间，对背部下方的支撑性能优异。"
 
 #: data/json/items/armor/storage.data.lua
 msgid "high-volume rucksack"
@@ -22500,6 +23290,15 @@ msgid "You're ready for a trip down some train tracks.  Also known as a hobo sti
 msgstr ""
 "一根用来把包袱绑在末端、扛在肩上携带的木棍，也叫“流浪汉棍”。\n"
 "“准备好沿着铁路流浪。”"
+
+#: data/json/items/armor/storage.data.lua
+msgid "box backpack"
+msgid_plural "box backpacks"
+msgstr[0] "木箱背包"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A makeshift backpack comprised of a wooden box and a pair of ropes."
+msgstr "一个简易背包，由一个木箱和一对绳索组成。"
 
 #: data/json/items/armor/storage.data.lua
 msgid "briefcase"
@@ -22557,6 +23356,15 @@ msgstr "小提琴盒"
 #: data/json/items/armor/storage.data.lua
 msgid "Useful to carry your precious musical instrument around protected from any harm."
 msgstr "用于随身携带并且保护你珍贵的乐器。"
+
+#: data/json/items/armor/storage.data.lua
+msgid "daypack"
+msgid_plural "daypacks"
+msgstr[0] "户外背包"
+
+#: data/json/items/armor/storage.data.lua
+msgid "An ultralight nylon backpack intended for one-day hiking trips.  Waterproof, slim, and spacious."
+msgstr "一种超轻的尼龙背包，常用于单日的徒步旅行。这个防水背包在轻便的外表下还拥有很大的存储空间。"
 
 #: data/json/items/armor/storage.data.lua
 msgid "deployment bag"
@@ -22738,6 +23546,24 @@ msgid "A garishly colored red, white, and blue bag that can be worn on the thigh
 msgstr "一个通过可调节扣带固定在大腿和臀部，使用艳丽的红、白、蓝三色的小包，侧面用极具风格的画风绘制了乔治·华盛顿严肃面孔。无论走到哪里，都能将国父们的梦想随身携带。"
 
 #: data/json/items/armor/storage.data.lua
+msgid "hide bag"
+msgid_plural "hide bags"
+msgstr[0] "生皮袋"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The raw skin of an animal, quickly turned into a makeshift bag for storage.  It will still rot, and needs to be cured and tanned."
+msgstr "一个由动物生皮匆忙制成的简易储存袋，如果不加工与鞣制它就会腐烂。"
+
+#: data/json/items/armor/storage.data.lua
+msgid "tainted hide bag"
+msgid_plural "tainted hide bags"
+msgstr[0] "感染生皮袋"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The raw skin of a monster, quickly turned into a makeshift bag for storage.  It will still rot, and needs to be cured and tanned."
+msgstr "一个由怪物生皮匆忙制成的简易储存袋，如果不加工与鞣制它就会腐烂。"
+
+#: data/json/items/armor/storage.data.lua
 msgid "small leg pouch"
 msgid_plural "small leg pouches"
 msgstr[0] "绑腿小口袋"
@@ -22818,6 +23644,47 @@ msgid "A bag woven together from strings, with straps to wear it on back.  Light
 msgstr "一个用绳子编织成的包，有条能让你背在身上的带子。比标准背包轻，但在装满时更显累赘，而且无法携带过小或过重的物品。"
 
 #: data/json/items/armor/storage.data.lua
+msgid "MOLLE assault pack"
+msgid_plural "MOLLE assault packs"
+msgstr[0] "MOLLE 突击背包"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military backpack.  Covered with pockets and straps, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "一件名叫“模块化轻量负载装备”（Modular Lightweight Load-carrying Requipment，简称MOLLE），外部附有多个口袋和织带的改进型军用背包。它在存储空间与累赘度之间取得了完美的平衡。你可以将附件口袋安装在外部的织带上。"
+
+#: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
+msgid "Pouch sized for a hydration pack."
+msgstr "一个大小适合储水背袋的口袋。"
+
+#: data/json/items/armor/storage.data.lua
+msgid "MOLLE medium rucksack"
+msgid_plural "MOLLE medium rucksacks"
+msgstr[0] "MOLLE 中型背包"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military medium rucksack.  Covered with straps for modularity, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "一件名叫“模块化轻量负载装备”（Modular Lightweight Load-carrying Requipment，简称MOLLE），外部附有多个口袋和织带的改进型军用背包。它在存储空间与累赘度之间取得了完美的平衡。你可以将附件口袋安装在外部的织带上。"
+
+#: data/json/items/armor/storage.data.lua
+msgid "MOLLE large rucksack"
+msgid_plural "MOLLE large rucksacks"
+msgstr[0] "MOLLE 大型背包"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military large rucksack.  Covered with straps for modularity, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "一件名叫“模块化轻量负载装备”（Modular Lightweight Load-carrying Requipment，简称MOLLE），外部附有多个口袋和织带的改进型军用背包。它在存储空间与累赘度之间取得了完美的平衡。你可以将附件口袋安装在外部的织带上。"
+
+#: data/json/items/armor/storage.data.lua
+msgid "petpack"
+msgid_plural "petpacks"
+msgstr[0] "宠物包"
+
+#: data/json/items/armor/storage.data.lua
+msgid "Before the Cataclysm this would allow your four-legged friend to see the world, now it's used to shield them from the world."
+msgstr "在大灾变来临前，这个背包可以让你带着你四条腿的朋友见识这个世界，但现在它也可以用来保护他们免遭世界的伤害。"
+
+#: data/json/items/armor/storage.data.lua
 msgid "plastic shopping bag"
 msgstr "塑料购物袋"
 
@@ -22841,6 +23708,15 @@ msgstr[0] "小布袋"
 #: data/json/items/armor/storage.data.lua
 msgid "A makeshift bag, cobbled together from rags.  Really gets in the way, but provides a decent amount of storage."
 msgstr "一个用布条拼凑而成的简易袋子。用起来很碍事，但提供了一定的存储空间。"
+
+#: data/json/items/armor/storage.data.lua
+msgid "military rucksack"
+msgid_plural "military rucksacks"
+msgstr[0] "军用背包"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A huge military rucksack, provides a lot of storage."
+msgstr "一个广泛用于士兵行军、远足者旅行的结实耐用的大背包，提供非常可观的存储空间。"
 
 #: data/json/items/armor/storage.data.lua
 msgid "runner pack"
@@ -22982,6 +23858,10 @@ msgid_plural "loops of rope"
 msgstr[0] "绳圈"
 
 #: data/json/items/armor/storage.data.lua
+msgid "A length of rope tied with a sliding knot into a loop.  You can slip all sorts of large objects in and carry them as a bundle; if you want to tie a single item more securely you'd have to disassemble this loop.  It takes a while to untie it and get things out, and attackers might pull the whole thing undone if you're not careful."
+msgstr "一段用滑结系成圈的绳子。你可以把各种各样的大件物品塞进去，把它们捆扎携带；如果你想更牢固地系上单件物品，你就必须拆解这个绳圈。解开它并把东西拿出来需要一段时间，而如果你不注意的话，受到攻击可能会把整捆东西都解开。"
+
+#: data/json/items/armor/storage.data.lua
 msgid "big trapper pack"
 msgstr "大背篓"
 
@@ -23024,6 +23904,37 @@ msgstr "一种硕大的橄榄褐色防水驮袋，供部队换防时装运制服
 #: data/json/items/armor/storage.data.lua
 msgid "Tucked between your back and the seabag."
 msgstr "塞在后背与海员包的夹缝里。"
+
+#: data/json/items/armor/storage.data.lua
+msgid "backpack"
+msgid_plural "backpacks"
+msgstr[0] "背包"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A small backpack.  Good storage for a little encumbrance."
+msgstr "一个小型布制背包，用一点点累赘换取可观的存储空间。"
+
+#: data/json/items/armor/storage.data.lua
+msgid "hiking backpack"
+msgid_plural "hiking backpacks"
+msgstr[0] "登山背包"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large hiking backpack with plenty of storage space."
+msgstr "一个大容量的登山背包，提供了很大的存储空间。"
+
+#: data/json/items/armor/storage.data.lua
+msgid "hunting backpack"
+msgid_plural "hunting backpacks"
+msgstr[0] "狩猎背包"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large hunting backpack with plenty of storage space and additional external space possible for large camping items or game bags."
+msgstr "一个大型狩猎背包，具有充足的存储空间和额外的外部空间，可以装大型露营物品或作为游戏包。"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The pack has been slid away from the frame leaving room to store large items."
+msgstr "从背包主体额外展开的口袋，可以存很多东西，但很麻烦。"
 
 #: data/json/items/armor/storage_duffel.data.lua
 msgid "small gym bag"
@@ -23572,9 +24483,25 @@ msgid_plural "ski bib"
 msgstr[0] "滑雪裤"
 
 #: data/json/items/armor/suits_clothes.data.lua
+msgid "A heavy, waterproof ski bib that covers the legs and torso.  It is made of a thick, durable material and is designed to keep the wearer warm in cold conditions, and includes a boot clip to keep snow out of your feet.  Activate them to unzip the front legs for ventilation and pull up the gaiters."
+msgstr "一款厚实防水的滑雪裤，覆盖下肢与躯干。采用厚实耐磨面料制成，专为严寒环境保暖设计，配有防雪靴扣防止积雪侵入鞋内。激活以拉开前腿的通风拉链并升起绑腿。"
+
+#: data/json/items/armor/suits_clothes.data.lua
+msgid "You open vents in the legs of the snow bib."
+msgstr "你打开滑雪裤裤腿上的通风口。"
+
+#: data/json/items/armor/suits_clothes.data.lua
+msgid "Open vents"
+msgstr "打开通风口"
+
+#: data/json/items/armor/suits_clothes.data.lua
 msgid "denim overalls"
 msgid_plural "denim overalls"
 msgstr[0] "牛仔布连身服"
+
+#: data/json/items/armor/suits_clothes.data.lua
+msgid "The basic denim overalls that is the symbol of the Proletariat (and some hipsters).  It covers the legs and a large portion of the torso, secured around the shoulders with straps.  It has many pockets and is relatively protective."
+msgstr "基本款牛仔连身服，是无产阶级（以及一些潮人）的象征。它覆盖双腿及躯干部位大部分，肩部用带子固定。设有多个口袋，具有一定的防护性。"
 
 #: data/json/items/armor/suits_protection.data.lua
 msgid "boiled leather armor"
@@ -24248,6 +25175,15 @@ msgstr "扎拉德锁环服"
 #: data/json/items/armor/suits_protection.data.lua
 msgid "A fully customized chainmail suit.  Unlike your native Earth's steel chainmail, these oval links are much thinner and noticeably denser, giving this suit a ceremonial or decorative quality."
 msgstr "一套完全自制的链甲。与你故乡地球的钢制链甲不同，这些椭圆链环更为纤细且密度显著更高，赋予这套装备一种仪式感或装饰性特质。"
+
+#: data/json/items/armor/suits_protection.data.lua
+msgid "gold-latticed biosuit"
+msgid_plural "gold-latticed biosuits"
+msgstr[0] "金格生物服"
+
+#: data/json/items/armor/suits_protection.data.lua
+msgid "A striated bodysuit constructed from a bilayer of stark-white metallic fabric, coated in a microscopically thin layer of gold.  Some of the fibers are more gold than others, giving it a barely perceptible hex pattern.  The textile bilayer is filled with liquid, giving it a squishy, cool-to-the-touch bodyfeel."
+msgstr "一款条纹紧身衣，由两层纯白金属面料制成，表面覆盖着一层极薄的金涂层。部分纤维比其他部分含金量更高，形成隐约可见的六边形图案。面料双层之间填充了液体，触感柔软且冰凉。"
 
 #: data/json/items/armor/swimming.data.lua
 msgid "bikini bottoms"
@@ -26468,6 +27404,23 @@ msgid "A thick cotton shirt."
 msgstr "一件厚棉衫。"
 
 #: data/json/items/armor/torso_clothes.data.lua
+msgid "work t-shirt"
+msgid_plural "work t-shirts"
+msgstr[0] "工作T恤"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A gray work t-shirt with a small front pocket."
+msgstr "一件灰色的工作T恤，前面还有个小口袋。"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A blue work t-shirt with a small front pocket."
+msgstr "一件蓝色的工作T恤，前面还有个小口袋。"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A light-blue work t-shirt with a small front pocket."
+msgstr "一件浅蓝色的工作T恤，前面还有个小口袋。"
+
+#: data/json/items/armor/torso_clothes.data.lua
 #: data/mods/hunvre/json/items/clothing/shirts.data.lua
 msgid "t-shirt"
 msgstr "T恤衫"
@@ -26706,6 +27659,27 @@ msgstr "旗袍"
 #: data/json/items/armor/torso_clothes.data.lua
 msgid "Also called qipao, it's a long, figure-fitting traditional chinese dress that covers the shoulders and features a standing collar, an asymmetric, left-over-right opening and two side slits."
 msgstr "旗袍，是一种修身的中国传统长裙，其特点为立领、右衽大襟、两侧开衩，且覆过双肩。"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "denim shirt"
+msgid_plural "denim shirts"
+msgstr[0] "牛仔衬衫"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down shirt made from denim."
+msgstr "一件纽扣领的牛仔布长袖衬衫。"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down blue shirt made from denim."
+msgstr "一件蓝色纽扣领的牛仔布长袖衬衫。"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down shirt made from denim, dyed black."
+msgstr "一件染成黑色的纽扣领牛仔布长袖衬衫。"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down cowboy wash shirt made from denim."
+msgstr "一件纽扣领的水洗牛仔布长袖衬衫。"
 
 #: data/json/items/armor/undergarment.data.lua
 msgid "arm warmers (pair)"
@@ -27344,7 +28318,8 @@ msgstr "全身紧身衣"
 msgid "A skin-tight spandex garment resembling a crew-necked leotard combined with leggings.  Commonly used by gymnasts, dancers and equestrian vaulters, the unitard provides overall coverage with great flexibility."
 msgstr "一件紧身的氨纶全身服，看上去像是由水手领的紧身连衣裤和长裤合体而成。通常由体操运动员，舞者和马戏演员穿着，全身紧身衣提供全面覆盖而又不影响灵活性。"
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "ultra-light battery"
 msgid_plural "ultra-light batteries"
 msgstr[0] "电池（超轻）"
@@ -27371,7 +28346,8 @@ msgstr[0] "一次性电池（轻型）"
 msgid "A light battery cell, popular for any consumer-grade electronic: from remotes to mice, from clocks to thermometers.  This one can't be recharged."
 msgstr "一种轻型电池单元，广泛应用于各类消费级电子产品：从遥控器到鼠标，从时钟到温度计。此款电池不能充电。"
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "light battery"
 msgid_plural "light batteries"
 msgstr[0] "电池（轻型）"
@@ -27380,7 +28356,8 @@ msgstr[0] "电池（轻型）"
 msgid "A light battery cell, popular for any consumer-grade electronic: from remotes to mice, from clocks to thermometers."
 msgstr "一种轻型电池单元，广泛应用于各类消费级电子产品：从遥控器到鼠标，从时钟到温度计。"
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "medium battery"
 msgid_plural "medium batteries"
 msgstr[0] "电池（中型）"
@@ -28800,6 +29777,15 @@ msgid "Large black pellets of rotting material."
 msgstr "一堆巨大的黑色球体，里面是各种早已腐烂的材料。"
 
 #: data/json/items/biosignatures.data.lua
+msgid "fetid goop"
+msgid_plural "fetid goops"
+msgstr[0] "恶臭黏液"
+
+#: data/json/items/biosignatures.data.lua
+msgid "A foul-smelling goop.  It has a disgusting texture and a powerful smell that overwhelms every other smell around it."
+msgstr "一团散发着恶臭的黏液。它有一种令人作呕的质感和强烈刺激的臭味，这臭味能够盖过四周所有其他气味。"
+
+#: data/json/items/biosignatures.data.lua
 msgid "chitin dust"
 msgid_plural "chitin dust"
 msgstr[0] "甲壳粉"
@@ -28849,6 +29835,10 @@ msgstr "一把超大的蛇鳞片。这是一个令人不安的发现，原因有
 msgid "bird litter"
 msgid_plural "bird litter"
 msgstr[0] "鸟粪"
+
+#: data/json/items/biosignatures.data.lua
+msgid "Bird droppings, feathers, and soiled bits of rubbish."
+msgstr "一堆鸟粪、羽毛和肮脏的垃圾混合物。"
 
 #: data/json/items/chemicals_and_resources.data.lua
 #: data/mods/dda/ammunition_types.lua
@@ -29147,6 +30137,15 @@ msgid "Also called glycerin, this clear, odorless liquid is both a handy skin mo
 msgstr "这种透明无味的液体也被称作丙三醇，既是常用的皮肤保湿剂，也是制作炸药的必备成分。"
 
 #: data/json/items/chemicals_and_resources.data.lua
+msgid "water purification tablet"
+msgid_plural "water purification tablets"
+msgstr[0] "净水药片"
+
+#: data/json/items/chemicals_and_resources.data.lua
+msgid "Intended for the clarification and disinfection of unsafe drinking water while camping or traveling, this sodium dichloroisocyanurate-based purification tablet removes dangerous contaminants using powerful chemicals.  The label says to use one tablet per liter (4 units of water)."
+msgstr "这种基于二氯异氰尿酸钠的净水片剂可在露营或旅行时对不安全的饮用水进行澄清和消毒，利用强力化学物质去除危险的污染物。标签上标明每公升（4单位水）使用一片。"
+
+#: data/json/items/chemicals_and_resources.data.lua
 msgid "latex"
 msgid_plural "latex"
 msgstr[0] "胶乳"
@@ -29161,9 +30160,17 @@ msgid_plural "acetylene"
 msgstr[0] "乙炔"
 
 #: data/json/items/chemicals_and_resources.data.lua
+msgid "A flammable gas that explodes under pressure.  Combined with oxygen, acetylene makes a great welding gas."
+msgstr "可燃性气体，在高压下会爆炸。与氧气混合后可以作为优良的焊接气。"
+
+#: data/json/items/chemicals_and_resources.data.lua
 msgid "formic acid"
 msgid_plural "formic acid"
 msgstr[0] "甲酸"
+
+#: data/json/items/chemicals_and_resources.data.lua
+msgid "Common in nature as an insect venom, this substance has a number of industrial uses such as preservation and manufacturing."
+msgstr "一种自然界中常见的昆虫毒素，在工业上被用作防腐剂或制造其他化学物质的化工原料。"
 
 #: data/json/items/chemicals_and_resources.data.lua
 msgid "wasp venom gland"
@@ -29322,6 +30329,10 @@ msgstr "一种强力粘合剂，适用于结构修复或其他高应力场景。
 #: data/mods/aftershock_exoplanet/items/gun/shot.data.lua
 msgid "single"
 msgstr "单发"
+
+#: data/json/items/classes/magazine.data.lua
+msgid "An ammo belt consisting of metal linkages which disintegrate upon firing."
+msgstr "一条由许多金属链节组成的弹药带，射击后解体。"
 
 #: data/json/items/comestibles/alcohol.data.lua
 msgid "Mycus wine"
@@ -29537,9 +30548,17 @@ msgid_plural "Irish coffee"
 msgstr[0] "爱尔兰咖啡"
 
 #: data/json/items/comestibles/alcohol.data.lua
+msgid "Sweetened coffee and whiskey topped with milk.  Start your day the closeted alcoholic way!"
+msgstr "一种加入威士忌和牛奶调制而成的甜咖啡，悄悄地用酒精开启你的一天！"
+
+#: data/json/items/comestibles/alcohol.data.lua
 msgid "karsk"
 msgid_plural "karsk"
 msgstr[0] "卡斯克酒"
+
+#: data/json/items/comestibles/alcohol.data.lua
+msgid "A cocktail made by mixing coffee and pure alcohol, typically moonshine, originating from Scandinavia.  Sometimes sugar is also added."
+msgstr "一种起源于斯堪的纳维亚半岛，由咖啡和纯酒精混合而成的鸡尾酒——通常使用私酿的威士忌。有时还会加点糖。"
 
 #: data/json/items/comestibles/alcohol.data.lua
 msgid "gunfire cocktail"
@@ -31024,6 +32043,10 @@ msgstr "腐烂的变异熏肉，为了保证质量经过烟熏处理，可以长
 msgid "butchery refuse"
 msgid_plural "butchery refuse"
 msgstr[0] "屠宰残渣"
+
+#: data/json/items/comestibles/carnivore.data.lua
+msgid "Eugh.  This is a mess of dirt, excreta, connective tissue, and bits of matter like hair and claws, leftover from the butchering process.  Eating it isn't even worth thinking about."
+msgstr "呕。一坨由泥土、粪便、结缔组织和毛发爪子之类组成的混合物，总之是屠宰后留下来的渣滓。想想都恶心更别提吃下它了。"
 
 #: data/json/items/comestibles/carnivore.data.lua
 msgid "cooked meat"
@@ -32572,6 +33595,10 @@ msgid "raw milk"
 msgid_plural "raw milk"
 msgstr[0] "生乳"
 
+#: data/json/items/comestibles/dairy.data.lua
+msgid "This is raw, unhomogenized and unpasteurized milk from a cow.  It couldn't be any fresher unless you drank it straight from the cow, which might upset it.  Depending on your dietary sensibilities, you might want to pasteurize or even boil this before drinking."
+msgstr "这是一种生的、未经发酵的、未经高温消毒的原奶。除非你直接从牛身上喝，否则没有比它更新鲜的奶了，但这么做可能会使牛不舒服。根据你对饮食的敏感程度，你可能需要在喝前对其进行巴氏杀菌，甚至煮沸。"
+
 #: data/json/items/comestibles/drink.data.lua
 msgid "apple cider"
 msgid_plural "apple cider"
@@ -33535,10 +34562,15 @@ msgstr "使用8种不同蔬菜的田园混合蔬菜汁，营养又美味。"
 
 #: data/json/items/comestibles/drink.data.lua
 #: data/mods/Xedra_Evolved/items/resources.data.lua
-#: data/mods/dda/ammunition_types.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/ammunition_types.lua
+#: data/mods/dda/overmap_visions.lua
 msgid "water"
 msgid_plural "water"
 msgstr[0] "水"
+
+#: data/json/items/comestibles/drink.data.lua
+msgid "Water, the stuff of life, necessary for all kinds of crafting, cleaning, and avoiding an agonizing death by dehydration.  You should boil or purify it before using it as drinking water."
+msgstr "水，生命之源，生产及清洁的必要品，不让你脱水而死的救命之物。在将其用作饮用水之前，你需要先将它煮沸或净化。"
 
 #: data/json/items/comestibles/drink.data.lua
 #: data/mods/Xedra_Evolved/items/resources.data.lua
@@ -33547,14 +34579,26 @@ msgid_plural "murky water"
 msgstr[0] "浑水"
 
 #: data/json/items/comestibles/drink.data.lua
+msgid "Water, the stuff of life.  This water looks like it has quite a bit of life in it in fact, and not the good kind.  You should filter and sterilize it if you want to drink it."
+msgstr "水，生命之源——这水里看着确实有着许多小生命，对你身体有害的那种。在将其用作饮用水之前，你需要先将它过滤并消毒。"
+
+#: data/json/items/comestibles/drink.data.lua
 msgid "clean water"
 msgid_plural "clean water"
 msgstr[0] "净水"
 
 #: data/json/items/comestibles/drink.data.lua
+msgid "Fresh, clean water.  Truly the best thing to quench your thirst."
+msgstr "新鲜且纯净的水。拿来止渴再合适不过了。"
+
+#: data/json/items/comestibles/drink.data.lua
 msgid "acrid water"
 msgid_plural "acrid water"
 msgstr[0] "刺鼻的水"
+
+#: data/json/items/comestibles/drink.data.lua
+msgid "This looks very much like water, and you think it would quench your thirst.  Now that it's been removed from the large, scarlet body of water, you see that it's in fact slightly yellow.  It smells like a forgotten swimming pool."
+msgstr "这看起来非常像水，你以为它能解渴。现在它被从那片巨大的猩红色水域中取出，你才发现它实际上略带黄色。它散发着一股被遗忘的游泳池的气味。"
 
 #: data/json/items/comestibles/drink.data.lua
 msgid "spring water"
@@ -38256,11 +39300,6 @@ msgid "A mild opiate used in the suppression of pain, cough, and other ailments.
 msgstr "一种用于抑制疼痛温和的阿片制剂，可以治疗咳嗽，和其他疾病。相对温和麻醉剂，过量使用，仍会上瘾。"
 
 #: data/json/items/comestibles/med.data.lua
-msgid "cocaine"
-msgid_plural "cocaine"
-msgstr[0] "可卡因"
-
-#: data/json/items/comestibles/med.data.lua
 msgid "Crystalline extract of the coca leaf, or at least, a white powder with some of that in it.  A topical analgesic, it is more commonly used for its stimulatory properties.  Highly addictive."
 msgstr "古柯叶提取物的结晶，一种白色粉末。可以用来局部镇痛，含有刺激特性。高度上瘾。"
 
@@ -38322,11 +39361,6 @@ msgstr[0] "处方镇静剂"
 #: data/json/items/comestibles/med.data.lua
 msgid "A strong benzodiazepine drug used to treat muscle spasms, anxiety, seizures, and panic attacks."
 msgstr "一种强大的苯二氮䓬类药物，用于治疗肌肉痉挛、焦虑、癫痫和恐慌发作。"
-
-#: data/json/items/comestibles/med.data.lua
-msgid "diazepam"
-msgid_plural "diazepam"
-msgstr[0] "地西泮"
 
 #: data/json/items/comestibles/med.data.lua
 msgid "cannabis shatter"
@@ -38609,9 +39643,17 @@ msgid_plural "poppy sleep"
 msgstr[0] "罂粟安眠药"
 
 #: data/json/items/comestibles/med.data.lua
+msgid "A potent sleep aid extracted from mutated poppy seeds.  Effective, but as an opiate it can be addictive."
+msgstr "由变异的罂粟种子中提取的强力辅助睡眠药物。很有效，但作为阿片制剂它可能会让人上瘾。"
+
+#: data/json/items/comestibles/med.data.lua
 msgid "poppy cough syrup"
 msgid_plural "poppy cough syrup"
 msgstr[0] "罂粟咳嗽糖浆"
+
+#: data/json/items/comestibles/med.data.lua
+msgid "Cough syrup made from mutated poppy.  Will make you sleepy."
+msgstr "变异罂粟制成的咳嗽糖浆。会让你困倦。"
 
 #: data/json/items/comestibles/med.data.lua
 msgid "hemostatic powder"
@@ -38890,6 +39932,10 @@ msgstr "一种既能抑制血管又能起到麻醉剂作用的药膏。"
 msgid "broad-spectrum antibiotics"
 msgid_plural "broad-spectrum antibiotics"
 msgstr[0] "广谱抗生素"
+
+#: data/json/items/comestibles/med.data.lua
+msgid "A broad-spectrum antibacterial medication designed to prevent or stop the spread of infection.  It contains nearly toxic levels of antibiotics, but can treat any bacterial infections you may encounter.  One dose lasts twelve hours."
+msgstr "一份广谱抗生素，用于预防和治疗感染。带有一定毒性，但是能够治疗你能遇到的任何感染。一剂药持续十二小时。"
 
 #: data/json/items/comestibles/med.data.lua
 msgid "nicotine pouch"
@@ -43700,10 +44746,6 @@ msgid "Seeds of the cannabis plant.  Filled with vitamins, they can be roasted o
 msgstr "大麻植物的种子。富含维生素，他们可以烤或生吃。"
 
 #: data/json/items/comestibles/seed.data.lua
-msgid "cannabis"
-msgstr "大麻"
-
-#: data/json/items/comestibles/seed.data.lua
 msgid "fungal seeds"
 msgid_plural "fungal seeds"
 msgstr[0] "真菌孢子"
@@ -44168,10 +45210,6 @@ msgstr[0] "葫芦种子"
 #: data/json/items/comestibles/seed.data.lua
 msgid "Some bottle gourd seeds."
 msgstr "一些葫芦种子。"
-
-#: data/json/items/comestibles/seed.data.lua
-msgid "bottle gourd"
-msgstr "葫芦"
 
 #: data/json/items/comestibles/seed.data.lua
 msgid "eggplant seeds"
@@ -46011,6 +47049,122 @@ msgstr "大号皮水袋"
 msgid "A large watertight leather bag with a carrying strap, can hold 5 liters of water."
 msgstr "一个带背带防水皮革袋，可装5升水。"
 
+#: data/json/items/containers/containers.data.lua
+msgid "condom"
+msgid_plural "condoms"
+msgstr[0] "避孕套"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A gentleman's balloon.  A single-use life preventer.  A thumbless latex mitten.  This could be used as a makeshift water container, but otherwise it's anyone's guess what it's for."
+msgstr "绅士的气球，一次性生命预防器，乳胶无指手套。可以当作简易的储水容器使用，除此之外就看你自己怎么理解它的用途了。"
+
+#: data/json/items/containers/containers.data.lua
+msgid "This one is plain, no coloring or flavoring."
+msgstr "一个原汁原味，没有特别颜色的套套。"
+
+#: data/json/items/containers/containers.data.lua
+msgid "blue condom"
+msgid_plural "blue condoms"
+msgstr[0] "避孕套（蓝色）"
+
+#: data/json/items/containers/containers.data.lua
+msgid "red condom"
+msgid_plural "red condoms"
+msgstr[0] "避孕套（红色）"
+
+#: data/json/items/containers/containers.data.lua
+msgid "green condom"
+msgid_plural "green condoms"
+msgstr[0] "避孕套（绿色）"
+
+#: data/json/items/containers/containers.data.lua
+msgid "yellow condom"
+msgid_plural "yellow condoms"
+msgstr[0] "避孕套（黄色）"
+
+#: data/json/items/containers/containers.data.lua
+msgid "pink condom"
+msgid_plural "pink condoms"
+msgstr[0] "避孕套（粉色）"
+
+#: data/json/items/containers/containers.data.lua
+msgid "ribbed condom"
+msgid_plural "ribbed condoms"
+msgstr[0] "避孕套（棱纹）"
+
+#: data/json/items/containers/containers.data.lua
+msgid "This one is ribbed for pleasure!"
+msgstr "这个套套上面加了一些凹凸不平的棱纹，据说会更爽？"
+
+#: data/json/items/containers/containers.data.lua
+msgid "cherry flavored condom"
+msgid_plural "cherry flavored condoms"
+msgstr[0] "避孕套（樱桃味）"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with cherry flavored lube, in red packaging to match."
+msgstr "一个使用樱桃风味润滑剂的套套，对应着红色的外包装。"
+
+#: data/json/items/containers/containers.data.lua
+msgid "banana flavored condom"
+msgid_plural "banana flavored condoms"
+msgstr[0] "避孕套（香蕉味）"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with banana flavored lube, in yellow packaging to match."
+msgstr "一个使用香蕉风味润滑剂的套套，对应着黄色的外包装。"
+
+#: data/json/items/containers/containers.data.lua
+msgid "strawberry flavored condom"
+msgid_plural "strawberry flavored condoms"
+msgstr[0] "避孕套（草莓味）"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with strawberry flavored lube, in red packaging to match."
+msgstr "一个使用草莓风味润滑剂的套套，对应着红色的外包装。"
+
+#: data/json/items/containers/containers.data.lua
+msgid "orange flavored condom"
+msgid_plural "orange flavored condoms"
+msgstr[0] "避孕套（橙子味）"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with orange flavored lube, in orange packaging to match."
+msgstr "一个使用橙子风味润滑剂的套套，对应着橘色的外包装。"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A hard, watertight container made from a dried bottle gourd.  Can be used similar to a canteen or just for storing liquids."
+msgstr "一个用干葫芦做成的硬质水密容器。可以像水壶一样使用，或者仅仅用于储存液体。"
+
+#: data/json/items/containers/containers.data.lua
+msgid "small tin can"
+msgid_plural "small tin cans"
+msgstr[0] "马口铁罐（小）"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A small tin can, like what tuna comes in."
+msgstr "一个小号马口铁罐头，通常用来装金枪鱼的那种。"
+
+#: data/json/items/containers/containers.data.lua
+msgid "medium tin can"
+msgid_plural "medium tin cans"
+msgstr[0] "马口铁罐（中）"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A medium tin can, like what soup comes in."
+msgstr "一个中号马口铁罐头，通常用来装汤的那种。"
+
+#: data/json/items/corpses/corpses.data.lua
+#: data/mods/dda/generic_items/items/corpses/corpses.lua
+#: data/mods/dda/inherited_items/items/corpses/corpses.lua
+msgid "corpse"
+msgid_plural "corpses"
+msgstr[0] "尸体"
+
+#: data/json/items/corpses/corpses.data.lua
+msgid "A dead body."
+msgstr "一具尸体。"
+
 #: data/json/items/corpses/corpses.data.lua
 msgid "carcass"
 msgid_plural "carcasses"
@@ -46021,6 +47175,11 @@ msgstr[0] "胴体"
 msgid "skinned %s"
 msgid_plural "skinned %s"
 msgstr[0] "%s（已剥皮）"
+
+#: data/json/items/corpses/corpses.data.lua
+msgid "carcass quarter"
+msgid_plural "carcass quarters"
+msgstr[0] "四分体"
 
 #: data/json/items/corpses/dead_exodii.data.lua
 #: data/mods/Xedra_Evolved/mod_interactions/defense_mode/monster_corpses.data.lua
@@ -46108,6 +47267,15 @@ msgstr "巨型肉质管"
 msgid "An oversized tube of faintly green raw flesh of nondescript origin.  It is vaguely shaped like a yugg."
 msgstr "一根巨大的管状物，由淡绿色的血肉制成，来源不明，形状有点像尤格巨噬虫。"
 
+#: data/json/items/electronics.data.lua
+msgid "explosively pumped flux compression generator"
+msgid_plural "explosively pumped flux compression generators"
+msgstr[0] "爆磁压缩发生器"
+
+#: data/json/items/electronics.data.lua
+msgid "A large device consisting mainly of a tube of copper wire surrounding a large copper tube filled with high explosives.  When detonated properly, the explosives allow the device to produce large amounts of electrical energy in a very short time."
+msgstr "一个大型爆炸装置，其中主要部分是一根内部装满高能炸药且外部缠满电线的大型铜管。当正确引爆时，爆炸装置能在极短的时间内产生巨大的电磁脉冲。"
+
 #: data/json/items/fake.data.lua
 msgid "WearMan Music"
 msgid_plural "WearMan Musics"
@@ -46135,11 +47303,12 @@ msgstr[0] "信息链路：帕特的应答器（开）"
 msgid "Custom software installed on your Infolink CBM for connecting to Pat's radio frequency.  If you have an integrated AR system CBM, or a compatible AR headset, this will put you in constant contact with Pat.  It is currently active.  Activate it to turn it off."
 msgstr "定制软件已安装在你的信息链路CBM设备上，用于连接帕特的无线电频段。若你配备集成AR系统的CBM设备或兼容的AR头戴设备，可使你与帕特保持持续联络。当前状态为开，激活以关闭。"
 
-#: data/json/items/fake.data.lua
+#: data/json/items/fake.data.lua data/json/items/tool/radio_tools.data.lua
+#: data/json/items/tool_armor.data.lua
 msgid "Disconnect from Pat's system and stop transmitting data"
 msgstr "断开帕特的系统并停止传输数据"
 
-#: data/json/items/fake.data.lua
+#: data/json/items/fake.data.lua data/json/items/tool/radio_tools.data.lua
 msgid "You switch off the transponder."
 msgstr "你关闭了应答器。"
 
@@ -46152,7 +47321,7 @@ msgstr[0] "颅骨电磁屏蔽层"
 msgid "Your skull is coated in a microscopically thin layer of some non-newtonian fluid.  It can protect you from some types of electromagnetic fields."
 msgstr "你的头骨表面覆盖着一层极其微薄的非牛顿流体。它能保护你免受某些类型电磁场的侵害。"
 
-#: data/json/items/fake.data.lua
+#: data/json/items/fake.data.lua data/mods/dda/logic/bionics.lua
 msgid "Dimensional Anchor"
 msgid_plural "Dimensional Anchors"
 msgstr[0] "维度锚"
@@ -46167,9 +47336,26 @@ msgid_plural "Infolink: Call Pat"
 msgstr[0] "信息链路：联络帕特"
 
 #: data/json/items/fake.data.lua
+msgid "Custom software installed in your Infolink CBM for talking to Pat on your agreed-upon radio frequency.  Activate it to hail Pat."
+msgstr "在你的信息链路CBM中安装自定义软件，以便在你约定的无线电频率上与帕特通话。激活它来呼叫帕特。"
+
+#: data/json/items/fake.data.lua
 msgid "Infolink: Pat's Transponder (off)"
 msgid_plural "Infolink: Pat's Transponder (off)"
 msgstr[0] "信息链路：帕特的应答器（关）"
+
+#: data/json/items/fake.data.lua
+msgid "Custom software installed on your Infolink CBM for connecting to Pat's radio frequency.  If you have an integrated AR system CBM, or a compatible AR headset, activating this will put you in constant contact with Pat.  It is currently inactive.  Activate it to turn it on."
+msgstr "定制软件已安装在你的信息链路CBM设备上，用于连接帕特的无线电频段。若你配备集成AR系统的CBM设备或兼容的AR头戴设备，激活此设备可使你与帕特保持持续联络。当前状态为关，激活以开启。"
+
+#: data/json/items/fake.data.lua data/json/items/tool/radio_tools.data.lua
+msgid "You switch on the transponder."
+msgstr "你开启了应答器。"
+
+#: data/json/items/fake.data.lua data/json/items/tool/radio_tools.data.lua
+#: data/json/items/tool_armor.data.lua
+msgid "Connect to Pat's system and start transmitting data"
+msgstr "连接帕特的系统并开始传输数据"
 
 #: data/json/items/fluff.data.lua
 msgid "pom poms (pair)"
@@ -46430,6 +47616,28 @@ msgid "A pile of dry grass.  Can be used to craft a straw bed if there is nothin
 msgstr "一堆干草。实在没什么地方可以躺了，就用它来做张稻草床吧。"
 
 #: data/json/items/generic.data.lua
+msgid "nanofabricator template"
+msgid_plural "nanofabricator templates"
+msgstr[0] "纳米制造模板"
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system.  This small slate of transparent glass holds, inscribed as a miniature pattern, the instructions required to create an item through a nanofabricator."
+msgstr "一套最先进的光学存储系统。这一小块透明玻璃板上，刻着一个微缩图案，集成了纳米制造机制造物品时所需要的指令。"
+
+#: data/json/items/generic.data.lua
+msgid "nanofabricator exoskeleton template"
+msgid_plural "nanofabricator exoskeleton templates"
+msgstr[0] "纳米制造模板（外骨骼）"
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system.  This small slate of transparent glass holds, inscribed as a miniature pattern, the instructions required to create an item through a nanofabricator.  A small text at the bottom indicates that this one is specifically used to create combat exoskeletons."
+msgstr "一套最先进的光学存储系统。这一小块透明玻璃板上，刻着一个微缩图案，集成了纳米制造机制造物品时所需要的指令。底部的一行文字表明这块模板是专用于制造战斗外骨骼的。"
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system, containing the instruction set to replicate itself."
+msgstr "一种最先进的光学存储系统，包含全套用于复制自身的操作手册。"
+
+#: data/json/items/generic.data.lua
 msgid "The smoke billowing from this cigar has a sweet, musty odor."
 msgstr "烟从这支雪茄翻滚而出，香甜和霉变的味道混合其中。"
 
@@ -46469,6 +47677,10 @@ msgstr "你熄灭了手卷大麻烟。"
 msgid "autoclave pouch"
 msgid_plural "autoclave pouches"
 msgstr[0] "高压灭菌袋"
+
+#: data/json/items/generic.data.lua
+msgid "A medical device that bears the approval of the FDA (Food and Drug Administration).  If used properly, this pouch can keep things sterile indefinitely."
+msgstr "一个通过了美国国家食品药品监督管理局认证的医疗用品。如果使用恰当，这种袋子可以使其他物品保持永久无菌状态。"
 
 #: data/json/items/generic.data.lua
 #: data/mods/aftershock_exoplanet/items/currency.data.lua
@@ -46684,6 +47896,7 @@ msgid "A ceramic dinner plate, unremarkable in every way."
 msgstr "陶瓷餐盘，各方面都不起眼。"
 
 #: data/json/items/generic/dining_kitchen.data.lua
+#: data/mods/MMA/bludgeons.data.lua
 msgid "ladle"
 msgid_plural "ladles"
 msgstr[0] "长柄勺"
@@ -49903,6 +51116,20 @@ msgstr "西格 P365 手枪"
 msgid "The SIG P365 is a modern compact 9mm pistol made by SIG.  Even though SIG promises to offer a lifetime warranty, you suspect that isn't true anymore."
 msgstr "西格 P365 是西格&绍尔公司生产的一把现代紧凑型 9mm 手枪。尽管西格&绍尔公司承诺提供终身保修，但你觉得这个承诺现在大概率不再能被兑现。"
 
+#: data/json/items/gun/9mm.data.lua
+msgid "MP5 operational briefcase"
+msgid_plural "MP5 operational briefcases"
+msgstr[0] "MP5 特工公文包"
+
+#: data/json/items/gun/9mm.data.lua
+msgid "A hard-sided briefcase with a trigger in the handle and a concealed hole in the side.  To fire the internally mounted MP5K-PDW, one braces the briefcase at the waist, ensures the hole is pointed at the enemy, and squeezes the trigger.  Precision and handling are severely hampered by the shape of the briefcase, but if you need to 'hand over the goods' or look low profile while bodyguarding, this is your gun.  When the briefcase is open, the MP5 may be reloaded or dismounted."
+msgstr "一个硬壳公文包，提手上有一个扳机，侧面开有一个隐秘的枪孔，内部藏有一把 MP5K-PDW 冲锋枪。正确的射击方法如下：将手提箱抵在腰部，确认枪口的一侧朝的是敌人，并扣动扳机。由于本质上是抱着公文包射击，因此命中率和操控性都大打折扣，但如果你是前去“交货”或者执行隐蔽保护任务的话，这就是你的最佳选择。如果你重新装填或取出冲锋枪的话，则需要打开公文包。"
+
+#: data/json/items/gun/9mm.data.lua
+msgid "H&K operational briefcase"
+msgid_plural "H&K operational briefcases"
+msgstr[0] "H&K 特工公文包"
+
 #: data/json/items/gun/9x18.data.lua
 msgid "Makarov pistol"
 msgstr "马卡洛夫手枪"
@@ -50123,9 +51350,25 @@ msgid_plural "Caotel Sr2.2 (Projectile)"
 msgstr[0] "考特尔 Sr2.2 步枪（单发）"
 
 #: data/json/items/gun/exodii.data.lua
+msgid "Nothing but ruins and ash-choked skies remained in the world where this exotic weapon was manufactured, and the Exodii, ever pragmatic, choose not to explore beyond what was necessary to perform a second, emergency escape.  A single discharge from the Caotel easily melts through conventional armor and flash-incinerates anything behind it, but its state of disrepair limits the number of shots it can fire in quick succession."
+msgstr "这把异域武器出自一个早已满目疮痍、灰烬笼罩的世界，即便是一向务实的流亡族，也仅是探索到能够实施二次紧急撤离的程度便草草离开。仅需一次发射，考特尔就能轻易熔穿常规护甲，并将后方一切瞬间焚烧成灰——但年久失修的状态限制了它在短时间内的连射能力。"
+
+#: data/json/items/gun/exodii.data.lua
+msgid "A cacophony of symbols flash across the weapon's display, but it seems to stabilize nonetheless."
+msgstr "武器显示屏上开始闪过杂乱的符号，并在一段时间后重回稳定。"
+
+#: data/json/items/gun/exodii.data.lua
+msgid "Switch Firing Mode"
+msgstr "切换射击模式"
+
+#: data/json/items/gun/exodii.data.lua
 msgid "Caotel Sr2.2 (FAN)"
 msgid_plural "Caotel Sr2.2 (FAN)"
 msgstr[0] "考特尔 Sr2.2 步枪（扇形）"
+
+#: data/json/items/gun/exodii.data.lua
+msgid "Nothing but ruins and ash-choked skies remained in the world where this exotic weapon was manufactured, and the Exodii, ever pragmatic, choose not to explore beyond what was necessary to perform a second, emergency escape.  Even a second of exposure to the Caotel's plasma fan is enough to flash-incinerate anything, but its state of disrepair limits the amount of time its destructive power can be sustained."
+msgstr "这把异域武器出自一个早已满目疮痍、灰烬笼罩的世界，即便是一向务实的流亡族，也仅是探索到能够实施二次紧急撤离的程度便草草离开。哪怕仅是暴露在考特尔的扇形等离子中一瞬，也会被焚烧成灰——但年久失修的状态限制了它毁灭性输出的维持时间。"
 
 #: data/json/items/gun/exodii.data.lua
 msgid "exodii naval rifle"
@@ -50148,6 +51391,23 @@ msgstr "DARPA 火焰喷射器"
 #: data/json/items/gun/flammable.data.lua
 msgid "A modernized flamethrower, using alloy components and composite pressure tanks.  Despite having been replaced by the M202 FLASH, due to the questionable effectiveness of the flamethrower in modern combat, it appears that someone, somewhere, needed a flamethrower for the modern age, as the date code on many of the components is within the past five years.  While this resembles the Vietnam War era M9-7, the wand ignition system has been improved with a piezoelectric one, in addition to the material improvements of the system overall."
 msgstr "一把经过现代化改进的火焰喷射器，使用合金部件和复合材料压力罐。尽管火焰喷射器因在现代战争中的实用性存疑，而被 M202 FLASH 火箭发射器所取代，但这款火焰喷射器的许多零件上的日期代码却显示是近五年内的——看来某时某地的某人仍然需要一款现代的火焰喷射器。虽然这款火焰喷射器外观上与越南战争时期的 M9-7 火焰喷射器相似，但它的点火具被升级为压电点火，整体材料也得到了优化。"
+
+#: data/json/items/gun/flammable.data.lua
+msgid "M9-7 flamethrower"
+msgid_plural "M9-7 flamethrowers"
+msgstr[0] "M9-7 火焰喷射器"
+
+#: data/json/items/gun/flammable.data.lua
+msgid "A large flamethrower with substantial gas reserves.  The steel frame, with canvas accoutrements and aluminum cylinders, are all colored olive drab, like so many other pieces of equipment from the Vietnam War era."
+msgstr "一把拥有充足燃料储备的大型火焰喷射器。与越南战争时期的许多其他装备一样，其金属框架、帆布配件和铝制燃料罐均被涂成橄榄绿色。"
+
+#: data/json/items/gun/flammable.data.lua
+msgid "Jet"
+msgstr "单次喷射"
+
+#: data/json/items/gun/flammable.data.lua
+msgid "Gout"
+msgstr "多次喷射"
 
 #: data/json/items/gun/flintlock.data.lua
 msgid "flintlock carbine"
@@ -52848,6 +54108,7 @@ msgstr[0] "枪挂手电筒（开）"
 #: data/json/items/gunmod/underbarrel.data.lua
 #: data/json/items/tool/electronics.data.lua
 #: data/json/items/tool_armor.data.lua
+#: data/mods/MindOverMatter/items/tools/travel.data.lua
 #: data/mods/Xedra_Evolved/inherited_items/items/inventor/melee.lua
 #: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
 #: data/mods/dda/inherited_items/items/melee/bludgeons.lua
@@ -55638,6 +56899,7 @@ msgid "A small-sized, replaceable filter cartridge for an air filtration mask."
 msgstr "一个过滤面罩使用的小尺寸滤芯。"
 
 #: data/json/items/magazine/filter.data.lua
+#: data/mods/Migrated_Core/core_json_flags.lua
 #: data/mods/dda/flags/world_and_ui.lua
 msgid "CBRN filter canister"
 msgstr "防毒面具滤毒罐"
@@ -55924,6 +57186,15 @@ msgstr "MKA 1919 20发弹鼓"
 msgid "Despite being intended to use with the Akdal MKA 1919, this type of magazine was adopted by multiple Turkish firearm manufacturers, and can be used with almost any Turkish-manufactured mag-fed shotgun.  This one is a drum, and can hold 20 shots."
 msgstr "该类型弹匣虽为 Akdal MKA 1919 霰弹枪设计，但已被多家土耳其枪械制造商采用，可适配几乎所有产自土耳其的弹匣供弹霰弹枪。这个弹鼓可以容纳20发霰弹。"
 
+#: data/json/items/magazine/shot.data.lua
+msgid "20-round shotshell belt"
+msgid_plural "20-round shotshell belts"
+msgstr[0] "20发霰弹弹链"
+
+#: data/json/items/magazine/shot.data.lua
+msgid "A non-disintegrating cloth ammo belt which can hold up to 20 shotgun shells.  Notably less reliable than metal ammo belts."
+msgstr "一个布料制的不可散式弹链，可容纳20发霰弹。可以明显感觉到不如金属弹链可靠。"
+
 #: data/json/items/magazine/weldgas.data.lua
 msgid "tiny welding tank"
 msgstr "微型焊接气瓶"
@@ -55958,7 +57229,7 @@ msgstr[0] "木棒"
 msgid "A plank of wood that's been snapped in half, with a crude handle whittled into one end.  It looks like a poorly-made cricket bat."
 msgstr "一块被折成两半的木板，一端被削成一个粗糙的握柄，看起来像一个做工粗糙的板球拍。"
 
-#: data/json/items/melee/bludgeons.data.lua
+#: data/json/items/melee/bludgeons.data.lua data/mods/MMA/bludgeons.data.lua
 #: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
 msgid "cudgel"
 msgid_plural "cudgels"
@@ -56075,6 +57346,15 @@ msgstr[0] "长矛（中碳钢）"
 #: data/json/items/melee/spears_and_polearms.data.lua
 msgid "A stout wooden pole with a hand-forged medium steel spearhead."
 msgstr "一根粗木杆，顶端装有一枚手工锻造的中碳钢矛头。"
+
+#: data/json/items/melee/spears_and_polearms.data.lua
+msgid "tempered steel spear"
+msgid_plural "tempered steel spears"
+msgstr[0] "长矛（回火碳钢）"
+
+#: data/json/items/melee/spears_and_polearms.data.lua
+msgid "A stout wooden pole tipped with a hand-forged tempered steel spearhead.  Masterfully tempered and quenched, the bluish steel coalesces in a needle-fine point.  The shaft has been lined with a spiraling leather riser, improving control during deadly thrusts.  The king of all weapons."
+msgstr "一根粗壮的木杆，顶端装有一枚手工锻造的回火碳钢矛头。这钢矛经过精湛的回火处理，呈现出蓝黑色，钢质凝聚成针尖般的锋利尖端。杆身内侧缠绕着螺旋状皮革握把，提升了致命刺击时的控制性。它是所有武器中的王者。"
 
 #: data/json/items/melee/spears_and_polearms.data.lua
 msgid "glaive"
@@ -56209,6 +57489,25 @@ msgid "This versatile implement is a custom-forged version of a traditional weap
 msgstr "这把起源于尼泊尔的传统武器用途广泛，由手工锻打制成。厚实的刀片向内弯曲，呈典型的反曲刀形制。这一把由中碳钢制成，质量是狩猎用品店的标准水平。"
 
 #: data/json/items/melee/swords_and_blades.data.lua
+msgid "tempered steel combat machete"
+msgid_plural "tempered steel combat machetes"
+msgstr[0] "战斗砍刀（回火碳钢）"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "This common gardening tool has been tempered to dramatically improve its performance as a weapon."
+msgstr "一把曾经的普通砍刀，经过回火处理，原本普通的园艺工具现在当作武器使用起来非常顺手。"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "hazardous environment blade"
+msgid_plural "hazardous environment blades"
+msgstr[0] "危险环境自卫砍刀"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "This black tempered steel bushcraft machete has been designed for use in exotic environments.  \"HE Blade\" is engraved in the steel."
+msgstr "这款黑色回火碳钢弯刀经过定制，可在危险环境中使用。刀片上刻着“危险环境自卫砍刀”。"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+#: data/mods/MMA/exemplar_weapons.data.lua
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "shamshir"
 msgid_plural "shamshirs"
@@ -56249,6 +57548,22 @@ msgstr ""
 "由低碳钢制成，带有钢丝包裹着皮革制成的握把，拿在手里很舒服，但平衡性并不完美，剑刃也可以更锋利。"
 
 #: data/json/items/melee/swords_and_blades.data.lua
+msgid "tempered steel shamshir"
+msgid_plural "tempered steel shamshirs"
+msgstr[0] "舍施尔弯刀（回火碳钢）"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A curved sword associated with various Middle Eastern and Central Asian countries.  Designed for slashing, and quite deadly against unarmored targets.\n"
+"\n"
+"Made of tempered steel, this is a masterpiece.  The grip, the balance, the blade, all perfect.  This is the peak of the swordsmith's craft."
+msgstr ""
+"一把弯刀，源于多数中东及中亚国家。专门为斩击而设计，而且对无护甲的目标相当致命。\n"
+"\n"
+"这把弯刀由经过回火处理的中碳钢制成，堪称为杰作：握柄、平衡、剑刃，都无比完美，是剑匠工艺的巅峰。"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+#: data/mods/MMA/swords_and_blades.data.lua
 #: data/mods/Magiclysm/inherited_items/items/melee.lua
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "longsword"
@@ -56258,6 +57573,21 @@ msgstr[0] "长剑"
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "A classic medieval sword, in between the lighter arming sword and later two-handed swords in size.  It's well-balanced and surprisingly easy to use due to its two-handed grip, but requires a larger baldric or scabbard compared to smaller swords."
 msgstr "一把经典中世纪长剑，体积介乎于骑士剑和后期的双手剑之间。相较于其他较小的剑，它的平衡性很好，而且因为使用了双手握把，非常容易使用，但需要较大的剑鞘（剑鞘（背）或长剑剑鞘）来收起。"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "hardened steel estoc"
+msgid_plural "hardened steel estocs"
+msgstr[0] "穿甲剑（硬化碳钢）"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A thin thrusting sword, a sort of predecessor to the rapier.  It requires a larger baldric or scabbard, compared to smaller swords.\n"
+"\n"
+"Made of hardened steel and with a molded grip that fits your hand perfectly, this weapon looks as good as any you might find in a museum.  The balance is perfect and the edge is as sharp as a razor."
+msgstr ""
+"一把细长的刺击用剑，是西洋迅捷剑的前身。相较于其他较小的剑，它需要较大的剑鞘（剑鞘（背）或长剑剑鞘）来收起。\n"
+"\n"
+"由表面硬化碳钢制成，带有一个与你的手完美贴合的模制握把，看起来和能在博物馆里找到的任何武器一样好。平衡性很完美，剑刃像剃刀一样锋利。"
 
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "medium steel longsword"
@@ -56300,6 +57630,21 @@ msgid "A bronze sword of ancient Greek origin, wielded as a sidearm to the dory 
 msgstr "一把源自古希腊的青铜剑，希腊长枪以外的副武器。"
 
 #: data/json/items/melee/swords_and_blades.data.lua
+msgid "hardened steel arming sword"
+msgid_plural "hardened steel arming swords"
+msgstr[0] "骑士剑（硬化碳钢）"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A classic medieval sword, just the right size to use one-handed.\n"
+"\n"
+"Made of hardened steel and with a molded grip that fits your hand perfectly, this weapon looks as good as any you might find in a museum.  The balance is perfect and the edge is as sharp as a razor."
+msgstr ""
+"一把经典的中世纪剑，大小正好可以单手使用。\n"
+"\n"
+"这把剑由经过表面硬化的低碳钢制成，带有一个与你的手完美贴合的模制握把，看起来和能在博物馆里找到的任何武器一样好。平衡性很完美，边缘像剃刀一样锋利。"
+
+#: data/json/items/melee/swords_and_blades.data.lua
 msgid "sword bayonet"
 msgid_plural "sword bayonets"
 msgstr[0] "长刺刀"
@@ -56335,6 +57680,7 @@ msgstr ""
 "这把短刀由中碳钢制成，带有钢丝包裹着皮革的握柄，拿在手里很舒服，但平衡性并不完美，边缘也可以更锋利。"
 
 #: data/json/items/melee/swords_and_blades.data.lua
+#: data/mods/MMA/exemplar_weapons.data.lua
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "zweihänder"
 msgid_plural "zweihänders"
@@ -56367,6 +57713,21 @@ msgstr[0] "空心手杖"
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "A cane designed to conceal a blade.  This was a popular fashion accessory for the wealthy during the 18th and 19th centuries."
 msgstr "藏了一把剑的手杖。这在18至19世纪的欧洲是富人之间流行的时尚装备。"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "tempered steel zweihänder"
+msgid_plural "tempered steel zweihänders"
+msgstr[0] "双手巨剑（回火碳钢）"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A huge two-handed sword from Germany.  It packs a real wallop.\n"
+"\n"
+"Made of tempered steel, this is a masterpiece.  The grip, the balance, the blade, all perfect.  This is the peak of the swordsmith's craft."
+msgstr ""
+"一柄起源于德国，十三世纪初登场的双手巨剑，造型威武、重量惊人，多为骑士一对一决斗中使用，而后特别受到德国与瑞士的佣兵们的喜爱。\n"
+"\n"
+"这把巨剑由经过回火处理的中碳钢制成，堪称为杰作：握柄、平衡、剑刃，都无比完美，是剑匠工艺的巅峰。"
 
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "medium steel broadsword"
@@ -56438,6 +57799,16 @@ msgstr "一位制剑大师剥离海绿色原石，制成的長巻（一种日刀
 msgid "tempered steel katana"
 msgid_plural "tempered steel katana"
 msgstr[0] "武士刀（回火碳钢）"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A rare sword from Japan.  Deadly against unarmored targets, and still very effective against armor.\n"
+"\n"
+"Made of tempered steel, this is a masterpiece.  The grip, the balance, the blade, all perfect.  This is the peak of the swordsmith's craft."
+msgstr ""
+"一柄来自日本的稀有武士刀，打刀款式，为日本武士步兵作战时使用。刀身中央略微弯曲，以利于迅速拔刀，刀刃锋利无比，对付无装甲目标十分致命。\n"
+"\n"
+"这把刀由经过回火处理的中碳钢制成，堪称为杰作：握柄、平衡、剑刃，都无比完美，是剑匠工艺的巅峰。"
 
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "Enfield No. 4 bayonet"
@@ -56535,9 +57906,17 @@ msgid_plural "portable portal"
 msgstr[0] "便携传送门"
 
 #: data/json/items/nether.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Looking at it you have a strange desire to call it a shelter."
+msgstr "这个东西很难描述，它感觉很坚固，但表面却在扭曲。看着它，你有一种奇怪的想法：这是一个庇护所。"
+
+#: data/json/items/nether.data.lua
 msgid "unstable rift"
 msgid_plural "unstable rift"
 msgstr[0] "不稳裂隙"
+
+#: data/json/items/nether.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Looking at it you have a strange desire to call it a door."
+msgstr "这个东西很难描述，它感觉很坚固，但表面却在扭曲。看着它，你有一种奇怪的想法：这是一扇门。"
 
 #: data/json/items/netherum/labyrinth_artifacts.data.lua
 msgid "petrified prybar"
@@ -56547,6 +57926,15 @@ msgstr[0] "石化撬棍"
 #: data/json/items/netherum/labyrinth_artifacts.data.lua
 msgid "While this hefty-looking implement looks like a halligan prybar, it appears as if it it were grown rather than fabricated.  It's color is that of metal and natural stone, but it's surprisingly light in the hand, and bares the striations of old, dense wood."
 msgstr "虽然这个看起来很重的工具看起来像一根消防破拆撬棍，但它更像是地里长出来的而非人为制造的。它的颜色是金属和天然石头的颜色，但在手中却出乎意料的轻，并且露出了古老而密集的木纹。"
+
+#: data/json/items/netherum/labyrinth_tools.data.lua
+msgid "laser-guided measurement device"
+msgid_plural "laser-guided measurement devices"
+msgstr[0] "激光引导测量设备"
+
+#: data/json/items/netherum/labyrinth_tools.data.lua
+msgid "At first glance this appears to be a set of calipers, with the ability to open and close via a spring-loaded handle.  The tips of the pincers each emit a laser that always meet in the center.  On one side of the handle is a small screen that displays various numbers; while you don't recognize most of them, you do notice grams and pounds are displayed, albeit not next to each other."
+msgstr "乍一看，这似乎是一套游标卡尺，可以通过弹簧式手柄进行开合。钳口的两端各有一束激光，这两束激光总是在中心点相交。手柄的一侧有一个小屏幕，显示着各种数值；虽然你认不出其中大部分数值，但你会注意到屏幕上显示了克和磅，尽管它们并未并列显示。"
 
 #: data/json/items/ranged/archery.data.lua
 msgid "crude wooden arrow"
@@ -56669,14 +58057,94 @@ msgid "An extremely large, powerful compound bow, made with enormous limbs and a
 msgstr "一把巨大且强力的复合弓，通过巨型弓臂和极粗的弓弦来储存大量能量。需要超乎想象的力量才能将它拉开。"
 
 #: data/json/items/ranged/archery.data.lua
+msgid "Olympic style target bow"
+msgid_plural "Olympic style target bows"
+msgstr[0] "奥运规格竞技复合弓"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A highly refined, modern bow, but not all that useful, as the draw weight is very low."
+msgstr "一把经过精调的现代靶射弓，但拉力重量不高，实战效果不太理想。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "flammable arrow"
+msgid_plural "flammable arrows"
+msgstr[0] "燃烧箭"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "This arrow has a rag soaked in a flammable liquid wrapped around the shaft near the head.  You need to light it before shooting."
+msgstr "这支箭的箭杆前端缠绕了浸泡过易燃液体的布条。你需要在发射前主动将它点燃。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You light the arrow."
+msgstr "你点燃了箭矢。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Light arrow"
+msgstr "点燃箭矢"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "flaming arrow"
+msgid_plural "flaming arrows"
+msgstr[0] "燃烧箭（点燃）"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "This arrow has a flaming rag wrapped around the shaft near the head.  You should shoot it soon before it burns through the rag and fuel."
+msgstr "这支箭的箭杆前端缠绕了正在燃烧的布条。你应该在火烧光布条之前将它发射出去。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Extinguish arrow"
+msgstr "熄灭箭矢"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A weak bow crudely crafted from a single uncured wood stave.  Weak and wildly inaccurate, but easy to make."
+msgstr "一把用木棍未经处理直接制成的简易弓。威力很弱，准头也非常差，但制作起来很容易。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Emphasizing portability and agility over power, this all-wood bow is suitable for small game and harassing enemies."
+msgstr "一把全木制成，注重便携性和灵活性而非威力的短弓。适合狩猎小型猎物以及骚扰敌人。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "compound hunting bow"
+msgid_plural "compound hunting bows"
+msgstr[0] "狩猎复合弓"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A high-powered bow with shaped cams and extra cables for high-velocity shots that can be used effectively by fairly strong archers.  Currently set to a medium weight."
+msgstr "一把大威力复合弓，通过偏心滑轮组和多根弓弦来射出高速弓箭，在比较强壮的弓手手中有着不错的效果。滑轮组当前被设置在中拉力重量。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You tighten the limbs, increasing the strength of the bow."
+msgstr "你收紧弓臂，增加弓的拉力重量。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Tighten Limbs"
+msgstr "收紧弓臂"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "compound hunting bow (high)"
 msgid_plural "compound hunting bows (high)"
 msgstr[0] "狩猎复合弓（高）"
 
 #: data/json/items/ranged/archery.data.lua
+msgid "A high-powered bow with shaped cams and extra cables for high-velocity shots that can be used effectively by very strong archers.  Currently set to a high weight, and ready to cause some real damage - if you can draw it."
+msgstr "一把大威力复合弓，通过偏心滑轮组和多根弓弦来射出高速弓箭，在非常强壮的弓手手中有着不错的效果。滑轮组当前被设置在高拉力重量，只要你能拉开它，就能用它造成十足的伤害。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You loosen the limbs, decreasing the strength of the bow."
+msgstr "你松开弓臂，减少弓的拉力重量。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Loosen Limbs"
+msgstr "松开弓臂"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "compound hunting bow (low)"
 msgid_plural "compound hunting bows (low)"
 msgstr[0] "狩猎复合弓（低）"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A high-powered bow with shaped cams and extra cables for high-velocity shots that can be used effectively by average archers.  Currently set to a low weight, making it much easier to draw."
+msgstr "一把大威力复合弓，通过偏心滑轮组和多根弓弦来射出高速弓箭，在普通的弓手手中有着不错的效果。滑轮组当前被设置在低拉力重量，能被轻易拉开。"
 
 #: data/json/items/ranged/archery.data.lua
 #: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
@@ -56685,15 +58153,79 @@ msgid_plural "composite bows (heavy)"
 msgstr[0] "传统复合弓（重）"
 
 #: data/json/items/ranged/archery.data.lua
+msgid "A traditionally-constructed bow made from wood, bone, and sinew.  It has a rather high draw weight."
+msgstr "一把使用木头、骨头、筋腱，以传统工艺制成的复合材料弓。这一把有着较高的拉力重量。"
+
+#: data/json/items/ranged/archery.data.lua
 #: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
 msgid "composite bow (light)"
 msgid_plural "composite bows (light)"
 msgstr[0] "传统复合弓（轻）"
 
 #: data/json/items/ranged/archery.data.lua
+msgid "A traditionally-constructed bow made from wood, horn and sinew.  It has a moderate draw weight."
+msgstr "一把使用木头、骨头、筋腱，以传统工艺制成的复合材料弓。这一把有着适中的拉力重量。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "modern recurve bow"
+msgid_plural "modern recurve bows"
+msgstr[0] "现代反曲弓"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A modern fiberglass bow that can be used effectively by those of somewhat above-average strength."
+msgstr "一把现代的玻璃纤维反曲弓，在有点力气的弓手手中有着不错的效果。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "takedown recurve bow"
+msgid_plural "takedown recurve bows"
+msgstr[0] "可拆卸反曲弓"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A modern fiberglass bow that can be taken down for storage.  For use by those of somewhat above-average strength.  Use it to disassemble it for storage."
+msgstr "一把现代的玻璃纤维反曲弓，可被拆解存放。可被有点力气的弓手使用。使用它来将其拆解。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You disassemble your bow."
+msgstr "你把弓拆解成部件。"
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/dda/inherited_items/items/tool/fishing.lua
+msgid "Disassemble"
+msgstr "拆解"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "takedown recurve bow (folded)"
 msgid_plural "takedown recurve bows (folded)"
 msgstr[0] "可拆卸反曲弓（折叠）"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A modern fiberglass bow that has been taken down for storage.  For use by those of somewhat above-average strength.  Use it to assemble it into shape."
+msgstr "一把现代的玻璃纤维反曲弓，已被拆解以便存放。可被有点力气的弓手使用。使用它来将其组装。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You assemble your bow."
+msgstr "你把弓重新组装。"
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/dda/inherited_items/items/tool/fishing.lua
+msgid "Assemble"
+msgstr "组装"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "disassembled"
+msgstr "已被拆解"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A six-foot wooden hunting bow in the English style.  It can be used effectively by those of above-average strength."
+msgstr "一把弓身长达6英尺的英式木制长弓，在有点力气的弓手手中有着不错的效果。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "An extremely large, stiff longbow, made with enormous limbs and a thick string to take an immense amount of energy.  Takes incredible strength to draw."
+msgstr "一把巨大且固实的长弓，通过巨型弓臂和极粗的弓弦来储存大量能量。需要超乎想象的力量才能将它拉开。"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A tall bow made from very finely grained black wood.  Its large asymmetrical limbs are improperly shaped to fire arrows of regular length, and they require incredible strength to pull back."
+msgstr "一把由纹理致密的黑木制成长弓，其巨大的弓臂使其无法射出普通的弓箭。需要超乎想象的力量才能将它拉开。"
 
 #: data/json/items/ranged/atlatl.data.lua
 msgid "steel tipped atlatl spear"
@@ -57117,6 +58649,18 @@ msgid "red mp3 player (off)"
 msgid_plural "red mp3 players (off)"
 msgstr[0] "红色的 MP3 播放器（关）"
 
+#: data/json/items/relics/extradimensional_artifacts.data.lua
+msgid ""
+"A light-red mp3 player, you feel the text on the screen says \"TRAVEL // JOURNEY\".  Under that, \"Let's go on an adventure!\"\n"
+"The screen is dark, it's powered off."
+msgstr ""
+"一个浅红色的MP3播放器，你感觉屏幕上的文字写着“旅行 // 旅程”。下方还有“让我们去冒险吧！”\n"
+"屏幕是暗的，它已经关机了。"
+
+#: data/json/items/relics/extradimensional_artifacts.data.lua
+msgid "You put in the earbuds and turn on the device."
+msgstr "你戴上耳机，打开了MP3。"
+
 #: data/json/items/resources/bone.data.lua
 msgid "bone"
 msgid_plural "bones"
@@ -57328,6 +58872,15 @@ msgid "The skull of a beaver."
 msgstr "河狸的头骨。"
 
 #: data/json/items/resources/bone.data.lua
+msgid "tainted human skull"
+msgid_plural "tainted human skulls"
+msgstr[0] "被感染的人类头骨"
+
+#: data/json/items/resources/bone.data.lua
+msgid "The stained skull of what was once a human being.  It is rotted and noticeably warped from its lively form.  Carrying this around probably isn't going to win you any friends."
+msgstr "一个曾经是人类的被感染的头骨。它已经腐烂，明显地扭曲了它活泼的外形。带着这个到处走可能不会为你赢得任何朋友。"
+
+#: data/json/items/resources/bone.data.lua
 msgid "pig skull"
 msgid_plural "pig skulls"
 msgstr[0] "猪头骨"
@@ -57353,6 +58906,15 @@ msgstr[0] "山羊头骨"
 #: data/json/items/resources/bone.data.lua
 msgid "The skull of a goat with the horns still attached."
 msgstr "一只山羊的头骨，羊角依然固定在上面。"
+
+#: data/json/items/resources/bone.data.lua
+msgid "dambreaker skull"
+msgid_plural "dambreaker skulls"
+msgstr[0] "溃坝河狸头骨"
+
+#: data/json/items/resources/bone.data.lua
+msgid "A skull of an abnormally large mutant beaver."
+msgstr "一种异常大的变异河狸的头骨。"
 
 #: data/json/items/resources/bone.data.lua
 msgid "cow skull"
@@ -57723,6 +59285,25 @@ msgid "straight stick"
 msgid_plural "straight sticks"
 msgstr[0] "直木棍"
 
+#: data/json/items/software.data.lua
+msgid "recipe catalog"
+msgid_plural "recipe catalogs"
+msgstr[0] "配方目录"
+
+#: data/json/items/software.data.lua
+msgid "This is a filtered collection of PDFs, images, and texts that contains instructions for making useful items.  Any electronic recipe catalogs will be added to this one."
+msgstr "这是一个经过筛选的PDF、图像和文本集合，其中包含制作有用物品的说明。任何电子配方目录都将添加到此目录中。"
+
+#: data/json/items/software.data.lua
+msgid "scientific recipe catalog"
+msgid_plural "scientific recipe catalogs"
+msgstr[0] "科学配方目录"
+
+#: data/json/items/software.data.lua
+msgid "medical recipe catalog"
+msgid_plural "medical recipe catalogs"
+msgstr[0] "医疗配方目录"
+
 #: data/json/items/tool/cooking.data.lua
 msgid "electric carver (off)"
 msgid_plural "electric carvers (off)"
@@ -57758,6 +59339,14 @@ msgstr "一种可密封的锅，用于在更高的压力和温度下烹饪食物
 msgid "multi-cooker - cooking"
 msgid_plural "multi-cookers - cooking"
 msgstr[0] "多功能电饭煲（烹饪中）"
+
+#: data/json/items/tool/cooking.data.lua
+msgid "A professional-grade multi-cooker, with a battery slot for camping trips or tailgating.  There is a dish cooking inside it."
+msgstr "一种专业级的多功能电饭煲，附带一个电池仓以供在旅行野营时供电。目前里面正在烹饪一道菜。"
+
+#: data/json/items/tool/deployable.data.lua
+msgid "A small, improvised wood stove, made from a metal can or similar container of the right size.  It's too small to fit anything much larger than splintered wood.  Activate it to deploy."
+msgstr "小型的流浪汉火炉，用金属罐或大小合适的类似容器制成。它太小了，装不下任何比碎木体积更大的柴火。激活以作为家具放置。"
 
 #: data/json/items/tool/electronics.data.lua
 msgid "camera"
@@ -57952,6 +59541,27 @@ msgid "smartphone (locked)"
 msgid_plural "smartphones (locked)"
 msgstr[0] "智能手机（锁定）"
 
+#: data/json/items/tool/electronics.data.lua
+msgid "A popular, fancy smartphone.  Sadly for you, its previous user used its security features, rendering you unable to use most of its qualities.  You are still able to check the time and use a flashlight.  Runs on a small, rechargeable power cell compatible with a Unified Power Supply."
+msgstr "一部时髦的流行智能手机。可惜前任机主启用了安全锁，导致你无法使用大部分功能。现在你只能看看时间、当手电筒用。采用小型可充电电池，兼容统一供电系统。"
+
+#: data/json/items/tool/electronics.data.lua
+msgid "laptop"
+msgid_plural "laptops"
+msgstr[0] "笔记本电脑"
+
+#: data/json/items/tool/electronics.data.lua
+msgid "e-ink tablet"
+msgid_plural "e-ink tablets"
+msgstr[0] "电纸书"
+
+#: data/json/items/tool/electronics.data.lua
+#: data/mods/dda/generic_items/items/tool/electronics.lua
+#: data/mods/dda/inherited_items/items/tool/electronics.lua
+msgid "memory card"
+msgid_plural "memory cards"
+msgstr[0] "存储卡"
+
 #: data/json/items/tool/explosives.data.lua
 msgid "C-4 explosive"
 msgid_plural "C-4 explosives"
@@ -57981,6 +59591,19 @@ msgid "You've already lit the fuse, try throwing it instead."
 msgstr "你已点燃引信，该把它扔出去了。"
 
 #: data/json/items/tool/explosives.data.lua
+msgid "dynamite"
+msgid_plural "dynamites"
+msgstr[0] "炸药"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "Several sticks of explosives, bundled together with a fuse attached.  Use this item to light the fuse.  You will, of course, need a lighter or matches in your inventory to do this.  Shortly after lighting the fuse, this item will explode, so get away!"
+msgstr "几根炸药棒和一根引信绑在一起。使用物品来点燃引信。当然，你需要在你的库存中放一个打火机或火柴才可以。点燃引信后不久这个东西就会爆炸，所以赶紧离开！"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the dynamite."
+msgstr "你点燃了炸药。"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "The fuse on this dynamite bomb is lit and hissing.  It'll explode any moment now."
 msgstr "引信嘶嘶地燃烧着，炸药炸弹随时都会爆炸！"
 
@@ -57989,8 +59612,30 @@ msgid "You've already lit the fuse.  Get rid of it and clear out!"
 msgstr "你已点燃引信。把它扔掉，然后赶紧撤离！"
 
 #: data/json/items/tool/explosives.data.lua
+msgid "dynamite bomb"
+msgid_plural "dynamite bombs"
+msgstr[0] "炸药炸弹"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "Several sticks of explosives stuffed inside a metal container and surrounded with shrapnel.  The fuse is sticking out through a small hole.  Use this item to light the fuse.  You will, of course, need a lighter or matches in your inventory to do this.  Shortly after lighting the fuse, this item will explode, so get away!"
+msgstr "几根炸药棒塞在一个周围裹着弹片的金属容器里，引信从一个小孔伸出来。使用此物品来点燃引信。当然，你需要在物品栏中放一个打火机或火柴才可以。点燃引信后不久这件物品就会爆炸，所以赶紧离开！"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "This EMP bomb is active and will shortly detonate, creating a large EMP field that damages robots and drains bionic energy, as well as a sizeable explosion.  You may not want to be holding it much longer."
 msgstr "这个EMP炸弹已经被激活了，很快就会引爆并产生电磁脉冲和巨大爆炸，这会破坏附近的机器人并损耗生化能量。你需要做的就是把它用力丢出去，然后就等着瞧吧。"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "EMP bomb"
+msgid_plural "EMP bombs"
+msgstr[0] "EMP炸弹"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "This substantial device is a bomb that generates an electromagnetic pulse.  When activated, the plutonium fuel cell is drained into a flux compression generator, the detonation of which creates a strong magnetic field.  When this magnetic field is fed into the antenna, it creates a strong electro-magnetic pulse."
+msgstr "这个体型巨大的爆炸装置是一个能产生电磁脉冲的炸弹。当激活时，内部钚燃料电池将磁通压缩发生器充能，之后爆炸将产生强磁场。当磁场被导入发射天线之中后，会产生一个很强的电磁脉冲。"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You activate the EMP bomb."
+msgstr "你激活了EMP炸弹。"
 
 #: data/json/items/tool/explosives.data.lua
 msgid "firecracker"
@@ -58113,14 +59758,6 @@ msgid "A bottle of flammable liquid with a rag inserted.  Use this item to light
 msgstr "一瓶塞着一块破布的易燃液体。使用该物品将点燃它，当然你需要口袋里有打火机或火柴来点燃它。如果渴了也可以喝掉它，难道我骗过你吗？"
 
 #: data/json/items/tool/explosives.data.lua
-msgid "You light the Molotov cocktail!"
-msgstr "你点燃了燃烧瓶。"
-
-#: data/json/items/tool/explosives.data.lua
-msgid "Light rag"
-msgstr "点燃布条"
-
-#: data/json/items/tool/explosives.data.lua
 msgid "A bottle of flammable liquid with a flaming rag stoppered in its neck.  Throwing it will shatter the bottle on impact and ignite a fireball.  Dropping it will set you on fire, so don't do that unless you want to burn to death."
 msgstr "一瓶塞着一块点燃的破布的易燃液体。投出去就能令火焰漫出，当然不扔可是会火烧眉毛的，随手扔地上不小心乱丢的话就会让你尝到随手扔垃圾的教训。"
 
@@ -58164,36 +59801,161 @@ msgid "The fuse on this improvised grenade is lit, and it will explode any secon
 msgstr "一个已经点燃了的自制手雷，活脱脱的烫手山芋，赶紧扔敌人脸上！"
 
 #: data/json/items/tool/explosives.data.lua
+msgid "military explosive small homemade grenade"
+msgid_plural "military explosive small homemade grenades"
+msgstr[0] "军用炸药小型自制手雷"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "An improvised explosive device cobbled together from parts.  Use this item to light the fuse.  You will then have five seconds before it explodes; throwing it would be a good idea."
+msgstr "用各种零件拼凑成的自制手雷。使用此物品来点燃导火索，之后你有差不多有5秒钟时间去扔掉它。"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the fuse on the improvised grenade.  Throw it before it blows up in your face!"
+msgstr "你点燃了自制手雷的引信。赶紧在你的脸被炸掉之前扔出去！"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive homemade grenade"
+msgid_plural "military explosive homemade grenades"
+msgstr[0] "军用炸药自制手雷"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "This pipebomb's pin is pulled, and it will explode any second now.  Throw it immediately!"
 msgstr "你拔掉了自制雷管的插销，它随时都会爆炸。快点扔掉吧！"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive pipebomb"
+msgid_plural "military explosive pipebombs"
+msgstr[0] "军用炸药自制雷管"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A section of steel pipe filled with military explosives.  Use this item to pull the pin, giving you six seconds to get away from it before it detonates."
+msgstr "一根塞满了军用级炸药的钢管。使用此物品来拔掉插销，之后你差不多有6秒钟逃出它的爆炸范围。"
 
 #: data/json/items/tool/explosives.data.lua
 msgid "A homemade explosive device, consisting of a large plastic jug filled with military explosives and scrap metal.  Its fuse has been lit, its final countdown starting."
 msgstr "一个自制炸弹，由一个装满了军用级炸药和废金属的大塑料罐制成，有个延时引信。引信已经被触发，它即将迎来终结。"
 
 #: data/json/items/tool/explosives.data.lua
+msgid "military explosive bomb"
+msgid_plural "military explosive bombs"
+msgstr[0] "军用炸药自制炸弹"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A homemade explosive device, consisting of a large plastic jug filled with military explosives and scrap metal, equipped with a delayed fuse.  Use this item to pull the pin.  Once you do, it should explode after about 20 seconds."
+msgstr "一个自制的爆炸装置，由一个装满了军用级炸药和废金属的大塑料罐制成，有个延时引信。使用此物品来拔出插销，20秒后就炸了。"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "A metal keg filled with military explosives.  It has been activated and will soon explode, delivering its entire destructive power to everything in sight."
 msgstr "一个装满了军用级炸药的金属罐。引信已经激活了，一旦它引燃了中间的起爆药，金属罐就会爆炸，具有毁灭视野内的一切物品的破坏力。"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive 50 L barrel bomb"
+msgid_plural "military explosive 50 L barrel bombs"
+msgstr[0] "军用炸药自制 50 升油罐炸弹"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A metal keg filled with military explosives.  Once it has been activated, it will explode after 100 seconds, raining fire and steel on everything in sight."
+msgstr "一个装满了军用级炸药的金属罐。起爆药放置在核心以确保点燃后 100 秒能完全引爆，向视野中的一切泼洒钢铁与烈焰之雨。"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You activate the fuse on the barrel bomb.  Clear the area!"
+msgstr "你激活了自制油罐炸弹的引信。马上离开！"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "Activate fuse"
+msgstr "点燃引信"
 
 #: data/json/items/tool/explosives.data.lua
 msgid "A 100 L metal barrel filled with military explosives.  It has been activated and will soon explode, delivering its entire destructive power to everything in sight."
 msgstr "一个装满了军用级炸药的 100 升金属罐。引信已经激活了，一旦它引燃了中间的起爆药，金属罐就会爆炸，具有毁灭视野内的一切物品的破坏力。"
 
 #: data/json/items/tool/explosives.data.lua
+msgid "military explosive 100 L barrel bomb"
+msgid_plural "military explosive 100 L barrel bombs"
+msgstr[0] "军用炸药自制 100 升油罐炸弹"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A 100 L metal barrel filled with military explosives.  Once it has been activated it will explode after 100 seconds, raining fire and steel on everything in sight."
+msgstr "一个装满了军用级炸药的 100 升金属罐。起爆药放置在核心以确保点燃后 100 秒能完全引爆，向视野中的一切泼洒钢铁与烈焰之雨。"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "small homemade grenade"
+msgid_plural "small homemade grenades"
+msgstr[0] "小型自制手雷"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "An improvised explosive device cobbled together from spare parts.  Use this item to light the fuse.  You will then have 5 seconds before it explodes; throwing it would be a good idea."
+msgstr "用各种零件拼凑成的自制手雷。使用此物品来点燃导火索，之后你有差不多有5秒钟时间去扔掉它。"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "homemade grenade"
+msgid_plural "homemade grenades"
+msgstr[0] "自制手雷"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "This pipebomb's fuse is lit, and it will explode any second now.  Throw it immediately!"
 msgstr "引信被点燃的自制雷管，随时都会爆炸。快点扔掉吧！"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "pipebomb"
+msgid_plural "pipebombs"
+msgstr[0] "自制雷管"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A section of steel pipe filled with explosives.  Use this item to light the fuse, giving you six seconds to get away from it before it detonates.  You'll need a lighter or some matches to use it."
+msgstr "一根塞满了炸药的钢管，带有引信。使用此物品来点燃引信，之后你差不多有6秒钟逃出它的爆炸范围。你需要一个打火机或者火柴来点燃引信。"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the fuse on the pipe bomb."
+msgstr "你点燃自制雷管的引信。"
 
 #: data/json/items/tool/explosives.data.lua
 msgid "A homemade explosive device, consisting of a large plastic jug filled with stable explosives and scrap metal.  Its fuse has been lit, its final countdown starting."
 msgstr "一个自制炸弹，由一个装满了军用级炸药和废金属的大塑料罐制成，有个延时引信。引信已经被触发，它即将迎来终结。"
 
 #: data/json/items/tool/explosives.data.lua
+msgid "homemade bomb"
+msgid_plural "homemade bombs"
+msgstr[0] "自制炸弹"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A homemade explosive device, consisting of a large plastic jug filled with stable explosives and scrap metal, equipped with a long fuse.  Use this item to light the fuse.  Once you do, it should explode after about 20 seconds."
+msgstr "这是一个自制炸弹，由一个装满了稳定炸药和废金属的大塑料罐制成，有根长长的导火索。使用此物品来点燃引信，20秒后就炸了。"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the fuse on the bomb.  Get rid of it quickly!"
+msgstr "你点燃了炸弹的引信。快把它扔了！"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "The fuse on this primitive demolition charge is lit and hissing.  It'll explode any moment now."
 msgstr "引信嘶嘶地燃烧着，炸药包随时都会爆炸！"
 
 #: data/json/items/tool/explosives.data.lua
+msgid "homemade demolition charge"
+msgid_plural "homemade demolition charges"
+msgstr[0] "自制炸药包"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "An improvised demolition charge.  Use this item to light the fuse.  You will, of course, need a lighter or matches in your inventory to do this.  20 seconds after lighting the fuse, it will explode, so get away!"
+msgstr "一个自制的炸药包。激活此物品可以点燃它，当然，你得有个打火机或火柴。引信燃烧时间有20秒，在爆炸前，快点跑吧！"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "A metal keg filled with stable explosives.  The fuse has been lit and once it ignites the primary explosive, the bomb will detonate and rain fire and steel on everything in sight."
 msgstr "一个装满了许多稳定炸药的金属罐。导火索已经点燃了，一旦它引燃了中间的起爆药，金属罐就会爆炸并向视野中的一切泼洒钢铁与烈焰之雨。"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "50 L barrel bomb"
+msgid_plural "50 L barrel bombs"
+msgstr[0] "50 升油罐炸弹"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A metal keg filled with stable explosives.  Contains a volatile explosive core, so 100 seconds after the fuse has been lit the charge will detonate completely, delivering its entire destructive power to everything in sight."
+msgstr "一个装满了许多稳定炸药的金属罐。起爆药放置在核心以确保点燃后 100 秒能完全引爆，并具有毁灭视野内的一切物品的破坏力。"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "100 L barrel bomb"
+msgid_plural "100 L barrel bombs"
+msgstr[0] "100 升油罐炸弹"
 
 #: data/json/items/tool/fire.data.lua
 msgid "electric lighter"
@@ -58255,16 +60017,29 @@ msgid_plural "integrated multitool"
 msgstr[0] "内置多功能工具指"
 
 #: data/json/items/tool/integrated.data.lua
+msgid "Integrated bionic tools implanted in your fingers."
+msgstr "植入手指的集成仿生工具。"
+
+#: data/json/items/tool/integrated.data.lua
 msgid "integrated welder"
 msgid_plural "integrated welder"
 msgstr[0] "内置焊枪"
+
+#: data/json/items/tool/integrated.data.lua
+msgid "Integrated bionic miniature welding tool implanted in your fingers."
+msgstr "内置小型生化焊接工具被植入到了你的手指中。"
 
 #: data/json/items/tool/integrated.data.lua
 msgid "integrated multimeter"
 msgid_plural "integrated multimeter"
 msgstr[0] "内置万用表"
 
+#: data/json/items/tool/integrated.data.lua
+msgid "Integrated bionic multimeter implanted in your fingers."
+msgstr "内置小型生化万用表被植入到了你的手指中。"
+
 #: data/json/items/tool/landscaping.data.lua
+#: data/mods/MMA/swords_and_blades.data.lua
 msgid "sickle"
 msgid_plural "sickles"
 msgstr[0] "镰刀"
@@ -58501,6 +60276,15 @@ msgid "A sharpened piece of charcoal used as an improvised pencil.  Almost guara
 msgstr "只是一块被磨尖的木炭，你为了磨它，弄得整个手都是木炭黑。激活它来写点什么。"
 
 #: data/json/items/tool/misc.data.lua
+msgid "spray can"
+msgid_plural "spray cans"
+msgstr[0] "喷涂罐"
+
+#: data/json/items/tool/misc.data.lua
+msgid "An aerosol spray can filled with paint.  Activate it to make graffiti on the floor."
+msgstr "一个装满油漆的喷雾器。激活它可以在地板上涂鸦。"
+
+#: data/json/items/tool/misc.data.lua
 msgid "telescoping umbrella (collapsed)"
 msgid_plural "telescoping umbrellas (collapsed)"
 msgstr[0] "伸缩雨伞（折叠）"
@@ -58595,15 +60379,41 @@ msgid "horse tack"
 msgid_plural "horse tacks"
 msgstr[0] "鞍具"
 
+#: data/json/items/tool/pets.data.lua
+msgid "livestock scale"
+msgid_plural "livestock scales"
+msgstr[0] "牲畜秤"
+
+#: data/json/items/tool/pets.data.lua
+msgid "A giant electronic scale with a rubber mat meant for weighing a single horse, cow, or other large animal.  You could also weigh yourself with it."
+msgstr "一台巨大的电子秤，带有能承载马、牛等大型动物的橡胶板。你也能用它称量自己的重量。"
+
 #: data/json/items/tool/radio_tools.data.lua
 msgid "transponder earpiece (off)"
 msgid_plural "transponder earpieces (off)"
 msgstr[0] "耳机应答器（关）"
 
 #: data/json/items/tool/radio_tools.data.lua
+msgid "An earpiece with an inline transponder and two small cables custom-fit for AR headsets.  If you have a compatible headset and it is switched on, Pat can keep track of you and communicate via radio.  Active it to switch it on, or to call Pat."
+msgstr "具有内置应答器和两根小线缆的耳机，适合AR头显使用。如果您拥有兼容的头显且已打开，帕特可以通过无线电跟踪您并进行通信。激活它即可开启，或呼叫帕特。"
+
+#: data/json/items/tool/radio_tools.data.lua
 msgid "transponder earpiece (on)"
 msgid_plural "transponder earpieces (on)"
 msgstr[0] "耳机应答器（开）"
+
+#: data/json/items/tool/radio_tools.data.lua
+msgid "An earpiece with an inline transponder and two small cables custom-fit for AR headsets.  If you have a compatible headset and it is switched on, Pat can keep track of you and communicate via radio.  It is currently active.  Active it to switch it off, or to call Pat."
+msgstr "具有内置应答器和两根小线缆的耳机，适合AR头显使用。如果您拥有兼容的头显且已打开，帕特可以通过无线电跟踪您并进行通信。它目前处于活动状态。激活它可以关闭它，或呼叫帕特。"
+
+#: data/json/items/tool/radio_tools.data.lua
+msgid "modified radio"
+msgid_plural "modified radios"
+msgstr[0] "改装收音机"
+
+#: data/json/items/tool/radio_tools.data.lua
+msgid "A modified portable radio.  A mess of metal and wires has been attached to the back and the frequency dial has been removed."
+msgstr "一台经过改装的便携式收音机。机身背面加装了一堆杂乱的金属件和电线，频率拨盘已被移除。"
 
 #: data/json/items/tool/science.data.lua
 #: data/mods/innawood/items/electronics.data.lua
@@ -58649,6 +60459,10 @@ msgid_plural "Mi-go Biotech"
 msgstr[0] "米·戈生化科技"
 
 #: data/json/items/tool/science.data.lua
+msgid "A piece of mi-go biotechnology."
+msgstr "部分米·戈生化科技。"
+
+#: data/json/items/tool/science.data.lua
 #, lua-format
 msgid "%s (happy)"
 msgid_plural "%s (happy)"
@@ -58671,6 +60485,43 @@ msgstr[0] "%s（止痛）"
 msgid "%s (wake up)"
 msgid_plural "%s (wake up)"
 msgstr[0] "%s（唤醒）"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "large tent"
+msgid_plural "large tents"
+msgstr[0] "大帐篷"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A family sized tent in a storage bag.  It provides a large amount of space, but is very bulky."
+msgstr "一顶装在储存袋里的供全家出行使用的帐篷，可以提供大量的空间，但十分笨重。"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "shelter kit"
+msgid_plural "shelter kits"
+msgstr[0] "简易棚屋"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A disassembled small shelter made of sticks and skins.  Activate it to set it up."
+msgstr "一顶用木棍和皮革做成的破旧的小棚屋。激活它来将其架设。"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "large shelter kit"
+msgid_plural "large shelter kits"
+msgstr[0] "大棚屋"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A large disassembled shelter made of sticks and skins.  Activate it to set it up."
+msgstr "一顶用木棍和皮革做成的破旧的大棚屋。激活它来将其架设。"
+
+#: data/json/items/tool/shelters.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
+msgid "tent"
+msgid_plural "tents"
+msgstr[0] "帐篷"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A small personal tent in a storage bag.  It's just big enough to fit one person comfortably."
+msgstr "一顶装在储物袋里的一个小的个人帐篷。它刚好大到可以让一个人舒服地躺在里面。"
 
 #: data/json/items/tool/stationery.data.lua
 msgid "pen"
@@ -58796,6 +60647,7 @@ msgstr "一对坚固耐用的剪刀，能切开特别坚韧的材料，从聚胺
 #: data/mods/Magiclysm/items/tools.data.lua
 #: data/mods/Xedra_Evolved/items/tools.data.lua
 #: data/mods/Xedra_Evolved/mod_interactions/magiclysm/tools.data.lua
+#: data/mods/innawood/items/tool_tailoring.data.lua
 msgid "tailor's kit"
 msgid_plural "tailor's kits"
 msgstr[0] "裁缝助手"
@@ -58803,6 +60655,55 @@ msgstr[0] "裁缝助手"
 #: data/json/items/tool/tailoring.data.lua
 msgid "A high-quality kit consisting of a variety of needles, some plastic spools for thread, scissors and shears, and an awl.  Use a tailor's kit on an article of clothing to attempt to repair or refit if applicable.  This uses your tailoring skill."
 msgstr "一个装着各种针、几个塑料绕线轮，各种类型的剪刀，以及一把锥子的高品质缝纫套件。你可以用它修复或定制你的衣服。它主要运用你的裁缝技能。"
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "bathroom scale"
+msgid_plural "bathroom scales"
+msgstr[0] "体重秤"
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "A small bathroom scale, meant to weigh a person while naked."
+msgstr "一个小型的浴室秤，用来称一个人裸体时的体重。"
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "hair dye kit"
+msgid_plural "hair dye kits"
+msgstr[0] "染发套件"
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "A kit featuring all the tools needed to dye hair, including an applicator brush, combs, and plastic gloves."
+msgstr "全套染发工具套件，包括涂抹刷、梳子和塑料手套。"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "folded Bicycle"
+msgid_plural "folded Bicycles"
+msgstr[0] "折叠自行车"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "A folded Bicycle."
+msgstr "一架被折叠起来的自行车。"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "folded wheelchair"
+msgid_plural "folded wheelchairs"
+msgstr[0] "折叠轮椅"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "A folded Wheelchair."
+msgstr "一架被折叠起来的轮椅车。"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "This rubber rowboat (with oars included) is deflated for storage.  Activate it with an air pump in your inventory to inflate and launch it."
+msgstr "这艘橡胶皮划艇被放掉气，折叠夹带船桨方便存放。你带着有打气筒时，可以激活将其充气并展开。"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "skateboard"
+msgid_plural "skateboards"
+msgstr[0] "滑板"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "A skateboard."
+msgstr "一个滑板。"
 
 #: data/json/items/tool/woodworking.data.lua
 msgid "pole saw (off)"
@@ -58936,6 +60837,43 @@ msgstr[0] "便携式电烙铁"
 #: data/mods/Magiclysm/items/tools.data.lua
 msgid "A device with a metal tip that can get very hot.  It is necessary for advanced electronics crafting.  This one is a portable version, and contains a slot for a battery."
 msgstr "一种金属尖头处可以产生高温的设备，制作高级电子产品的必备工具。这个是便携式的，有一个电池仓。"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "arc welder"
+msgid_plural "arc welders"
+msgstr[0] "电焊枪"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A cable-powered tool for welding metal pieces together using an electric arc.  It is an indispensable tool for construction or repair."
+msgstr "一台带插头的焊机，用于金属电弧焊，是建造或修理不可缺少的工具。"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "makeshift arc welder"
+msgid_plural "makeshift arc welders"
+msgstr[0] "简易电焊枪"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A crude arc welder fashioned from a few small transformers, some wire, an improvised electrode holder, and a complete disregard for personal safety.  While it's not as efficient as a factory-made welder, it will serve in a pinch."
+msgstr "简陋的电弧焊机，由几台小变压器、一些电线、一个临时制作的电极架组成，完全无视个人安全。它的效率不如工厂出品的标准焊机，但在必要时也不是不能用。"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "high-temperature welding kit"
+msgid_plural "high-temperature welding kits"
+msgstr[0] "高温焊接套件"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A welder combined with a fireproof insulating blanket allows for advanced welds and repairs to tempered steels."
+msgstr "一套焊机与防火绝缘毯，可以对回火碳钢进行高级焊接和修复。"
+
+#: data/json/items/tool/workshop.data.lua
+#: data/mods/dda/inherited_items/items/fake.lua
+msgid "concrete mixer"
+msgid_plural "concrete mixers"
+msgstr[0] "混凝土搅拌器"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A portable concrete mixer.  It is large and heavy, but it can be operated solo.  Unfold to use."
+msgstr "一台便携式的水泥搅拌机。虽然它又庞大又笨重，但是能够独自运行。展开来使用。"
 
 #: data/json/items/tool_armor.data.lua
 msgid "arm splint"
@@ -59146,6 +61084,10 @@ msgstr "这支高级智能手表正在播放音乐，逐步提高你的心情。
 msgid "advanced smart watch"
 msgid_plural "advanced smart watches"
 msgstr[0] "高级智能手表"
+
+#: data/json/items/tool_armor.data.lua
+msgid "A touchscreen watch that comes with many uses, such as a calendar, alarm, and even a fitness app, for when you want to check your health on the go!  This is a more expensive model, featuring a shock-resistant and waterproof case and a bunch of additional sensors."
+msgstr "一款包含多种功能的触屏手表：日历、闹钟，如果你想随时随地检查身体健康状况，它甚至还自带了一个健身app！这一款是更贵的型号，配备了防震防水表壳和一系列额外的传感器。"
 
 #: data/json/items/tool_armor.data.lua
 msgid "fitness band"
@@ -59438,9 +61380,23 @@ msgid_plural "modified advanced AR glasses"
 msgstr[0] "改良型高级AR眼镜"
 
 #: data/json/items/tool_armor.data.lua
+msgid "An expensive model of augmented reality glasses, with adaptive light correction and some gadgets, designed to be compatible with corrective glasses.  An augmented reality overlay allows the user to zoom their view, and it displays handy information about local topology.  These have been modified by your friend Pat to function on long-distance radio waves (LoRa).  A battery pack, the internal parts of a tablet PC, and a two-way radio have been combined onto a hip-strapped unit.  Activate it to utilize software, start recording and transmitting with Pat's system, or hail Pat on the radio."
+msgstr "一款昂贵的增强现实眼镜，配备自适应光线校正功能及若干小工具，专门设计与矫正眼镜兼容。增强现实叠加层支持用户放大视野，并显示本地地形结构的有用信息。这些设备经你的朋友帕特改装后通过长距离无线电波（LoRa）运行。电池组、平板电脑内部组件及双向无线电设备已集成于腰带式装置中。激活后可运行软件，开始录制并传输到帕特的系统，或用无线电呼叫帕特。"
+
+#: data/json/items/tool_armor.data.lua
+#, lua-format
+msgid "You turn the %s on and put in your earbud."
+msgstr "你打开%s并戴上你的耳机。"
+
+#: data/json/items/tool_armor.data.lua
 msgid "modified advanced AR glasses (on)"
 msgid_plural "pairs of modified advanced AR glasses (on)"
 msgstr[0] "改良型高级AR眼镜（开）"
+
+#: data/json/items/tool_armor.data.lua
+#, lua-format
+msgid "You turn the %s off and remove your earbud."
+msgstr "你打开%s并摘下你的耳机。"
 
 #: data/json/items/tool_armor.data.lua
 msgid "rebreather mask"
@@ -59607,6 +61563,14 @@ msgid_plural "KÁ expedition harnesses"
 msgstr[0] "KÁ 探险背带"
 
 #: data/json/items/tool_armor.data.lua
+msgid "A protective body-suit built from layered textiles and segmented plates, all coated in a layer of gold.  The collar bares a prominent set of clasps and tube fittings.  An integrated harness is equipped with spring-loaded clips and a small electronic control apparatus stamped with \"KÁ\"."
+msgstr "一套防护服，由多层纺织材料和分段式护板构成，表面镀有一层金。衣领处配有一组醒目的搭扣和管状接头。一体式背带上装有弹簧扣，以及一个印有“KÁ”字样的小型电子控制装置。"
+
+#: data/json/items/tool_armor.data.lua
+msgid "Clipped to the harness."
+msgstr "夹在背带上。"
+
+#: data/json/items/tool_armor.data.lua
 msgid "light amp goggles"
 msgid_plural "light amp goggles"
 msgstr[0] "微光护目镜"
@@ -59639,9 +61603,31 @@ msgid_plural "military respirator masks (PAPR)"
 msgstr[0] "军用呼吸器（PAPR）"
 
 #: data/json/items/tool_armor.data.lua
+msgid "A black, full-face military respirator made from a silicon and butyl rubber blend, providing decent user comfort in addition to a clear field of view and a secure fit thanks to the mask's single-element visor and 6-point head harness.  This mask is configured for two modes: negative-pressure, using standard CBRN gas mask filter canisters; and positive-pressure, with built-in hardware to accommodate either a powered air-purifying respirator (PAPR) or a self-contained breathing apparatus (SCBA).  Once activated it will comfortably protect against chemical, biological, radiological, and nuclear threats.  It is currently in positive-pressure PAPR mode, so will only function with a powered PAPR blower."
+msgstr ""
+"一款黑色全面罩军用呼吸器，由硅橡胶与丁基橡胶混炼制成。单片式面屏视野清晰，六点式头带保障佩戴密封贴合，佩戴舒适度尚可。\n"
+"面罩支持两种工作模式：负压模式，使用标准核生化防毒滤罐；正压模式，内置接口可接驳动力送风呼吸器（PAPR）或自给式呼吸器（SCBA）。启动后可有效防护化学、生物、放射与核威胁。\n"
+"当前为正压动力送风模式，仅可搭配动力送风风机使用。"
+
+#: data/json/items/tool_armor.data.lua
+msgid "You switch airflow to the CBRN filter compartment."
+msgstr "你将气路切换至核生化滤罐仓。"
+
+#: data/json/items/tool_armor.data.lua
+msgid "Switch to filter mode"
+msgstr "切换至滤罐模式"
+
+#: data/json/items/tool_armor.data.lua
 msgid "military respirator mask (SCBA)"
 msgid_plural "military respirator masks (SCBA)"
 msgstr[0] "军用呼吸器（SCBA）"
+
+#: data/json/items/tool_armor.data.lua
+msgid "A black, full-face military respirator made from a silicon and butyl rubber blend, providing decent user comfort in addition to a clear field of view and a secure fit thanks to the mask's single-element visor and 6-point head harness.  This mask is configured for two modes: negative-pressure, using standard CBRN gas mask filter canisters; and positive-pressure, with built-in hardware to accommodate either a powered air-purifying respirator (PAPR) or a self-contained breathing apparatus (SCBA).  Once activated it will comfortably protect against chemical, biological, radiological, and nuclear threats.  It is currently in positive-pressure SCBA mode, so will only function with an external air source."
+msgstr ""
+"一款黑色全面罩军用呼吸器，由硅橡胶与丁基橡胶混炼制成。单片式面屏视野清晰，六点式头带保障佩戴密封贴合，佩戴舒适度尚可。\n"
+"面罩支持两种工作模式：负压模式，使用标准核生化防毒滤罐；正压模式，内置接口可接驳动力送风呼吸器（PAPR）或自给式呼吸器（SCBA）。启动后可有效防护化学、生物、放射与核威胁。\n"
+"当前为正压自给供气模式，必须外接气源才能工作。"
 
 #: data/json/items/tool_armor.data.lua
 msgid "shielded PAPR-EEG helmet"
@@ -59656,6 +61642,18 @@ msgstr "白色塑料头盔，配有透明全面罩，被改造用于某种未知
 msgid "military respirator mask (filter)"
 msgid_plural "military respirator masks (filter)"
 msgstr[0] "军用呼吸器（滤罐模式）"
+
+#: data/json/items/tool_armor.data.lua
+msgid "A black, full-face military respirator made from a silicon and butyl rubber blend, providing decent user comfort in addition to a clear field of view and a secure fit thanks to the mask's single-element visor and 6-point head harness.  This mask is configured for two modes: negative-pressure, using standard CBRN gas mask filter canisters; and positive-pressure, with built-in hardware to accommodate either a powered air-purifying respirator (PAPR) or a self-contained breathing apparatus (SCBA).  Once activated it will comfortably protect against chemical, biological, radiological, and nuclear threats.  It is currently in negative-pressure mode, so will only function with an installed and prepared CBRN gas mask canister."
+msgstr "黑色全面罩军用呼吸器，由硅橡胶与丁基橡胶混炼制成。单片式面屏视野清晰，六点式头带保证密封贴合，佩戴舒适度尚可。面罩支持两种工作模式：负压模式，使用标准核生化防毒滤罐；正压模式，自带接口可接驳动力送风呼吸器（PAPR）或自给式呼吸器（SCBA）。启用后可防护化学、生物、辐射与核威胁。当前为负压模式，需要安装就绪的核生化滤毒罐才能使用。"
+
+#: data/json/items/tool_armor.data.lua data/mods/dda/logic/items.lua
+msgid "You switch airflow to the SCBA regulator."
+msgstr "你将气路切换至自给呼吸器调压阀。"
+
+#: data/json/items/tool_armor.data.lua data/mods/dda/logic/items.lua
+msgid "Switch to SCBA mode"
+msgstr "切换至自给呼吸器模式"
 
 #: data/json/items/tool_armor.data.lua
 msgid "half-face PAPR mask"
@@ -59707,6 +61705,11 @@ msgid_plural "PAPR blowers (off)"
 msgstr[0] "PAPR送风机（关）"
 
 #: data/json/items/tool_armor.data.lua
+#, lua-format
+msgid "You activate your %s and the fan starts to audibly whoosh."
+msgstr "你激活了你的%s，风扇开始发出明显的呼呼声。"
+
+#: data/json/items/tool_armor.data.lua
 msgid "PAPR blower (on)"
 msgid_plural "PAPR blowers (on)"
 msgstr[0] "PAPR送风机（开）"
@@ -59727,9 +61730,17 @@ msgid_plural "modular PAPR blowers (off)"
 msgstr[0] "模块化PAPR送风机（关）"
 
 #: data/json/items/tool_armor.data.lua
+msgid "A blower unit for a powered air purifying respirator system, built from a flexible silicon and butyl rubber blend.  Its components are arranged linearly in a narrow strip close to the body and is outfitted with straps to wear it about the waist.  If paired with the appropriate straps, it can also attached to any compatible MOLLE system.  When active and loaded with a charged battery and a filter canister, it can be paired with a prepared PAPR mask to provide excellent protection against chemical, biological, radiological, and nuclear threats."
+msgstr "一种用于动力空气净化呼吸系统的送风机组件，由柔性硅胶和丁基橡胶混合物制成。其组件呈线性排列在靠近机身的狭窄带状区域，并配备了用于佩戴在腰部的带子。如果与合适的带子配对，它还可以连接到任何兼容的MOLLE系统。当激活并与准备好的PAPR面罩配对时，将提供卓越的保护，抵御化学、生物、放射性和核威胁。"
+
+#: data/json/items/tool_armor.data.lua
 msgid "modular PAPR blower (on)"
 msgid_plural "modular PAPR blowers (on)"
 msgstr[0] "模块化PAPR送风机（开）"
+
+#: data/json/items/tool_armor.data.lua
+msgid "An active blower unit for a powered air purifying respirator system, built from a flexible silicon and butyl rubber blend.  Its components are arranged linearly in a narrow strip close to the body and is outfitted with straps to wear it about the waist.  If paired with the appropriate straps, it can also attached to any compatible MOLLE system.  When paired with a prepared PAPR mask, this will provide excellent protection against chemical, biological, radiological, and nuclear threats.  The fan is quietly blowing."
+msgstr "一种用于动力空气净化呼吸系统的送风机组件，由柔性硅胶和丁基橡胶混合物制成，目前处于启动状态。其组件呈线性排列在靠近机身的狭窄带状区域，并配备了用于佩戴在腰部的带子。如果与合适的带子配对，它还可以连接到任何兼容的MOLLE系统。当激活并与准备好的PAPR面罩配对时，将提供卓越的保护，抵御化学、生物、放射性和核威胁。"
 
 #: data/json/items/tool_armor.data.lua
 msgid "infrared goggles"
@@ -60769,6 +62780,10 @@ msgstr[0] "氢气"
 msgid "A light, flammable gas compressed for use as fuel.  Requires a lot of energy to produce, even moreso without pre-cataclysm industry.  Quite energy dense, though not very volume-efficient."
 msgstr "一种经过压缩、用作燃料的轻质易燃气体，其生产需消耗大量电能，若缺少灾变前的工业设备，则需消耗更多的电能。其能量密度虽然较高，但体积效率并不高。"
 
+#: data/json/items/vehicle/airship.data.lua
+msgid "A big plastic airbag filled with hydrogen gas.  Provides lift if installed on a vehicle, but you'll need a propeller to do anything more than float up and down."
+msgstr "一个充有氢气的大塑料气囊。如果安装在载具上，可以提供升力，但若想实现除了上下浮动之外的其他动作，还需要安装螺旋桨。"
+
 #: data/json/items/vehicle/animals.data.lua
 msgid "yoke and harness"
 msgid_plural "yokes and harnesses"
@@ -60850,6 +62865,10 @@ msgstr[0] "蓄电池（小型）"
 #: data/json/items/vehicle/battery.data.lua
 msgid "A small storage battery created with pre-Cataclysm lithium-ion technology.  Useful for crafting.  Can be plugged into a static power grid."
 msgstr "一个小型蓄电池，由大灾变前的锂离子技术制造而成。可以用来制造物品，或者接入到家电电网中。"
+
+#: data/json/items/vehicle/battery.data.lua
+msgid "A ready-to-deploy portable rechargeable battery unit that comes with an inverter for powering home appliances and outlet ports for your electronic devices.  Useful for camping, power outage, and surviving the apocalypse."
+msgstr "一套可快速启用的可充电便携电池机组，内置逆变器，能够驱动家用电器，并配备可供电子设备使用的输出插座。适用于露营、停电应急，或是末日求生场景。"
 
 #: data/json/items/vehicle/engine.data.lua
 msgid "0.05 L 1-cylinder engine"
@@ -61107,6 +63126,24 @@ msgstr[0] "车载太阳能板"
 msgid "An electronic device that can convert solar radiation into electric power.  Useful for a vehicle or a static power grid."
 msgstr "可以将太阳辐射能量转换成电能的电子设备。用于制造载具，或者接入家电电网之中。"
 
+#: data/json/items/vehicle/solar.data.lua
+msgid "solar suitcase"
+msgid_plural "solar suitcases"
+msgstr[0] "提箱式太阳能板"
+
+#: data/json/items/vehicle/solar.data.lua
+msgid "A large, ready-to-deploy set of solar panels, designed for portable off-the-grid use."
+msgstr "一套即设即用的大型便携式太阳能板，专为户外用电需求设计。"
+
+#: data/json/items/vehicle/solar.data.lua
+msgid "small folding solar panel"
+msgid_plural "small folding solar panels"
+msgstr[0] "折叠式太阳能板（小型）"
+
+#: data/json/items/vehicle/solar.data.lua
+msgid "This \"little\" solar panel folds up to carry around, in case you need to charge anything on the go.  Its small size means it might take quite some time to charge, however."
+msgstr "这个“说小其实也不算小”的太阳能电池板可以被折叠起来携带，以防你在旅途中需要充电。拜“小”所赐，充电可能需要相当长的时间。"
+
 #: data/json/items/vehicle/wheel.data.lua
 msgid "wheel"
 msgid_plural "wheels"
@@ -61345,6 +63382,19 @@ msgid "inflatable ghost"
 msgid_plural "inflatable ghosts"
 msgstr[0] "充气幽灵"
 
+#: data/json/monsters/yrax.data.lua
+#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture.data.lua
+#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
+msgid "golden monolith"
+msgid_plural "golden monoliths"
+msgstr[0] "黄金巨石"
+
+#: data/json/monsters/yrax.data.lua
+#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
+#: data/mods/dda/inherited_items/items/corpses/inactive_bots.lua
+msgid "A large golden monolith.  Carefully carved asymmetric edges betray its artificial origin."
+msgstr "巨大的黄金碑体。其精密雕刻的不对称棱边暴露了人工造物的本质。"
+
 #: data/json/overmap/map_extras.data.lua data/mods/dda/item_categories.lua
 msgid "Corpses"
 msgstr "尸体"
@@ -61355,6 +63405,12 @@ msgstr "尸体"
 msgid "wind turbine"
 msgid_plural "wind turbines"
 msgstr[0] "风力发电机"
+
+#: data/json/pet_slots/pet_slots.data.lua
+#: data/mods/dda/generic_items/items/vehicle/seating.lua
+msgid "saddle"
+msgid_plural "saddles"
+msgstr[0] "鞍座"
 
 #: data/json/traps.data.lua data/mods/dda/inherited_items/items/tool/traps.lua
 msgid "bubble wrap"
@@ -61902,7 +63958,14 @@ msgid "Security: black zone badge"
 msgid_plural "Security: black zone badges"
 msgstr[0] "保安钥匙卡（黑）"
 
+#: data/mods/MMA/exemplar_weapons.data.lua
+#: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
+msgid "rapier"
+msgid_plural "rapiers"
+msgstr[0] "迅捷剑"
+
 #: data/mods/Magiclysm/active_items/items/enchanted_belts.lua
+#: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 #: data/mods/aftershock_exoplanet/active_items/items/armor/exosuit/exosuit_melee.lua
 #: data/mods/dda/active_items/items/fluff.lua
 #: data/mods/dda/active_items/items/melee/bludgeons.lua
@@ -62027,12 +64090,6 @@ msgstr[0] "阿兹特克木齿刃"
 #: data/mods/dda/active_items/items/melee/bludgeons.lua
 msgid "Expand"
 msgstr "展开"
-
-#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture.data.lua
-#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
-msgid "golden monolith"
-msgid_plural "golden monoliths"
-msgstr[0] "黄金巨石"
 
 #: data/mods/Xedra_Evolved/generic_items/items/inventor/spark_artifact_items.lua
 #: data/mods/dda/generic_items/artifact/artifact_item_types.lua
@@ -77972,12 +80029,6 @@ msgid "A badly mangled human body.  A giant puncture wound is visible on its upp
 msgstr "一具严重破损的尸体。在他的上胸部可以看到一个巨大的穿刺伤口，有什么东西把尸体上的大部分水分都吸干了，使尸体变得十分干燥，无法确定尸体的年龄。"
 
 #: data/mods/dda/generic_items/items/corpses/corpses.lua
-#: data/mods/dda/inherited_items/items/corpses/corpses.lua
-msgid "corpse"
-msgid_plural "corpses"
-msgstr[0] "尸体"
-
-#: data/mods/dda/generic_items/items/corpses/corpses.lua
 msgid "A lifeless human body."
 msgstr "一具没有生命体征的人类尸体。"
 
@@ -78054,11 +80105,6 @@ msgstr[0] "蛇足三棱体残骸"
 #: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
 msgid "Its broken shell reveals an interior made from a single piece of quartz, intricately carved into a series of nested tetrahedra."
 msgstr "这个破损的外壳显露出了它的内部结构：由一块完整的石英雕琢而成，精细地雕刻成一系列相互嵌套的四面体。"
-
-#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
-#: data/mods/dda/inherited_items/items/corpses/inactive_bots.lua
-msgid "A large golden monolith.  Carefully carved asymmetric edges betray its artificial origin."
-msgstr "巨大的黄金碑体。其精密雕刻的不对称棱边暴露了人工造物的本质。"
 
 #: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
 msgid "inert delta"
@@ -86917,12 +88963,6 @@ msgid "A waffle iron, generally used for making waffles."
 msgstr "一个华夫饼烤盘，一般用于制作华夫饼。"
 
 #: data/mods/dda/generic_items/items/tool/electronics.lua
-#: data/mods/dda/inherited_items/items/tool/electronics.lua
-msgid "memory card"
-msgid_plural "memory cards"
-msgstr[0] "存储卡"
-
-#: data/mods/dda/generic_items/items/tool/electronics.lua
 msgid "memory card (XEDRA)"
 msgid_plural "memory cards (XEDRA)"
 msgstr[0] "存储卡 (XEDRA)"
@@ -88278,11 +90318,6 @@ msgstr[0] "长座椅"
 msgid "leather bench seat"
 msgid_plural "leather bench seats"
 msgstr[0] "真皮长座椅"
-
-#: data/mods/dda/generic_items/items/vehicle/seating.lua
-msgid "saddle"
-msgid_plural "saddles"
-msgstr[0] "鞍座"
 
 #: data/mods/dda/generic_items/items/vehicle/solar.lua
 msgid "vehicle reinforced solar panel"
@@ -90197,11 +92232,6 @@ msgstr[0] "结实起重器"
 msgid "heavy-duty hoist"
 msgid_plural "heavy-duty hoists"
 msgstr[0] "重型起重器"
-
-#: data/mods/dda/inherited_items/items/fake.lua
-msgid "concrete mixer"
-msgid_plural "concrete mixers"
-msgstr[0] "混凝土搅拌器"
 
 #: data/mods/dda/inherited_items/items/farrier.lua
 msgid "hoof pick"
@@ -94611,11 +96641,6 @@ msgstr ""
 "这把剑由经过回火处理的中碳钢制成，堪称为杰作：握柄、平衡、剑刃，都无比完美，是剑匠工艺的巅峰。"
 
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
-msgid "rapier"
-msgid_plural "rapiers"
-msgstr[0] "迅捷剑"
-
-#: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "A blunted, cheap replica of a thin sword with an ornate handguard.  It looks like the preferred weapon of gentlemen and swashbucklers.  Light and quick, it makes any battle a stylish battle."
 msgstr "一把很适合绅士与剑士使用的武器，轻盈而迅捷，可以适用于各种战斗。此款外观、造型和材料与正品有差异，为廉价复制品。"
 
@@ -96696,10 +98721,6 @@ msgid "A commercial two-piece fishing rod that has been disassembled for ease of
 msgstr "一种商用两节式钓鱼竿，已拆卸，便于运输和储存。"
 
 #: data/mods/dda/inherited_items/items/tool/fishing.lua
-msgid "Assemble"
-msgstr "组装"
-
-#: data/mods/dda/inherited_items/items/tool/fishing.lua
 msgid "You put together your two-piece fishing rod."
 msgstr "你把两节式鱼竿组装在一起。"
 
@@ -96711,10 +98732,6 @@ msgstr[0] "两节式鱼竿"
 #: data/mods/dda/inherited_items/items/tool/fishing.lua
 msgid "A commercial two-piece fishing rod, assembled and ready for use."
 msgstr "商业两节式钓鱼竿，已组装好并准备使用。"
-
-#: data/mods/dda/inherited_items/items/tool/fishing.lua
-msgid "Disassemble"
-msgstr "拆解"
 
 #: data/mods/dda/inherited_items/items/tool/fishing.lua
 msgid "You take apart your two-piece fishing rod."
@@ -99260,6 +101277,7 @@ msgid "An absolutely essential tool for any modern tailor.  It works much faster
 msgstr "现代缝纫的核心工具。比手工缝纫工具更快，但使用时需要接通电源。"
 
 #: data/mods/dda/inherited_items/items/tool/toiletries.lua
+#: data/mods/dda/logic/bionics_mutations_cyberware.lua
 msgid "You don't have any hair to style!"
 msgstr "你没有头发可以做造型！"
 

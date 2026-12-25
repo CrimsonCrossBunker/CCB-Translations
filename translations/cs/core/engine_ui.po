@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 21:08+0000\n"
-"PO-Revision-Date: 2026-12-24 22:39\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:24\n"
 "Last-Translator: None\n"
 "Language-Team: Czech\n"
 "Language: cs\n"
@@ -597,6 +597,74 @@ msgstr "Čím jsi výš, tím dále uvidíš na mapě."
 #: data/core/main.lua
 msgid "Nobody wants to buy filthy underwear.  Wash your clothes to get a better price for them."
 msgstr "Nikdo nekoupí špinavé spodky. Umyj špinavé oblečení a zvýšíš tím jeho cenu."
+
+#: data/core/world_option_sliders.lua
+msgid "Megacity"
+msgstr "Obří město"
+
+#: data/core/world_option_sliders.lua
+msgid "Cakewalk?"
+msgstr "Procházka růžovým sadem?"
+
+#: data/core/world_option_sliders.lua
+msgid "Monsters are much easier to deal with, and plenty of items can be found."
+msgstr "S monstry se lze vypořádat daleko snadněji a po světě není po věcech nouze."
+
+#: data/core/world_option_sliders.lua
+msgid "Be nice to me"
+msgstr "Buď na mě hodný"
+
+#: data/core/world_option_sliders.lua
+msgid "The default monster hunting and item collecting experience."
+msgstr "Standartní herní zážitek s lovem monster a scháněním věcí."
+
+#: data/core/world_option_sliders.lua
+msgid "Hurt me"
+msgstr "Ubliž mi"
+
+#: data/core/world_option_sliders.lua
+msgid "Punish me"
+msgstr "Potrestej mě"
+
+#: data/core/world_option_sliders.lua
+msgid "Monsters are significantly tougher and faster, spawn more, and evolve faster.  Items are a bit rarer too."
+msgstr "Monstra jsou opravdu tuhá, rychlá a rychleji se vyvijejí. Po světě je o něco méně věcí."
+
+#: data/core/world_option_sliders.lua
+msgid "Punish me more!"
+msgstr "Pořádně mě ztrestej!"
+
+#: data/core/world_option_sliders.lua
+msgid "Monsters are much tougher, extremely fast, and spawn 3x more.  Items are half as likely to spawn."
+msgstr "Monstra vydrží mnohem víc, jsou extrémně rychlá a objevuje se jich 3x tolik. Věcí je po světě o 50% méně."
+
+#: data/core/world_option_sliders.lua
+msgid "Random NPCs"
+msgstr "Náhodné NPC"
+
+#: data/core/world_option_sliders.lua
+msgid "Where is everyone?"
+msgstr "Kde jsou všichni?"
+
+#: data/core/world_option_sliders.lua
+msgid "You are very unlikely to encounter random NPCs."
+msgstr "Na náhodné NPC lze narazit jen opravdu zřítka."
+
+#: data/core/world_option_sliders.lua
+msgid "The default: NPCs are rare, but as expected in this ruined world."
+msgstr "Tohle je výchozí nastavení. NPC jsou vzácná, jak by se dalo očekávat po světě v ruinách."
+
+#: data/core/world_option_sliders.lua
+msgid "Party time"
+msgstr "Čas na párty"
+
+#: data/core/world_option_sliders.lua
+msgid "You are twice as likely to encounter random NPCs."
+msgstr "Je dvojnásobná šance, že narazíš na náhodné NPC."
+
+#: data/core/world_option_sliders.lua
+msgid "Random NPCs are fairly common.  Go meet some friends!"
+msgstr "Náhodné NPC jsou vcelku bězné. Běž se seznámit!"
 
 #: data/json/ui/body_temp.data.lua
 msgid "Heat"
@@ -3312,6 +3380,15 @@ msgid "Health"
 msgstr "Zdravý"
 
 #: src/legacy_frontends/menus/calendar_ui.cpp
+msgid "Set year to?"
+msgstr "Jaký rok nastavit?"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
+#, c-format
+msgid "Set turn to?  (One day is %i turns)"
+msgstr "Jaký tah nastavit? (Den je %i tahů)"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
 msgid "year"
 msgstr "rok"
 
@@ -3330,23 +3407,6 @@ msgstr "minuta"
 #: src/legacy_frontends/menus/calendar_ui.cpp
 msgid "turn"
 msgstr "tah"
-
-#: src/legacy_frontends/menus/calendar_ui.cpp
-msgid "Set year to?"
-msgstr "Jaký rok nastavit?"
-
-#: src/legacy_frontends/menus/calendar_ui.cpp
-msgid "Set hour to?"
-msgstr "Jakou hodinu nastavit?"
-
-#: src/legacy_frontends/menus/calendar_ui.cpp
-msgid "Set minute to?"
-msgstr "Jakou minutu nastavit?"
-
-#: src/legacy_frontends/menus/calendar_ui.cpp
-#, c-format
-msgid "Set turn to?  (One day is %i turns)"
-msgstr "Jaký tah nastavit? (Den je %i tahů)"
 
 #: src/legacy_frontends/menus/construction_ui.cpp
 msgid "You can not construct anything here."
@@ -3906,6 +3966,10 @@ msgstr "Podvyživený"
 #: src/legacy_frontends/safemode_ui.cpp
 msgid "Option: "
 msgstr "Volba:"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Fatigue"
+msgstr "Ospalost"
 
 #: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Power"

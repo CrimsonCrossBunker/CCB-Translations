@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:37\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:24\n"
 "Last-Translator: None\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -21,10 +21,6 @@ msgstr ""
 msgid "Settings"
 msgstr "Einstellungen"
 
-#: data/mods/MindOverMatter/bionics.lua
-msgid "Your digestive system and power supply are interconnected; bionic energy is replenished by burning calories.  Can be toggled on and off at will."
-msgstr "Ihr Verdauungssystem und Ihre Energieversorgung sind miteinander verbunden; die bionische Energie wird durch die Verbrennung von Kalorien wieder aufgefüllt. Kann nach Belieben ein- und ausgeschaltet werden."
-
 #: data/mods/MindOverMatter/book_items/items/schematics.lua
 msgid "This document details the chemical process necessary to create what it calls Compound XV471, which it claims is a pharmaceutical treatment for a wide variety of ills.  According to this, it acts as a near-universal antivenin, an antifungal, an antiparasitic, an antibiotic, cures several common diseases such as influenza or the common cold, improves the immune system generally, and even increases strength, agility, and overall bodily function.  You would think it was too good to be true if you hadn't seen so many other bizarre things since the Cataclysm."
 msgstr ""
@@ -35,11 +31,6 @@ msgstr ""
 #: data/mods/desert_region/furniture-and-terrain/desert_terrain.data.lua
 msgid "scorched earth"
 msgstr "verbrannte Erde"
-
-#: data/mods/MindOverMatter/effects/effects_monster.lua
-#: data/mods/XedraWood/effects/psi_effects.lua
-msgid "Your skin tingles."
-msgstr "Deine Haut kribbelt."
 
 #: data/mods/MindOverMatter/effects/effects_penalty.lua
 msgid "Awakened"
@@ -52,6 +43,43 @@ msgstr "Umgeben von fließenden Illusionen fällt es deinen Feinden schwer, dein
 #: data/mods/MindOverMatter/items/comestibles.data.lua
 msgid "cockatrice egg"
 msgstr "Basiliskenei"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+#: data/mods/MindOverMatter/mental_engineering.lua
+msgid "cancel"
+msgstr "abbrechen"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Left Arm"
+msgstr "Linker Arm"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Right Arm"
+msgstr "Rechter Arm"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Left Leg"
+msgstr "Linkes Bein"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Right Leg"
+msgstr "Rechtes Bein"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Seasonal Allergies"
+msgstr "Saisonale Allergien beseitigen"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your seasonal allergies."
+msgstr "Du versucht dich selber von Saisonale Allergien zu heilen."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have seasonal allergies.  There is no need to attempt to cure it."
+msgstr "Du hast keine Saisonale Allergien. Es gibt keinen Grund warum du versuchen solltest diese zu heilen."
 
 #: data/mods/MindOverMatter/mapgen/hospital_lab/hospital_lab_basement_normal.data.lua
 msgid "Centrifuge"
@@ -99,10 +127,6 @@ msgstr "Sei Streng Humanitär"
 msgid "Stop being a Strict Humanitarian"
 msgstr "Hör auf Streng Humanitär zu sein"
 
-#: data/mods/MindOverMatter/mental_engineering.lua
-msgid "cancel"
-msgstr "abbrechen"
-
 #: data/mods/MindOverMatter/monsters/animal_psychics.data.lua
 msgid "cockatrice"
 msgid_plural "cockatrices"
@@ -131,9 +155,25 @@ msgstr "Vergiss es. Lass uns gehen."
 msgid "Hold still.  *Remove <npc_name>'s seasonal allergies*"
 msgstr "Halte still. *Entferne <npc_name>s Saisonale Allergien*"
 
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "Your hands crackle with sparks!"
-msgstr "Deine Hände knistern vor Funken!"
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Hide your true form behind unassuming illusions, preventing baseline humans from reacting poorly to your presence if you are mutated or a cyborg.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"Verbirg deine wahre Gestalt hinter unauffälligen Illusionen, um zu verhindern, dass normale Menschen schlecht auf deine Anwesenheit reagieren, falls du mutiert oder ein Cyborg bist.\n"
+"\n"
+"Diese Fähigkeit <color_yellow>erfordert Konzentration</color> und <color_red>kann fehlschlagen</color>, wenn die <color_yellow>Konzentration unterbrochen</color> wird. Sie wird <color_red>aufgehoben, sobald du in den Kampf verwickelt wirst</color>."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid ""
+"Use your telekinesis and lift yourself up, defying gravity.  While not true flight, you can cross open air and descend safely.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"Nutze deine Telekinese, um dich selbst in die Luft zu heben und der Schwerkraft zu trotzen. Zwar ist dies kein echter Flug, aber du kannst offene Luftstrecken überqueren und sicher wieder landen.\n"
+"\n"
+"Diese Fähigkeit <color_yellow>erfordert Konzentration</color> und <color_red>kann fehlschlagen</color>, wenn die <color_yellow>Konzentration unterbrochen</color> wird. Sie wird <color_red>aufgehoben, sobald du in den Kampf verwickelt wirst</color>. Sie <color_yellow>erfordert sogar noch mehr Konzentration</color> als gewöhnlich."
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "The earth shakes!"

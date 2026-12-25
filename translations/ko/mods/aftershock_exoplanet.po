@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:39\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:26\n"
 "Last-Translator: None\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
@@ -35,11 +35,6 @@ msgstr "그래, 다른 이야기를 해보자."
 #: data/mods/aftershock_exoplanet/items/mutagen.data.lua
 msgid "An extremely rare mutagen cocktail, it seeks to cure what's deep inside."
 msgstr "극도로 희귀한 뮤타젠 칵테일입니다. 저 너머 깊숙한 무언가를 치유할 것 같습니다."
-
-#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
-#: data/mods/aftershock_exoplanet/npcs/Salvor_Market/salvor_fabricator_talk.data.lua
-msgid "Nevermind"
-msgstr "아무것도 하지 않음."
 
 #: data/mods/MindOverMatter/contemplation_recipes/clairsentient_practice.lua
 #: data/mods/MindOverMatter/contemplation_recipes/psychic_knacks.lua
@@ -142,6 +137,16 @@ msgstr "묵상: 감각 박탈"
 
 #: data/mods/MindOverMatter/damage_types.lua
 #: data/mods/aftershock_exoplanet/damage_types.lua
+msgid "Your head prickles.  It feels like spiders crawling across the surface of your brain."
+msgstr "뇌 위에 거미가 올라타는 것 같이 머리가 따끔거립니다."
+
+#: data/mods/MindOverMatter/damage_types.lua
+#: data/mods/aftershock_exoplanet/damage_types.lua
+msgid "Your mind reels!"
+msgstr "정신이 날아갑니다!"
+
+#: data/mods/MindOverMatter/damage_types.lua
+#: data/mods/aftershock_exoplanet/damage_types.lua
 msgctxt "damage_type"
 msgid "telekinetic"
 msgstr "텔레키네틱"
@@ -165,6 +170,7 @@ msgstr "정신타격"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 #: data/mods/aftershock_exoplanet/psi_shared_effects.lua
 msgid "Telepathic Shield"
@@ -227,6 +233,7 @@ msgid "Your mind is reeling."
 msgstr "당신의 정신은 흔들리고 있습니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 msgid "Premonition"
 msgstr "예고"
@@ -268,6 +275,7 @@ msgid "You just know what you need to do next.  It's harder for you to pay atten
 msgstr "다음에 무엇을 해야 할지 딱 알죠. 하지만 미래가 바뀌면서 다른 것에 주의를 기울이기가 더 어려워지고, 무언가를 만들다 보면 외부 세계에 대한 인식을 완전히 잃게 될 겁니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 msgid "Spark Sight"
 msgstr "스파크 사이트"
@@ -293,6 +301,7 @@ msgid "The tingling on your skin fades."
 msgstr "피부의 따끔거림이 사라집니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 msgid "Hacking Interface"
 msgstr "해킹 인터페이스"
@@ -303,6 +312,7 @@ msgid "You can no longer manipulate the circuitry of nearby devices."
 msgstr "더 이상 근처 장치의 회로를 조작할 수 없습니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 msgid "Electron Overflow"
 msgstr "전자 오버플로"
@@ -392,6 +402,101 @@ msgstr[0] "[Ψ]해킹 인터페이스"
 msgid "You can hack nearby devices."
 msgstr "근처 기기를 해킹할 수 있습니다."
 
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You can see how it all fits together, and how it *should* fit together."
+msgstr "모든 것이 어떻게 조화를 이루는지, 그리고 *어떻게* 조화를 이루어야 하는지 볼 수 있습니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You become preternaturally aware of possible dangers."
+msgstr "당신은 초자연적으로 발생할 수 있는 위험을 알게 됩니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You can see a premonition of your enemies' attacks like a ghostly image."
+msgstr "적의 공격에 대한 예감을 유령의 이미지처럼 볼 수 있습니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "Distances seem to narrow and your enemies' movements seem to slow as their vulnerabilities are laid bare."
+msgstr "거리가 좁아지고 적의 움직임이 느려지면서 적의 취약점이 드러납니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "You close your eyes as the visions overtake you."
+msgstr "당신은 환상이 당신을 사로잡자 눈을 감습니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "You open your eyes as the visions fade."
+msgstr "당신은 환상이 사라지는 것을 보며 눈을 뜬다."
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You open your senses to the flow of current."
+msgstr "당신은 전류의 흐름에 감각을 엽니다."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "Your concentration breaks!"
+msgstr "집중력이 흐트러졌어요!"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "The air around you feels more yielding."
+msgstr "주변 공기가 더 유연하게 느껴집니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "Pull"
+msgstr "당기다"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "Pull a set of items to you."
+msgstr "일련의 물품을 당신에게 가져옵니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "Push"
+msgstr "푸시"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "Push a set of items away from you."
+msgstr "여러 개의 물건을 당신에게서 멀리 밀어냅니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "You shove your target off their feet."
+msgstr "당신은 표적을 발로 밀어냅니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "You attempt to shove your target but they are too heavy!"
+msgstr "당신은 목표물을 밀어내려고 시도하지만, 목표물이 너무 무겁습니다!"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "You hurl your target."
+msgstr "당신은 표적을 던집니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "Grab a target and pull them towards you."
+msgstr "목표물을 잡아서 당신 쪽으로 끌어당기세요."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You reach out with your powers, looking for nearby minds."
+msgstr "당신은 자신의 힘을 사용하여 근처의 마음을 찾습니다."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You begin shielding your thoughts."
+msgstr "당신은 자신의 생각을 보호하기 시작합니다."
+
 #: data/mods/MindOverMatter/nested_recipes.lua
 #: data/mods/aftershock_exoplanet/nested_recipes.lua
 msgid "contemplation: electrokinesis"
@@ -421,6 +526,147 @@ msgstr "묵상: 텔레파시"
 #: data/mods/aftershock_exoplanet/nested_recipes.lua
 msgid "Recipes related to practicing telepathy."
 msgstr "텔레파시 연습과 관련된 제작법."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Intuitive Artisan (C)"
+msgstr "[Ψ]직관적인 장인 (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid ""
+"Opening yourself up to the immediate future, you can see the best option to take when crafting or working on a task.  However, due to the intensity of the visions you will be <color_red>blind</color> to the outside world while crafting anything.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"가까운 미래에 마음을 열면 제작이나 작업 시 최선의 선택지를 찾을 수 있습니다. 하지만 환영의 강도가 너무 강해서 제작하는 동안 외부 세계를 <color_red>볼 수 없게</color> 됩니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해</color> 유지되며, <color_yellow>집중이 방해받는 경우</color> <color_red>실패할 수 있습니다</color>. 전투에 참여하면 <color_red>취소됩니다</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Marksman's Eye (C)"
+msgstr "[Ψ]사격수의 눈 (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Premonition (C)"
+msgstr "[Ψ]예감(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid ""
+"You can sense nearby movement and sometimes gain an advance warning of dangerous events.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"근처의 움직임을 감지할 수 있으며, 때로는 위험한 사건에 대한 사전 경고를 받을 수도 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>능력이 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "[Ψ]Hacking Interface (C)"
+msgstr "[Ψ]해킹 인터페이스(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid ""
+"Create an electrical interface with your powers, allowing you to hack nearby devices as if you were using a computer.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"당신의 능력으로 전기적 인터페이스를 만들어 마치 컴퓨터를 사용하듯 주변 장치를 해킹할 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>능력이 상실될 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "[Ψ]Electron Overflow (C)"
+msgstr "[Ψ]전자 오버플로(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "[Ψ]Spark Sight (C)"
+msgstr "[Ψ]스파크 사이트(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid ""
+"Open your senses to the flow of electricity, revealing nearby electrical creatures or robots.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"감각을 열어 전기의 흐름을 감지하세요. 근처에 전기 생물이나 로봇이 있는지 확인해 보세요.\n"
+"\n"
+"이 힘은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "[Ψ]Momentum Alteration (C)"
+msgstr "[Ψ]모멘텀 변화(C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid ""
+"Edit the momentum of yourself and nearby objects to your benefit, slowing damaging force and slightly increasing your speed.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"자신과 주변 물체의 추진력을 자신에게 유리하게 조정하여, 피해를 주는 힘의 속도를 늦추고 속도를 약간 증가시킵니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "[Ψ]Wave of Force"
+msgstr "[Ψ]힘의 파동"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "Unleash a telekinetic wave around you that indiscriminately knocks everything back."
+msgstr "주변에 무차별적으로 모든 것을 밀어내는 염력파를 방출합니다."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "You knock everything nearby backwards!"
+msgstr "근처의 모든 것을 뒤로 밀어내요!"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "[Ψ]Force Shove"
+msgstr "[Ψ]포스 밀기"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "Shove a target away or pull it towards you with a burst of psionic force.  The distance the target can be moved depends on its weight versus your power level; heavier things will not go as far, and if your target is too heavy, you may not be able to move it at all."
+msgstr "사이오닉 폭발로 대상을 밀어내거나 끌어당깁니다. 대상을 움직일 수 있는 거리는 대상의 무게와 당신의 파워 레벨에 따라 달라집니다. 무거운 대상은 멀리 가지 못하고, 대상이 너무 무거우면 아예 움직이지 못할 수도 있습니다."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "[Ψ]Far Hand"
+msgstr "[Ψ]파 핸드"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "[Ψ]Telepathic Shield (C)"
+msgstr "[Ψ]텔레파시 실드 (C)"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "[Ψ]Sense Minds (C)"
+msgstr "[Ψ]센스 마인드(C)"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid ""
+"You can use your powers to detect the tell-tale hum of a living, sapient mind, no matter how strange or alien it may be.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"당신은 당신의 능력을 사용하여 아무리 이상하고 외계적일지라도 살아 있는 지성체의 숨길 수 없는 웅웅거림을 감지할 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>."
 
 #: data/mods/MindOverMatter/psychic_contemplation_activity.lua
 #: data/mods/aftershock_exoplanet/esper_contemplation.lua
@@ -1336,6 +1582,70 @@ msgstr "독성 피어스"
 #: data/mods/aftershock_exoplanet/damage_types.lua
 msgid "toxic ballistic"
 msgstr "독성 탄도"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You dream of warm, alien winds."
+msgstr "따뜻하고 낯선 바람에 대한 꿈을 꿉니다."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You dream of landscapes lit by the light of alien moons."
+msgstr "외계 달빛으로 비추어진 풍경을 꿈꿨다."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You stand at the edge of a fissure into strange earth.  Mustard brown gasses caress and lift your fronds"
+msgstr "당신은 기묘한 땅의 갈라진 틈 끝에 서 있습니다. 겨자색 갈색 가스가 당신의 잎을 어루만지며 들어올립니다."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You dream of being vivisected by humans.  One asks if the other thinks you can feel pain."
+msgstr "당신은 인간에게 생체해부당하는 꿈을 꿉니다. 한 사람은 다른 한 사람에게 당신이 고통을 느낄 수 있다고 생각하는지 묻습니다."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "Trapped in a cage, you mimic the sounds of your guard's spawn.  He threatens you and enters the cage.  He screams, you recall."
+msgstr "우리에 갇힌 채로, 당신을 지키는 것의 아이의 소리를 흉내냅니다. 그것이 당신을 위협하며 우리에 들어섭니다. 놈이 지르는 비명이 생각나네요."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "It's your birthday.  But everyone has given you these hideous metal and plastic objects."
+msgstr "오늘은 당신의 생일입니다. 그런데 모두가 저 끔찍한 금속-플라스틱 덩어리들을 주는군요."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "The stars await you, your chariot of fire is ready.  The holds are full of slaves."
+msgstr "별들이 당신을 기다리고, 당신을 위한 불의 전차가 준비되어 있습니다. 그리고 노예들로 가득하죠."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You have transitioned from a dying race to a glorious future."
+msgstr "당신은 죽어가는 종족에서 영광스러운 미래로 상전이했습니다."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You have a strange dream about thundering ponderously through ancient, brittle tundras that crackle under your thick round feet."
+msgstr "당신은 두껍고 둥근 발 밑에서 딱딱거리는 고대의 부서지기 쉬운 툰드라를 무겁게 뚫고 지나가는 이상한 꿈을 꾸었습니다."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "Your dreams give you a strange, languorous, heavy feeling."
+msgstr "당신의 꿈은 당신에게 이상하고, 나른하고, 무거운 느낌을 줍니다."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You dream of swinging your heavy head to shake the clinging snow and ice from your large, limpid brown eyes.  The weight is off, as if you had something… extra on either side of your mouth, and though you are surrounded by snow and bitter pelting winds, you feel confident and toasty-warm beneath your shaggy coat."
+msgstr "무거운 머리를 흔들어 크고 맑은 갈색 눈에 달라붙은 눈과 얼음을 털어내는 꿈을 꿉니다. 마치 입 양쪽에 뭔가… 더해진 것처럼 무게감이 가벼워지고, 눈과 매서운 바람에 둘러싸여 있지만, 덥수룩한 코트 아래는 자신감 넘치고 포근하고 따스한 기운이 느껴집니다."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "Your dream is a stream of shaggy loam-brown fur trailing into an ocean of punishing, icy white.  Together, you are all strong.  When you look around, you see elephantine faces looking back from all angles and you know they mirror your own.  You just… know."
+msgstr "당신의 꿈은 덥수룩한 양토색 털의 흐름이 얼음처럼 차가운 하얀 바다로 흘러가는 것입니다. 함께라면 모두 강합니다. 주위를 둘러보면 코끼리 같은 얼굴이 사방에서 당신을 바라보고 있고, 그 얼굴들이 당신의 얼굴을 닮았다는 것을 압니다. 그냥… 알죠."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You dream of your usual patient languor being interrupted by a flash of white teeth against a carmine-soaked muzzle.  In an instant a thunderous fury overtakes you and you trumpet your rage… right before you bring that trumpeting snout, bring down those heavy spears of ivory on either side of it, down upon your attacker.  They lie, bones shattered, bleeding out their red into the icy white and causing it to steam  Just like that, your calm is restored."
+msgstr "평소처럼 인내심 넘치는 나른함이, 진홍색으로 물든 주둥이에 하얀 이빨이 번쩍이는 순간 방해받는 꿈을 꾼다. 순식간에 천둥 같은 격노가 당신을 덮치고, 당신은 분노를 터뜨린다… 그 나팔처럼 솟구치는 주둥이를 내밀기 직전, 주둥이 양쪽에 꽂힌 무거운 상아 창을 내리쳐 공격자를 덮친다. 그들은 뼈가 부서진 채, 얼음처럼 하얀 얼음 위로 붉은 피를 흘리며 김을 뿜어낸다. 그렇게 당신의 평정은 되찾는다."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You dream of slowly, patiently, plodding through the world to go from goal to goal, unrushed and unworried, for you are far too large and tough to kill for anyone or anything to bother trying to attack.  And if they do… it'll be the last mistake of their life.  Waking up gives you a brief jolt of fear and dysphoria, for your body feels so weak and fragile and incorrect compared to the powerful thing you know you are."
+msgstr "당신은 천천히, 인내심을 가지고, 세상을 누비며 목표에서 목표로, 서두르거나 걱정하지 않고 나아가는 꿈을 꿉니다. 당신은 너무나 크고 강해서 누구도, 어떤 것도 공격하려 들지 않기 때문입니다. 만약 공격한다면… 그들의 인생에서 마지막 실수가 될 것입니다. 잠에서 깨면 잠시 두려움과 불안감이 밀려옵니다. 당신의 몸은 당신이 알고 있는 강력한 존재에 비해 너무나 약하고 연약하며, 잘못된 것처럼 느껴지기 때문입니다."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "Your thoughts within your dream may be slow, and it may take you some time to reach a conclusion, but what's the rush?  What's the hurry?  You are a huge and ancient thing with a pedigree that stretches back to a time before sapient life first had the gall to raise a sharpened stick and call itself superior.  You are huge and powerful and all that work against you shall fall.  You… you have all the time in the world, now."
+msgstr "꿈속에서 당신의 생각은 느릴지도 모르고, 결론에 도달하는 데 시간이 걸릴지도 모릅니다. 하지만 왜 서두르세요? 왜 서두르세요? 당신은 거대하고 오래된 존재이며, 지적인 생명체가 처음으로 날카로운 막대기를 들고 스스로를 우월하다고 자칭하기 이전 시대로 거슬러 올라가는 혈통을 가지고 있습니다. 당신은 거대하고 강력하며, 당신에게 방해가 되는 모든 것은 무너질 것입니다. 당신은… 지금, 세상의 모든 시간을 가지고 있습니다."
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "Life is lonely without a family of Tusked Ones beside you, thundering as one through this desolate world in search of the hidden places.  Perhaps… perhaps you should start your family."
+msgstr "상아 달린 이들이 가족이 아닌 삶은 고독하기 짝이 없죠. 이 황량한 세상에 숨겨진 곳을 찾아 떠도는 쿵쿵대며 떠도는 인생이라니… 어쩌면, 당신만의 가족을 만들 때가 온걸지도 모르겠습니다."
 
 #: data/mods/aftershock_exoplanet/effects.lua
 msgid "Strange proteins are ingesting radioactive particles and flushing themselves from the host."
@@ -3751,6 +4061,10 @@ msgid_plural "quantum solar backpacks (unfolded)"
 msgstr[0] "양자 태양광 배낭 (펼쳐짐)"
 
 #: data/mods/aftershock_exoplanet/items/armor.data.lua
+msgid "Unfolded array of portable quantum solar panels ready to push some power into an active cable charger system."
+msgstr "케이블 충전기 시스템에 약간의 전력을 공급할 수 있도록 접히지 않은 휴대용 양자 태양광 패널이 준비되어 있습니다."
+
+#: data/mods/aftershock_exoplanet/items/armor.data.lua
 msgid "combat wetsuit"
 msgid_plural "combat wetsuits"
 msgstr[0] "전투 잠수복"
@@ -3854,6 +4168,30 @@ msgstr[0] "HERC 장치"
 #: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
 msgid "A lightweight steel-reinforced tool carrier.  Keeps your tools safe and about in zero-g, Mars, the bottom of the Pacific, or other generally inhospitable environments.  It has several deep pockets, and two mounting points for pressurized canisters or other large magazines."
 msgstr "강철로 보강된 경량형 도구함입니다. 당신의 도구를 무중력, 화성, 태평양 밑바닥 같은 극한환경에서도 안전하고 즉시 쓸 수 있게 보관할 수 있습니다. 수납량이 상당하고, 가압 탱크나 대형 탄창을 보관할 수 있는 보관집이 두 개 달려있습니다."
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "A pair of XL blue work pants."
+msgstr "특대 파란색 작업용 바지."
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "A pair of XL gray work pants."
+msgstr "특대 회색 작업용 바지."
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "A pair of XL light-blue work pants."
+msgstr "특대 연한 파란색 작업용 바지."
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "An XL blue work t-shirt with a small front pocket."
+msgstr "작은 앞주머니가 달린 파란색 작업용 특대 티셔츠."
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "An XL gray work t-shirt with a small front pocket."
+msgstr "작은 앞주머니가 달린 회색 작업용 특대 티셔츠."
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "An XL light-blue work t-shirt with a small front pocket."
+msgstr "작은 앞주머니가 달린 연한 파란색 작업용 특대 티셔츠."
 
 #: data/mods/aftershock_exoplanet/items/armor/cyberpunk.data.lua
 msgid "transparent rain coat"
@@ -3977,9 +4315,43 @@ msgid "Spawn Riemann Shield"
 msgstr "리만 쉴드 생성"
 
 #: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
+msgid "Riemann shell"
+msgid_plural "Riemann shells"
+msgstr[0] "리만 셸"
+
+#: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
+msgid "A thin shell of altered reality containing enormous electromagnetic potential, such that it might behave as a solid object under certain conditions.  A Riemann shell can defend against a wide variety of physical and energy attacks, but can be overwhelmed and forced to collapse into deadly radiation with prolonged assault."
+msgstr "변형된 현실의 얇은 껍질로, 엄청난 전자기적 잠재력을 지니고 있어 특정 조건에서는 고체처럼 행동할 수 있습니다. 리만 껍질은 다양한 물리적 및 에너지적 공격으로부터 방어할 수 있지만, 장기간의 공격으로 압도당하여 치명적인 방사능으로 붕괴될 수 있습니다."
+
+#: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
+msgid "SHD-1k Riemann Shield Generator"
+msgid_plural "SHD-1k Riemann Shield Generators"
+msgstr[0] "SHD-1k 리만 실드 생성기"
+
+#: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
+msgid ""
+"A backpack mounted shield generator for infantry use, capable of fully protecting its user during prolonged bursts of kinetic and energy attacks.  Standard issue for UICA breaching teams.\n"
+"\n"
+"Its high energy consumption and weight make it unsuitable for long-term use.  Powered with energy cartridges."
+msgstr ""
+"보병용 배낭 장착형 방패 생성기로, 장시간의 운동 에너지 및 에너지 공격에도 사용자를 완벽하게 보호할 수 있습니다. UICA 돌파팀의 표준 지급품입니다.\n"
+"\n"
+"높은 에너지 소비량과 무게로 인해 장기간 사용에는 적합하지 않습니다. 에너지 카트리지로 구동됩니다."
+
+#: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
 msgid "SHD-1k Riemann Shield Generator (active)"
 msgid_plural "SHD-1k Riemann Shield Generators (active)"
 msgstr[0] "SHD-1k 리만 실드 생성기 (활성)"
+
+#: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
+msgid ""
+"This shield generator is active and maintaining a Riemann shield around its user.  It is capable of fully protecting its user during prolonged bursts of kinetic and energy attacks.  Standard issue for UICA breaching teams.\n"
+"\n"
+"Its high energy consumption and weight make it unsuitable for long-term use.  Powered with energy cartridges."
+msgstr ""
+"이 보호막 생성기는 작동 중이며 사용자 주변에 리만 보호막을 형성합니다. 장시간의 운동 에너지 및 에너지 공격에도 사용자를 완벽하게 보호할 수 있습니다. UICA 돌파팀의 표준 지급품입니다.\n"
+"\n"
+"높은 에너지 소비량과 무게로 인해 장기간 사용에는 적합하지 않습니다. 에너지 카트리지로 구동됩니다."
 
 #: data/mods/aftershock_exoplanet/items/armor/exosuit/exosuit_ammo.data.lua
 msgid "mining rod"
@@ -5192,6 +5564,15 @@ msgstr[0] "리콜 장비"
 msgid "A complex antennae assembly worn around the upper torso that allows its user to home and teleport towards previously configured teleport pads.  Although relatively functional, it's much inferior to the translocation systems of old, and a successful teleport requires standing perfectly still for several minutes."
 msgstr "상체에 착용하는 복잡한 안테나 조립체로, 사용자가 이전에 설정된 텔레포트 패드로 귀환 및 순간이동할 수 있도록 해줍니다. 비교적 기능적이지만, 기존의 이동 시스템에 비하면 훨씬 떨어지며, 텔레포트를 성공적으로 수행하려면 몇 분 동안 완벽하게 정지해 있어야 합니다."
 
+#: data/mods/aftershock_exoplanet/items/cast_spell_items.data.lua
+msgid "translocator"
+msgid_plural "translocators"
+msgstr[0] "전송기"
+
+#: data/mods/aftershock_exoplanet/items/cast_spell_items.data.lua
+msgid "An arcane device from the late Hyperspace Era, vaguely resembling a wrist computer made from malleable glass.  It can be activated to quickly deploy a translocator buoy or to teleport to previously activated buoys."
+msgstr "초공간 시대 후기에 등장한 신비로운 장치로, 가단성 유리로 만든 손목형 컴퓨터와 흡사합니다. 작동시키면 위치 변환기 부표를 빠르게 배치하거나 이전에 작동된 부표로 순간 이동할 수 있습니다."
+
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
 msgid "Microfusion Generator CBM"
 msgid_plural "Microfusion Generator CBMs"
@@ -5217,20 +5598,24 @@ msgid "Pre-Discontinuity bionic module that was implanted into elite drop troops
 msgstr "재돌입 시 레이더 교란으로 인해 투입 차량에서 뛰어내릴 수 있는 정예 강하 부대에 이식된 사전 단절 생체 모듈입니다. 이 생체 모듈은 활성화되어 있는 동안 심각한 충격으로 인한 신체 손상을 방지하지만, 이동 장애를 초래합니다."
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid "Bioweapon Thermal Conduits"
 msgid_plural "Bioweapon Thermal Conduits"
 msgstr[0] "생체무기 열 도관"
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid "An improved ulnar sheath equipped with thermal inductors allows for the super heating of all types of implanted bladed weaponry.  While this bionic is active, any deployed bionic blades will deal additional fire damage to targets."
 msgstr "열 유도기를 장착한 개량된 척골 덮개는 모든 종류의 이식된 칼날 무기를 과열시킬 수 있습니다. 이 바이오닉 장치가 활성화되어 있는 동안, 배치된 모든 바이오닉 칼날은 대상에게 추가 화염 피해를 입힙니다."
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid "Bioweapon Superconductive Channels"
 msgid_plural "Bioweapon Superconductive Channels"
 msgstr[0] "생체무기 초전도 채널"
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid "Paired capacitor banks maintain implanted bladed weaponry under constant electrical charge.  While this bionic is active, any deployed bionic blades will deal additional electric damage with a chance of the damage arcing to other nearby targets."
 msgstr "쌍으로 연결된 커패시터 뱅크는 이식된 블레이드 무기를 지속적인 전하 상태로 유지합니다. 이 바이오닉이 활성화되어 있는 동안, 배치된 모든 바이오닉 블레이드는 추가 전기 피해를 입히며, 피해가 근처의 다른 대상에게 전달될 가능성이 있습니다."
 
@@ -5249,6 +5634,7 @@ msgid_plural "Chemical Enhancement Rig and computer CBMs"
 msgstr[0] "화학 강화 장비 및 컴퓨터 CBM"
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid "An implanted AI module and medication dispenser calculates the optimal chemical mix to keep you on your toes and ready for combat.  This bionic must be active to function and while it functions your body is at a heightened performance but if it turns off it will take you several days to get back to normal.  There are a significant number of baseline bonuses granted by this setup but people around will notice your junkie behavior.  This bionic must be active to function."
 msgstr "내장된 AI 모듈과 약물 디스펜서는 최적의 화학 물질 혼합물을 계산하여 전투 준비를 유지하고 긴장을 늦추지 않도록 합니다. 이 바이오닉은 작동하려면 활성화되어 있어야 하며, 작동하는 동안 신체는 최고조에 달하지만, 꺼지면 정상으로 돌아오는 데 며칠이 걸립니다. 이 설정은 상당한 기본 보너스를 제공하지만, 주변 사람들은 당신의 마약 중독 행동을 알아챌 것입니다. 이 바이오닉은 작동하려면 활성화되어 있어야 합니다."
 
@@ -5281,6 +5667,7 @@ msgid_plural "HawkingCorps Mark I Shield CBMs"
 msgstr[0] "호킹콥스 마크 I 실드 CBM"
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid ""
 "Imagine a computer inside your body playing pong against the universe.  The paddles are made of -color glass condensate- and any and all of their specific functions are the intellectual property of the Hawking Corporation and/or its local subsidiaries.\n"
 "-From the owners manual of HawkingCorps Mark I Shield.\n"
@@ -5303,6 +5690,7 @@ msgid_plural "Kinetic Annulment System CBMs"
 msgstr[0] "운동 무효화 시스템 CBM"
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid "A powerful shielding system salvaged from a pre-Discontinuity robotic warframe, crudely adapted for compatibility with biological hosts.  Powerful enough to withstand prolonged assault from anti-vehicle weaponry."
 msgstr "불연속성 이전의 로봇 워프레임에서 회수한 강력한 보호 시스템으로, 생물학적 숙주와의 호환성을 위해 조잡하게 개조되었습니다. 대차량 무기의 장기적인 공격을 견뎌낼 만큼 강력합니다."
 
@@ -5929,6 +6317,15 @@ msgstr[0] "극강 보온 크림"
 msgid "The last word in cold snap protection designed to give short term protection in the event of a suit breach in vacuum."
 msgstr "진공 상태에서 슈트가 파손될 경우 단기적인 보호 기능을 제공하도록 설계된 최첨단 저온 보호 장비입니다."
 
+#: data/mods/aftershock_exoplanet/items/frankenstein_items.data.lua
+msgid "inactive Frankenstein"
+msgid_plural "inactive Frankensteins"
+msgstr[0] "비활성 프랑켄슈타인"
+
+#: data/mods/aftershock_exoplanet/items/frankenstein_items.data.lua
+msgid "This stitched together abomination in human form lies still and waiting for you to give it the spark of life.  In all likelihood you are the monster."
+msgstr "이 조각조각 꿰메진 사람처럼 생긴 흉물은 가만히 누워 당신이 생명의 불씨를 불어 일으키기만을 기다리고 있습니다. 아마 당신이 괴물인 것 같네요."
+
 #: data/mods/aftershock_exoplanet/items/furniture.data.lua
 msgid "atomic butter churn on a stand"
 msgstr "세워진 원자력 버터 교반기"
@@ -5944,6 +6341,19 @@ msgstr "스탠드 위의 다이아몬드 프레스"
 #: data/mods/aftershock_exoplanet/items/furniture.data.lua
 msgid "Matrioshka Fabritechnics Diamond Press deployed and ready to crush some things on a molecular level.  DO NOT INSERT ANY PART OF YOUR ANATOMY."
 msgstr "Matrioshka Fabritechnics Diamond Press가 가동되어 분자 수준에서 무언가를 분쇄할 준비가 되었습니다. 신체의 어떤 부분도 삽입하지 마십시오."
+
+#: data/mods/aftershock_exoplanet/items/genetech.data.lua
+msgid "Mercurial Genetech"
+msgid_plural "Mercurial Genetechs"
+msgstr[0] "머큐리얼 유전 기술"
+
+#: data/mods/aftershock_exoplanet/items/genetech.data.lua
+msgid "A single-use genetic treatment that can grant or remove the contained trait.  Can be used in gene editing machinery, which Mercurial normally offers free of charge in a bid to popularize augmentation in the general public."
+msgstr "포함된 형질을 부여하거나 제거할 수 있는 일회용 유전자 치료제입니다. 유전자 편집 기계에 사용될 수 있으며, Mercurial은 일반 대중에게 증강술을 대중화하기 위해 이 기계를 무료로 제공합니다."
+
+#: data/mods/aftershock_exoplanet/items/genetech.data.lua
+msgid "A reusable genetic treatment that can grant or remove the contained trait as many times as needed."
+msgstr "필요한 만큼 여러 번 포함된 특성을 부여하거나 제거할 수 있는 재사용 가능한 유전자 치료법입니다."
 
 #: data/mods/aftershock_exoplanet/items/grenades.data.lua
 msgid "armed Kabura-ya antipersonnel device"
@@ -6397,6 +6807,16 @@ msgstr "인양된 우주선 엔진에서 나오는 배기가스는 일련의 자
 msgid "377-UASTA (weaponized)"
 msgid_plural "377-UASTA (weaponized)"
 msgstr[0] "377-UASTA (무기화됨)"
+
+#: data/mods/aftershock_exoplanet/items/gun/plasma.data.lua
+msgid ""
+"A common modification for directed plasma torches that involves the installation of oversize capacitor banks and judiciously bypassed safety mechanisms, allowing them to function as a deadly if decidedly short-ranged weapons.  In most cases, the resulting \"gun\" can still perform its original metalworking functions, albeit at a much lower efficiency.\n"
+"\n"
+"Unlike purposefully made plasma weapons, the propelled plasma bottle won't cause a considerable explosion upon contact, allowing for relatively safe operation within enclosed spaces."
+msgstr ""
+"지향성 플라즈마 토치에 흔히 사용되는 개조 방식으로, 대형 커패시터 뱅크를 설치하고 안전 장치를 신중하게 우회하여 사거리가 짧지만 치명적인 무기로 기능하게 합니다. 대부분의 경우, 이렇게 만들어진 \"총\"은 원래의 금속 가공 기능을 그대로 수행할 수 있지만, 효율은 훨씬 떨어집니다.\n"
+"\n"
+"특수 제작된 플라즈마 무기와 달리, 추진식 플라즈마 병은 접촉 시 상당한 폭발을 일으키지 않아 밀폐된 공간에서 비교적 안전하게 작동할 수 있습니다."
 
 #: data/mods/aftershock_exoplanet/items/gun/projectile.data.lua
 msgid "bionic skullgun"
@@ -6855,6 +7275,15 @@ msgid "mastodon mutagen"
 msgid_plural "mastodon mutagen"
 msgstr[0] "매머드 뮤타젠"
 
+#: data/mods/aftershock_exoplanet/items/nanofab_templates.data.lua
+msgid "Wraitheon production chip"
+msgid_plural "Wraitheon production chips"
+msgstr[0] "레이시온 생산 칩"
+
+#: data/mods/aftershock_exoplanet/items/nanofab_templates.data.lua
+msgid "An encrypted Wraitheon industrial production chip.  The executive logo embossed on its lower right imply its contents are extremely valuable."
+msgstr "암호화된 Wraitheon 산업용 생산 칩입니다. 오른쪽 하단에 새겨진 경영진 로고는 그 내용물이 매우 귀중함을 의미합니다."
+
 #: data/mods/aftershock_exoplanet/items/seed.data.lua
 msgid "pineapple roots"
 msgid_plural "pineapple roots"
@@ -6964,6 +7393,15 @@ msgid "You power down the virtual overlay."
 msgstr "가상 오버레이의 전원을 끕니다."
 
 #: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "drone shuttle beacon"
+msgid_plural "drone shuttle beacons"
+msgstr[0] "드론 셔틀 비콘"
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "A portable high-power radiobeacon.  Signals a drone shuttle from Port Augustmoon, which will make landfall in about 30 minutes and leave 4 hours later, whether you board it or not.  Single use, all expenses paid in advance, and non refundable."
+msgstr "휴대용 고출력 무선 표지입니다. 포트 오거스트문에서 출발하는 드론 셔틀에 신호를 보내면 약 30분 후 상륙하여 4시간 후에 출발합니다. 탑승 여부와 관계없이요. 1회 사용이며, 모든 비용은 선불이며 환불되지 않습니다."
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
 msgid "jet injector"
 msgid_plural "jet injectors"
 msgstr[0] "제트식 주사기"
@@ -6982,6 +7420,24 @@ msgid "A battery slot installed in your upper torso, designed to power bionic im
 msgstr "상체에 설치된 배터리 슬롯으로, 생체 임플란트에 전원을 공급하도록 설계되었습니다. 레이저 무기에 사용되는 전원 카트리지와 호환됩니다."
 
 #: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "folded nanotech forge"
+msgid_plural "folded nanotech forges"
+msgstr[0] "접이식 나노 기술 단조기"
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "Matrioshka Fabritechnics created this portable nanotech forge for when expeditions are setting up a basecamp far from population centers.  Once deployed it can be used to craft ultratech marvels that otherwise are too minute for human crafting."
+msgstr "Matrioshka Fabritechnics는 인구 밀집 지역에서 멀리 떨어진 곳에 기지를 설치할 때 사용할 수 있는 휴대용 나노기술 단조기를 개발했습니다. 일단 배치되면 사람이 직접 제작하기에는 너무 작은 초기술의 경이로운 물건들을 제작하는 데 사용할 수 있습니다."
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "U-344 RTG"
+msgid_plural "U-344 RTGs"
+msgstr[0] "U-344 RTG"
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "A compact power source that employs the decay of transuranic elements to generate a small but constant amount of electricity and is commonly used in remote locations to power up equipment.  Must be integrated into a power grid before use."
+msgstr "초우라늄 원소의 붕괴를 이용하여 소량이지만 일정한 양의 전기를 생산하는 소형 전원으로, 외딴 지역에서 장비에 전력을 공급하는 데 주로 사용됩니다. 사용 전에 전력망에 통합해야 합니다."
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
 msgid "micro-cooker"
 msgid_plural "micro-cookers"
 msgstr[0] "마이크로 쿠커"
@@ -6994,6 +7450,14 @@ msgstr "소형 우주선이나 야외에서 사용하기 위해 제작된 견고
 msgid "micro-cooker - cooking"
 msgid_plural "micro-cookers - cooking"
 msgstr[0] "마이크로 쿠커 - 요리 중"
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "This micro-cooker is currently cooking a dish."
+msgstr "이 마이크로쿠커는 현재 요리를 조리하고 있습니다."
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "A storage battery fit for improvised shelters."
+msgstr "임시 대피소에 적합한 축전지."
 
 #: data/mods/aftershock_exoplanet/items/tools.data.lua
 msgid "A custom-made headlamp, salvaged from an atomic lamp.  While the weight on your head is light, you had to awkwardly find a way to carry the base of the lamp, which provided the actual power.  The base now proudly sits strapped to your back."
@@ -7029,9 +7493,51 @@ msgid "These gloves are designed for handling organisms that live in extremely c
 msgstr "이 장갑은 극한의 추위에 서식하는 생물을 다루도록 설계되었습니다. 적을 얼려 죽이는 데에도 사용할 수 있습니다."
 
 #: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "Aztlani bow"
+msgid_plural "Aztlani bows"
+msgstr[0] "아즈틀라니 활"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid ""
+"An ornate bow used by Aztlani nobility during hunting rituals.  Designed to fell the plated creatures of Aztlan, its articulated and power assisted limbs allow it to fire projectiles with a strength comparable to modern assault rifles.\n"
+"\n"
+"With its drawing aid system currently disabled, firing it will require truly superhuman strength.  It can be activated to toggle it drawing assist functionality."
+msgstr ""
+"아즈틀란 귀족들이 사냥 의식에 사용하는 화려한 활입니다. 아즈틀란의 판금 생물들을 쓰러뜨리기 위해 설계되었으며, 관절과 동력 보조 기능을 갖춘 팔다리 덕분에 현대식 돌격소총에 버금가는 강력한 투사체를 발사할 수 있습니다.\n"
+"\n"
+"현재 투사 보조 시스템이 비활성화되어 있어, 발사하려면 진정한 초인적인 힘이 필요합니다. 투사 보조 기능을 활성화하여 사용할 수 있습니다."
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "You connect the bow to your UPS."
+msgstr "활을 UPS에 연결합니다."
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
 msgid "Aztlani bow (active)"
 msgid_plural "Aztlani bows (active)"
 msgstr[0] "아즈틀라니 활 (켜짐)"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid ""
+"An ornate bow used by Aztlani nobility during hunting rituals.  Designed to fell the plated creatures of Aztlan, its articulated and power assisted limbs allow it to fire projectiles with a strength comparable to modern assault rifles.\n"
+"\n"
+"With its drawing aid system enabled, it can be much more easily drawn, at the cost of a modest amount of UPS power consumption per arrow.  It can be activated to toggle it drawing assist functionality."
+msgstr ""
+"아즈틀란 귀족들이 사냥 의식에 사용하는 화려한 활입니다. 아즈틀란의 판금 생물들을 쓰러뜨리기 위해 설계되었으며, 관절과 동력 보조 기능을 갖춘 팔다리 덕분에 현대식 돌격소총에 버금가는 위력의 투사체를 발사할 수 있습니다.\n"
+"\n"
+"활쏘기 보조 시스템을 활성화하면 화살 하나당 UPS 전력 소모량이 약간 줄어들지만 훨씬 쉽게 활쏘기를 할 수 있습니다. 활쏘기 보조 기능을 활성화하여 사용할 수 있습니다."
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "You disconnect the UPS."
+msgstr "UPS를 분리합니다."
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "salvage bow"
+msgid_plural "salvage bows"
+msgstr[0] "조잡한 활"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "A bow made from readily-available materials, and quickly and cheaply put together.  It is not made to be pretty, but to get a job done.  Its nocks and string are made of shape-memory alloy that help increase string tension in the string.  The memory alloy requires a UPS source to be activated."
+msgstr "쉽게 구할 수 있는 재료로 만들어 빠르고 저렴하게 조립할 수 있는 활입니다. 보기 좋게 만들기보다는, 제대로 된 작업을 하기 위해 만들어졌습니다. 노크와 현은 형상 기억 합금으로 제작되어 현의 장력을 높이는 데 도움이 됩니다. 형상 기억 합금을 사용하려면 UPS 전원이 필요합니다."
 
 #: data/mods/aftershock_exoplanet/items/weapons.data.lua
 msgid "salvage crossbow"
@@ -7040,6 +7546,206 @@ msgstr "조잡한 쇠뇌"
 #: data/mods/aftershock_exoplanet/items/weapons.data.lua
 msgid "A crossbow constructed of readily available materials, and quickly and cheaply put together.  While it isn't very pretty, it gets the job done, and its drawing mechanism is motorized allowing quick reloading."
 msgstr "쉽게 구할 수 있는 재료로 제작되어 빠르고 저렴하게 조립할 수 있는 석궁입니다. 겉모습은 그다지 예쁘지는 않지만, 제 역할을 다하며, 장전 메커니즘이 모터로 구동되어 재장전이 빠릅니다."
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Chemical Enhancement Rig and computer"
+msgstr "화학 강화 장비 및 컴퓨터"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Speed Injection System"
+msgstr "스피드 인젝션 시스템"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "The chemical injection system and microcomputer that when activated greatly enhances your reaction times and overall speed.  Upon deactivation, the user may experience dizziness, heart palpitations and ravenous appetites."
+msgstr "화학 물질 주입 시스템과 마이크로컴퓨터가 활성화되면 반응 시간과 전반적인 속도가 크게 향상됩니다. 비활성화 시 사용자는 현기증, 심계항진, 그리고 폭식을 경험할 수 있습니다."
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Pain Suppression Injection System"
+msgstr "통증 억제 주사 시스템"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "The chemical injection system and microcomputer that when activated gives a burst of chemicals that allows your blood to work a little harder at stabilizing the body and then flushes your system with a powerful anesthetic that allows you to continue operating at high capacity.  Upon deactivation, the user may experience extreme lethargy, sudden loss of consciousness, among other symptoms that may prove potentially fatal if not in a safe location."
+msgstr "화학 물질 주입 시스템과 마이크로컴퓨터가 활성화되면 혈액이 신체를 안정화하는 데 더 많은 노력을 기울이도록 화학 물질을 분출하고, 강력한 마취제로 신체를 씻어내어 고용량으로 계속 작동할 수 있도록 합니다. 비활성화 시 사용자는 극심한 무기력증, 갑작스러운 의식 상실 등 여러 증상을 경험할 수 있으며, 안전한 장소가 아닌 곳에서는 이러한 증상이 치명적일 수 있습니다."
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Strength Injection System"
+msgstr "강도 주입 시스템"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "HawkingCorps Mark I Shield"
+msgstr "호킹 군단 마크 I 방패"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "HawkingCorps Mark V Shield"
+msgstr "호킹 군단 마크 V 방패"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Kinetic Annulment System"
+msgstr "운동적 취소 시스템"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "You set off the devices alarm!"
+msgstr "기기의 알람을 울렸습니다!"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "Alarm Bleeping"
+msgstr "알람 삐 소리"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "The device shocks you!"
+msgstr "이 장치는 당신을 충격에 빠뜨립니다!"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "You fail to override the device."
+msgstr "장치를 재정의하지 못했습니다."
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "You connect to the lock controller."
+msgstr "잠금장치 컨트롤러에 연결합니다."
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "Select a Hacking tool"
+msgstr "해킹 도구 선택"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "The motion detector emits a single warning beep."
+msgstr "동작 감지기는 경고음을 한 번 울립니다."
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "The motion detector emits a short series of warning beeps."
+msgstr "동작 감지기는 짧은 일련의 경고음을 냅니다."
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "The motion detector whines distressingly!"
+msgstr "동작 감지기가 괴로운 듯이 윙윙거립니다!"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_shields.lua
+msgid "The shield blasts you with radiation as it dissipates."
+msgstr "방패는 사라지면서 방사선을 방출합니다."
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_shields.lua
+msgid "Your cryosuit sounds a critical power warning!"
+msgstr "귀하의 크라이오슈트에서 심각한 전력 경고가 울립니다!"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_shields.lua
+msgid "Your cryosuit sounds a low power warning!"
+msgstr "크라이오슈트가 전력 부족 경고음을 울립니다!"
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "As you stop concentrating, your mind clears a bit.  It's easier to think now."
+msgstr "집중을 멈추면 마음이 조금 맑아집니다. 이제 생각하기가 더 쉬워집니다."
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "As you unleash your powers, your head begins to throb."
+msgstr "당신이 자신의 힘을 발휘하면서, 당신의 머리가 욱신거리기 시작합니다."
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "As you unleash your powers, you feel enervated."
+msgstr "당신이 자신의 힘을 발휘할 때, 당신은 무기력함을 느낀다."
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "As you unleash your powers, blood drips from your nose."
+msgstr "당신이 자신의 힘을 발휘하자 코에서 피가 떨어진다."
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "Your head is swimming.  You can no longer maintain your powers!"
+msgstr "머리가 어지러워요. 더 이상 힘을 유지할 수 없어요!"
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "Shove a target away from you."
+msgstr "표적을 당신에게서 멀리 밀어내세요."
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "You pull your target towards you."
+msgstr "당신은 목표물을 당신 쪽으로 끌어당깁니다."
+
+#: data/mods/aftershock_exoplanet/logic/items.lua
+msgid "Call a shuttle."
+msgstr "셔틀버스를 부르세요."
+
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You now have the ability to hack into nearby electronics."
+msgstr "이제 근처의 전자기기를 해킹할 수 있게 되었습니다."
+
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "The hair on your body stands up on end."
+msgstr "당신 몸의 털이 곤두서게 됩니다."
+
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "Your enemies seem highlighted against the terrain as you tighten your grip on your weapon."
+msgstr "무기를 꽉 쥐자 지형에 비해 적들이 강조되는 것처럼 보입니다."
+
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You prepare to subtly influence others' thoughts."
+msgstr "당신은 다른 사람의 생각에 미묘하게 영향을 미칠 준비를 합니다."
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+#: data/mods/aftershock_exoplanet/tile_interactions.lua
+msgid "You cant deploy the ramp while in space."
+msgstr "우주에 있는 동안에는 경사로를 배치할 수 없습니다."
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+#: data/mods/aftershock_exoplanet/tile_interactions.lua
+msgid "The bay ramp hydraulics whine as the ramp extends downwards."
+msgstr "램프가 아래쪽으로 확장될 때 베이 램프 유압 장치가 윙윙거리는 소리를 냅니다."
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+#: data/mods/aftershock_exoplanet/tile_interactions.lua
+msgid "You must clear all vehicles near the ramp before raising it"
+msgstr "램프를 올리기 전에 램프 근처의 모든 차량을 비워야 합니다."
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+#: data/mods/aftershock_exoplanet/tile_interactions.lua
+msgid "The ramp rises into position, sealing the bay."
+msgstr "경사로가 제자리로 올라가면서 베이가 밀봉됩니다."
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "Select Destination:"
+msgstr "목적지 선택:"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "MANUALLY FINDING THE LANDING PAD AS A FALLBACK.  (PRESS SPACE)."
+msgstr "대안으로 착륙 패드를 수동으로 찾습니다. (스페이스바를 누르세요)."
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+#: data/mods/aftershock_exoplanet/tile_interactions.lua
+msgid "MANUALLY FINDING PORT AUGUSTMOON AS A FALLBACK.  (PRESS SPACE)."
+msgstr "대안으로 PORT AUGUSTMOON을 수동으로 찾습니다. (스페이스바를 누르세요)"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "You notice the rocket plumes of three ascending ships in the distance.  There must be a large space port in that direction."
+msgstr "멀리서 세 척의 우주선이 상승하는 로켓 연기가 보입니다. 그 방향에 큰 우주 기지가 있을 겁니다."
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "You see the engine plume of your landing drone shuttle in the distance.  You'll have about four hours to reach it before it leaves."
+msgstr "멀리서 착륙하는 왕복선이 보입니다. 왕복선이 떠나기 전까지 4시간이 주어집니다."
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid ""
+"An orbital drop in a rackety cargo shuttle preceded by an almost interminable wait within Port Augustmoon customs level leads you to the planetary wastes below.\n"
+"\n"
+" What passes by the spaceport is nothing but a small radio outpost surrounded by chainlink fencing.  Beyond it, any guarantees of civilization are left behind."
+msgstr ""
+"어거스트문 항구에서 오랜 시간을 기다리고, 항구에 도착한 화물 수송선을 탑니다. 곧이어 수송선이 출발하면서 아래의 폐허가 되어버린 행성을 향해 이동합니다.\n"
+"\n"
+"수송선은 철조망으로 둘러싸인 작은 무전 야영지에 착륙합니다. 야영지 너머에는 지금은 무너져내린 인류의 문명만이 있습니다."
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+#: data/mods/aftershock_exoplanet/tile_interactions.lua
+msgid "The shuttle's ascent is a little rough, but you're soon on your way to Port Augustmoon."
+msgstr "수송선이 상륙하면서 어거스트문 항구로 향합니다."
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "Order Received: Shuttle inbound to your location."
+msgstr "명령 접수됨. 왕복선이 곧 도착합니다."
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "WARNING: Cannot schedule landing, shuttle already inbound."
+msgstr "경고! 이미 착륙된 왕복선이 있어 호출할 수 없습니다."
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "You can only plot a course to an empty field at least 5 map tiles away."
+msgstr "최소 5개 타일 떨어진 빈 필드로만 항로를 설정할 수 있습니다."
 
 #: data/mods/aftershock_exoplanet/maps/furniture.data.lua
 msgid "escape pod seat"
@@ -7442,16 +8148,16 @@ msgid "A sealed metal crate used to ferry cargo to and from orbit.  This one app
 msgstr "화물을 궤도로 운반하는 데 사용되는 밀봉된 금속 상자입니다. 이 상자는 전기 잠금 장치로 잠겨 있는 것으로 보이나, 꺼져 있습니다."
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
-msgid "powered down reinforced display case"
-msgstr "전원이 꺼진 강화된 디스플레이 케이스"
+msgid "reinforced display case"
+msgstr "강화된 디스플레이 케이스"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "A secure metal case at about waist-height, with reinforced glass paneling on top.  Useful for storing valuable things while still showing them off.  Secured with an electronic lock."
 msgstr "허리 높이 정도의 안전한 금속 케이스로, 상단에 강화 유리 패널이 있습니다. 귀중품을 보관하면서도 돋보이게 하는 데 유용합니다. 전자 잠금 장치로 안전하게 보호됩니다."
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
-msgid "reinforced display case"
-msgstr "강화된 디스플레이 케이스"
+msgid "powered down reinforced display case"
+msgstr "전원이 꺼진 강화된 디스플레이 케이스"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "A secure metal case at about waist-height, with reinforced glass paneling on top.  Useful for storing valuable things while still showing them off.  This one had its lock hacked and is open."
@@ -7474,24 +8180,28 @@ msgid "A reclined metal chair adorned with soft fabric padding.  A number of cab
 msgstr "부드러운 패브릭 패딩으로 장식된 리클라이닝 금속 의자. 머리받침대에는 여러 개의 케이블이 늘어져 바이오닉 인터페이스에 연결되기를 기다리고 있습니다. 과거에는 이 최첨단 장비가 사이버 보안 전문가들을 위한 하이퍼클라우드 접속 지점 역할을 했을 것입니다."
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
-msgid "burnt out security override panel"
-msgstr "타버린 보안 재정의 패널"
+msgid "security override panel"
+msgstr "보안 재정의 패널"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "A slim wall mounted metal panel covering an electronic interface to manually override nearby security systems."
 msgstr "근처 보안 시스템을 수동으로 무력화하기 위한 전자 인터페이스를 덮고 있는 얇은 벽면 장착 금속 패널입니다."
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
+msgid "burnt out security override panel"
+msgstr "타버린 보안 재정의 패널"
+
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "A small, heavy, and near-unbreachable metal box with an electronic lock.  This one isn't actually locked, just closed."
 msgstr "작고 무겁고 거의 깨질 수 없는 금속 상자. 전자 잠금 장치가 달려 있다. 이건 실제로 잠겨 있지 않고, 그냥 닫혀 있을 뿐이다."
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
-msgid "powered down safe"
-msgstr "전원이 꺼진 금고"
-
-#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "A small, heavy, and near-unbreachable metal box with an electronic lock.  With a hacking tool and the right skills you might be able to crack it."
 msgstr "작고 무겁고 거의 뚫을 수 없는 전자 잠금 장치가 달린 금속 상자입니다. 해킹 도구와 적절한 기술만 있다면 뚫을 수 있을지도 모릅니다."
+
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
+msgid "powered down safe"
+msgstr "전원이 꺼진 금고"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "A small, heavy, and near-unbreachable metal box with an electronic lock, albeit significantly less secure with the door open."
@@ -7520,6 +8230,14 @@ msgstr "고대의 통제자"
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "Some of its components remain viable, but most has decayed into useless scrap."
 msgstr "일부 구성 요소는 여전히 사용 가능하지만 대부분은 쓸모없는 폐기물로 분해되었습니다."
+
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
+msgid "sealed intermodal crate"
+msgstr "밀봉된 인터모달 상자"
+
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
+msgid "A sealed metal crate used to ferry cargo to and from orbit.  This one appears to be secured with an electric lock."
+msgstr "화물을 궤도로 운반하는 데 사용되는 밀봉된 금속 상자입니다. 이 상자는 전기 잠금 장치로 보호되는 것으로 보입니다."
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat_machinery.data.lua
 msgid "ECU"
@@ -8023,6 +8741,10 @@ msgstr "닫힌 보안 게이트"
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/terrain_habitat_doors.data.lua
 msgid "An extremely resilient gate made of assorted steel, carved and pounded into shape."
 msgstr "다양한 강철을 조각하고 두드려 모양을 만들어 매우 탄력 있는 문입니다."
+
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/terrain_habitat_doors.data.lua
+msgid "A galvanized steel door, forged to withstand punishment and impede anyone or anything.  This one is secured with an electronic lock."
+msgstr "처벌에도 견디고 누구든, 무엇이든 방해하지 못하도록 만들어진 아연 도금 강철 문입니다. 전자 잠금 장치로 보호됩니다."
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/terrain_habitat_floor.data.lua
 msgid "Prefab steel flooring for habitats in hazardous environments.  Its covered with a heavy layer of highly toxic industrial precipitate."
@@ -8617,11 +9339,6 @@ msgstr "오래된 착륙장"
 #: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
 msgid "drone shuttle landing site"
 msgstr "드론 셔틀 착륙장"
-
-#: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
-#: data/mods/alt_map_key/overmap_terrain.data.lua
-msgid "warehouse"
-msgstr "창고"
 
 #: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
 msgid "waste storage"
@@ -9791,12 +10508,32 @@ msgid "Strange memories of another world overwhelm you…  they fade, but not be
 msgstr "다른 세계에 대한 이상한 기억이 당신을 압도합니다... 그 기억은 희미해지지만, 당신은 그 기억에 맞게 유전적 구조를 바꿔야 합니다."
 
 #: data/mods/aftershock_exoplanet/mutation_categories.lua
+msgctxt "memorial_female"
+msgid "Prepared the way into the galaxy."
+msgstr "우주를 너머 여행하기 시작합니다."
+
+#: data/mods/aftershock_exoplanet/mutation_categories.lua
+msgctxt "memorial_male"
+msgid "Prepared the way into the galaxy."
+msgstr "우주를 너머 여행하기 시작합니다."
+
+#: data/mods/aftershock_exoplanet/mutation_categories.lua
 msgid "Mastodon"
 msgstr "마스토돈"
 
 #: data/mods/aftershock_exoplanet/mutation_categories.lua
 msgid "You feel a desire to trumpet and toot."
 msgstr "나팔과 경적으로 굉음을 울리고 싶은 욕망이 솟구칩니다."
+
+#: data/mods/aftershock_exoplanet/mutation_categories.lua
+msgctxt "memorial_female"
+msgid "Went extinct."
+msgstr "멸종되었습니다."
+
+#: data/mods/aftershock_exoplanet/mutation_categories.lua
+msgctxt "memorial_male"
+msgid "Went extinct."
+msgstr "멸종되었습니다."
 
 #: data/mods/aftershock_exoplanet/mutations.lua
 msgid "You are too exhausted to focus your immune system."
@@ -14168,6 +14905,106 @@ msgstr "로켓 점프"
 msgid "Take to the skies with a rocket assisted jump or dash.  You might target a hostile creature to perform a powerful rocket kick at the end of the dash.  The rocket pack allows for a brief moment of air control or hovering after a jump."
 msgstr "로켓 보조 점프나 대시로 하늘로 날아오르세요. 대시가 끝날 때 적대적인 생명체를 공격하여 강력한 로켓 킥을 시전할 수 있습니다. 로켓 팩을 사용하면 점프 후 잠시 공중 조종이나 호버링을 할 수 있습니다."
 
+#: data/mods/aftershock_exoplanet/spells/psionics/classless.data.lua
+msgid "You stop concentrating."
+msgstr "당신은 집중을 멈춥니다."
+
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "[Ψ]Electrical Discharge"
+msgstr "[Ψ]전기 방전"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "Build up a charge in your body, zapping anyone who attempts to attack you in melee.  It will also protect you from EMP attacks."
+msgstr "몸에 전기 에너지를 축적하여 근접 공격을 시도하는 모든 적을 감전시킵니다. 또한 EMP 공격으로부터도 보호해줍니다."
+
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid ""
+"Generate power for UPS compatible devices on your person.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"UPS 호환 기기에 전원을 공급하세요.\n"
+"\n"
+"이 전원은 <color_yellow>집중으로 유지</color>되며, <color_yellow>집중이 중단</color>되면 <color_red>고장날 수 있습니다</color>."
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Forewarned (C)"
+msgstr "[Ψ]사전 경고 (C)"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "By taking a moment to peer through possible futures, you can determine if any harm may come to you in the near future and therefore avoid it.  This requires a moment in trance to sift through the visions."
+msgstr "잠시 시간을 내어 가능한 미래를 살펴봄으로써 가까운 미래에 어떤 피해가 닥칠지 판단하여 피해를 피할 수 있습니다. 이를 위해서는 예지를 살펴보는 무의식 상태가 필요합니다."
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid ""
+"By predicting your opponent's position and the conditions affecting your weapon, you can increase the effective range and accuracy of your ranged attacks.  The shifting futures and focus required will slow your movem and reduce your chance to avoid any close-combat attacks, however.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  You may only have <color_red>one</color> of Marksman's Eye, Prescient Evasion, and Martial Trance active at once."
+msgstr ""
+"상대의 위치와 무기에 영향을 미치는 조건을 예측함으로써 원거리 공격의 유효 범위와 명중률을 높일 수 있습니다. 그러나 변화하는 미래와 필요한 집중으로 인해 움직임이 느려지고 근접 전투 공격을 피할 가능성이 줄어듭니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중에 의해 유지되며</color> <color_red>실패할 수도 있다</color> 만약 <color_yellow>집중이 방해받을 시</color>. 한 번에 명사수의 눈, 예지된 회피, 무의식 무술 중 <color_red>하나만</color> 활성화할 수 있다."
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Prescient Evasion (C)"
+msgstr "[Ψ]예지된 회피(C)"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid ""
+"By gazing into the near future, you can be wherever your enemies are not attacking.  You can even \"dodge\" bullets or lasers by simply not being in the line of fire.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  You may only have <color_red>one</color> of Marksman's Eye, Prescient Evasion, and Martial Trance active at once."
+msgstr ""
+"가까운 미래를 내다보면 적들이 공격하지 않는 곳에 있을 수 있습니다. 단순히 사선에 있지 않음으로써 총알이나 레이저를 \"피할\" 수도 있습니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중에 의해 유지되며</color> <color_red>실패할 수도 있다</color> 만약 <color_yellow>집중이 방해받으면</color>. 한 번에 명사수의 눈, 예지된 회피, 무의식 무술 중 <color_red>하나만</color> 활성화할 수 있다."
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Martial Trance (C)"
+msgstr "[Ψ]무의식 무술 (C)"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid ""
+"By opening yourself up to possible futures, you can predict your opponent's movements, striking at the place where they will be and avoiding their attacks before they happen.  Focusing on the shifting futures will narrow your vision to only the nearby melee, however.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  You may only have <color_red>one</color> of Marksman's Eye, Prescient Evasion, and Martial Trance active at once."
+msgstr ""
+"가능한 미래에 대해 마음을 열어두면 상대방의 움직임을 예측하여 상대방이 있을 장소를 공격하고 공격이 일어나기 전에 피할 수 있습니다. 그러나 변화하는 미래에 초점을 맞추면 가까운 근접 공격만 보일 정도로 시야가 좁아집니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중에 의해 유지되며</color> <color_red>실패할 수도 있다</color> 만약 <color_yellow>집중이 방해받을 시</color>. 한 번에 명사수의 눈, 예지된 회피, 무의식 무술 중 <color_red>하나만</color> 활성화할 수 있다."
+
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "Move a set of items towards or away from you."
+msgstr "물건 세트를 당신에게로 옮기거나 당신에게서 멀어지게 하세요."
+
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "Short-circuit and overwhelm a target's brain, causing extreme damage or death.  Does not work on targets without living minds, such as robots."
+msgstr "대상의 뇌를 단락시키고 압도하여 극심한 손상이나 사망을 유발합니다. 로봇처럼 살아있는 정신이 없는 대상에게는 효과가 없습니다."
+
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid ""
+"You can protect your mind from the dangers of Salus IV.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"살루스 IV의 위험으로부터 정신을 보호할 수 있습니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중력</color>을 통해 유지되며, <color_yellow>집중력이 방해받으면</color> <color_red>실패할 수 있습니다</color>."
+
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "[Ψ]Telepathic Suggestion (C)"
+msgstr "[Ψ]텔레파틱 설득 (C)"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid ""
+"You can subtly influence the thoughts of others, making them more amenable to your point of view.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"당신은 다른 사람들의 생각에 미묘하게 영향을 미쳐, 그들이 당신의 관점에 더 순응하도록 만들 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중력</color>을 통해 유지되며, <color_yellow>집중력이 방해받으면</color> <color_red>실패할 수 있습니다</color>."
+
 #: data/mods/aftershock_exoplanet/spells/teleport_spells.data.lua
 msgid "Translocation"
 msgstr "전좌"
@@ -14187,6 +15024,36 @@ msgstr "로봇 파견센터"
 #: data/mods/aftershock_exoplanet/start_locations.data.lua
 msgid "Exploring a tunnel"
 msgstr "터널 탐험"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "crashed ship visited"
+msgid_plural "crashed ships visited"
+msgstr[0] "방문한 추락선"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "ruin visited"
+msgid_plural "ruins visited"
+msgstr[0] "방문한 폐허"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "maximum damage taken in a single instant."
+msgid_plural "maximum damage taken in a single instant."
+msgstr[0] "한 순간에 받은 최대 피해."
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "moxie killed"
+msgid_plural "moxies killed"
+msgstr[0] "죽인 모시"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "uplift killed"
+msgid_plural "uplifts killed"
+msgstr[0] "죽인 업리프트"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "biomachine killed"
+msgid_plural "biomachines killed"
+msgstr[0] "죽인 생체 기계"
 
 #: data/mods/aftershock_exoplanet/terrain_transforms.lua
 msgid "The doors unlock."
@@ -14269,32 +15136,8 @@ msgid "The boarding stairs retract upward."
 msgstr "탑승 계단은 위쪽으로 올라갑니다."
 
 #: data/mods/aftershock_exoplanet/tile_interactions.lua
-msgid "You cant deploy the ramp while in space."
-msgstr "우주에 있는 동안에는 경사로를 배치할 수 없습니다."
-
-#: data/mods/aftershock_exoplanet/tile_interactions.lua
-msgid "The bay ramp hydraulics whine as the ramp extends downwards."
-msgstr "램프가 아래쪽으로 확장될 때 베이 램프 유압 장치가 윙윙거리는 소리를 냅니다."
-
-#: data/mods/aftershock_exoplanet/tile_interactions.lua
-msgid "You must clear all vehicles near the ramp before raising it"
-msgstr "램프를 올리기 전에 램프 근처의 모든 차량을 비워야 합니다."
-
-#: data/mods/aftershock_exoplanet/tile_interactions.lua
-msgid "The ramp rises into position, sealing the bay."
-msgstr "경사로가 제자리로 올라가면서 베이가 밀봉됩니다."
-
-#: data/mods/aftershock_exoplanet/tile_interactions.lua
 msgid "You make sure that all equipment is strapped down and loose items are put away to avoid projectiles during launch before you strap yourself into the escape pod seat and press the launch button.  With an incredibly loud roar and a massive acceleration that presses you into the seat, the escape pod fires from the ship, plummeting towards the planet below."
 msgstr "탈출 포드 좌석에 몸을 묶고 발사 버튼을 누르기 전에, 발사 중 투사체에 맞지 않도록 모든 장비를 단단히 고정하고 헐거운 물건들을 치워야 합니다. 엄청나게 큰 굉음과 함께 엄청난 가속력으로 좌석에 눌리면서, 탈출 포드가 함선에서 발사되어 아래 행성을 향해 추락합니다."
-
-#: data/mods/aftershock_exoplanet/tile_interactions.lua
-msgid "MANUALLY FINDING PORT AUGUSTMOON AS A FALLBACK.  (PRESS SPACE)."
-msgstr "대안으로 PORT AUGUSTMOON을 수동으로 찾습니다. (스페이스바를 누르세요)"
-
-#: data/mods/aftershock_exoplanet/tile_interactions.lua
-msgid "The shuttle's ascent is a little rough, but you're soon on your way to Port Augustmoon."
-msgstr "수송선이 상륙하면서 어거스트문 항구로 향합니다."
 
 #: data/mods/aftershock_exoplanet/tool_qualities.lua
 msgid "diamond press"

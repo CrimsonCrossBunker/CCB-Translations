@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 22:40\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:25\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh\n"
@@ -492,10 +492,6 @@ msgstr "微量的矩陣水晶接駁著你的視神經，使你能夠偵測到那
 #: data/mods/MindOverMatter/bionics.lua
 msgid "Tlacuallichicahualiztli Transformer"
 msgstr "生物質能轉化器"
-
-#: data/mods/MindOverMatter/bionics.lua
-msgid "Your digestive system and power supply are interconnected; bionic energy is replenished by burning calories.  Can be toggled on and off at will."
-msgstr "你的消化系統與能量供應系統連結。你可以透過燃燒卡路里來補充生化能量。能夠任意地開關。"
 
 #: data/mods/MindOverMatter/bionics.lua
 msgid "Teōchicāhualiztli Booster"
@@ -4090,6 +4086,16 @@ msgid "Use a laptop to access the data."
 msgstr "使用筆記本電腦訪問數據。"
 
 #: data/mods/MindOverMatter/damage_types.lua
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "For a moment, you feel exhausted."
+msgstr "有那麼一會兒，你感到筋疲力盡。"
+
+#: data/mods/MindOverMatter/damage_types.lua
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "You feel your life draining away!"
+msgstr "你覺得你的生命在流失!"
+
+#: data/mods/MindOverMatter/damage_types.lua
 msgctxt "damage_type"
 msgid "focused light"
 msgstr "聚焦光束"
@@ -4112,10 +4118,32 @@ msgstr "重新校準"
 msgid "enervating"
 msgstr "萎靡不振"
 
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "Your telepathy attempt failed!"
+msgstr "你的心靈感應嘗試失敗了！"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You touch <npc_name> and reach out with your powers, looking for the illness within them.  You soon find it, a shadow over their lungs, and draw it into yourself.  It tries to find purchase in your lungs, but it can't; plastic and steel are immune to the weaknesses of the flesh.  Denied purchase there, it settles into the surrounding tissue."
+msgstr "你伸出手，用你的靈能觸摸<npc_name>，尋找體內的疾病。你很快發現了它，有個陰影籠罩在肺部，你把陰影吸到自己身上。它試圖在你的肺裡尋找宿主，但它做不到：塑料和鋼鐵無視肉體弱點。在失敗後，它嘗試進入四周的組織。"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid ""
+"<npc_name> seems ready to attack you but suddenly freezes in place.  For a moment, caught between worlds, they stare straight ahead.  As the cold and the darkness of a teleport begin to overtake them and the air around them wavers like summer heat, they open their mouth to scream.\n"
+"\n"
+"And then, they are gone."
+msgstr ""
+"<npc_name>似乎準備攻擊你，但突然停住了。在穿越兩個位面的一瞬間，他凝視著前方。隨後傳送來的寒冷和黑暗開始籠罩著們，四周的空氣像夏天的熱浪一樣微微搖擺，他試圖張嘴尖叫。\n"
+"\n"
+"然後，他就消失了。"
+
 #: data/mods/MindOverMatter/dimensions/mycus_world/comestibles.data.lua
 msgid "fungal water"
 msgid_plural "fungal water"
 msgstr[0] "真菌水"
+
+#: data/mods/MindOverMatter/dimensions/mycus_world/comestibles.data.lua
+msgid "Water, the stuff of life.  Specifically, fungal life.  This water is cloudy, transformed into a fungal sea.  You probably should not drink this."
+msgstr "水，生命之源。準確地說，真菌之源。這水渾濁不清，已化作一片真菌之海。你最好別喝這個。"
 
 #: data/mods/MindOverMatter/dimensions/mycus_world/furniture_and_terrain.data.lua
 msgid "fungal tree trunk"
@@ -4188,6 +4216,7 @@ msgstr "移動變得輕快了一些。"
 #: data/mods/MindOverMatter/effects/effects_artifact.lua
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Hardened Skin"
 msgstr "硬化皮膚"
 
@@ -4252,6 +4281,7 @@ msgstr "你周圍的空氣散去了熱量。"
 
 #: data/mods/MindOverMatter/effects/effects_artifact.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Levitation"
 msgstr "念力浮空"
 
@@ -4355,6 +4385,7 @@ msgid "The torrent of Nether power finally ceases."
 msgstr "異界力量的洪流終於停止了。"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Physical Enhancement"
 msgstr "軀體強化"
 
@@ -4364,6 +4395,7 @@ msgstr "你的抗揍水平提升了。"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/XedraWood/effects/psi_effects.lua
 msgid "Heightened Reflexes"
 msgstr "反應提升"
@@ -4376,6 +4408,7 @@ msgstr "你加強了速度和感官。"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Heightened Senses"
 msgstr "感知強化"
 
@@ -4384,6 +4417,7 @@ msgid "Your base senses are heightened."
 msgstr "你的基礎感官被提升了。"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Combat Sense"
 msgstr "戰鬥直感"
 
@@ -4416,6 +4450,7 @@ msgid "You are immune to fire."
 msgstr "你對火焰免疫。"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Momentum Alteration"
 msgstr "動量修正"
 
@@ -4425,6 +4460,7 @@ msgstr "你讓四周物體的運動變得對你更有利。"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Inertial Barrier"
 msgstr "念力屏障"
 
@@ -4448,6 +4484,7 @@ msgstr "你已升起一道護盾，用以防禦心靈感應的偵測與攻擊。
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Reactive Displacement"
 msgstr "反應式強制傳送"
 
@@ -4458,6 +4495,7 @@ msgstr "攻擊你的敵人會被自動傳送到別處。"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Warped Strikes"
 msgstr "翹曲打擊"
 
@@ -4545,11 +4583,6 @@ msgstr "輻射輝光"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/XedraWood/effects/psi_effects.lua
-msgid "Your skin tingles."
-msgstr "你的皮膚刺痛。"
-
-#: data/mods/MindOverMatter/effects/effects_monster.lua
-#: data/mods/XedraWood/effects/psi_effects.lua
 msgid "A faint glow springs up around you!"
 msgstr "你的周圍湧現出微弱的光芒！"
 
@@ -4568,6 +4601,11 @@ msgstr "無數難以明辨的低語在你腦中匯成一片。"
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 msgid "The whispers finally fall silent"
 msgstr "低語終於歸於沉寂。"
+
+#: data/mods/MindOverMatter/effects/effects_monster.lua
+#: data/mods/MindOverMatter/effects/effects_psionic.lua
+msgid "You are in constant communication with your allies, looking out for each other in combat."
+msgstr "你與你的盟友不斷溝通，在戰鬥中互相照顧。"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 msgid "Revivified"
@@ -4724,6 +4762,7 @@ msgid "Feverish"
 msgstr "發熱"
 
 #: data/mods/MindOverMatter/effects/effects_nether_attunement.lua
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
 msgid "You feel feverish and weak."
 msgstr "你發起了燒，感覺虛弱無力。"
 
@@ -5150,6 +5189,7 @@ msgid "Your powers are enormously lessening the pain you feel."
 msgstr "你用靈能最大限度地減弱疼痛。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Oxygen Absorption"
 msgstr "體表呼吸"
 
@@ -5198,6 +5238,7 @@ msgid "Your gear suddenly seems to weigh you down."
 msgstr "你的裝備突然感覺變得很沉重。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Hammerhand"
 msgstr "工具手"
 
@@ -5242,6 +5283,7 @@ msgid "Your stomach rumbles."
 msgstr "你的胃咕嚕作響。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Combat Dance"
 msgstr "戰鬥之舞"
 
@@ -5266,6 +5308,7 @@ msgid "Netherium energy surges through your cells, changing them in an unknowabl
 msgstr "虛質能量在你的細胞中奔湧，以一種不可知的方式改造著它們。某種變化，即將來臨。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Guided Evolution"
 msgstr "引導進化"
 
@@ -5278,6 +5321,7 @@ msgid "You are no longer controlling your evolution."
 msgstr "你已無法掌控自身的進化。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Perfected Motion"
 msgstr "極速移動"
 
@@ -5326,6 +5370,7 @@ msgid "Your senses are overwhelmed!"
 msgstr "你的感官不堪重負！"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Night Eyes"
 msgstr "夜視"
 
@@ -5338,6 +5383,7 @@ msgid "The darkness hides your surroundings again."
 msgstr "黑暗再次遮蔽了周圍的環境。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Speed Reader"
 msgstr "高速閱讀"
 
@@ -5346,6 +5392,7 @@ msgid "You are absorbing knowledge from books like a sponge absorbs water."
 msgstr "你正在像海綿吸水一樣吸收書本中的知識。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Aura Sight"
 msgstr "氣場感知"
 
@@ -5402,6 +5449,7 @@ msgid "Your ability to sense radiation is fading."
 msgstr "你感知輻射的能力正在減弱。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Sense Hostility"
 msgstr "感知敵意"
 
@@ -5462,6 +5510,7 @@ msgid "Your senses snap back to your physical body."
 msgstr "你的知覺回到了你的肉身裡。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Voltaic Strikes"
 msgstr "電流附加"
 
@@ -5490,6 +5539,7 @@ msgid "Your spasms stop."
 msgstr "你的痙攣停止了。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Pain Suppression"
 msgstr "疼痛抑制"
 
@@ -5526,6 +5576,7 @@ msgid "You are enhancing your nervous system."
 msgstr "你強化你的神經系統。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Galvanic Aura"
 msgstr "電流光環"
 
@@ -5578,6 +5629,7 @@ msgid "You are outlined in light."
 msgstr "一圈光芒勾勒出你的輪廓。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Trick of the Light"
 msgstr "光線戲法"
 
@@ -5590,6 +5642,7 @@ msgid "The illusions around you suddenly vanish!"
 msgstr "你周圍的幻象徹底消失了！"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Chameleoflage"
 msgstr "擬態偽裝"
 
@@ -5602,6 +5655,7 @@ msgid "You stop bending light around your location."
 msgstr "你停止扭曲附近的光線。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Lucent Barrier"
 msgstr "靈光屏障"
 
@@ -5614,6 +5668,7 @@ msgid "The surrounding air shimmers once more as your light barrier fades."
 msgstr "隨著靈光屏障的減弱，周圍的空氣再次開始閃爍。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Mirror-Mask"
 msgstr "易容幻象"
 
@@ -5626,6 +5681,7 @@ msgid "The illusions around you fall away."
 msgstr "你周圍的幻象消失了。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Radio Transception"
 msgstr "電波交流"
 
@@ -5666,6 +5722,7 @@ msgid "You are blinded!"
 msgstr "你失明瞭！"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Blinding Radiance"
 msgstr "致盲光波"
 
@@ -5686,6 +5743,7 @@ msgid "You used your powers to cauterize a wound here.  Whether it worked or not
 msgstr "你使用靈能進行了傷口燒灼。無論是否起作用，這都非常疼。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Banked Flames"
 msgstr "蘊火"
 
@@ -5698,6 +5756,7 @@ msgid "The air around you has its temperature controlled."
 msgstr "你四周的空氣變得更加舒適。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Incandescent Lance"
 msgstr "熾耀噴流"
 
@@ -5706,6 +5765,7 @@ msgid "A thin beam of searing plasma extends from one finger."
 msgstr "一道灼熱纖細的等離子光束從你的一根手指射出。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Blazing Aura"
 msgstr "熾焰光環"
 
@@ -5742,6 +5802,7 @@ msgid "Your feet are firm on the ground."
 msgstr "你的雙腳穩穩地立於地面。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Lifting Field"
 msgstr "懸浮場"
 
@@ -5822,10 +5883,6 @@ msgid "Telepathic Network"
 msgstr "心靈網絡"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
-msgid "You are in constant communication with your allies, looking out for each other in combat."
-msgstr "你與你的盟友不斷溝通，在戰鬥中互相照顧。"
-
-#: data/mods/MindOverMatter/effects/effects_psionic.lua
 msgid "Silence fills your mind."
 msgstr "你腦中一刻不停的交流突然沉寂。"
 
@@ -5838,6 +5895,7 @@ msgid "The inner voices of your allies begin to fade."
 msgstr "腦海中的同伴交流聲減弱。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Ephemeral Walk"
 msgstr "虛化穿行"
 
@@ -5850,6 +5908,7 @@ msgid "The surrounding matter feels real again."
 msgstr "周圍的物質再次有了實感。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Loci Establishment"
 msgstr "已設立錨點"
 
@@ -5862,6 +5921,7 @@ msgid "You've forgotten your locus!"
 msgstr "你忘記了你的道標！"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Extended Stride"
 msgstr "擴展步幅"
 
@@ -5878,6 +5938,7 @@ msgid "Your reach goes back to normal."
 msgstr "你的攻擊距離恢復了正常。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Flickerflash Stance"
 msgstr "幻閃架勢"
 
@@ -5890,11 +5951,13 @@ msgid "Your constant teleporting slows to a stop."
 msgstr "你連續的傳送逐漸平息。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/MindOverMatter/obsolete/effects.lua
 msgid "Coagulation"
 msgstr "凝血術"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Healthy Glow"
 msgstr "治癒光輝"
 
@@ -5907,6 +5970,7 @@ msgid "The surge of vitality leaves you in a rush."
 msgstr "生命力的沖刷一齊消退了。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Leukocyte Accumulation"
 msgstr "集中再生"
 
@@ -5952,6 +6016,7 @@ msgid "You are using your powers to cleanse yourself of radiation, but there are
 msgstr "你正在用你的靈能清除自己的輻射，但會有一些副作用。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Selective Autosomnia"
 msgstr "選擇性自主睡眠"
 
@@ -5964,6 +6029,7 @@ msgid "You yawn involuntarily."
 msgstr "你不由自主地打哈欠。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Anabolic Rejuvenation"
 msgstr "極速自愈"
 
@@ -5992,6 +6058,7 @@ msgid "The energy of your accelerated resuscitation is preventing you from feeli
 msgstr "你加速復甦時產生的能量暫時屏蔽了你本應感受到的劇痛。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Accelerated Resuscitation"
 msgstr "迴光返照"
 
@@ -6666,6 +6733,7 @@ msgid "Concentrated matrix crystal dust.  It seems to completely absorb any ligh
 msgstr "一小撮濃縮矩陣晶體粉塵。它似乎完全吸收了落在其上的光線。"
 
 #: data/mods/MindOverMatter/generic_items/items/psions_summon_items.lua
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "[Ψ]Robotic Interface"
 msgid_plural "[Ψ]Robotic Interfaces"
 msgstr[0] "[Ψ]機器人接口"
@@ -8769,6 +8837,10 @@ msgid "black liquid"
 msgid_plural "black liquid"
 msgstr[0] "黑液"
 
+#: data/mods/MindOverMatter/items/comestibles.data.lua
+msgid "You don't know what this is but now that you've gotten a closer look it's definitely not water.  It's completely opaque and freezing cold to the touch, but when you pull your fingertip out of it, your skin is dry as a bone."
+msgstr "你不知道這是什麼，但湊近一看，這絕不是水。它完全不透明，觸手冰涼刺骨，但當你將指尖從中抽出時，皮膚卻乾爽如初。"
+
 #: data/mods/MindOverMatter/items/matrix_crystals.data.lua
 msgid "strange crystal, pink"
 msgid_plural "strange crystal, pink"
@@ -8831,6 +8903,10 @@ msgstr[0] "標籤為OS647-P的設備"
 msgid "A small plastic device about the size of two smartphones stacked on top of each other, with a toggle on one end and \"OS647-P\" written prominently on one side above the XEDRA logo.  Parts of the device seem melted and the toggle no longer moves."
 msgstr "這是一款小型塑料設備，大小相當於兩臺智能手機堆疊在一起，一端有一個開關，在XEDRA標識上方醒目地寫著“OS647-P”。設備的部分部件似乎融化了，手柄也不再轉動。"
 
+#: data/mods/MindOverMatter/items/misc.data.lua
+msgid "A small plastic device about the size of two smartphones stacked on top of each other, with a toggle on one end and \"OS647-P\" written prominently on one side above the XEDRA logo.  There is an indentation on the other side the right size to contain a matrix crystal."
+msgstr "一個大約兩部智能手機大小的小型塑料設備，堆疊在一起，一端有一個開關，XEDRA標誌上方的一側醒目地寫著“OS647-P”。另一側有一個適當大小的壓痕，可以容納矩陣晶體。"
+
 #: data/mods/MindOverMatter/items/psions_summon_items.data.lua
 msgid "[Ψ]hammerhand"
 msgid_plural "[Ψ]hammerhand"
@@ -8887,6 +8963,19 @@ msgstr "只要稍稍集中專注，你就可以控制眼睛接受的光線。保
 msgid "[Ψ]banked flames"
 msgid_plural "[Ψ]banked flames"
 msgstr[0] "[Ψ]蘊火"
+
+#: data/mods/MindOverMatter/items/psions_summon_items.data.lua
+msgid "Dancing flames hovering over your hand.  You can use this to provide heat and light when necessary."
+msgstr "舞動的火焰在你的手上盤旋。你可以在必要的時候用它來提供熱量和光線。"
+
+#: data/mods/MindOverMatter/items/psions_summon_items.data.lua
+msgid "[Ψ]incandescent lance"
+msgid_plural "[Ψ]incandescent lances"
+msgstr[0] "[Ψ]熾耀噴流"
+
+#: data/mods/MindOverMatter/items/psions_summon_items.data.lua
+msgid "A thin, searing beam, almost too bright to look at.  You can use this to weld or cut through things."
+msgstr "一束細細的灼熱的光束，幾乎亮得無法直視。你可以用它來焊接或切割東西。"
 
 #: data/mods/MindOverMatter/items/psions_summon_items.data.lua
 msgid "[Ψ]lifting field"
@@ -9156,9 +9245,17 @@ msgid_plural "māchīuhpōhualhuaztimeh"
 msgstr[0] "知算儀"
 
 #: data/mods/MindOverMatter/items/teleporter_start_items.data.lua
+msgid "Your trustworthy connection to the local mātlatzālantli, the māchīuhpōhualhuaztli allows you to store and read texts through tonaltēzcatl projection, look up info, keep track of your biometrics, play games, record visuals or sound, connect with far-distant friends and family, act as a calendar and event planner, and even identify you to agents of the government or, gods forbid, the Tlamachchiuhqueh, should that become necessary.  There's nothing to connect to on this blighted world, but the other functions should still work."
+msgstr "你與本地靈網的可靠連接，知算儀能讓你通過魂鏡投影來儲存和閱讀文本、查詢信息、追蹤你的生物特徵、玩遊戲、錄製視頻或聲音、與遠方的親友聯繫、充當你的日曆和日程規劃器，甚至在必要時向政府人員或（諸神保佑）知執者的特工表明你的身份。雖然在這個被詛咒的世界上已經沒什麼東西可以連接了，但其他功能應該還能用。"
+
+#: data/mods/MindOverMatter/items/teleporter_start_items.data.lua
 msgid "strange watch"
 msgid_plural "strange watches"
 msgstr[0] "奇異手錶"
+
+#: data/mods/MindOverMatter/items/teleporter_start_items.data.lua
+msgid "This looks like a smartwatch but it doesn't have a screen.  There are two buttons on each side, and when you press one of them, a series of glowing holograms spring up over your wrist.  They depict what looks like a menu, but everything is written in blobby symbols that look vaguely…Mayan?  You've never seen anything like this before."
+msgstr "這東西看起來像個智能手錶，但沒有屏幕。兩側各有兩個按鈕，當你按下一個時，一連串發光的全息影像就會從你手腕上方彈出。影像描繪的似乎是個菜單，但所有內容都是用一種團塊狀的符號寫成的，看起來有點……像瑪雅文？你以前從未見過這樣的東西。"
 
 #: data/mods/MindOverMatter/items/teleporter_start_items.data.lua
 msgid "Itzcuāuhtli Corps combat uniform pants"
@@ -9260,14 +9357,26 @@ msgid_plural "crystallized motion"
 msgstr[0] "運動結晶"
 
 #: data/mods/MindOverMatter/items/tools/nether_items.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Its edges blur when you look at it, but it feels perfectly still when you hold it."
+msgstr "這難以簡單描述，它觸感堅固，但表面正在屈服。當你看著它時，它的邊緣會模糊，但當你拿著它時，感覺非常靜止。"
+
+#: data/mods/MindOverMatter/items/tools/nether_items.data.lua
 msgid "inverted barrier"
 msgid_plural "inverted barrier"
 msgstr[0] "倒置屏障"
 
 #: data/mods/MindOverMatter/items/tools/nether_items.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Looking at it, static creeps in on the edges of your vision."
+msgstr "這難以簡單描述，它觸感堅固，但表面正在屈服。看著它，靜止蠕動進入了你的視野邊緣。"
+
+#: data/mods/MindOverMatter/items/tools/nether_items.data.lua
 msgid "energy locus"
 msgid_plural "energy locus"
 msgstr[0] "能量奇點"
+
+#: data/mods/MindOverMatter/items/tools/nether_items.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  The skin on your entire body tingles when you touch it."
+msgstr "這種感覺難以言喻，它摸起來很堅硬，但表面卻呈現柔軟的狀態。當你觸碰它時，全身的皮膚都會感到刺痛。"
 
 #: data/mods/MindOverMatter/items/tools/pseudo.data.lua
 msgid "nether crystal outcropping"
@@ -9322,6 +9431,10 @@ msgstr "一臺四四方方的設備，就像是老式功能手機和收音機的
 msgid "transporter remote (searching)"
 msgid_plural "transporter remote (searching)"
 msgstr[0] "傳送終端（掃描中）"
+
+#: data/mods/MindOverMatter/items/tools/travel.data.lua
+msgid "A blocky item, like an old feature cellphone crossed with a radio.  A matrix channeling array is sticking out of the side like an antenna.  There is a small screen on the front, currently running what looks like a series of mathematical calculations."
+msgstr "一臺四四方方的設備，就像是老式功能手機和收音機的混合體。一個矩陣引導陣列像天線一樣從側面伸出。正面有塊小屏幕，目前正在進行一系列數學計算。"
 
 #: data/mods/MindOverMatter/items/weapons.data.lua
 msgid "inferno grenade"
@@ -9447,17 +9560,1202 @@ msgstr "LV429發射一系列極短的高能激光脈衝，比傳統的激光束�
 msgid "The world where this crowd-control weapon came from made great use of psionic technology, but it wasn't enough to save them from their own Cataclysm.  The Exodii left most devices they found in the ruins, assuming that they would be too difficult to maintain, but took some of the simpler weapons with them.  The Onšut §A overloads the target's mind, trapping them in a hallucinatory waking dream.  This renders them almost completely harmless while in effect, with the unfortunate disadvantage of not affecting zombies."
 msgstr "這種控制人群的武器來自一個充分利用了靈能技術的世界，但這還不足以將他們從自身的災難中拯救出來。流亡族將他們在廢墟中發現的大多數設備留了下來，認為它們太難維護，但帶走了一些更簡單的武器。Onšut §A 會使目標的精神超負荷，使他們陷入幻覺般的清醒夢境。這使得它們實際上幾乎完全無害，但不幸的是，它們不會影響喪屍。"
 
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "As you seal your lips, your chest still rises and falls."
+msgstr "你閉上了嘴，胸膛還在隨著起伏。"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You feel much more comfortable."
+msgstr "你現在感覺舒服多了。"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "A surge of power fills your body and you begin moving with terrible purpose!"
+msgstr "一股靈能匯聚到你的體內，你的每個動作都充滿了力量！"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "Your gear doesn't seem to encumber you as much."
+msgstr "你感覺身上裝備的累贅減輕了。"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You begin targeting your future mutations."
+msgstr "你開始有意識地規劃自身未來的變異方向。"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You flex your fingers."
+msgstr "你舒展你的手指。"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "Your skin itches slightly and takes on a waxy appearance."
+msgstr "你的皮膚有些癢，呈現出蠟質的外觀。"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You supercharge your metabolism."
+msgstr "你強化了身體的新陳代謝。"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You breathe deeply and your pain lessens."
+msgstr "你深呼吸，感受到身上的疼痛正在減弱。"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "The world around you slows down to a crawl"
+msgstr "你周遭的世界慢了下來，一切都恍若龜速。"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You enhance your physical prowess."
+msgstr "你增強了自己的身體能力。"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You enhance your speed and sensory prowess."
+msgstr "你增強了自己的速度和感知能力。"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You already have a surge of adrenaline in your system!"
+msgstr "你體內已經有一劑腎上腺素了！"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "Your throat and stomach feel warm."
+msgstr "你覺得喉嚨和胃有點熱。"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/MindOverMatter/logic/electrokinesis_battery.lua
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/MindOverMatter/logic/telepathy.lua
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "Your powers rage out of control!"
+msgstr "你的靈能開始失控！"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "All of your senses are enhanced."
+msgstr "你所有的感官都得到了強化。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Your senses sharpen and all distractions vanish."
+msgstr "你的感知增強，外界的紛擾消失了。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "As the visions overtake you, you start involuntarily calling out warnings to your allies."
+msgstr "你情不自禁將預知內容警報給同伴。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You open your senses to the world."
+msgstr "你睜開眼，感受這個世界。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Swirling colors coalesce around others' bodies"
+msgstr "你可以看見人們周圍環繞的靈氣色彩。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You open your senses to the dangers of the world."
+msgstr "你嘗試感知周圍世界的危險。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You feel like sitting down with a good book."
+msgstr "你現在想坐下來好好地享受閱讀。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You can't perform that activity while astrally projecting."
+msgstr "在進行星界映射時，你無法進行該活動。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Trying to send your spirit out of your body while driving is dangerous at best and suicidal at worst.  You had better not do it."
+msgstr "試圖在開車時將精神從身體中抽離，往好了說是危險的，往壞了說是自殺。你最好不要這樣做。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "The strange object has an otherworldly resonance about it (about <color_light_cyan><context_val:artifact_resonance></color> resonance )."
+msgstr "這件奇異的物品散發著一種異世的共鳴(共鳴強度約<color_light_cyan><context_val:artifact_resonance></color>)。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You have a sense of vast distances from this object, as though it came from a place you would never find on any map.  For a moment, you see an eagle stooping over a snake, wings flashing in the sun, and a vast shape moving through the void between the stars."
+msgstr "你從這件物品上感到一種浩瀚的距離感，彷彿它來自一個你永遠無法在地圖上找到的地方。剎那間，你看見一隻雄鷹俯衝捕蛇，雙翼在陽光下閃耀；又看見一個巨大的身影，在星辰間的虛空中穿行。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Cast your subtle senses over yourself, seeing if you are contaminated with radiation."
+msgstr "用你敏銳的感官觀察你自己，看看你是否被輻射汙染了。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Check yourself"
+msgstr "查看自己"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Check your surroundings"
+msgstr "查看周圍"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Open your inner eye, searching your environment for dangerous radiation."
+msgstr "打開你的心眼，環顧周圍的環境中尋找是否存在危險輻射。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a steady glow all along your muscles and bones.  You are in real trouble if you don't deal with your radiation immediately."
+msgstr "你仔細感受身體，發現肌肉和骨骼都在不斷放出射線。如果不設法解決，問題可能會變得很嚴重。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a glow along your bones.  You had best seek treatment, and soon."
+msgstr "你把你的感官轉你自身，你看到骨頭上散發出光。你最好儘快尋求治療，越快越好。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a faint glow spreading outward from your core to your limbs.  You're getting closer to dangerous levels--you should deal with it before it gets worse."
+msgstr "你把你的感官轉向自身，你看到微光從你的核心處向外擴散到你的四肢。你正在接近危險的輻射水平——你應該在情況變得更糟之前治療一下。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a dull glow along your core.  Your radiation is climbing, though it's still not in the danger zone."
+msgstr "你把你的感官轉你自身，你看到核心處有股暗淡的光芒。你的輻射水平正在上升，但還沒到危險的等級。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a few dull glimmers, hidden deep in your flesh.  The damage is minimal for now, but you had best not let it fester."
+msgstr "以內觀之法審視自身，你看見幾點暗淡的微光，深藏於血肉之中。目前的損傷尚不嚴重，但你最好別讓它繼續惡化。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see none of the insidious glow typical of radiation.  You are in the clear, for now."
+msgstr "你仔細感受身體，沒有發現典型的輻射射線。你現在還是乾淨的。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "As you unleash your powers, your vision blurs!"
+msgstr "當你釋放力量時，視線驟然模糊！"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "Lightning crackles between your fingers!"
+msgstr "閃電在你的手指間閃爍！"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "The aches and pains of post-Cataclysmic life fade, just a little."
+msgstr "大災變後的疼痛與創傷消退了一些。"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "You enhance the functioning of your neurons."
+msgstr "你強化了自己的神經系統。"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "Your control over your own nerve impulses prevent the attack from taking hold."
+msgstr "你對自身神經衝動的掌控力使這次攻擊未能生效。"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "You are already under the effects of Analgesic Block!"
+msgstr "你已經處於疼痛阻斷狀態了！"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "You overload the target's neurons!"
+msgstr "你引動電荷，衝擊目標的神經！"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "You attempt to overload the target's neurons but nothing happens!"
+msgstr "你試圖讓目標的神經元超載，但什麼也沒發生！"
+
+#: data/mods/MindOverMatter/logic/electrokinesis_battery.lua
+msgid "The power you channel vanishes into nothingness."
+msgstr "你引導的能量消散於無形。"
+
+#: data/mods/MindOverMatter/logic/electrokinesis_battery.lua
+#: data/mods/MindOverMatter/matrix_awakening.lua
+msgid "Your muscles suddenly seize up!"
+msgstr "你的肌肉突然抽搐！"
+
+#: data/mods/MindOverMatter/logic/electrokinesis_battery.lua
+msgid "Your skin breaks out in goosebumps."
+msgstr "你的皮膚泛起雞皮疙瘩。"
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Insert a black matrix crystal and flip the toggle."
+msgstr "插入黑色矩陣晶體並翻轉開關。"
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Seems like movement in solid form."
+msgstr "看起來像是固體形式的運動。"
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Seems like a localized disruption."
+msgstr "看起來像是局部的混亂。"
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Seems like compressed power."
+msgstr "像是一團壓縮能量。"
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Activate the remote"
+msgstr "啟動終端"
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Begin the transportation process.  It will take several minutes for the remote to zero in on the beacon location."
+msgstr "啟動傳送進程。終端需要幾分鐘才能鎖定信標的位置。"
+
+#: data/mods/MindOverMatter/logic/matrix_awakening.lua
+msgid "The matrix crystal cracks into pieces as the device activates!"
+msgstr "隨著設備啟動，矩陣晶體裂成碎片！"
+
+#: data/mods/MindOverMatter/logic/matrix_awakening.lua
+msgid "The device makes a whining sound and there is a sharp smell of burnt plastic!"
+msgstr "設備嗡嗡作響，發出一股燒焦塑料的刺鼻氣味！"
+
+#: data/mods/MindOverMatter/logic/matrix_awakening.lua
+msgid "Without a matrix crystal to power it, flipping the toggle does nothing."
+msgstr "沒有矩陣晶體來供能，切換開關沒有任何作用。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_core.lua
+msgid "As you unleash your powers, you feel a burning sensation in your veins!"
+msgstr "你發動靈能，卻感覺體內血管火辣辣的疼。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_core.lua
+msgid "As you concentrate on your powers, you feel a burning sensation in your veins!"
+msgstr "你專注於你的能力，卻感覺體內血管火辣辣的疼。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Your concentration wavers for just a moment."
+msgstr "你的精神有那麼一瞬間出現了動搖。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Your adjusted chance is <context_val:reality_tear_adjustment>."
+msgstr "你的校正後幾率為 <context_val:reality_tear_adjustment>。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The hairs rise on the back of your neck as you feel a sudden sense of menace."
+msgstr "當你突然感應到威脅時，脖子後面會汗毛豎立。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "A chill aura emanates from the silent one."
+msgstr "一股陰冷的寒氣自那沉默者身上彌散開來。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a sudden wave of fatigue!"
+msgstr "一陣倦意突然襲來！"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a strange tingling sensation."
+msgstr "你感到一陣奇異的酥麻感。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Your head begins to throb."
+msgstr "你的頭開始一陣陣地抽痛。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel filled with vigor."
+msgstr "你感覺渾身充滿了活力。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel drained of vitality."
+msgstr "你感覺自己的精力被抽乾了。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Blood drips from your nose."
+msgstr "鮮血從你的鼻子裡滴落下來。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a surge of strength!"
+msgstr "你感到力量驟增！"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a sudden wave of exhaustion and stifle a yawn."
+msgstr "你感到一陣強烈的睏意襲來，強行忍住了一個哈欠。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a sudden wave of fatigue."
+msgstr "一陣倦意突然襲來。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Your muscles tremble and weaken."
+msgstr "你的肌肉顫抖無力。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The flow of Netherum energy resists your control."
+msgstr "虛質能量流正在抗拒你的控制。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a strange tingling sensation that does not go away."
+msgstr "你感到一陣奇異的酥麻感，並且遲遲沒有消散。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You gasp and your breath gives out."
+msgstr "你猛地倒吸一口氣，卻隨即感到窒息。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The temperature suddenly drops!"
+msgstr "氣溫驟降！"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "As you unleash your powers, your stomach rumbles!"
+msgstr "隨著你釋放靈能，你的肚子傳來咕咕聲！"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a stabbing pain!"
+msgstr "你感到一陣鑽心的刺痛！"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "A soundless explosion hurls you off your feet."
+msgstr "一場無聲的爆炸把你掀翻在地。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You begin to feel a sudden sense of dread and paranoia!"
+msgstr "一陣突如其來的恐懼與偏執攫住了你！"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Power floods into your mind, washing away all other thought!"
+msgstr "一股力量洪流湧入你的腦海，沖走了所有思緒！"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel an internal wrenching sensation."
+msgstr "你感到體內傳來一陣撕裂般的扭曲感。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Crackling energy erupts all around you!"
+msgstr "噼啪作響的能量在你周圍爆發！"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The flow of Nether energy is suddenly cut off!"
+msgstr "虛空能量流突然中斷了！"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel like you're being watched."
+msgstr "你感覺像被誰盯著。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The air around you twists and warps in on itself."
+msgstr "你周圍的空氣扭曲、變形，向內坍縮。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+#: data/mods/MindOverMatter/portal_active_effects.lua
+msgid "The nearby air cracks."
+msgstr "附近的空氣迸裂開來。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "As you unleash your powers, your stomach churns!"
+msgstr "隨著你釋放靈能，你的胃裡翻江倒海！"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "As you unleash your powers, you feel a strange tingling sensation."
+msgstr "發動靈能時，你體內出現一陣奇怪的刺癢。"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The hairs stand up on the back of your neck.  You have a strong feeling that you're being watched."
+msgstr "你毛骨悚然，有一種被人盯上了的強烈感受。"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You begin glowing as brightly as the sun!"
+msgstr "你發出如太陽般明亮的光芒！"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You twist nearby light to help conceal you from distant observers."
+msgstr "你扭曲附近的光線，距離稍遠就幾乎不能察覺你的行蹤。"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You shroud your true form behind unassuming illusions."
+msgstr "你用難以察覺的幻象隱藏了你的真實形態。"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "Suddenly, the world around you seems like it's on the other side of the surface of water."
+msgstr "你周圍的世界突然變得像水面的另一邊，不再能發現你。"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You are surrounded by shifting illusions."
+msgstr "你被不斷變化的幻象所包圍。"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "A soft glow springs up around you."
+msgstr "一圈柔和的光暈在你周身浮現。"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You attune your senses to passing radio waves."
+msgstr "你調整你的感官來收發無線電波。"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "The air around you shimmers as an invisible barrier of light forms around you."
+msgstr "你周圍的空氣閃爍躍動，形成了一個無形的光之屏障。"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "There's a sudden burst of light and your hair stands on end!"
+msgstr "一陣強光驟然爆發，令你毛髮倒豎！"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "What food or drink do you want to sterilize?"
+msgstr "你要對哪樣食物或飲品進行滅菌？"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "As you run, a shower of light outlines your path, revealing your position!"
+msgstr "當你奔跑時，一陣光芒勾勒出你的路徑，揭示了你的位置！"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "As you move, light scatters around you in coruscating shards, revealing your position!"
+msgstr "你移動時，光線在你周圍散射成的閃爍碎片將你的位置揭示出來！"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "The remaining light duplicates disappear."
+msgstr "餘下的光之分身消失了。"
+
+#: data/mods/MindOverMatter/logic/psionic_learning.lua
+msgid "Welcome to wave <global_val:wave_number>!"
+msgstr "歡迎來到第<global_val:wave_number>波！"
+
+#: data/mods/MindOverMatter/logic/psionic_learning.lua
+msgid "You feel a multitude of foes coming for you, bleary-eyed and full of bloodlust.  Steel yourself, for the horde is coming."
+msgstr "你感到一大群敵人向你走來，它們步履蹣跚，充滿了殺戮的慾望。打起精神來，因為屍潮要來了。"
+
+#: data/mods/MindOverMatter/logic/psionic_learning.lua
+msgid "Some <npc_name> tries to intrude into your thoughts, but your telepathic shield reflects it!"
+msgstr "<npc_name>想要侵入你的思緒，但被你的心靈護盾彈開了！"
+
+#: data/mods/MindOverMatter/logic/psionic_learning_triggers.lua
+msgid "A shiver runs down your spine as the golden shape suddenly looms out of the impenetrable abyss.  This is beyond anything possible on this primitive world.  It is beyond even anything in the huecachane civilizations known to the Ēxcan Tlahtōlōyan.  This is a thing of the First Sun, and before it you are as an ant at the feet of the gods."
+msgstr "自無垠深淵之中，一尊金色的龐然大物赫然浮現，令你通體發寒。此等造物已非此原始世界所能理解，其偉力甚至凌駕於“埃克薩卡·特拉託洛揚”所知曉的任何“韋卡查內”文明之上。這是屬於“初陽”的造物，在它面前，你就如同神明腳下的一介螻蟻。"
+
+#: data/mods/MindOverMatter/logic/psionic_learning_triggers.lua
+msgid "Your head begins to pound."
+msgstr "你的腦袋開始劇痛。"
+
+#: data/mods/MindOverMatter/logic/psionic_learning_triggers.lua
+msgid "You feel feverish."
+msgstr "你感覺有些發燒。"
+
+#: data/mods/MindOverMatter/logic/psionic_learning_triggers.lua
+msgid "You involuntarily let out a psychic shriek."
+msgstr "你不由自主地發出了一聲心靈尖嘯。"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+#: data/mods/MindOverMatter/psychic_concentration.lua
+msgid "The pressure on your mind lightens.  It's easier to concentrate now."
+msgstr "你心中的壓力減輕了。現在更容易集中注意力。"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "You are concentrating on <context_val:debug_maintained_powers> / <context_val:debug_concentration_calculations> powers (current/limit)."
+msgstr "你正專注於<context_val:debug_maintained_powers>/<context_val:debug_concentration_calculations>技能（當前/極限）。"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+#: data/mods/MindOverMatter/mental_engineering.lua
+msgid "cancel"
+msgstr "取消"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "Stop concentrating on which power?"
+msgstr "要停止維持哪項能力？"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "You feel a sudden emptiness."
+msgstr "你突然感到一陣空虛。"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "An icy dagger seems to stab into your brain."
+msgstr "彷彿有一把冰冷的匕首刺進了你的大腦。"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "Icy fingers crawl across your brain for a moment."
+msgstr "突然間彷彿有無數冰冷的手指在你大腦表面爬行。"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "Icy fingers crawl across the surface of your mind, but your powers repel them."
+msgstr "彷彿有無數冰冷的手指在你大腦表面爬行，但你的靈能擊退了它們。"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "You feel a wave of bone-deep weariness."
+msgstr "你感到一陣深入骨髓的疲憊。"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "As you concentrate on your powers, you feel a strange tingling sensation."
+msgstr "隨著你專注於靈能，你感到一種奇怪的刺痛。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "You set the air around yourself ablaze."
+msgstr "熊熊火焰在你周圍的空氣中騰起。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Flames begin dancing in the air above your hand."
+msgstr "火焰在你的手上舞動。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The nearby air loses any heat."
+msgstr "附近的空氣失去了任何熱量。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "A searing line of flame springs forth from your finger."
+msgstr "一道灼熱的火焰從你的手指中噴薄而出。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "You heat the nearby air to a comfortable temperature."
+msgstr "你將附近的空氣加熱到一個舒適的溫度。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "There is a moment of searing pain, and when you look at the wound, The bleeding has stopped."
+msgstr "一陣灼熱的劇痛後，你發現傷口不流血了。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "There is a moment of searing pain, but when you look at the wound, you're still bleeding.  You'll have to try again."
+msgstr "一陣灼熱的劇痛後，你發現傷口仍在流血。你或許得再試試。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The bleeding is too much for you to stop with your powers."
+msgstr "憑你的火焰靈能燒灼止不住這麼嚴重的流血。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the left arm."
+msgstr "燒灼左臂傷口。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Left Arm"
+msgstr "左臂"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the right arm."
+msgstr "燒灼右臂傷口。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Right Arm"
+msgstr "右臂"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the head."
+msgstr "燒灼頭部傷口。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the left leg."
+msgstr "燒灼左腿傷口。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Left Leg"
+msgstr "左腿"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the right leg."
+msgstr "燒灼右腿傷口。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Right Leg"
+msgstr "右腿"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the torso."
+msgstr "燒灼軀幹傷口。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The heated air you have been maintaining returns to normal."
+msgstr "你用靈能火焰維持加熱的空氣溫度回到了正常。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The air nearby grows slightly warmer."
+msgstr "附近的空氣稍微變暖。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Warm air swirls from the spot."
+msgstr "溫暖的空氣在四周盤旋。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Hot air swirls from the spot."
+msgstr "溫熱的空氣在四周盤旋。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The air grows as hot as a summer day."
+msgstr "空氣變得像夏天一樣炎熱。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Minor thermogenesis"
+msgstr "低級熱力操控"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Raise the temperature a few degrees."
+msgstr "把溫度提高几度。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Lesser thermogenesis"
+msgstr "次級熱力操控"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Raise the temperature from a summer night to a summer day."
+msgstr "把溫度從夏日夜晚提高至夏日白天。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Greater thermogenesis"
+msgstr "中級熱力操控"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Raise the temperature from winter to early fall."
+msgstr "把溫度從冬日提高至早秋。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Major thermogenesis"
+msgstr "高級熱力操控"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Raise the temperature from winter to summer."
+msgstr "把溫度從冬日提高至夏日。"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Banish all thermogenesis nodes"
+msgstr "停止熱力操控"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Stop all current thermogenesis."
+msgstr "停止操控溫度。"
+
 #: data/mods/MindOverMatter/logic/pyrokinesis.lua
 msgid "Choose target."
 msgstr "選擇目標。"
 
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Your skin feels a cycle of hot and cold flashes as the temperature drops and humidity rises."
+msgstr "周遭溫度驟降，溼度陡升，你的皮膚也隨之忽冷忽熱。"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Overcome Pain"
+msgstr "消除疼痛"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Temperature Adaptability"
+msgstr "溫度適應"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Enhance Mobility"
+msgstr "輕裝上陣"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Metabolic Hyperefficiency"
+msgstr "高效代謝"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Marksman's Eye"
+msgstr "射手之眼"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Intuitive Artisan"
+msgstr "工匠直覺"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Clarity"
+msgstr "清明感官"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Prescient Tactician"
+msgstr "先覺戰術家"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Neuro-acceleration"
+msgstr "神經加速"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Candle's Glow"
+msgstr "長明燭光"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Veil of Light"
+msgstr "光之帷幕"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Flameshield"
+msgstr "火焰護盾"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Water Walking"
+msgstr "水上行走"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Enhance Strength"
+msgstr "增強力量"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Lift Vehicle"
+msgstr "念力起重"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Concentration Trance"
+msgstr "專注催眠"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Mood Stabilization"
+msgstr "穩定情緒"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Sense Minds"
+msgstr "思維感知"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Immunostimulus"
+msgstr "免疫增強"
+
 #: data/mods/MindOverMatter/logic/telekinesis.lua
-msgid "Select direction."
-msgstr "選擇方向。"
+msgid "You begin floating a hand's breadth above the ground."
+msgstr "你用靈能對抗重力，於離地一寸處開始漂浮。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "You prepare to hover an item close to hand."
+msgstr "你準備好讓一件物品懸浮在手邊。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "The air around you shimmers slightly."
+msgstr "附近的空氣微微顫動。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "You concentrate and prepare to lift something heavy."
+msgstr "你集中注意力，準備舉起一些重物。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "You ready yourself to lift a car just enough to work on it."
+msgstr "你準備好用靈能將車抬高，以便進行修理。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "Your steps feel very light on the ground."
+msgstr "你感覺自己的腳步落在地上時輕盈無比。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "The weight ratio is <u_val:weight_ratio>."
+msgstr "重量比為<u_val:weight_ratio>。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "The effective spell level is <u_val:telekinesis_shove_spell_level>."
+msgstr "有效法術等級為<u_val:telekinesis_shove_spell_level>。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "The effective spell level for pulling is <u_val:telekinesis_shove_spell_level>."
+msgstr "有效牽引法術等級為<u_val:telekinesis_shove_spell_level>。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "Shove a target in a particular direction."
+msgstr "將目標朝特定方向猛推。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "Pull something toward you."
+msgstr "將物品或生物拉近你。"
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "Your vision narrows to what is directly in front of you as you concentrate."
+msgstr "你的視野縮小到你專注的正前方。"
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "Your target resists the mesmerism!"
+msgstr "你的目標抵抗了迷惑術！"
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "You reach in and, with a deft touch, sooth your target's negative emotions."
+msgstr "你探出手，以靈巧的碰觸撫平了目標的負面情緒。"
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "You attempt to edit the target's mood, but your powers slam into a smooth, unyielding barrier and slide off."
+msgstr "你試圖調整目標的情緒，但你的力量撞上了一道光滑堅固的屏障，無功而返。"
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "You don't want to risk affecting the target's mind too quickly, and withdraw."
+msgstr "你不想冒險過快地影響目標的心智，於是收回了力量。"
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "You now have an instinctive awareness of your allies, and they of you."
+msgstr "你現在對你的同伴有種本能感知，他們對你也是如此。"
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "With no nearby allies, there is no one to network with."
+msgstr "沒有同伴在附近，你找不到人來組建網絡。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Destination coordinates are <u_val:gateway_destination_2>."
+msgstr "目的地座標為 <u_val:gateway_destination_2>。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Attune to Area"
+msgstr "記錄空間座標"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Attune to a new destination."
+msgstr "記錄新空間座標"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "The items in your hands vanish with a faint pop sound."
+msgstr "你手中的物品伴著一聲輕微的“啵”聲消失了。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "The items in your hands flicker and appear to shrink before returning to normal.  Nothing else happens."
+msgstr "你手中的物品閃爍不定，似乎縮小了一瞬又恢復如初，但除此之外再無變化。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Teleport/Attune to a destination."
+msgstr "傳送/記錄空間座標"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Try as you might, you cannot teleport nothing."
+msgstr "無論你怎麼嘗試，都無法傳送虛無。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Teleport items to a destination."
+msgstr "將物品傳送至目的地。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Teleport target to a destination."
+msgstr "傳送至此地"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "…but it's because the hunters have found you."
+msgstr "……但那是因為獵人已經找到了你。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "The world around you abruptly vanishes, and you careen wildly through a darkness so cold you feel like your bones will freeze before abruptly emerging somewhere unfamiliar."
+msgstr "你周圍的世界突然消失，你在一片寒冷徹骨的黑暗中猛烈穿行，隨後又毫無徵兆地出現在一處陌生之地。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "You feel a horrible sensation of watching eyes."
+msgstr "你感到有可怕的目光在窺視著你。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "The transporter remote emits a small beep."
+msgstr "傳送終端發出一聲細微的嗶嗶聲。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Instead of confirming the destination, you press the button and turn the transporter remote off."
+msgstr "沒有確認目的地，你關掉了遠程傳送終端。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "And as you look around, you notice you're not the only one who stepped out of the Nether."
+msgstr "當你回頭時，你發現你並不是唯一一個走出異界的人。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "There is a long moment of darkness and terrible cold that seems like it will freeze your heart, all the while filled with the sensation of watchful eyes, and then you are somewhere else.  When you arrive, you can't help but glance over your shoulder."
+msgstr "伴隨著一段漫長黑暗和似乎能凍結你心靈的可怕寒冷，以及某種注視的目光，你到了另一個地方。 當你到達時，你情不自禁地想要回頭看看。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "There is a long moment of darkness and terrible cold that seems like it will freeze your heart, and then you are somewhere else."
+msgstr "伴隨著一段漫長黑暗和似乎能凍結你心靈的可怕寒冷，你到了另一個地方。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Confirm the Coordinates"
+msgstr "確認座標"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Activate the remote and transport yourself to your destination."
+msgstr "激活終端以將你傳送至目標。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Turn the remove off"
+msgstr "關閉終端"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Turn the remote off for now."
+msgstr "暫時關閉終端。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "You attempt to teleport to your destination, but your skin merely tingles and nothing happens.  You're carrying too much."
+msgstr "你試圖傳送至目的地，但皮膚僅是微微一麻，卻無事發生。你攜帶的物品過多了。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "With a tremendous mental exertion, you hurl your target…elsewhere."
+msgstr "你耗費巨大的心神，將目標猛地拋向……別處。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Your target wavers for a moment, but nothing happens."
+msgstr "你的目標搖晃了幾下，但什麼都沒有發生。"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "As you come out of the darkness and the cold of the teleport, you feel the prickling sensation of watching eyes and see wisps of swirling fog in the corners of your vision.  They're still on your trail."
+msgstr "你從傳送的寒冷與黑暗中緩過來，視線邊緣有若隱若現旋繞著的霧氣，被人盯上的感覺如芒在背。他們還在追蹤你。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You feel a strange coolness as matter around you feels somehow less solid."
+msgstr "你感到一股奇特的涼意，彷彿周遭的物質都變得不那麼凝實了。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You are prepared to displace your attackers."
+msgstr "你已準備好置換你的攻擊者。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "Your steps are taking you further than your eyes tell you they should."
+msgstr "你的每一步都走得比眼睛預計得更遠。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You are ready to momentarily warp space to coincide with your attacks."
+msgstr "你已準備好在攻擊的瞬間扭曲空間。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "The world jerks as you start continually blinking from place to place."
+msgstr "世界猛地一顫，你開始在不同地點間持續閃現。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "Your skin feels tight!"
+msgstr "你感覺皮膚髮緊！"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "Your body has as much substance as smoke!"
+msgstr "你的身體變得如煙似霧，毫無實質！"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You have successfully memorized the local area, and may now return to it with your powers."
+msgstr "你成功記住了這片區域，現在你可以使用你的能力返回這裡。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You concentrate and begin memorizing every detail of the current area you are in."
+msgstr "你集中精神，開始記憶你所在區域的每一個細節。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You touch <u_name> but nothing happens.  They are too big to teleport."
+msgstr "你觸碰了 <u_name>，但什麼也沒發生。他們的體型太大了，無法傳送。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "<u_name> vanishes!"
+msgstr "<u_name>消失了！"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "You must be holding something to apport it."
+msgstr "你必須手持物品才能將其挪移。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "The air around the item wavers, but nothing happens.  The item is too large."
+msgstr "物品周圍的空氣泛起漣漪，卻無事發生。這件物品的體積太大了。"
 
 #: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
 msgid "Select apport location."
 msgstr "選擇挪移位置。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "You cannot apport an item inside a solid object."
+msgstr "你不能將物品挪移至實體內部。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "The item in your hands grows freezing cold for a moment before vanishing."
+msgstr "你手中的物品瞬間冰冷刺骨，旋即消失無蹤。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "Your carried volume is <u_val:teleport_total_carried_volume>."
+msgstr "你攜帶的體積為<u_val:teleport_total_carried_volume>。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "You vanish and reappear nearby."
+msgstr "你突然消失，然後出現在附近。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "There is a moment of darkness and terrible cold, and you are somewhere else."
+msgstr "隨著短暫的黑暗和令人毛骨悚然的寒冷，你出現在了其他地方。"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "You are currently not concentrating on [Ψ]Loci Establishment!"
+msgstr "你還沒有專注於[Ψ]錨點設立！"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "There is a brief moment of darkness and terrible cold, and you are somewhere else."
+msgstr "隨著極短的黑暗和令人毛骨悚然的寒冷，你出現在了其他地方。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "You feel a warmth throughout your entire body."
+msgstr "你全身上下感到一股暖流。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "Your skin prickles and you feel like you're bursting with energy."
+msgstr "隨著一陣皮膚刺痛，你感覺一股能量爆發充滿了體內。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "No disease is going to keep you down."
+msgstr "沒有疾病能將你擊倒。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "Your injuries itch."
+msgstr "你的傷處傳來陣陣癢意。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "You blink suddenly."
+msgstr "你突然眨了眨眼。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "You feel a sudden sensation of fatigue and your wounds itch."
+msgstr "你突然感到疲倦，傷口發癢。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "You prepare yourself to return from near-death."
+msgstr "你使自己從瀕死狀態中恢復。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "As the wounds overtake you, you feel your powers go into overdrive."
+msgstr "當傷口出現時，你感到自己的靈能開始加速。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "You're feeling refreshed and have no need to meditate."
+msgstr "你感到精神煥發，無需冥想。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_feral.lua
+msgid "Your flesh begins decaying before your eyes!"
+msgstr "你的血肉竟在眼前開始腐朽！"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_feral.lua
+msgid "Your target's flesh begins decaying before your eyes!"
+msgstr "目標的血肉在你眼前開始腐爛！"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_feral.lua
+msgid "Your target has no biology to affect!"
+msgstr "你的目標不具備可供影響的生物構造！"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Minor Ailments"
+msgstr "清除小病"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your minor illnesses."
+msgstr "嘗試治癒你的小病。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You're not sick.  There is nothing to cure."
+msgstr "你沒有生病。現在沒有疾病需要治療。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Asthma"
+msgstr "清除哮喘"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your asthma."
+msgstr "嘗試治癒你的哮喘。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have asthma.  There is no need to attempt to cure it."
+msgstr "你沒有哮喘。不需要進行治療。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Chemical Imbalance"
+msgstr "清除內分泌失調"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your chemical imbalance."
+msgstr "嘗試治癒你的內分泌失調。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have a chemical imbalance.  There is no need to attempt to cure it."
+msgstr "你沒有化學失衡。不需要進行治療。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Kaluptic Psychosis"
+msgstr "清除末日精神病"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your kaluptic psychosis."
+msgstr "嘗試治療你的末日精神病。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have kaluptic psychosis.  There is no need to attempt to cure it."
+msgstr "你沒有崩潰精神病。不需要進行治療。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Jitters"
+msgstr "清除肌肉痙攣"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your jitters."
+msgstr "嘗試治癒你的神經性震顫。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have muscle jitters.  There is no need to attempt to cure it."
+msgstr "你沒有肌肉顫抖。不需要進行治療。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Mood Swings"
+msgstr "清除情緒波動"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your mood swings."
+msgstr "嘗試治癒你的情緒波動。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have mood swings.  There is no need to attempt to cure it."
+msgstr "你沒有情緒波動症。不需要進行治療。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Wasting Sickness"
+msgstr "清除虛弱症"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your weakening sickness."
+msgstr "嘗試治癒你的虛弱症。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have a weakening sickness.  There is no need to attempt to cure it."
+msgstr "你沒有虛弱的病症。不需要進行治療。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Narcolepsy"
+msgstr "清除發作性睡眠症"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your narcolepsy.  This meditation is extremely intensive, and is correspondingly more draining."
+msgstr "嘗試治癒你的發作性睡眠症。此項冥想強度非常大，相應地也更消耗精力。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have narcolepsy.  There is no need to attempt to cure it."
+msgstr "你沒有發作性睡眠症。不需要進行治療。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Seasonal Allergies"
+msgstr "清除季節性過敏"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your seasonal allergies."
+msgstr "嘗試治癒你的季節性過敏。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have seasonal allergies.  There is no need to attempt to cure it."
+msgstr "你沒有季節性過敏。不需要進行治療。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Seasonal Affective Disorder"
+msgstr "清除季節性情緒失調"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your seasonal affective disorder."
+msgstr "嘗試治癒你的季節性情緒失調。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have seasonal affective disorder.  There is no need to attempt to cure it."
+msgstr "你沒有季節性情感障礙。不需要進行治療。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Strange Blood Disorder"
+msgstr "清除奇怪的血液疾病"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your strange blood disorder."
+msgstr "嘗試治癒你那奇怪的血液疾病。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the left arm."
+msgstr "專注治癒左臂的傷口。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the right arm."
+msgstr "專注治癒右臂的傷口。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the head."
+msgstr "專注治癒頭上的傷口。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the left leg."
+msgstr "專注治癒左腿的傷口。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the right leg."
+msgstr "專注治癒右腿的傷口。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the torso."
+msgstr "專注治癒軀幹的傷口。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Choose body part."
+msgstr "選擇身體部位。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You feel a severe itching sensation."
+msgstr "你感到一陣劇烈的瘙癢。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Your eyes burn and your nose is clogged with mucus."
+msgstr "你的眼睛疼痛，鼻子裡全是鼻涕。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You begin to sweat."
+msgstr "你開始出汗。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Your skin tingles as the poison begins to work its way out of your body."
+msgstr "你的皮膚開始發麻，毒素開始從你的身體中排出。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You're not suffering from poisoning and have nothing to detoxify."
+msgstr "你沒有中毒的症狀，也沒有需要排毒的東西。"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You have no radiation in your body, and so no need to do anything."
+msgstr "你的身體沒有輻射，不需要進行處理。"
 
 #: data/mods/MindOverMatter/mapgen/hospital_lab/hospital_lab_basement_normal.data.lua
 msgid "Centrifuge"
@@ -9524,10 +10822,6 @@ msgstr "你凝視著那顆奇怪的水晶，光線慢慢變亮。它開始跳動
 #: data/mods/MindOverMatter/matrix_awakening.lua
 msgid "You gaze into the strange crystal and the light slowly grows brighter.  You become aware of your skin, of every cut and bruise and scrape, of the food sitting in your stomach and the air moving in and out of your lungs.  The sensation grows rapidly until your stomach feels like it will burst and every brush of clothing on your skin is like rasping sandpaper.  As the light fades from the crystal, a searing pains fills your head."
 msgstr "你凝視著奇怪的水晶，光線慢慢變亮。你意識到你的皮膚，每一道切口和淤傷和擦傷，你胃裡的食物和肺部的呼吸。這種感覺迅速增長，直到你的胃感覺像要爆炸，每一次衣物刷過你的皮膚都像磨砂紙一樣。當水晶的光線消失時，一陣劇痛充滿了你的頭腦。"
-
-#: data/mods/MindOverMatter/matrix_awakening.lua
-msgid "Your muscles suddenly seize up!"
-msgstr "你的肌肉突然抽搐！"
 
 #: data/mods/MindOverMatter/matrix_awakening_data.lua
 msgid "You gaze into the strange crystal and the light slowly grows brighter.  As it fills your vision, you become aware of the sound of your heartbeat, of the blood rushing through your veins, of the oxygen fueling your muscles.  You see the connections between them all and, only partially aware of how you're doing it, you reach out and adjust the flow.  Strength and power suddenly fill your body, and as you watch the connections with your inner eye, you see what exactly you did and you know how to do it again.  As the light from the crystal fades, leaving it dull and colorless, your vision clears."
@@ -10491,10 +11785,6 @@ msgid "You feel that you need to be an incredibly powerful telepath to make this
 msgstr "你感覺你需要成為一名極其強大的傳心者才能做到這一點。"
 
 #: data/mods/MindOverMatter/mental_engineering.lua
-msgid "cancel"
-msgstr "取消"
-
-#: data/mods/MindOverMatter/mental_engineering.lua
 msgid "You begin rewiring your brain to change your way of looking at the world."
 msgstr "你開始重塑自己的大腦，以改變你認知世界的方式。"
 
@@ -10542,40 +11832,80 @@ msgid "Gain [<trait_name:perk_clear_minded_channeling>]"
 msgstr "獲得 [<trait_name:perk_clear_minded_channeling>]"
 
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must know the Concentration (Beginner) proficiency and must not have the Easily Distracted trait"
+msgstr "必須掌握“聚精會神（入門）”專長，且不能擁有“容易走神”特性"
+
+#: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_concussive_blasts>]"
 msgstr "獲得 [<trait_name:perk_concussive_blasts>]"
+
+#: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must know the Mindhammer or Wrecking Ball powers"
+msgstr "必須掌握“念力錘擊”或“念力破拆”能力"
 
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_efficient_slumber>]"
 msgstr "獲得 [<trait_name:perk_efficient_slumber>]"
 
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must have the Biokinetic power Metabolic Hyperefficiency 6+ or the Vitakinetic power Wakeful Rest 5+"
+msgstr "必須擁有煉體者靈能\"克服苦痛\"5級以上，或驅電者靈能\"疼痛抑制\"6級以上，或傳心者靈能\"穩定情緒\"8級以上。"
+
+#: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_grace_under_pain>]"
 msgstr "獲得 [<trait_name:perk_grace_under_pain>]"
+
+#: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must have the Biokinetic Power Overcome Pain 5+, the Electrokinetic power Pain Suppression 6+ or the Telepathic power Mood Stabilization 8+"
+msgstr "必須擁有煉體者靈能“克服苦痛”5級以上，或驅電者靈能“疼痛抑制”6級以上，或傳心者靈能“穩定情緒”8級以上。"
 
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_in_the_zone>]"
 msgstr "獲得 [<trait_name:perk_in_the_zone>]"
 
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must have at least 40 levels worth of powers in a single psionic path"
+msgstr "在單一靈能派系下的能力總等級必須達到至少40級"
+
+#: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_mind_cry>]"
 msgstr "獲得[<trait_name:perk_mind_cry>]"
+
+#: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must have the telepathic power Synaptic Blast at level 9+, the telepathic power Psychic Scream at level 4+, or the knack version of either of those powers"
+msgstr "必須擁有9級以上的超能力“突觸過載”，4級以上的“心靈尖嘯”，或這兩種能力的天賦。"
 
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_mastery_of_form>]"
 msgstr "獲得 [<trait_name:perk_mastery_of_form>]"
 
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must know at least 100 levels of powers between Biokinesis and/or Vitakinesis"
+msgstr "在煉體者和/或療愈者派系下的能力總等級必須達到至少100級"
+
+#: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:MOM_PSYCHIC_VAMPIRE>]"
 msgstr "獲得 [<trait_name:MOM_PSYCHIC_VAMPIRE>]"
+
+#: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must be a telepath or a vitakinetic"
+msgstr "必須是傳心者或療愈者"
 
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:PYROMANIA>]"
 msgstr "獲得 [<trait_name:PYROMANIA>]"
 
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must know at least 30 levels of Pyrokinesis powers"
+msgstr "在焰動者派系下的能力總等級必須達到至少30級"
+
+#: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_wary_sleeper>]"
 msgstr "獲得 [<trait_name:perk_wary_sleeper>]"
+
+#: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must have the Clairsentience power Premonition 5+"
+msgstr "必須掌握超感者派系能力\"危險感知\"5級以上"
 
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "================== Psionic Playstyle perks are below this line =================="
@@ -10586,8 +11916,16 @@ msgid "Gain [<trait_name:perk_burning_bright>]"
 msgstr "獲得 [<trait_name:perk_burning_bright>]"
 
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must have the Torrential Channeling trait"
+msgstr "必須擁有奔流引導特性"
+
+#: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_phoenix_rising>]"
 msgstr "獲得 [<trait_name:perk_phoenix_rising>]"
+
+#: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must have psionic powers"
+msgstr "必須擁有靈能"
 
 #: data/mods/MindOverMatter/mod_interactions/bombastic_perks/perks.data.lua
 msgid "Clear-Minded Channeling"
@@ -10979,6 +12317,25 @@ msgstr[0] "低語融合怪"
 msgid "A smooth, round body skittering around on seven jointed legs, this abomination does not seem to have any sensory organs at all.  When you look at it, you hear faint whispers in the back of your mind."
 msgstr "這隻畸怪通體光滑渾圓，靠七條節肢足四處疾行，似乎沒有任何感覺器官。當你看著它時，你的腦海深處會響起微弱的低語。"
 
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+msgid "enervating amalgamation"
+msgid_plural "enervating amalgamations"
+msgstr[0] "衰弱融合怪"
+
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+msgid "An elongated body moving irregularly on five legs, with two flexible tentacles waving in the air as it moves.  It seems to have no head, with a ring of black spots on top that might be sensory organs.  Its skin is perfectly smooth and greyish-white, without a single spot or blemish."
+msgstr "細長的身體，靠五條腿不規則地移動，移動時兩根柔韌的觸手在空中揮舞。它似乎沒有頭部，頂部有一圈黑點，可能是感覺器官。它的皮膚完美光滑，呈灰白色，沒有任何斑點或瑕疵。"
+
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+msgid "%1$s touches you and you feel weaker!"
+msgstr "%1$s觸碰到你，讓你變得虛弱了！"
+
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+msgid "%1$s touches <npcname> and they flinch!"
+msgstr "%1$s觸碰到<npcname>，使其變得虛弱了！"
+
 #: data/mods/MindOverMatter/monsters/animal_psychics.data.lua
 msgid "hidebehind"
 msgid_plural "hidebehinds"
@@ -11232,6 +12589,15 @@ msgstr "%1$s周身的空間發生了扭曲。"
 msgid "The air around %3$s wavers and shapes appear!"
 msgstr "%3$s周身的空氣搖曳不定，幻象叢生！"
 
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "mathematician A57"
+msgid_plural "mathematician A57s"
+msgstr[0] "靈能者A57"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "No one could mistake this person for a human; they move with astonishing speed and grace, but every motion is precisely controlled.  As they catch sight of you, a momentary grimace mars the perfection of their unnaturally beautiful face, and as they move quickly toward you, they make a quick gesture and some debris on the floor moves out of their way."
+msgstr "任誰都不會將此人錯認為凡人；其動作迅捷優雅得令人咋舌，一舉一動卻又精準無比。當它瞥見你時，一絲轉瞬即逝的獰笑，破壞了那張完美得非人的俊美面龐。它迅速向你移來，只是隨意比劃了一下，地上的碎石瓦礫便自行避開，為它讓出一條路來。"
+
 #: data/mods/MindOverMatter/monsters/civilian_psychics.data.lua
 msgid "bellicose brawler"
 msgid_plural "bellicose brawlers"
@@ -11331,6 +12697,7 @@ msgid "This person mutters to themselves, glancing to and fro with bloodshot eye
 msgstr "這個人喃喃自語，用佈滿血絲的眼睛來回掃視。 對於身處世界末日的人來說，他們似乎毫髮無損。"
 
 #: data/mods/MindOverMatter/monsters/death_effects.data.lua
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "The air nearby fractures and something comes through!"
 msgstr "附近的空氣破裂了，有東西進來了！"
 
@@ -11734,6 +13101,51 @@ msgid "%1$s looks at %3$s and the world lurches."
 msgstr "%1$s看向%3$s，四周的世界突然顛倒！"
 
 #: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "unstoppable force"
+msgid_plural "unstoppable forces"
+msgstr[0] "無阻狂人"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "Hovering half a meter off the ground, this feral human is surrounded by a whirling cloud of rock, dust, splintered wood, and various household objects.  As they move, the ground occasionally shakes."
+msgstr "這個瘋人懸浮於離地半米的空中，一團由岩石、沙塵、碎木和各種雜物組成的旋風在它周身呼嘯。它移動之時，大地也隨之震顫。"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "feral slider"
+msgid_plural "feral sliders"
+msgstr[0] "瘋人滑躍者"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "Every time you blink, this debris-wielding feral is in a different place.  They are always in motion without actually crossing the intervening space."
+msgstr "每當你眨眼，這個揮舞著碎片的瘋人便已身處異處。他似乎無需跨越其間的距離，身影總在不停地閃現。"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "ephemeral riftwalker"
+msgid_plural "ephemeral riftwalkers"
+msgstr[0] "裂隙行者"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "This feral barely seems to exist in the real world.  They constantly vanish and reappear, weird light and strange mist following in their wake."
+msgstr "這個瘋人似乎已經不存在於現實世界中。它不斷地消失重現，奇怪的光和奇怪的霧緊隨其後。"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "feral mender"
+msgid_plural "feral menders"
+msgstr[0] "瘋人治療者"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "Other than the intense expression, this feral human looks to be the picture of health.  They could have starred in a healthcare advertisement before the Cataclysm.  Only the jagged bit of wood clutched like a club indicates something is wrong."
+msgstr "除了緊張的表情，這個瘋人看起來很健康。它或許能在大災變之前出演醫療保健廣告。只有那根像棍棒一樣被抓著的破損木頭表明情況有點複雜。"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "feral regenerator"
+msgid_plural "feral regenerators"
+msgstr[0] "瘋人回覆者"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "This feral human doesn't even have bloodshot eyes.  Their skin shines, their eyes are clear, and they move with a relaxed confidence among the apocalypse.  Only the indifference of the nearby zombies indicates something is deeply wrong."
+msgstr "這個狂人雙眼甚至沒有一絲血絲。他的皮膚閃耀著光澤，眼神清澈，在末世中行動自如，帶著一種從容的自信。唯有附近喪屍對他的視若無睹，才揭示出其深藏的詭異之處。"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 msgid "font of vitality"
 msgid_plural "fonts of vitality"
 msgstr[0] "活力之泉"
@@ -11809,14 +13221,6 @@ msgstr "%s凝視著你，你片刻之間感到巨大的壓力，但隨後消失�
 #, lua-format
 msgid "%s stares at <npcname> but nothing happens!"
 msgstr "%s凝視著<npcname>，但什麼都沒有發生。"
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-msgid "%1$s touches you and you feel weaker!"
-msgstr "%1$s觸碰到你，讓你變得虛弱了！"
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-msgid "%1$s touches <npcname> and they flinch!"
-msgstr "%1$s觸碰到<npcname>，使其變得虛弱了！"
 
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s touches you but only hits your armor."
@@ -13382,10 +14786,6 @@ msgstr "你感到頭部一陣刺痛，整個世界天旋地轉！"
 msgid "The world shifts around you!"
 msgstr "世界在你周圍轉動！"
 
-#: data/mods/MindOverMatter/portal_active_effects.lua
-msgid "The nearby air cracks."
-msgstr "附近的空氣迸裂開來。"
-
 #: data/mods/MindOverMatter/portal_awakening_data.lua
 msgid "A roar fills your mind, louder even than the screaming madness of the portal storm.  New strength and vigor suddenly fill you.  You stand up straight and tall, heedless of the wind and the kaleidoscoping sky, and clench your fists.  You feel like you could take on the world, like you could sprint for an hour without stopping, like you could wrestle one of those giant insects to the ground and pin it, like you could dodge bullets.  You unclench your fists and shake your head, but the sense of strength remains."
 msgstr "一聲咆哮充斥著你的腦海，比空間風暴中瘋狂的尖叫聲還要響亮。新的力量和活力突然充盈你的身體。你挺直身子，高高地站立著，不顧風和多變的天空，握緊了拳頭。你感覺自己可以應對整個世界，可以連續奔跑一個小時而不停歇，可以將那些巨大的昆蟲摔倒並按住它，可以躲避子彈。你鬆開拳頭，搖了搖頭，但力量的感覺仍然存在。"
@@ -13462,6 +14862,14 @@ msgstr "一聲咆哮充滿了你的腦海，比空間風暴中的瘋狂尖叫聲
 msgid "The air hums like a wire stretched taut and on the verge of breaking.  Any moment, something is going to snap."
 msgstr "空氣嗡嗡作響，像一根緊繃且瀕臨斷裂的鐵絲。隨時隨地，都可能有什麼東西斷裂。"
 
+#: data/mods/MindOverMatter/powers/artifacts.data.lua
+msgid "The crystal pulses heat for moment."
+msgstr "水晶脈衝瞬間發熱。"
+
+#: data/mods/MindOverMatter/powers/artifacts.data.lua
+msgid "You hear the roar of blood through your veins."
+msgstr "你能聽見血液在血管中奔騰的轟鳴。"
+
 #: data/mods/MindOverMatter/powers/biokinesis.data.lua
 msgid "[Ψ]Sealed System"
 msgstr "[Ψ]封閉軀體"
@@ -13479,6 +14887,254 @@ msgstr ""
 #: data/mods/MindOverMatter/powers/biokinesis.data.lua
 msgid "You take a deep breath and seal your lips."
 msgstr "你深吸一口氣，然後封閉了身體與外界。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Hurricane Blows"
+msgstr "[Ψ]暴風連擊"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can now strike so quickly that you don't even seem to move at all.  Before an opponent can even finish blinking, you can strike them multiple times, executing your final blow before they feel the pain of the first.  Moving while using Hurricane Blows will disrupt your concentration, ending the effect.\n"
+"\n"
+"Hurricane Blows <color_red>cannot be active</color> with Perfected Motion."
+msgstr ""
+"你攻擊快如幻影，似乎根本看不到你抬手。在對手一個眨眼之間你就能發動數次攻擊，在其剛開始察覺就打出了最後一擊。移動會打斷暴風連擊的專注並終止效果。\n"
+"\n"
+"暴風連擊 與  極速行動 <color_red>不能共存</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "The world around you slows down to a stop."
+msgstr "你周圍的世界慢得像幾乎停滯。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Flexibility"
+msgstr "[Ψ]柔韌動作"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You can make your limbs move far beyond the normal human range of motion, allowing you to twist out of others' grasp and reduce fall damage."
+msgstr "你可以讓你的四肢遠遠超出正常人類的運動範圍，讓你扭動身體，脫離別人的控制，減少摔倒造成的傷害。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You body begins twisting in unbelievable ways."
+msgstr "你的肢體現在能以難以置信的方式運動。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Burst of Speed"
+msgstr "[Ψ]速度爆發"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "Like a cheetah, you can run with incredible speed for a short distance."
+msgstr "你可以在短時間內爆發出極快的速度，就像獵豹一樣。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You move almost faster than the eye can see."
+msgstr "你幾乎比目光能及的速度還快。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "Your circumstances prevent you from moving freely right now."
+msgstr "你當前所處的情況不允許你自由移動。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Metabolic Hyperefficiency (C)"
+msgstr "[Ψ]高效代謝(C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can supercharge your metabolism, allowing you to eat, drink, and sleep much less than normal.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"你可以提高新陳代謝的利用率，比起正常人需要更少的吃喝和睡眠。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。<color_red>進入戰鬥失效</color>。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Vitaminosis"
+msgstr "[Ψ]維生素再生"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "Enter a trance and hyper focus on a narrow segment of your metabolism, supercharging your body's ability to create vitamins and expanding it beyond its normal range.  These vitamins will be created directly from your stored calories."
+msgstr "進入入定狀態，將心神高度集中於新陳代謝的某一環節，從而極大地提高身體合成維生素的能力，並突破其常規極限。這些維生素會直接通過消耗你儲存的卡路里來合成。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You enter a trance and submerge your awareness into your body."
+msgstr "你進入入定狀態，將意識沉浸於自己的身體之中。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Guided Evolution (C)"
+msgstr "[Ψ]引導進化(C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"With a large amount of focus, you can maintain a targeted control over any alterations to your body.  Whenever you mutate, you will have additional options to select from.  This power does not cause you to mutate on its own.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"通過高度專注，你可以對身體發生的任何變異進行定向控制。每當你發生突變時，都會有額外的選項供你選擇。此異能本身不會引發突變。\n"
+"\n"
+"此異能需要<color_yellow>持續專注來維持</color>，若<color_yellow>專注中斷</color>則可能<color_red>失效</color>。一旦進入戰鬥，此效果便會<color_red>取消</color>。維持此異能需要比平時更高的<color_yellow>專注度</color>。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Combat Dance (C)"
+msgstr "[Ψ]戰鬥之舞(C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You can flood your body with psionic power to enhance your combat prowess."
+msgstr "你可以用靈能充盈你的身體，以提高你的戰鬥靈能。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Perfected Motion (C)"
+msgstr "極速移動"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"Your control over your body allows you to move incredibly quickly.  While this does not allow you to attack more quickly, you can cross distances in the blink of an eye and outrun a cheetah.  You could even run on water, though not walk on it.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual.\n"
+"\n"
+"Perfected Motion <color_red>cannot be active</color> with Hurricane Blows."
+msgstr ""
+"你對身體的精妙控制使你能夠以驚人的速度移動。雖然這並不能提升你的攻擊速度，但你可以瞬間跨越長距離，速度快逾奔豹。你甚至能做到水上飛奔，儘管還無法在水上行走。\n"
+"\n"
+"此異能需要<color_yellow>持續專注來維持</color>，若<color_yellow>專注中斷</color>則可能<color_red>失效</color>。維持此異能需要比平時更高的<color_yellow>專注度。\n"
+"\n"
+"“完美律動”無法與“颶風之擊”<color_red>同時激活</color>。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Physical Enhancement (C)"
+msgstr "[Ψ]軀體強化(C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can improve your strength and agility with your powers.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"你可以使用靈能強化你的力量和敏捷。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Overcome Pain (C)"
+msgstr "[Ψ]消除疼痛(C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can lessen the impact of pain on your performance, though this has no effect on the underlying injuries.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"你可以抑制疼痛，但對應的損傷仍會存在。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Oxygen Absorption (C)"
+msgstr "[Ψ]體表呼吸(C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can make the entire surface of your skin selectively permeable, allowing you to 'breathe' through it.  You can breathe in low-oxygen environments or underwater, but are more vulnerable to toxic gas.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  Oxygen Absorption <color_red>cannot be active</color> with Sealed System."
+msgstr ""
+"你可以使皮膚具有選擇透過性，讓其擁有“呼吸”的靈能。這讓你能在水下或氧氣含量低的地方呼吸，但也會因為毒氣受到更多傷害。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。體表呼吸 與 封閉軀體靈能<color_red>不能共存</color>。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Flesh of Clay"
+msgstr "[Ψ]易容"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You can reshape your physical appearance, changing hair, skin, or eye color.  Your own mother wouldn't recognize you when you're done."
+msgstr "你可以自由改變你的外觀，改變頭髮、皮膚、眼睛顏色。沒人能識破你的本來面目。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You physical appearance shifts!"
+msgstr "你的外貌開始改變！"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Hardened Skin (C)"
+msgstr "[Ψ]硬化皮膚(C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can increase the strength of your skin, making it almost like armor while still allowing you to move freely.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"你可以增強皮膚的強度，使其堅硬如甲，同時不影響行動自如。\n"
+"\n"
+"此異能需要<color_yellow>持續專注來維持</color>，若<color_yellow>專注中斷</color>則可能<color_red>失效</color>。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Adrenaline Trigger"
+msgstr "[Ψ]腎上腺素"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "With a moment of concentration, you can trigger a surge of adrenaline.  This provides a speed boost, albeit at a draining cost when the boost expires."
+msgstr "只要專注片刻，你就能觸發腎上腺素激增。這讓你速度提升，儘管在激增期結束後需要承受精疲力竭的後果。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "Your heartbeat surges as your body floods with adrenaline."
+msgstr "你心跳加速，腎上腺素充滿你的身體。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Temperature Adaptability (C)"
+msgstr "[Ψ]溫度適應(C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can increase the heat dissipation and retention of your body, allowing you to function in a much wider range of temperatures.  Temperature Adaptability and Sealed System <color_red>will cancel each other</color>.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"你可以控制身體熱量的去留，使你能夠適應更寬的溫度範圍。溫度適性和封閉軀體<color_red>會相互抵消</color>。\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Enhance Mobility (C)"
+msgstr "[Ψ]輕裝上陣(C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"Increase your range of motion and flexibility such that you can move more easily even in encumbering gear.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"增加你的靈活性和動作幅度，即使穿有很累贅的裝備，也能輕鬆行動。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，  可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Hammerhand (C)"
+msgstr "[Ψ]工具手(C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"Who needs tools?  You can apply enough raw force or torque with your bare hands to substitute for many simple tools.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"誰還要工具？如果你徒手就能施加足夠的力或者扭矩，許多簡單的工具就顯得異常多餘。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Heightened Reflexes (C)"
+msgstr "[Ψ]反應提升(C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can improve your sensory acuity and the speed at which your brain processes sensory inputs.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"你可以提高你的感知能力並通過增強大腦處理感官輸入信息的速度來提高動作速度。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
 
 #: data/mods/MindOverMatter/powers/clairsentience.data.lua
 msgid "[Ψ]Clairvoyance"
@@ -13517,6 +15173,60 @@ msgid "You close your eyes and concentrate, and you can see the landscape spread
 msgstr "隨著你閉目凝神，周圍世界的鳥瞰視野在你眼前平鋪開來。"
 
 #: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Combat Sense (C)"
+msgstr "[Ψ]戰鬥直感(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"By gazing just a few moments into the future, you can be wherever your enemies are not attacking.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"你可以稍稍預感短暫的未來，從而更好地躲避敵人的攻擊。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Clarity (C)"
+msgstr "[Ψ]清明感官(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"Thanks to your powers, nothing can stop you from seeing the world as it is.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"拜靈能所賜，再也沒有什麼能夠阻擋你看清世界的本來面貌了。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Astral Projection"
+msgstr "[Ψ]星界投射"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "After a short period of concentration and meditation, cast your spirit forth from your body, wandering the world disembodied.  You will move at the speed of thought but cannot use further powers or interact with the world while your spirit is wandering.  Follow your silver cord to return back to your body."
+msgstr "在短暫的專注和冥想之後，將你的靈魂從你的身體中釋放出來，以無實體的方式在世界上游蕩。你將以思想的速度移動，但當你的靈魂遊蕩時，你無法使用其他靈能或與世界互動。跟隨你的系魂銀帶回到你的身體。"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Follow the Silver Cord"
+msgstr "[Ψ]跟隨銀帶"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Prescient Tactician (C)"
+msgstr "[Ψ]先覺戰術家(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"Gazing into the near future, you can call out warnings to your followers so they can avoid attacks before they occur.  This will greatly increase their defensive capability, though it will be harder for you to defend yourself.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"你可以看到未來，從而在危險到來前指揮你的跟隨者。極大的增強他們的防守靈能，但也因為分心讓你自己的防禦更困難。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。比其尋常靈能需要<color_yellow>更多專注</color>。"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
 msgid "[Ψ]Omniscence"
 msgstr "[Ψ]全知"
 
@@ -13524,21 +15234,131 @@ msgstr "[Ψ]全知"
 msgid "Extend your senses to a supernal degree, perceiving everything within the nearby area.  Every creature, every object, every blade of grass, everything.  <color_red>EVERYTHING</color>."
 msgstr "將你的感官延伸到一個超凡的程度，感知附近區域內的一切。每一個生物，每一個物體，每一片草葉，每一樣東西。<color_red>一切</color>."
 
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "[Ψ]Static Touch"
-msgstr "[Ψ]靜電接觸"
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"With your enhanced senses, you can increase the effective range and accuracy of your ranged attacks.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"運用你被靈能增強了的感官，你可以增加遠程攻擊的射程與精度。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
 
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "Unleash a shock when touching a target, doing a small amount of damage and dazing them."
-msgstr "對接觸到的目標釋放一道電擊，造成少量傷害並使其眩暈。"
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Psychometry"
+msgstr "[Ψ]觸物感知"
 
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "Your hands crackle with sparks!"
-msgstr "在你的手上有電流噼啪跳動。"
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "You can examine an item and use your enhanced senses to determine its properties that may not be obvious to the eye."
+msgstr "你可以檢視一件物品，運用你超凡的感官來洞悉其肉眼無法察覺的特性。"
 
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "zzzaaaaapp!"
-msgstr "滋啪！"
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Sense Hostility (C)"
+msgstr "[Ψ]感知敵意 (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"You can sense the presence of the things that wish to do you harm.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"你可以感覺到危險敵人的存在。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Heightened Senses (C)"
+msgstr "[Ψ]感知強化(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"All of your senses are heightened, allowing you to see further and hear better, and at higher levels even see in murky water or use minor vibrations and small sounds to determine moving creatures nearby.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"你所有的感官都得到了強化，讓你視距更遠，聽力更敏銳。等級提升後，你甚至能在渾水中視物，或通過微小的震動和聲響來感知附近移動的生物。\n"
+"\n"
+"此異能需要<color_yellow>持續專注來維持</color>，若<color_yellow>專注中斷</color>則可能<color_red>失效</color>。"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Speed Reader (C)"
+msgstr "[Ψ]高速閱讀(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"Your powers make words fairly leap off the page directly into your mind, allowing you to read much faster and better absorb what you read.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"你的靈能讓你能夠高速閱讀。書上的文字似乎在不停飛出，直接映入你的腦海，你得以讀的更快並且記得更牢。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。<color_red>進入戰鬥失效</color>。"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Night Eyes (C)"
+msgstr "[Ψ]夜視(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"You are able to sense your surroundings in areas of low light, and you can even \"see\" in pitch darkness.  Strictly speaking, this is not vision, and you cannot discern fine details or read.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"你能夠在光線昏暗的區域感知周遭環境，甚至能在伸手不見五指的黑暗中“視物”。嚴格來說，這並非真正的視覺，因此你無法辨認精細的細節或進行閱讀。\n"
+"\n"
+"此異能需要<color_yellow>持續專注來維持</color>，若<color_yellow>專注中斷</color>則可能<color_red>失效</color>。"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Discern Weakness"
+msgstr "[Ψ]弱點觀察"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "Your powers let you pinpoint exactly where your enemies are weak."
+msgstr "你的靈能可以讓你準確地定位你的敵人的弱點。"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "The vulnerabilities of your enemy are revealed."
+msgstr "敵人身上的弱點變得顯而易見。"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Aura Sight (C)"
+msgstr "[Ψ]氣場感知(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"You can see people's emotions and physical state as a hazy swirl of color around their body.  This makes it much easier to get them to do what you want.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"你隱隱約約看到彩色漩渦環繞人們周圍，暗示他們的情緒和精神狀態。這使你在交流談判中處於上風。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。<color_red>進入戰鬥失效</color>。"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Radiation Sense"
+msgstr "[Ψ]輻射感知"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "You can open your tenses to the tell-tale glow of radiation."
+msgstr "你可以打開你的神經來感受輻射的光芒。"
+
+#: data/mods/MindOverMatter/powers/classless.data.lua
+msgid "[Ψ]Stop Concentrating (Individual)"
+msgstr "[Ψ]結束專注(自選)"
+
+#: data/mods/MindOverMatter/powers/classless.data.lua
+msgid ""
+"End your concentration on a specific power.\n"
+"\n"
+"Channeling this power <color_green>always succeeds</color>."
+msgstr ""
+"結束對某個正在維持的靈能的專注。\n"
+"\n"
+"引導這種靈能<color_green>總是成功</color>。"
+
+#: data/mods/MindOverMatter/powers/classless.data.lua
+msgid "You stop concentrating on one of your powers."
+msgstr "你不再專注於維持一個正在生效的靈能。"
 
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "[Ψ]Electrocutioner"
@@ -13553,22 +15373,6 @@ msgid "You unleash a bolt of lightning."
 msgstr "你放出一道閃電。"
 
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "zzzzaaaaaapp!"
-msgstr "滋啪！"
-
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "[Ψ]Re-energize"
-msgstr "[Ψ]反向充電"
-
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "Turn your own energy into power for a vehicle or appliance.  You need merely touch the vehicle or any part of the power grid to recharge the batteries."
-msgstr "將體內的靈能轉化為車輛或設備的電力。觸摸車輛或電網的任何部位即可進行充電。"
-
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "Power flows into your target."
-msgstr "靈能流進了你的目標之中。"
-
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "[Ψ]Short Circuit"
 msgstr "[Ψ]短路"
 
@@ -13579,6 +15383,60 @@ msgstr "對機器人或改造人釋放強勁電流脈衝，使其癱瘓。"
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "You channel a surge of power into your target!"
 msgstr "你引導一道電流對目標進行衝擊！"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Analgesic Block"
+msgstr "[Ψ]疼痛阻斷"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"By clamping down on all pain signals you can completely eliminate your ability to feel pain briefly.  This does not eliminate the source of pain, and when the power ends all of the original pain and more will return.\n"
+"\n"
+"Analgesic Block is <color_red>incompatible</color> with Neuro-Acceleration."
+msgstr ""
+"通過壓制疼痛信號，你可以短暫地消除疼痛感，但疼痛的源頭依然存在。當壓制結束，更多的疼痛會捲土重來。\n"
+"\n"
+"疼痛阻斷與神經加速<color_red>不兼容</color_red>。"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "The pain just… disappears."
+msgstr "疼痛...消失了。"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Neuro-acceleration"
+msgstr "[Ψ]神經加速(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"You can improve the efficiency of your or an ally's nervous system, allowing for much faster response times.  This also increases the target's ability to retain information.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  Neuro-acceleration is <color_red>incompatible</color> with Analgesic Block.  When used on <color_green>allies</color>, the power has <color_yellow>one-half the normal duration</color>."
+msgstr ""
+"你可以提高自己或盟友的神經系統效率，從而大大加快反應。這也能增強記憶能力。\n"
+"\n"
+"此項靈能 <color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。疼痛阻斷 與 神經加速<color_red>不兼容</color>。對<color_green>盟友</color>使用時，該能力的持續時間是<color_yellow>正常時間的一半</color>。"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "Use your powers to remotely interface with a robot's internal circuitry, allowing you to hack it if you have the skill."
+msgstr "使用你的靈能遠程連接機器人的內部電路，如果你有足夠的計算機技能的話，就可以黑進它。"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Galvanic Aura (C)"
+msgstr "[Ψ]電流光環(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"Charge the air around you with power, unleashing blasts at anyone nearby.  This power does not discriminate between friend and foe.  It will also protect you from electricity while active.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>"
+msgstr ""
+"用能力為你周遭充能，電擊任何靠近的生物。這種能力不分敵我。能力激活時，還會保護你免受電擊傷害。\n"
+"\n"
+"此項靈能 <color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "The air around you hums with power."
+msgstr "你周圍的空氣充盈著電能，微微顫動。"
 
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "[Ψ]Ion Blast"
@@ -13603,6 +15461,66 @@ msgstr "操作屍體的神經系統，讓它為你而戰。僅能持續一小段
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "You charge a nearby corpse with lightning."
 msgstr "你用電流充能了附近的一具屍體。"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Electrical Discharge (C)"
+msgstr "[Ψ]電荷釋放(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"Build up a charge in your body, zapping anyone who attempts to attack you.  It will also protect you from EMP attacks.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"在你的體內積聚電荷，電擊任何試圖攻擊你的人。這還能保護你免受電磁脈衝的攻擊。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Voltaic Strikes (C)"
+msgstr "[Ψ]電流附加(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"Unleash electrical blasts on those you strike in melee.  It also provides protection against electrical damage.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"在使用武器攻擊時附加電擊傷害。同時還提供對電擊傷害的防護。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"Generate power for battery-powered devices on your person.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"為隨身攜帶的電池驅動設備供電。\n"
+"\n"
+"此異能需要<color_yellow>持續專注來維持</color>，若<color_yellow>專注中斷</color>則可能<color_red>失效</color>。"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Neural Spasms"
+msgstr "[Ψ]神經電擊"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "Cause an electrical burst in the target's nervous system (or the remains of it), incapacitating them briefly.  It will only work on targets that have, or had, a nervous system."
+msgstr "在目標的神經系統（或其殘骸）中引發一次電能爆發，使其短暫地陷入癱瘓。此能力只對擁有或曾經擁有神經系統的目標生效。"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Pain Suppression (C)"
+msgstr "[Ψ]疼痛抑制(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"With your control over electricity, reduce the strength of the pain signals in your own body.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"運用你掌控電流的靈能，減弱體內的疼痛信號。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
 
 #: data/mods/MindOverMatter/powers/learning_eocs/biokinesis.lua
 msgid "Use of your powers has led to an insight.  You could use your powers to make your skin selectively permeable to oxygen, allowing you to breathe underwater, if you can figure out the proper technique."
@@ -14182,6 +16100,20 @@ msgid "You fire a searing beam of light!"
 msgstr "你發射出一道灼熱的光束！"
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Trick of the Light (C)"
+msgstr "[Ψ]光線戲法(C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Manipulate the light around your body, creating shifting illusions, blurring your outline and position, and becoming harder to hit.  An enemy successfully hitting you will pinpoint your location and <color_red>disrupt the power</color>.\n"
+"\n"
+"his power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"操縱身體周圍的光線，製造出不斷變化的幻象，模糊你的輪廓與位置，從而讓你更難被擊中。一旦被敵人成功擊中，你的位置就會暴露，此異能也會<color_red>隨之中斷</color>。\n"
+"\n"
+"此異能需要<color_yellow>持續專注來維持</color>，若<color_yellow>專注中斷</color>則可能<color_red>失效</color>。"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Refracted Arms"
 msgstr "[Ψ]幻象武器"
 
@@ -14192,6 +16124,34 @@ msgstr "用光線創造出額外的手臂，握持物品與武器，以真真假
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "Light around your arms shimmers and refracts, creating the illusion of multiple arms."
 msgstr "周圍的光線閃爍和折射，塑造出多隻手臂的幻象。"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Chameleoflage (C)"
+msgstr "[Ψ]擬態偽裝(C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"By blending the light reflecting from you with the light reflecting from nearby surfaces, you can make yourself much harder to spot from a distance.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"通過將自身反射光與附近表面反射光混合，你可以使自己在遠處更難被發現。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Lucent Barrier (C)"
+msgstr "[Ψ]靈光屏障(C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Create a barrier of light around yourself to protect against radiation and light damage.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"在你周圍創建一道光的屏障，以保護免受輻射和光能傷害。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Flashbang"
@@ -14214,6 +16174,20 @@ msgid "Identical copies of you suddenly appear!"
 msgstr "一個與你一模一樣的幻象突然顯現！"
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Mirror-Mask (C)"
+msgstr "[Ψ]易容幻象(C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Hide your true form behind unassuming illusions, preventing baseline humans from reacting poorly to your presence if you are mutated or a cyborg.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"用不起眼的幻象隱藏你真實的形態，防止沒見識的普通人類對你的變異肢體或改造部位大驚小怪\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。<color_red>進入戰鬥失效</color>。"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Sensor Jamming"
 msgstr "[Ψ]傳感器干擾"
 
@@ -14224,6 +16198,28 @@ msgstr "釋放一次局部的電磁輻射脈衝，使區域內所有的電子傳
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "You unleash an electromagnetic wave!"
 msgstr "你釋放了一道電磁波！"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Radio Transception (C)"
+msgstr "[Ψ]電波交流(C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Attune your senses to radio waves, allowing you to listen to transmissions and send them yourself.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"調整你的感官以接收無線電波，使你能夠偵聽或發送信息。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。<color_red>進入戰鬥失效</color>。"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Gamma Sterilization"
+msgstr "[Ψ]伽馬滅菌"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "Use a focused emission of high-power radiation to eliminating microorganisms in food and allowing it to last much longer before rotting.  This power is <color_red>extremely taxing</color>."
+msgstr "通過集中的高能輻射束消滅食物中的微生物，使其保質期大大延長。此異能的<color_red>消耗極大</color>。"
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Star Flash"
@@ -14238,6 +16234,20 @@ msgid "You fire a searing wave of light!"
 msgstr "你釋放出一道灼熱的光波！"
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Veil of Light (C)"
+msgstr "[Ψ]光之帷幕(C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Refract light around yourself to become invisible.  Moving too quickly has a chance to disrupt the effect, and attacking in melee will invariably do so.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"折射你周圍的光線來使你隱身。如果能力不夠熟練，移動時有概率使隱身失效；近戰攻擊也會導致隱身失效。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Luminous Disintegration"
 msgstr "[Ψ]瓦解光束"
 
@@ -14248,6 +16258,56 @@ msgstr "將大量光線集中到一個單一目標上，將其瓦解。"
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "You focus a pointpoint burst of light on your target!"
 msgstr "你將瓦解光束聚焦在你的目標上！"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Blinding Radiance (C)"
+msgstr "[Ψ]致盲光輝(C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"You can emit so much light that anyone trying to attack you risks being blinded.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"你可以釋放出耀眼的光芒，任何試圖攻擊你的人都有被致盲的風險。\n"
+"\n"
+"此異能需要<color_yellow>持續專注來維持</color>，若<color_yellow>專注中斷</color>則可能<color_red>失效</color>。"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Phantom Legion (C)"
+msgstr "[Ψ]幻影軍團(C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Create a myriad of illusions around yourself to mislead and confuse your enemies.  The illusions will explode into blinding flashes if damaged.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual.  Concentration will <color_green>automatically end</color> if all illusions are destroyed."
+msgstr ""
+"在周身創造出無數幻象，用以誤導和迷惑敵人。這些幻象一旦受損便會爆炸，併發出致盲的閃光。\n"
+"\n"
+"此異能需要<color_yellow>持續專注來維持</color>，若<color_yellow>專注中斷</color>則可能<color_red>失效</color>。維持此異能需要比平時更高的<color_yellow>專注度</color>。當所有幻象都被摧毀時，專注會<color_green>自動結束</color>。"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Illuminate"
+msgstr "[Ψ]光照術"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Candle's Glow (C)"
+msgstr "[Ψ]長明燭光(C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Create a simple patch of light nearby, sufficient to read or perform simple tasks with.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"創造一小片光芒，它不是很明亮，但足夠閱讀或進行其他簡單任務。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。<color_red>進入戰鬥失效</color>。"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "Sudden light bursts forth!"
+msgstr "光芒突然向前方爆發！"
 
 #: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
 msgid "[Ψ]Fountain of Flames"
@@ -14294,6 +16354,70 @@ msgid "You hurl a spray of flames."
 msgstr "你噴射出一團火焰。"
 
 #: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Cloak of Warmth (C)"
+msgstr "[Ψ]控溫斗篷(C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Control the temperature of the nearby air, warming you and protecting you against flames.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"控制附近空氣的溫度，保持溫暖並使你免受火焰傷害。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Incandescent Lance (C)"
+msgstr "[Ψ]熾耀噴流(C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Concentrate heat into a thin, searing beam capable of cutting through solid metal or welding it together.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"將火焰匯聚成一道灼熱的光束，其溫度足以切割金屬或將其重新焊接在一起。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。<color_red>進入戰鬥失效</color>。"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Thermogenesis"
+msgstr "[Ψ]熱力操控"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "Heat the air nearby and maintain it, taking off the chill or turning winter to warm summer."
+msgstr "加熱附近的空氣並保持它，消除寒冷或把冬天變成溫暖的夏天。"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Blazing Aura (C)"
+msgstr "[Ψ]熾焰光環(C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Surround yourself with a cloud of flames, damaging anyone in melee combat with you.  The flames also produce light.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"將你包裹在一團火焰中，反擊任何試圖近戰攻擊你的人。同時火焰還能提供照明。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Flameshield (C)"
+msgstr "[Ψ]火焰護盾(C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Your power over fire is such that you can now step directly into raging flames and walk through them unharmed, feeling no more than a pleasant warmth.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"你對火的掌控力已經到了可以直接踏入熊熊烈焰中並毫髮無傷地穿行其中，只感到愉悅的溫暖。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
 msgid "[Ψ]Conflagration"
 msgstr "[Ψ]爆燃術"
 
@@ -14304,10 +16428,6 @@ msgstr "創造一個不斷膨脹的火球，在其尾流中捕捉到多個目標
 #: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
 msgid "You call forth a raging inferno!"
 msgstr "你召喚狂怒的煉獄之焰！"
-
-#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
-msgid "the roar of flames!"
-msgstr "火焰呼呼燃燒！"
 
 #: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
 msgid "[Ψ]Hellfire"
@@ -14333,6 +16453,36 @@ msgstr "將所有的烈焰集中同一點呈現出熾白的顏色，用這火山
 msgid "You focus all of your power onto a single point!"
 msgstr "你將所有的烈焰靈能集中在一個點上！"
 
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Cauterize"
+msgstr "[Ψ]燒灼止血"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "Using an extremely focused application of pyrokinesis, sear a wound shut to stop the bleeding.  This is liable to be painful and is almost certainly likely to just cause more damage if you don't have any medical knowledge.  If the bleeding is too strong, cauterization will be ineffective, and there is a <color_red>chance of infection</color> whether you are successful or not."
+msgstr "一項功能細分的焰動者能力，將傷口燒焦以止血。這可能會很痛苦，如果你沒有醫學知識，幾乎肯定會造成更多的傷害。如果出血過多，燒灼將無效，並且無論你是否成功，都有<color_red>感染幾率</color>。"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Banked Flames (C)"
+msgstr "[Ψ]可控火焰(C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Call up flames over your outstretched hand.  You can use them to heat up food, boil water, start fires, or anything else fire can accomplish.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"伸出手並召喚火焰。你可以用它們來加熱食物、煮水、點火，或者完成任何火焰能夠做到的事情。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。<color_red>進入戰鬥失效</color>。"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Intensify Flames"
+msgstr "[Ψ]強化火焰"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "Manipulate an existing fire, increasing its heat.  This can turn small flames into raging conflagrations or spread fire through the area.  If used on a target that is on fire, the increased flames will cause additional damage."
+msgstr "操縱現有火焰，增加其熱量。這可以將小火焰轉變為熊熊大火，或將火焰蔓延到整個區域。如果用於正在燃燒的目標，增加的火焰將造成額外的傷害。"
+
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "[Ψ]Noisemaker"
 msgstr "[Ψ]噪音發生器"
@@ -14344,10 +16494,6 @@ msgstr "使用集中的念動爆破力，將兩個物體撞擊在一起，或者
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "You lash out at the ground with your powers."
 msgstr "你使用靈能猛烈敲打大地。"
-
-#: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "a loud thump"
-msgstr "砰的一聲巨響"
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "[Ψ]Knockdown"
@@ -14374,20 +16520,46 @@ msgid "You feel lighter."
 msgstr "你感覺身體輕飄飄的。"
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "[Ψ]Mindhammer"
-msgstr "[Ψ]念力錘擊"
+msgid "[Ψ]Water Walking (C)"
+msgstr "[Ψ]水上行走(C)"
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "Smash a single target or small area with a fist of telekinetic force."
-msgstr "用靈能砸擊單個目標或小片區域。"
+msgid ""
+"Lift yourself enough to counteract your mass, allowing the surface tension of liquids to support you, enabling you to walk on water.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"通過抬升自身來抵消體重，從而讓液體的表面張力足以支撐你，使你能夠行走於水面之上。\n"
+"\n"
+"此異能需要<color_yellow>持續專注來維持</color>，若<color_yellow>專注中斷</color>則可能<color_red>失效</color>。維持此異能需要比平時更高的<color_yellow>專注度</color>。"
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "You smash your target with a fist of force."
-msgstr "你使用靈能砸擊你的目標。"
+msgid "[Ψ]Lifting Field (C)"
+msgstr "[Ψ]懸浮場(C)"
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "a heavy thud!"
-msgstr "砰的一聲巨響！"
+msgid ""
+"Hover a single object next to you, freeing your hands for other tasks and making it easy to access.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"將一個物體懸停在你旁邊，供你輕鬆取用或騰出雙手執行其他任務。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Enhance Strength (C)"
+msgstr "[Ψ]強化力量(C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid ""
+"Focus your powers to allow you to move much heavier objects and smash through walls.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"集中提高你的靈能，讓你能夠移動更重的物體或砸破牆壁。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。<color_red>進入戰鬥失效</color>。"
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "[Ψ]Wrecking Ball"
@@ -14400,6 +16572,56 @@ msgstr "一股瞬動力量的爆發粉碎了目標位置的地形，以及任何
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "You indiscriminately blast your targets!"
 msgstr "你使用靈能無差別地轟擊目標位置！"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Lift Vehicle (C)"
+msgstr "[Ψ]念力起重(C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid ""
+"Focus your powers to raise a vehicle just enough to change a tire or perform repairs.  As your powers increase, you will be able to lift heavier vehicles.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"集中你的靈能，將車輛抬起一些高度，足以更換輪胎或進行修理了。隨著你的靈能增加，你將能夠舉起更重的車輛。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。<color_red>進入戰鬥失效</color>。"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Inertial Barrier (C)"
+msgstr "[Ψ]念力屏障(C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid ""
+"Create a telekinetic barrier around yourself to protect you from damage.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"創建一個念動屏障，保護自己免受傷害。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Levitation (C)"
+msgstr "[Ψ]念力浮空(C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid ""
+"Use your telekinesis and lift yourself up, defying gravity.  While not true flight, you can cross open air and descend safely.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"運用念力託舉自身，對抗重力的束縛。這並非真正的飛行，但足以讓你跨越空域並安全降落。\n"
+"\n"
+"此異能需要<color_yellow>持續專注來維持</color>，若<color_yellow>專注中斷</color>則可能<color_red>失效</color>。一旦進入戰鬥，此效果便會<color_red>取消</color>。維持此異能需要比平時更高的<color_yellow>專注度</color>。"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Megakinesis"
+msgstr "[Ψ]超念動"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "Telekinesis on a grand scale, this power allows you to move truly enormous amounts of weight, hurling a human-sized target at lethal speeds or picking up and throwing something monstrously large.  The amount of weight you can move is dependent on the power level."
+msgstr "範圍及強度更大的念動，這種靈能可以讓你移動非常重的物品，並以足以致命的速度投擲出接近人類體型的目標，或者撿起並投擲巨大的物品。你可以移動的重量取決於靈能水平。"
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "[Ψ]Aegis"
@@ -14425,30 +16647,13 @@ msgstr "用靈能操縱附近的大地，將其*扭曲*，推倒建築物，擊�
 msgid "The earth shakes!"
 msgstr "地表在晃動!"
 
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-msgid "[Ψ]Synaptic Overload"
-msgstr "[Ψ]突觸過載"
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "Pickup items at a distance or push them away from you."
+msgstr "可隔空取物，亦可將其推開。"
 
 #: data/mods/MindOverMatter/powers/telepathy.data.lua
 msgid "Short-circuit and overwhelm a target's brain, causing extreme damage or death."
 msgstr "短路並超載目標的大腦，造成極大的傷害甚至死亡。"
-
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-msgid "You assault the mind of your target!"
-msgstr "你襲擊了目標的意識！"
-
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-msgid "[Ψ]Sensory Deprivation"
-msgstr "[Ψ]意識剝奪"
-
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-#: data/mods/XedraWood/magic/monster_magic/mi-go.data.lua
-msgid "Disconnect a target's brain from its senses, leaving it blinded and confused."
-msgstr "切斷目標的大腦與其感官的連接，使其失明和困惑。"
-
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-msgid "You lock your target's mind away!"
-msgstr "你封鎖了目標的思維！"
 
 #: data/mods/MindOverMatter/powers/telepathy.data.lua
 msgid "[Ψ]Obscurity"
@@ -14500,6 +16705,88 @@ msgstr "控制目標的思想，迫使他們聽從你的命令。"
 msgid "You take control of your target's mind!"
 msgstr "你掌控了目標的思維！"
 
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Primal Terror"
+msgstr "[Ψ]原始恐懼"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "Use a target's own inner fears against them, paralyzing them with overwhelming terror.  The effect will not last long, but is completely immobilizing while it does, and it leaves a lingering horror behind in the target."
+msgstr "使用目標自身內心的恐懼來對付他們，用壓倒性的恐怖使他們癱瘓。這種效果不會持續很久，但在持續期間完全能夠使其無法動彈，並且會在目標身上留下持久的恐怖感。"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "You unleash your target's fears."
+msgstr "你引發目標最原始的恐懼。"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Network Effect"
+msgstr "[Ψ]網絡效應"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "Forge an unconscious telepathic network between you and nearby allies, allowing you all to send and receive information about nearby dangers and react more quickly in combat.  The network requires at least one ally nearby to be effective."
+msgstr "在你和附近的盟友之間形成一個無意識的心靈感應網絡，讓你們都能發送和接收附近危險的信息，並在戰鬥中做出更快的反應。 該網絡需要附近至少有一名盟友才能生效。"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Beastmaster"
+msgstr "[Ψ]野獸操控"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "Take control of an animal's mind, forcing it to obey you.  This power will not work on insects, spiders, or similar beings."
+msgstr "控制動物的思維，強迫它服從你。這種靈能對昆蟲、蜘蛛等生物無效。"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "You reach out to the animal's mind and twist."
+msgstr "你接觸只動物的思維，並加以扭曲。"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Concentration Trance (C)"
+msgstr "[Ψ]專注催眠(C)"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid ""
+"Focus your own mind into a trance state, increasing learning speed.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>.\n"
+"\n"
+"This power <color_red>cannot be used</color> together with the Vitakinetic power Selective Autosomnia."
+msgstr ""
+"將自己的思維調整到一種近似於催眠的狀態中，提高學習速度。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。<color_red>進入戰鬥失效</color>。\n"
+"\n"
+"此能力<color_red>不能</color>與療愈者能力“選擇性自主睡眠”同時使用。"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid ""
+"You can protect your mind from the dangers of the post-Cataclysmic world.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"你可以保護自己的思維免受後災變世界的危險。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Mesmerize"
+msgstr "[Ψ]迷惑術"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "Hypnotize a target, causing them to stand in a trance or wander around in a small area.  Any damage taken will snap the target out of their trance.  Some targets are more resistant to mesmerism than others."
+msgstr "催眠一個目標，使其陷入恍惚狀態，或是在一小片區域內徘徊。任何傷害都會使其從恍惚中驚醒。部分目標對迷惑術的抗性更強。"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Mood Stabilization (C)"
+msgstr "[Ψ]穩定情緒(C)"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid ""
+"With the ability to edit others' thoughts comes the ability to edit your own, removing negative moods to a degree.  You have also learned to do this more subtly on others, calming their anger or assuaging their fears.\n"
+"\n"
+"When used on yourself, this power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"能修改他人的思想自然也能修改自己的思想，這使你得以在一定程度上消除負面情緒。同時，你也學會了在別人身上更巧妙地做到這一點，平息他們的憤怒或緩解他們的恐懼。\n"
+"\n"
+"將此項靈能施加到自身時，<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
 #: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "[Ψ]Stutterstep"
 msgstr "[Ψ]卡頓步伐"
@@ -14511,6 +16798,14 @@ msgstr "操縱空間來增加目標周圍的相對距離，降低他們的速度
 #: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "You warp the space around your enemies!"
 msgstr "你扭曲了敵人周圍的空間！"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Phase"
+msgstr "[Ψ]相位"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "By stepping for a moment into the void between dimensions, you can bypass a wall or walk from the ground to the roof of a house."
+msgstr "通過短暫穿行於維度之間的空隙，你可以穿透牆壁或從地面穿行至屋頂。"
 
 #: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "[Ψ]Transposition"
@@ -14525,6 +16820,72 @@ msgid "There is a moment of darkness and terrible cold, and you are somewhere el
 msgstr "隨著短暫的黑暗和令人毛骨悚然的寒冷，你和目標的位置都交換了。"
 
 #: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Apportation"
+msgstr "[Ψ]隔空投送"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Rather than teleporting yourself, you could teleport an item you're holding somewhere nearby without having to follow it to its destination.\n"
+"\n"
+"Items that are <color_yellow>too large</color> cannot be apported."
+msgstr ""
+"你可以將你持有的物品傳送到附近的某個地方，而無需親自搬運。\n"
+"\n"
+"<color_yellow>太大</color>的物品無法被傳送"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Extended Stride (C)"
+msgstr "[Ψ]擴展步幅(C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"By warping space to shorten distances, you can make each of your movements carry you much further.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"通過摺疊空間來縮短距離，你的每一步都能你走得更遠。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Your steps devour the distance."
+msgstr "你踏出的每一步似乎都在讓距離憑空消失。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Displacement"
+msgstr "[Ψ]強制傳送"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "With a touch, you can send your target through the void to re-emerge somewhere nearby, further away from you.  Targets that are <color_yellow>too large</color> cannot be displaced."
+msgstr "只需輕輕一觸，你便能將目標送入虛空，讓他們重新出現在附近一個離你更遠的位置。<color_yellow>體型過大</color>的目標無法被置換。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Reactive Displacement (C)"
+msgstr "[Ψ]反應式強制傳送(C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Maintain a field of unstable space around you, allowing you to effortlessly teleport enemies that strike you further away.  Unfortunately, their attacks will still hurt you as normal.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"在你的周圍維持一個不穩定的空間場，讓你能毫不費力地將攻擊你的敵人傳送到遠處。不幸的是，他們的攻擊仍然會像往常一樣傷害你。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Spacial Vortex"
+msgstr "[Ψ]空間漩渦"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Affect the fabric of space, changing relative distance around a point so that everything moving within finds themselves moving towards it."
+msgstr "影響空間結構，改變範圍內的所有東西相對某點的距離，無論怎麼移動，最終都在向中心點靠近。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "The air around your enemies shimmers as their forward motion carries them rapidly towards each other."
+msgstr "敵人周圍的空氣隨著他們移動不斷閃爍，任何掙扎都只是讓他們隨漩渦移動得更快。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "[Ψ]Farstep"
 msgstr "[Ψ]遠端移動"
 
@@ -14535,6 +16896,138 @@ msgid ""
 "The power <color_red>will fail</color> if the volume of your carried gear is too great."
 msgstr ""
 "滑行於維度夾縫中的虛空，移動到附近指定的地點。\n"
+"\n"
+"若攜帶裝備的體積過大，此能力將會<color_red>失效</color>。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Relocation"
+msgstr "[Ψ]遷物術"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Transport items in your hands through the Nether to an attuned location."
+msgstr "通過虛空將手中的物品傳送至一個已同步的地點。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Warped Strikes (C)"
+msgstr "[Ψ]翹曲打擊(C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"By warping space as you attack, you can allow your melee attacks to reach much further than normal.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"攻擊時扭曲空間，可以讓你的近戰攻擊範圍遠超尋常。\n"
+"\n"
+"此能力需要<color_yellow>專注來維持</color>，若專注<color_yellow>被打斷</color>則可能會<color_red>失效</color>。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Ephemeral Walk (C)"
+msgstr "[Ψ]虛化穿行(C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "By moving slightly into the void between dimensions, you can exist in a state that allows effortless travel through obstacles."
+msgstr "只要稍微涉足維度之間的空隙，你就能處於一種可以毫不費力地穿越障礙的狀態。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Oubliette"
+msgstr "[Ψ]異界監牢"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Teleport the target through the nether to some other dimension.  They are technically not dead, but they are no longer your concern.  Oubliette will occasionally fail when used against very powerful enemies, or succeed but cause damage to the teleporter."
+msgstr "通過異界將目標傳送到其他維度。他們並不會直接因此死亡，但也不能再威脅到你了。傳送非常強大敵人時，異界監牢可能會失效，就算成功也會對施法者造成傷害。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Loci Establishment (C)"
+msgstr "[Ψ]錨點設立(C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Start concentrating on your current location, allowing you to return here at will with the [Ψ]Loci Technique power.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"開始專注於記錄能當前的位置，以便於通過施展“[Ψ]錨點回歸”來回到錨點。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Loci Technique"
+msgstr "[Ψ]錨點回歸"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Transport yourself through the nether to your established loci location.  You must currently be concentrating on your [Ψ]Loci Establishment (C) for this to function."
+msgstr "通過異界將自己傳送到設立好的錨點。傳送前必須先使用[Ψ]錨點設立 (C)與目的地同調。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Gateway"
+msgstr "[Ψ]空間傳送"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Transport yourself through the Nether to an attuned location.  You must attune yourself to the place you wish to travel to.\n"
+"\n"
+"The power <color_red>will fail</color> if the volume of your carried gear is too great."
+msgstr ""
+"通過虛空將自己傳送至一個已同步的地點。你必須先與希望前往的地點進行同步。\n"
+"\n"
+"若攜帶裝備的體積過大，此能力將會<color_red>失效</color>。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Dilated Gateway"
+msgstr "[Ψ]擴域傳送"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Transport yourself and every adjacent creature to a chosen location.  You must have already attuned an area with [Ψ]Gateway."
+msgstr "將自己和所有鄰近的生物傳送至指定地點。你必須已使用[Ψ]空間傳送同步過一個區域。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Breach"
+msgstr "[Ψ]異界裂口"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Open a brief passage to the Nether using yourself or an enemy as an anchor and allow one (or more) of its inhabitants to come through.  You have no control over what finds the doorway and no ability to command it when it arrives.\n"
+"\n"
+"Remember that some denizens of the Nether die instantly in sunlight."
+msgstr ""
+"利用你自己或敵人作為相位錨，短暫開啟一條通往異界的通道，並使一個（或多個）異界生物通過。你無法控制找到傳送門的生物，也無法在它抵達主位面後指揮它。\n"
+"\n"
+"記住，有些異界生物在陽光下會立即死亡。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Flickerflash Stance"
+msgstr "[Ψ]幻閃架勢"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Through constant contraction and expansion of nearby space, as well as near-constant micro-teleports less than decimeter in distance, you can increase the effective momentum behind your strikes, make your exact position nearly impossible to determine, and your blows nearly impossible to stop.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"通過不斷收縮和擴張附近的空間，並持續進行距離不足一分米的微型傳送，你能夠增加攻擊的有效動能，讓你的確切位置幾乎無法被鎖定，攻勢也幾乎無法被阻擋。\n"
+"\n"
+"此能力需要<color_yellow>專注來維持</color>，若專注<color_yellow>被打斷</color>則可能會<color_red>失效</color>。它比平時需要更強的<color_yellow>專注力</color>。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Reality Tear"
+msgstr "[Ψ]時空裂隙"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Make your own contribution to the Cataclysm by opening a rift in reality, allowing all manners of netherium creatures access to Earth.  The rift is temporary…hopefully."
+msgstr "為這場末日浩劫“添磚加瓦”吧——在現實中撕開一道裂隙，放任形形色色的虛質生物湧入地球。這道裂隙只是暫時的…但願如此。"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Blink"
+msgstr "[Ψ]閃現"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Step briefly into the void between dimensions and emerge at a random nearby location.\n"
+"\n"
+"The power <color_red>will fail</color> if the volume of your carried gear is too great."
+msgstr ""
+"短暫步入維度夾縫中的虛空，並隨機出現在附近某處。\n"
 "\n"
 "若攜帶裝備的體積過大，此能力將會<color_red>失效</color>。"
 
@@ -14563,6 +17056,52 @@ msgid "Your touch your target and they seem to perk up."
 msgstr "你觸摸目標，使他們生機煥發。"
 
 #: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Detoxification"
+msgstr "[Ψ]排出毒素"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "When poisoned, you can isolate the poison and move it to your sweat glands where you will harmlessly sweat it out.  While doing so, your flesh will be toxic to any creatures that take a bite."
+msgstr "你在中毒後可以將毒素隔離並移動到汗腺中，然後隨著汗液無害地排出體外。此時，任何咬你的生物也會發現你體表帶毒。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Wakeful Rest"
+msgstr "[Ψ]清醒休憩"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "In lieu of sleep, you can meditate.  As long as you maintain your meditations, you will rarely need to spend a night sleeping."
+msgstr "你可以用冥想來代替睡眠。只要你保持冥想，你就很少再需要花一夜的時間睡覺了。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You begin meditating."
+msgstr "你開始冥想。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Immunostimulus (C)"
+msgstr "[Ψ]免疫增強(C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"Kick your immune system into overdrive in order to overcome any illnesses you may be suffering from.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"將你的免疫系統加速，以對抗你可能正在遭受的任何疾病。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Allay Infection"
+msgstr "[Ψ]消除感染"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "Before you could stop your bleeding with but a thought.  Now, you can treat infected wounds with your powers as well."
+msgstr "之前你用一個念頭就能止血。現在，你可以用你的靈能對傷口消毒或治療感染。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You concentrate on the injuries, and the itching eases."
+msgstr "你專注於傷口，瘙癢感逐漸消退了。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
 msgid "[Ψ]Lacerating Touch"
 msgstr "[Ψ]撕裂觸碰"
 
@@ -14575,6 +17114,14 @@ msgid "You touch your target and wounds open on their flesh."
 msgstr "你觸摸你的目標，使他們皮開肉綻。"
 
 #: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Revitalizing Meditation"
+msgstr "[Ψ]再生冥想"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "Enter a trance state and heal your injuries many times faster than they would heal naturally."
+msgstr "進入一種恍惚的狀態，以數倍於自然恢復的速度治癒你的傷口。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
 msgid "[Ψ]Blood Purge"
 msgstr "[Ψ]血液濾清"
 
@@ -14585,6 +17132,150 @@ msgstr "你將你的思想浸入你的血液中，並清除你在那裡發現的
 #: data/mods/MindOverMatter/powers/vitakinesis.data.lua
 msgid "Your power flows through your veins, cleansing your blood."
 msgstr "你的靈能流過血管，淨化著你的血液。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Radiation Decontamination"
+msgstr "[Ψ]輻射淨化"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "Use your powers to isolate and flush radiation from your body.  Depending on your level of contamination, this power may have serious side effects."
+msgstr "使用你的靈能來隔離和沖洗你體內的輻射。根據你的輻射程度，可能會有嚴重的副作用。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You focus your powers on the corruption infusing your flesh."
+msgstr "你將你的靈能集中在侵蝕你肉體的輻射上。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Selective Autosomnia"
+msgstr "[Ψ]選擇性自主睡眠"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"You can selectively allow portions of your brain to sleep, allowing you to receive all the benefits of sleep without the disadvantages of complete unconsciousness.  This does make it slightly harder for you to focus, however.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.\n"
+"\n"
+"This power <color_red>cannot be used</color> together with the Telepathic power Concentration Trance."
+msgstr ""
+"你可以選擇性地讓大腦的部分區域進入睡眠狀態，從而在不完全失去意識的情況下獲得睡眠的所有益處。不過，這確實會讓你的專注力略微下降。\n"
+"\n"
+"這種能力<color_yellow>需要集中注意力來維持</color>，若<color_yellow>注意力中斷</color>，能力<color_red>可能會失效</color>。\n"
+"\n"
+"此能力<color_red>不能</color>與心靈感應能力“專注催眠”同時使用。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Banish Illness"
+msgstr "[Ψ]驅除疾病"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "Enter a deep meditative trance and purge your body of illness, even serious ones like cancer or multiple sclerosis.  It will not cure mutation.  Some illnesses are more difficult to successfully eradicate than others."
+msgstr "進入深度冥想恍惚狀態，清除體內的疾病，甚至是癌症或多發性硬化症等嚴重疾病。 這不會治癒變異。 有些疾病比其他疾病更難成功根除。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You attempt to cure your afflictions."
+msgstr "你嘗試治癒你的病痛。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Anabolic Rejuvenation (C)"
+msgstr "[Ψ]極速自愈(C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"You draw on your body's reserves to speed your healing a hundredfold.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"你調動身體的潛能，將自愈速度提高百倍。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。比其尋常靈能需要<color_yellow>更多專注</color>。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Ameliorate Extremity"
+msgstr "[Ψ]斷肢再生"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You sink your mind the deepest within yourself you can possibly get and enter a meditative trance to rejuvenate lost limbs, one at a time.  Be sure to remove any prosthetics before doing this, it's hard to work around them."
+msgstr "你將你的思緒沉入自己內心最深處，進入冥想的狀態，逐個恢復失去的肢體。在進行此過程之前，請務必移除任何假肢，因為它們會干擾恢復過程。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You sink your mind deep within your body and enter a trance."
+msgstr "你將你的思緒深深沉入你的身體中，進入了一種恍惚狀態。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Degenerating Touch"
+msgstr "[Ψ]崩解之觸"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "The ultimate expression of a vitakinetic's ability to reverse vital processes, this power induces massive cellular breakdown in the target, causing severe injury, weakness, and possible death."
+msgstr "作為療愈者逆轉生命進程之力的終極體現，此能力可引發目標體內大規模的細胞崩解，導致其重傷、衰弱，甚至可能死亡。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Accelerated Resuscitation (C)"
+msgstr "[Ψ]迴光返照(C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"While this power is active, if you suffer potentially fatal damage, your vitakinesis will go into overdrive to keep you alive.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"當這個靈能處於激活狀態時，如果你遭受潛在致命傷害，你的療愈靈能將超負荷運轉以維繫你的生命。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Leukocyte Accumulation (C)"
+msgstr "[Ψ]集中再生(C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"By rerouting blood and stem cells from more lightly damaged areas, you can speed the healing of your most grievous wounds at the cost of lessened healing elsewhere.  You may also use this to control an asthma attack.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  Leucocyte Acculumation <color_red>cannot be active</color> with Healthy Glow"
+msgstr ""
+"通過將輕傷區域的血液和幹細胞轉移至他處，你可以加速修復最嚴重的創傷，但代價是其他部位的癒合速度會減緩。你也可以用它來控制哮喘發作。\n"
+"\n"
+"此異能<color_yellow>需要集中精神</color>來維持，若精神<color_yellow>被打斷</color>則可能會<color_red>失效</color>。“集中再生”無法與“治癒光輝”<color_red>同時激活</color>。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Healthy Glow (C)"
+msgstr "[Ψ]治癒光輝(C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"Your powers can keep you in the bloom of health.  This can also stop or prevent an asthma attack.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  Healthy Glow <color_red>cannot be active</color> with Leucocyte Acculumation"
+msgstr ""
+"你的異能可使你永葆康健，這也能中止或預防哮喘發作。\n"
+"\n"
+"此異能<color_yellow>需要集中精神</color>來維持，若精神<color_yellow>被打斷</color>則可能會<color_red>失效</color>。治癒光輝無法與集中再生同時<color_red>激活。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Coagulation (C)"
+msgstr "[Ψ]減緩流血(C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"By increasing the efficiency of your platelets and speeding their movement, you can slow your rate of bleeding and even prevent it before it starts.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"通過提高血小板的效率和加速其流動，你可以減緩流血的速度，甚至在出血之前就能預防流血。\n"
+"\n"
+"此項靈能<color_yellow>需要專注維持</color>，可能<color_red>失效</color>於<color_yellow>打斷專注</color>後。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Staunch Wound"
+msgstr "[Ψ]止血"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You concentrate on your injuries, and they close and the blood flow stops."
+msgstr "你專注於你的傷口，讓它們癒合、停止流血。"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You summon up the energy to close your wounds!"
+msgstr "你操控靈能來使傷口癒合。"
 
 #: data/mods/MindOverMatter/practice_recipes.lua
 msgid "meditation (beginner)"
@@ -14885,14 +17576,6 @@ msgid "naturalist"
 msgstr "自然主義聖父"
 
 #: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "It's taking you a lot of concentration to maintain your powers.  You're not sure you'll be able to do it for very long."
-msgstr "維持現有的靈能需要消耗大量專注。你不確定自己還能持續多久。"
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "The pressure on your mind lightens.  It's easier to concentrate now."
-msgstr "你心中的壓力減輕了。現在更容易集中注意力。"
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
 msgid "The world now seems separated from you by a thin veil."
 msgstr "世界彷彿與你隔了一層薄紗。"
 
@@ -14913,30 +17596,8 @@ msgid "You let the vehicle settle gently to the ground."
 msgstr "你將車輛輕輕地降落到地面上。"
 
 #: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "[Ψ]Stop Concentrating"
-msgstr "[Ψ]結束專注"
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
-msgid ""
-"End your concentration on all of your maintained powers.\n"
-"\n"
-"Channeling this power <color_green>always succeeds</color>."
-msgstr ""
-"結束對所有維持的靈能的專注。\n"
-"\n"
-"引導這種靈能<color_green>總是成功</color>。"
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
 msgid "You stop concentrating on your powers."
 msgstr "你停止了對異能的專注。"
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "As your head rings and your mind reels, you lose control of your powers!"
-msgstr "你頭痛得厲害，思緒紛亂，失去了對自己靈能的控制！"
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "You are almost too tired to think, and can't concentrate on maintaining your powers"
-msgstr "你實在是太累了，無法思考，也無法專注維持靈能。"
 
 #: data/mods/MindOverMatter/psychic_contemplation.lua
 msgid "You are too exhausted to contemplate anything."
@@ -17688,6 +20349,21 @@ msgstr "“非請勿入！”"
 #: data/mods/MindOverMatter/speech.lua
 msgid "\"Leave!\""
 msgstr "“馬上離開！”"
+
+#: data/mods/MindOverMatter/statistics.lua
+msgid "Metaphysics skill level 4 gained"
+msgid_plural "Metaphysics skill level 4 gained"
+msgstr[0] "獲得4級超自然學技能"
+
+#: data/mods/MindOverMatter/statistics.lua
+msgid "Metaphysics skill level 7 gained"
+msgid_plural "Metaphysics skill level 7 gained"
+msgstr[0] "獲得7級超自然學技能"
+
+#: data/mods/MindOverMatter/statistics.lua
+msgid "Metaphysics skill level 10 gained"
+msgid_plural "Metaphysics skill level 10 gained"
+msgstr[0] "獲得10級超自然學技能"
 
 #: data/mods/MindOverMatter/terrain_transforms.lua
 msgid "You spend some time memorizing your location."

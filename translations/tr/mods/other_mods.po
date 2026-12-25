@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:37\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:23\n"
 "Last-Translator: None\n"
 "Language-Team: Turkish\n"
 "Language: tr\n"
@@ -181,6 +181,10 @@ msgstr "Tek bir sayfa gazete broşürü. Kaybolan bir kişi hakkında önemli bi
 #: data/mods/Backrooms/inherited_items/items.lua
 msgid "A single sheet of newspaper broadsheet.  It was printed within the last few months.  Most of the information on there is terribly trivial, or out of date, but one thing catches your eye briefly."
 msgstr "Tek bir sayfa gazete broşürü. Son birkaç ay içinde basılmış. Oradaki bilgilerin çoğu korkunç derecede önemsiz ya da güncel değil, ama bir şey gözünüze çarpıyor."
+
+#: data/mods/Backrooms/items.data.lua
+msgid "A bottle of what looks like slightly-cloudy water."
+msgstr "Biraz bulanık suya benzeyen bir şişe."
 
 #: data/mods/Backrooms/map_extras.data.lua
 msgid "Red room"
@@ -585,6 +589,22 @@ msgstr[1] "kırmızı kot pantolonlar"
 #: data/mods/CrazyCataclysm/crazy_items.data.lua
 msgid "A pair of tight-fitting candy-apple-red jeans with two deep pockets."
 msgstr "İki derin cebi olan, vücuda oturan şeker elması kırmızısı bir kot pantolon."
+
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "This is a katana with a nozzle just behind the cutting edge of the blade.  People love fire, and people love katana, so why not put them together?  The gas burners attached to this blade can really turn up the heat on your foes.  Use to ignite."
+msgstr "Bu, bıçağın kesim kenarının hemen arkasında bir nozul bulunan bir katana. İnsanlar ateşi sever, insanlar katana sever, o zaman neden bunları bir araya getirmeyelim? Bu bıçağa bağlı gaz brülörleri, düşmanlarınızın üzerinde gerçekten ısıyı artırabilir. Ateşlemek için kullanın."
+
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "The Sun rises."
+msgstr "Güneş doğuyor."
+
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "This is a katana that glows with the fury and heat of the SUN!  Well, okay it's not THAT hot, but getting hit with it still stings like the dickens.  Use to shut off the gas."
+msgstr "Bu, GÜNEŞ'in öfkesi ve sıcaklığıyla parlayan bir katana! Tamam, o kadar sıcak değil, ama onunla vurulmak yine de can yakar. Gazı kapatmak için kullanın."
+
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "The Sun sets."
+msgstr "Güneş batıyor."
 
 #: data/mods/CrazyCataclysm/crazy_items.data.lua
 msgid "Louisville Slaughterer"
@@ -2230,14 +2250,6 @@ msgid "You can't leave your fortress behind!"
 msgstr "Kalenizi geride bırakamazsınız!"
 
 #: data/mods/Defense_Mode/logic/defense_waves.lua
-msgid "You stop seeking trouble for now."
-msgstr "Şimdilik sorun aramayı bırakıyorsunuz."
-
-#: data/mods/Defense_Mode/logic/defense_waves.lua
-msgid "You start seeking trouble."
-msgstr "Sorun aramaya başlıyorsunuz."
-
-#: data/mods/Defense_Mode/logic/defense_waves.lua
 msgid "A caravan approaches!"
 msgstr "Bir kervan yaklaşıyor!"
 
@@ -2267,6 +2279,10 @@ msgid "Gain [<trait_name:perk_money_maker_merc>]"
 msgstr "Kazanın [<trait_name:perk_money_maker_merc>]"
 
 #: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must have completed a wave"
+msgstr "Bir dalgayı tamamlamış olmalısınız"
+
+#: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_slice&dice>]"
 msgstr "Kazanın [<trait_name:perk_slice&dice>]"
 
@@ -2283,8 +2299,16 @@ msgid "Gain [<trait_name:perk_melee_master>]"
 msgstr "Kazanın [<trait_name:perk_melee_master>]"
 
 #: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Requires Slice & Dice, Bash & Mash, and Knifey"
+msgstr "Slice & Dice, Bash & Mash ve Knifey gerektirir"
+
+#: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_gymrat_king>]"
 msgstr "Kazanın [<trait_name:perk_gymrat_king>]"
+
+#: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Requires athletics 5 and Gym Rat"
+msgstr "5 atletizm ve Gym Rat gerektirir"
 
 #: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_extra_life>]"
@@ -3063,6 +3087,24 @@ msgstr "Milkor MGL"
 msgid "Looking something like a large revolver from a cartoon this launcher is capable of firing six grenades in rapid succession.  Its huge cylinder is wound by a clock spring, which hastens firing, but slows reloading, as it must be re-wound.  Needless to say, six well placed shots is an incredible amount of firepower, depending on the cartridges loaded."
 msgstr "Bir karikatürden fırlamış gibi görünen bu fırlatıcı, hızlı bir şekilde altı el bombasını ateşleyebilir. Dev silindiri, ateşlemeyi hızlandıran ama yeniden sarılması gerektiğinden yeniden doldurmayı yavaşlatan bir yay ile sarılmıştır. Altı iyi yerleştirilmiş atışın, yüklenen kartuşlara bağlı olarak, inanılmaz bir ateş gücü sağladığını söylemeye gerek yok."
 
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "grenade pistol"
+msgid_plural "grenade pistols"
+msgstr[0] "M79 bomba atar"
+msgstr[1] "M79 bomba atarları"
+
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "A stubby single shot pistol with a large bore barrel, suitable for launching grenades or flares.  This is a slightly more convenient way to transport a grenade launcher than mounted to one's rifle, a practice more common among special forces.  In more recent years, variants were sold commercially to ostensibly launch flares.  With the right cartridges, this would be devastating against hard or soft targets.  This could be attached to a suitable rifle, if so desired."
+msgstr "Kısa namlulu, büyük çaplı bir tek atışlı tabanca, el bombası veya sinyal fişeği fırlatmak için uygun. Bu, bir el bombası fırlatıcıyı tüfeğinize monte etmekten daha pratik bir taşıma yoludur; bu uygulama özel kuvvetler arasında daha yaygındır. Son yıllarda, görünüşte sinyal fişekleri fırlatmak için ticari olarak satılan varyantlar ortaya çıktı. Doğru kartuşlarla, bu, sert veya yumuşak hedeflere karşı yıkıcı olabilir. İstenirse, uygun bir tüfeğe takılabilir."
+
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "You make the launcher ready for attachment."
+msgstr "Fırlatıcıyı ekleme için hazır hale getiriyorsunuz."
+
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "Deploy as attachment"
+msgstr "Eklenti olarak dağıt"
+
 #: data/mods/Generic_Guns/firearms/pistol.data.lua
 msgid "cowboy carbine"
 msgstr "Winchester Model 1873"
@@ -3594,10 +3636,6 @@ msgid "A flush fitting magazine for use with target pistols, capable of feeding 
 msgstr "10 küçük tabanca kartuşunu besleyebilen, Colt M1911 için kullanılan düz bir şekilde oturan bir şarjör."
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
-msgid "ammo belt"
-msgstr "cephane kemeri"
-
-#: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "An ammo belt consisting of metal linkages which separate from the belt upon firing.  Holds rifle ammunition."
 msgstr "Ateş edildiğinde kemerden ayrılan metal bağlantılardan oluşan bir mermi kayışı. Tüfek mermilerini tutar."
 
@@ -4101,8 +4139,52 @@ msgid "You ram the %s with the shell of your tank treads."
 msgstr "%s'yi tank paletinin kabuğuyla itiyorsun."
 
 #: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
-msgid "Do nothing for now."
-msgstr "Şu an için hiçbir şey yapmayın."
+msgid "Restore Right Leg"
+msgstr "Sağ Bacak Onar"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Attempt to restore your right leg."
+msgstr "Sağ bacağını onarmaya çalış."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "You have a right leg or equivalent thereof.  If it's a prosthetic, please take it off before restoring your leg."
+msgstr "Bir sağ bacağın veya eşdeğeri var. Eğer protezse, bacağını onarmadan önce çıkar lütfen."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Restore Left Leg"
+msgstr "Sol Bacak Onar"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Attempt to restore your left leg."
+msgstr "Sol bacağını onarmaya çalış."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "You have a left leg or equivalent thereof.  If it's a prosthetic, please take it off before restoring your leg."
+msgstr "Bir sol bacağın veya eşdeğeri var. Eğer protezse, bacağını onarmadan önce çıkar lütfen."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Restore Right Arm"
+msgstr "Sağ Kol Onar"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Attempt to restore your right arm."
+msgstr "Sağ kolunu onarmaya çalış."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "You have a right arm or equivalent thereof.  If it's a prosthetic, please take it off before restoring your arm."
+msgstr "Sağ kolunuz veya eşdeğeri var. Eğer bir protezse, kolunuzu onarmadan önce çıkarın."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Restore Left Arm"
+msgstr "Sol Kol Onar"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Attempt to restore your left arm."
+msgstr "Sol kolunu onarmaya çalış."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "You have a left arm or equivalent thereof.  If it's a prosthetic, please take it off before restoring your arm."
+msgstr "Sol kolunuz veya eşdeğeri var. Eğer bir protezse, kolunuzu onarmadan önce çıkarın."
 
 #: data/mods/Limb_WIP/mod.lua
 msgid "Work in Progress Limb Stuff"
@@ -4643,6 +4725,12 @@ msgctxt "start_name"
 msgid "Somewhere in New England"
 msgstr "New England'da bir yer"
 
+#: data/mods/MMA/bludgeons.data.lua
+msgid "stick"
+msgid_plural "sticks"
+msgstr[0] "çubuk"
+msgstr[1] "çubuklar"
+
 #: data/mods/MMA/book_items/martial.lua
 msgid "Scorching Sirocco"
 msgid_plural "copies of Scorching Sirocco"
@@ -4806,6 +4894,592 @@ msgstr "Ki'nizi sihirli saldırılara odaklayın."
 #: data/mods/MMA/martial.data.lua
 msgid "You unroll the dragon scroll…"
 msgstr "Ejderha rulosunu açıyorsunuz…"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Desert Wind"
+msgstr "Çöl Rüzgârı"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Followers of the Desert Wind discipline learn to channel their inner strength into powerful spirals of fire.  Always on the move, Desert Wind students use their weapons as a conduit to burn their opponents with searing flames.  Furthermore, these flames expand outward with explosive force, damaging anyone nearby."
+msgstr "Çöl Rüzgarı disiplininin takipçileri, iç güçlerini güçlü ateş spiraline yönlendirmeyi öğrenirler. Sürekli hareket halinde olan Çöl Rüzgarı öğrencileri, silahlarını rakiplerini yakıcı alevlerle yakmak için bir iletken olarak kullanırlar. Ayrıca, bu alevler patlayıcı bir güçle dışa doğru yayılır ve çevredeki herkese zarar verir."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You feel a wave of heat wash over you as you assume a running combat stance."
+msgstr "Koşu savaş duruşunu aldığınızda üzerinizde bir sıcaklık dalgası hissediyorsunuz."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your movement is hastened as if a strong wind is always at your back.\n"
+"\n"
+"+1.0 Dodging skill.\n"
+"Lasts 1 turn.  Stacks 2 times."
+msgstr ""
+"Hareketiniz, sanki arkanızda her zaman güçlü bir rüzgar varmış gibi hızlanır.\n"
+"\n"
+"+1.0 Kaçınma yeteneği.  \n"
+"1 tur sürer.  2 kez birikir."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your graceful and fluid movements allow you to avoid attacks with ease.\n"
+"\n"
+"+1.0 Dodging skill, +1 dodge attempt.\n"
+"Lasts 2 turns."
+msgstr ""
+"Zarif ve akıcı hareketleriniz, saldırılardan kolayca kaçmanızı sağlar.\n"
+"\n"
+"+1.0 Kaçınma yeteneği, +1 kaçınma denemesi.  \n"
+"2 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Diamond Mind"
+msgstr "Elmas Zihin"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "A student of the Diamond Mind discipline has honed their mind to defeat any opponent.  With quick reflexes and surgical precision, they are able to move so fast that their opponents are unable react.  Marked by unparalleled confidence, those that hesitate for even a moment will fall before them in the blink of an eye."
+msgstr "Elmas Zihin disiplininin bir öğrencisi, zihinlerini herhangi bir rakibi yenmek için geliştirmiştir. Hızlı refleksler ve cerrahi hassasiyetle, o kadar hızlı hareket edebilirler ki rakipleri tepki veremez. Eşsiz bir güvenle işaretlenmiş olanlar, bir an bile tereddüt edenler, göz açıp kapayıncaya kadar onların önünde düşecektir."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You concentrate and become very still for a moment."
+msgstr "Konsantre oluyorsun ve bir an için çok sakinleşiyorsun."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your mind is clearer than normal.  This clarity allows you to move slightly faster in combat.\n"
+"\n"
+"-15% move cost."
+msgstr ""
+"Zihniniz normalden daha net. Bu netlik, savaşta biraz daha hızlı hareket etmenizi sağlıyor.\n"
+"\n"
+"-15% hareket maliyeti."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Taking a moment to concentrate, you surge forward with incredible speed and act in the blink of an eye.\n"
+"\n"
+"+50 speed.\n"
+"Lasts 1 turn."
+msgstr ""
+"Bir an konsantre olmak için duraklayarak, inanılmaz bir hızla ileri atılıyorsun ve bir göz açıp kapayıncaya kadar harekete geçiyorsun.\n"
+"\n"
+"+50 hız.\n"
+"1 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Each attack that misses you casts doubt on your opponents' skill.  It becomes more obvious with each failed attack how untouchable you are.\n"
+"\n"
+"+1 dodge attempt.\n"
+"Lasts 1 turn.  Stacks 2 times."
+msgstr ""
+"Sana isabet etmeyen her saldırı, rakiplerinin yeteneği hakkında şüphe uyandırır. Her başarısız saldırıyla ne kadar dokunulmaz olduğun daha belirgin hale gelir.\n"
+"\n"
+"+1 kaçınma denemesi.\n"
+"1 tur sürer. 2 kez birikir."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your well trained mind allows you to briefly shrug off the effects of pain while in combat.\n"
+"\n"
+"+1 accuracy.\n"
+"Lasts 1 turn.  Stacks 2 times."
+msgstr ""
+"İyi eğitilmiş zihniniz, savaş sırasında acının etkilerini kısa bir süreliğine göz ardı etmenizi sağlar.\n"
+"\n"
+"+1 isabet.\n"
+"1 tur sürer. 2 kez birikir."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Hylian Swordsmanship"
+msgstr "Hylian Kılıç Kullanımı"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "This rare form of combat has been practiced by many legendary heroes throughout the ages.  Hylian Swordsmanship favors mobility for offense and defense by using spins, jumps, and flips to confuse enemies and strike from unexpected angles."
+msgstr "Bu nadir savaş biçimi, çağlar boyunca birçok efsanevi kahraman tarafından uygulanmıştır. Hylian Kılıç Kullanımı, düşmanları şaşırtmak ve beklenmedik açılardan vurmak için dönüşler, sıçramalar ve taklalar kullanarak saldırı ve savunma için hareketliliği tercih eder."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You begin to step lightly from side to side."
+msgstr "Yanlardan hafifçe adım atmaya başlıyorsun."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s begins to step lightly from side to side."
+msgstr "%s hafifçe yanlara doğru adım atmaya başlar."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Always stay light on your feet.  It is better to evade than be hit.\n"
+"\n"
+"+1 accuracy."
+msgstr ""
+"Her zaman ayaklarınızın üzerinde hafif kalın. Vurulmaktansa kaçmak daha iyidir.\n"
+"\n"
+"+1 doğruluk."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"After a great deal of practice, you have become even more nimble in a battle.\n"
+"\n"
+"+1.0 Dodging skill."
+msgstr ""
+"Büyük bir pratikten sonra, bir savaşta daha da çevik hale geldin.\n"
+"\n"
+"+1.0 Kaçınma yeteneği."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You have seen so much combat that your dodging skills have become top notch!\n"
+"\n"
+"+1.0 Dodging skill."
+msgstr ""
+"O kadar çok savaş gördün ki, kaçınma becerilerin üst düzeye çıktı!\n"
+"\n"
+"+1.0 Kaçınma becerisi."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Taking advantage of momentum, you rush towards foes to deliver a powerful strike.\n"
+"\n"
+"+10% damage.\n"
+"Lasts 1 turn.  Stacks 3 times."
+msgstr ""
+"Momentumdan yararlanarak, düşmanlara güçlü bir darbe indirmek için hızla ilerliyorsunuz.\n"
+"\n"
+"+%10 hasar.\n"
+"1 tur sürer. 3 kez birikir."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"By taking a moment to prepare, you can unleash a strong, spinning slash!\n"
+"\n"
+"+20% damage.\n"
+"Enables \"Spin Attack\" technique.\n"
+"Lasts 1 turn."
+msgstr ""
+"Bir an hazırlık yaparak güçlü, dönen bir kesme hareketi serbest bırakabilirsiniz!\n"
+"\n"
+"+%20 hasar.\n"
+"\"Spin Attack\" tekniğini etkinleştirir.\n"
+"1 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"By charging a second time, you are able to keep on spinning with slightly less destructive force after the first spin.\n"
+"\n"
+"Lasts 1 turn."
+msgstr ""
+"İkinci kez şarj ederek, ilk dönüşten sonra biraz daha az yıkıcı bir güçle dönmeye devam edebilirsiniz.\n"
+"\n"
+"1 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You keep on spinning!  You can still move while spinning but it slows you down quite a bit.\n"
+"\n"
+"+25% move cost.\n"
+"Enables \"Spin Attack\" technique.\n"
+"Lasts 5 turns after your last spin."
+msgstr ""
+"Dönmeye devam ediyorsun! Dönme sırasında hala hareket edebilirsin ama bu seni oldukça yavaşlatır.\n"
+"\n"
+"+%25 hareket maliyeti.\n"
+"\"Spin Attack\" tekniğini etkinleştirir.\n"
+"Son dönüşünden sonra 5 tur boyunca sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"When you perfectly dodge an attack, you can attack rapidly for a short time.\n"
+"\n"
+"-25% move cost.\n"
+"Lasts 1 turn."
+msgstr ""
+"Bir saldırıyı mükemmel bir şekilde savuşturduğunuzda, kısa bir süre için hızlıca saldırabilirsiniz.\n"
+"\n"
+"Hareket maliyeti -%25.  \n"
+"1 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Iron Heart"
+msgstr "Demir Kalp"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "The Iron Heart discipline is the study of combat.  Nothing more but also nothing less.  Iron Heart students practice endlessly to achieve a complete and absolute mastery of their weapon.  Users of Iron Heart are easily able to disable and dispatch opponents with superior skill and technique.  Only the fool would attempt to fight an Iron Heart student head-on."
+msgstr "Demir Kalp disiplini, savaşın incelenmesidir. Başka bir şey değil ama daha az da değil. Demir Kalp öğrencileri, silahlarının tam ve mutlak ustalığını elde etmek için sonsuz bir şekilde pratik yaparlar. Demir Kalp kullanıcıları, rakiplerini üstün beceri ve teknikle kolayca etkisiz hale getirebilir ve ortadan kaldırabilirler. Sadece aptal biri, bir Demir Kalp öğrencisiyle doğrudan dövüşmeye kalkışır."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You push away your fear and stand tall."
+msgstr "Korkunu bir kenara itiyorsun ve dimdik duruyorsun."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s takes a bold and fearless stance."
+msgstr "%s cesur ve korkusuz bir duruş sergiler."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Panzer Kunst or \"Armor Art\" is a futuristic martial art devised for cyborgs fighting in zero-gravity environments."
+msgstr "Panzer Kunst veya \"Zırh Sanatı\", sıfır yerçekimi ortamlarında savaşan sibernetikler için tasarlanmış geleceğe yönelik bir dövüş sanatıdır."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s adopts a panzer kunst stance."
+msgstr "%s bir panzer kunst duruşu alır."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You adopt a panzer kunst stance."
+msgstr "Bir panzer kunst duruşu alıyorsun."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"\"Shadow Tracking\"\n"
+"As a künstler, you are trained to stay in your target's blind spot.\n"
+"\n"
+"+1 dodge attempt, Dodging skill increased by 15% of Perception."
+msgstr ""
+"\"Gölge Takibi\"  \n"
+"Bir künstler olarak, hedefinizin kör noktasında kalacak şekilde eğitildiniz.  \n"
+"\n"
+"+1 kaçınma denemesi, Kaçınma yeteneği Algı'nın %15'i kadar arttı."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"\"Personal Wisdom\"\n"
+"Through your mastery of Panzer Kunst, you have earned the ability to manipulate deadly plasma into all of your attacks!\n"
+"\n"
+"Electric damage equal to 50% of Perception."
+msgstr ""
+"\"Kişisel Bilgelik\"  \n"
+"Panzer Kunst'taki ustalığınız sayesinde, tüm saldırılarınızda ölümcül plazmayı manipüle etme yeteneğini kazandınız!  \n"
+"\n"
+"Algı'nın %50'sine eşit elektrik hasarı."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"\"Armor Penetration\"\n"
+"By attuning to the rhythm of your opponent, you can strike where their guard is the weakest.\n"
+"\n"
+"+1 accuracy, armor penetration increased by 50% of Perception.\n"
+"Lasts 3 turns."
+msgstr ""
+"\"Zırh Delme\"  \n"
+"Rakibinizin ritmine uyum sağlayarak, savunmalarının en zayıf olduğu yerden vurabilirsiniz.  \n"
+"\n"
+"+1 hassasiyet, zırh delme %50 oranında Algı ile artırıldı.  \n"
+"3 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Pokken or \"Pocket Fist\" is a strange martial art developed from the famous Pokémon video game series.  Somehow, a group of dedicated fans managed to combine the moves used by various Pokémon with multiple existing martial arts such as boxing and karate.  Amazingly, it actually works.  Some might even say it's a super effective way to fight."
+msgstr "Pokken veya \"Cep Yumruğu\", ünlü Pokémon video oyunu serisinden geliştirilmiş garip bir dövüş sanatıdır. Bir şekilde, tutkulu bir hayran grubu, çeşitli Pokémon'ların kullandığı hareketleri boks ve karate gibi mevcut dövüş sanatlarıyla birleştirmeyi başardı. Şaşırtıcı bir şekilde, bu gerçekten işe yarıyor. Bazıları bunun dövüşmek için süper etkili bir yol olduğunu bile söyleyebilir."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s is about to challenge someone to a battle."
+msgstr "%s birine savaş açmak üzere."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You get ready to battle."
+msgstr "Savaşa hazırlanıyorsun."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Boosts your defense after you get hit.\n"
+"\n"
+"Bash, cut, and stab armor increased by 50% of Strength.\n"
+"Lasts 3 turns."
+msgstr ""
+"Saldırıya uğradıktan sonra savunmanızı artırır.\n"
+"\n"
+"Saldırı, kesme ve delme zırhı Güç'ün %50'si kadar arttı.  \n"
+"3 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Powers up your techniques after you score a critical hit.\n"
+"\n"
+"+50% damage.\n"
+"Lasts 1 turn."
+msgstr ""
+"Kritik vuruş yaptığınızda tekniklerinizi güçlendirir.\n"
+"\n"
+"+%50 hasar.\n"
+"1 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Boosts your damage after defeating an opponent.\n"
+"\n"
+"+50% damage.\n"
+"Lasts 3 turns."
+msgstr ""
+"Bir rakibi yendikten sonra hasarınızı artırır.\n"
+"\n"
+"+%50 hasar.  \n"
+"3 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Setting Sun"
+msgstr "Açılan Güneş"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "The Setting Sun discipline teaches its initiates to turn their opponents' advantages into disadvantages.  Students of this discipline are able to able to fool their opponents and then turn their strength against them with a powerful throw."
+msgstr "Setting Sun disiplini, öğrencilerine rakiplerinin avantajlarını dezavantajlara dönüştürmeyi öğretir. Bu disiplinden öğrenciler, rakiplerini kandırma yeteneğine sahip olup, ardından güçlü bir atışla güçlerini onlara karşı kullanabilirler."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You shift your weight and prepare to defend yourself."
+msgstr "Ağırlığını kaydırır ve kendini savunmaya hazırlanırsın."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s shifts their weight and assumes a new stance."
+msgstr "%s ağırlığını kaydırır ve yeni bir duruş alır."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You ready yourself for your opponent attack while preparing to send them flying!\n"
+"\n"
+"Dodging skill increased by 20% of Intelligence.\n"
+"Enables \"Mighty Throw\" and \"Ballista Throw\" techniques.\n"
+"Lasts 2 turns."
+msgstr ""
+"Rakip saldırısına hazırlanırken onları havaya fırlatmak için kendini hazırla!\n"
+"\n"
+"Sıyrılma yeteneği Zeka'nın %20'si kadar arttı.\n"
+"\"Mighty Throw\" ve \"Ballista Throw\" tekniklerini etkinleştirir.\n"
+"2 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"By faking an opening, you able to throw your opponent off balance and act quicker for a short time.\n"
+"\n"
+"+20 speed.\n"
+"Lasts 1 turn."
+msgstr ""
+"Bir açılışı taklit ederek, rakibinizi dengesiz hale getirebilir ve kısa bir süreliğine daha hızlı hareket edebilirsiniz.\n"
+"\n"
+"+20 hız.\n"
+"1 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You moved in such a deceptive way that you have turned your opponent's attack against them.\n"
+"\n"
+"+20% damage.\n"
+"Lasts 2 turns."
+msgstr ""
+"Rakibinizin saldırısını kendi aleyhinize çevirecek kadar aldatıcı bir şekilde hareket ettiniz.\n"
+"\n"
+"+%20 hasar.\n"
+"2 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Shii-Cho, \"The way of the Sarlacc\" was the first form lightsaber combat developed by the Jedi during their transition from metal weaponry to lightsabers.  Shii-Cho is regarded as a training form that all Jedi learn to understand the basics of armed combat.  Shii-Cho excels at fighting against groups but lacks the offensive power of the other lightsaber forms."
+msgstr "Shii-Cho, \"Sarlacc'ın yolu\" Jedi'lerin metal silahlardan ışın kılıçlarına geçişleri sırasında geliştirdikleri ilk ışın kılıcı dövüş biçimiydi. Shii-Cho, tüm Jedi'lerin silahlı çatışmanın temellerini anlamak için öğrendiği bir eğitim biçimi olarak kabul edilir. Shii-Cho, gruplara karşı savaşmada mükemmeldir ancak diğer ışın kılıcı biçimlerinin saldırı gücünden yoksundur."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You place one foot back and hold your weapon vertically on your dominant side."
+msgstr "Bir ayağınızı geri alır ve silahınızı baskın tarafınızda dik tutarsınız."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s places one foot back and hold their weapon vertically."
+msgstr "%s bir ayağını geri alır ve silahını dik tutar."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You are a determined warrior.  Your inner calm aids you in landing your strikes and protecting yourself.\n"
+"\n"
+"Blocked damage reduced by 100% of Strength, +1 accuracy."
+msgstr ""
+"Kararlı bir savaşçısın. İçsel huzurun, saldırılarını isabet ettirmene ve kendini korumana yardımcı oluyor.\n"
+"\n"
+"Engellenen hasar, Gücün %100 oranında azaltıldı, +1 isabet."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your training in Shii-Cho teaches you how to combat multiple opponents.\n"
+"\n"
+"+1 block attempt, +1 blocking effectiveness."
+msgstr ""
+"Shii-Cho'daki eğitiminiz, birden fazla rakiple nasıl savaşacağınızı öğretir.\n"
+"\n"
+"+1 blok denemesi, +1 bloklama etkinliği."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Further training in Shii-Cho improves your ability to combat multiple opponents.\n"
+"\n"
+"+1 block attempt, +1 blocking effectiveness."
+msgstr ""
+"Shii-Cho'da daha fazla eğitim, birden fazla rakiple mücadele etme yeteneğinizi geliştirir.\n"
+"\n"
+"+1 blok denemesi, +1 bloklama etkinliği."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"As a master of Shii-Cho, your ability to fight against groups is second to none.\n"
+"\n"
+"+1 block attempt, +1 blocking effectiveness."
+msgstr ""
+"Shii-Cho ustası olarak, gruplara karşı savaşma yeteneğiniz eşsizdir.\n"
+"\n"
+"+1 blok denemesi, +1 bloklama etkinliği."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You are able to deflect an attack and counter in the same motion.\n"
+"\n"
+"-25% move cost.\n"
+"Lasts 1 turn."
+msgstr ""
+"Bir saldırıyı savuşturup aynı hareketle karşılık verebilirsiniz.\n"
+"\n"
+"- %25 hareket maliyeti.\n"
+"1 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Stone Dragon"
+msgstr "Taş Ejderha"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Strength, endurance, and patience are the cornerstones of the Stone Dragon discipline.  Stone Dragon students are taught to end battles with a single, powerful blow.  By standing still for a moment, the user can fortify themselves with the power of stone."
+msgstr "Güç, dayanıklılık ve sabır, Taş Ejderha disiplininin temel taşlarıdır. Taş Ejderha öğrencilerine savaşları tek bir güçlü darbe ile sonlandırmaları öğretilir. Kullanıcı bir an için hareketsiz durarak kendisini taşın gücüyle güçlendirebilir."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You dig your heels into the ground and steady yourself."
+msgstr "Topuklarını yere saplayarak kendini dengeliyorsun."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s digs their heels into the ground."
+msgstr "%s topuklarını yere saplar."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You maintain a steady stance that improves your combat prowess.  However, moving too much will break your stance.\n"
+"\n"
+"+10% damage, +2 bash, cut, and stab armor."
+msgstr ""
+"Savaş yeteneklerinizi artıran sağlam bir duruş sergiliyorsunuz. Ancak, fazla hareket etmek duruşunuzu bozacaktır.\n"
+"\n"
+"+%10 hasar, +2 darbe, kesme ve saplama zırhı."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Moving too much will negate the effects of Surefoot Stance.  Stay still to avoid shattering your stance!\n"
+"\n"
+"Enables \"Shattered Stone\" buff.\n"
+"Lasts 1 turn."
+msgstr ""
+"Aşırı hareket etmek Surefoot Stance etkilerini geçersiz kılacaktır. Duruşunuzu bozmamak için hareketsiz kalın!\n"
+"\n"
+"\"Shattered Stone\" buff'ını etkinleştirir.  \n"
+"1 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You are unable to maintain your Surefoot Stance and must stop moving for a short time to regain its benefits.\n"
+"\n"
+"-10% damage, -2 bash, cut, and stab armor.\n"
+"Lasts 1 turn."
+msgstr ""
+"Surefoot Duruşunuzu koruyamazsınız ve faydalarını yeniden kazanmak için kısa bir süre hareket etmeyi durdurmalısınız.\n"
+"\n"
+"-10% hasar, -2 darbe, kesme ve saplama zırhı.  \n"
+"1 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Each attack against your opponents slowly steels your defenses.\n"
+"\n"
+"+1 bash, cut, and stab armor.\n"
+"Lasts 3 turns.  Stacks 5 times."
+msgstr ""
+"Her saldırı, rakiplerinize karşı savunmanızı yavaşça güçlendirir.\n"
+"\n"
+"+1 darbe, kesme ve saplama zırhı.  \n"
+"3 tur sürer. 5 kez birikir."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"With a powerful strike, you further fortify yourself again counterattacks!\n"
+"\n"
+"+5 bash, cut, and stab armor.\n"
+"Lasts 1 turn."
+msgstr ""
+"Güçlü bir darbe ile, karşı saldırılara karşı kendinizi daha da güçlendiriyorsunuz!\n"
+"\n"
+"+5 darbe, kesme ve saplama zırhı.  \n"
+"1 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "The Tiger Claw discipline embraces the fury and power of a wild beast.  Attacks from a Tiger Claw student are vicious and very few can stand against the might of a frenzied animal."
+msgstr "Tiger Claw disiplini, vahşi bir canavarın öfkesini ve gücünü kucaklar. Tiger Claw öğrencisinden gelen saldırılar acımasızdır ve çok az kişi deli bir hayvanın gücüne karşı durabilir."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You emit a low growl as you prepare for battle."
+msgstr "Savaş için hazırlanırken düşük bir hırıltı çıkarıyorsun."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s hunkers down like a wild animal."
+msgstr "%s vahşi bir hayvan gibi çömelir."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Always strike with full force.  Never hold back anything unless you want to die.\n"
+"\n"
+"+5% critical hit chance."
+msgstr ""
+"Her zaman tam güçle vur. Ölmek istemiyorsan asla geri durma.\n"
+"\n"
+"+%5 kritik vurma şansı."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You recklessly throw yourself into battle to overpower your prey.  Strike first and strike hard.\n"
+"\n"
+"+2 accuracy, +10% damage.\n"
+"Lasts 1 turn."
+msgstr ""
+"Avınızı alt etmek için dikkatsizce savaşa atılıyorsunuz. Önce vurun ve sert vurun.\n"
+"\n"
+"+2 isabet, +%10 hasar.  \n"
+"1 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"A cornered animal is a terrifying and dangerous creature.  You are no different.\n"
+"\n"
+"-20% move cost.\n"
+"Lasts 1 turn."
+msgstr ""
+"Köşeye sıkışmış bir hayvan korkutucu ve tehlikeli bir yaratıktır. Sen de farklı değilsin.\n"
+"\n"
+"- %20 hareket maliyeti.\n"
+"1 tur sürer."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"The scent of blood is near.  You want more.  NOW!\n"
+"\n"
+"+1 accuracy, +15% damage.\n"
+"Lasts 1 turn.  Stacks 2 times."
+msgstr ""
+"Kan kokusu yakın. Daha fazlasını istiyorsun. ŞİMDİ!\n"
+"\n"
+"+1 isabet, +%15 hasar.  \n"
+"1 tur sürer. 2 kez birikir."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You have started culling the herd.  It should be easier remove the rest now.\n"
+"\n"
+"+30 speed.\n"
+"Lasts 2 turns.  Stacks 2 times."
+msgstr ""
+"Sürüden ayıklamaya başladınız. Geri kalanları çıkarmak şimdi daha kolay olmalı.\n"
+"\n"
+"+30 hız.\n"
+"2 tur sürer. 2 kez birikir."
 
 #: data/mods/MMA/mod.lua
 msgid "Mythical Martial Arts"
@@ -5388,6 +6062,26 @@ msgstr "glyptotherium kabuğu"
 #: data/mods/Megafauna/items/animal_products.data.lua
 msgid "A huge shell laboriously carved from a glyptotherium."
 msgstr "Glyptotherium'dan zahmetle oyulmuş büyük bir kabuk."
+
+#: data/mods/Megafauna/items/tool/shelters.data.lua
+msgid "mammoth shelter kit"
+msgid_plural "mammoth shelter kits"
+msgstr[0] "mamut barınak kiti"
+msgstr[1] "mamut barınak kitleri"
+
+#: data/mods/Megafauna/items/tool/shelters.data.lua
+msgid "This is a small shelter, made of large bones, mammoth tusks, and skins.  Use it to place."
+msgstr "Bu, büyük kemikler, mamont dişleri ve derilerden yapılmış küçük bir sığınaktır.  Yerleştirmek için kullanın."
+
+#: data/mods/Megafauna/items/tool/shelters.data.lua
+msgid "large mammoth shelter kit"
+msgid_plural "large mammoth shelter kits"
+msgstr[0] "büyük mamut barınak kiti"
+msgstr[1] "büyük mamut barınak kitleri"
+
+#: data/mods/Megafauna/items/tool/shelters.data.lua
+msgid "This is a big shelter, made of large bones, mammoth tusks, and skins.  Use it to place."
+msgstr "Bu, büyük kemikler, mamont dişleri ve derilerden yapılmış büyük bir sığınaktır.  Yerleştirmek için kullanın."
 
 #: data/mods/Megafauna/mf_weakpoint_sets.data.lua
 #, lua-format
@@ -5981,6 +6675,16 @@ msgstr "Şeker Akrabası"
 msgid "How sweet!"
 msgstr "Ne kadar tatlı!"
 
+#: data/mods/My_Sweet_Cataclysm/mutation_categories.lua
+msgctxt "memorial_female"
+msgid "Crystallized."
+msgstr "Kristalleşmiş."
+
+#: data/mods/My_Sweet_Cataclysm/mutation_categories.lua
+msgctxt "memorial_male"
+msgid "Crystallized."
+msgstr "Kristalleşmiş."
+
 #: data/mods/My_Sweet_Cataclysm/snippets.lua
 msgid "A flyer for some kind of candy.  It shows a picture of a gleaming human made of smooth candy looking at you in terror.  \"SugarKin the first life-size human candy!  Are you a real monster?  Will you be able to devour it all?\""
 msgstr "Bir tür şeker için bir broşür.  Korkuyla sana bakan pürüzsüz şekerden yapılmış parlayan bir insanın resmini gösteriyor.  \"SugarKin, ilk gerçek boyutlu insan şekeri!  Gerçek bir canavar mısın?  Hepsini yiyebilecek misin?\""
@@ -6559,6 +7263,30 @@ msgstr "Bir derin varlığın ölü bedeni. Alnında büyük bir mermi girişi y
 #: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
 msgid "The upper half of a dead deep one body, as if torn apart with enormous force.  Some organs are hanging out."
 msgstr "Devasa bir güçle parçalanmış gibi görünen bir derin varlığın ölü bedeninin üst yarısı. Bazı organlar dışarı sarkıyor."
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one shot several times in the back with a low-caliber weapon."
+msgstr "Sırtından düşük kalibreli bir silahla birkaç kez vurulmuş bir derin varlığın cesedi."
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "A deep one corpse gored by arms fire chest to thighs, leaving the face eerily and fishily pristine."
+msgstr "Göğsünden uyluklarına kadar mermiyle delik deşik olmuş bir derin varlık cesedi, yüzü ürkütücü ve balıksı bir şekilde temiz kalmış."
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one.  It appears to have been shot in the forehead at a very close range leaving you a good view of its brain matter."
+msgstr "Bir derin varlığın cesedi. Çok yakın mesafeden alnına vurulmuş gibi görünüyor, beyin maddesini iyi bir şekilde görebiliyorsunuz."
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one, its legs and arms covered in blood.  It appears to have been shot in the thigh."
+msgstr "Bir derin varlığın cesedi, bacakları ve kolları kanla kaplı. Uyluğuna vurulmuş gibi görünüyor."
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one who appears to have been shot to death.  Its right arm is only barely still attached to his shoulder."
+msgstr "Öldürülmüş gibi görünen bir derin varlığın cesedi. Sağ kolu neredeyse omzuna bağlı kalmış."
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one unblemished but for the bloody hole atop its head, its bald scalp intermixed now with brain, viscera and shotgun pellets."
+msgstr "Başının üstündeki kanlı delik dışında lekesiz bir derin varlık cesedi, kel kafası artık beyin, iç organlar ve pompalı tüfek mermileriyle karışmış."
 
 #: data/mods/Mythos-Creatures/mod.lua
 msgid "Mythos Mod - Mythos Creatures Only"
@@ -7347,10 +8075,6 @@ msgid "gardening store"
 msgstr "bahçecilik dükkanı"
 
 #: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
-msgid "underground"
-msgstr "yer altı"
-
-#: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
 msgid "sewer?"
 msgstr "kanalizasyon?"
 
@@ -7933,6 +8657,35 @@ msgstr "Mistik Atış"
 msgid "Insight empowers your ranged attacks with bows and crossbows."
 msgstr "İçgörü, oklar ve çapraz oklarla yaptığınız menzilli saldırıları güçlendirir."
 
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Fighting Style"
+msgstr "Dövüş Tarzı"
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Fight in accordance with your training or lack thereof."
+msgstr "Eğitiminize veya eksikliğine göre savaşın."
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+#, lua-format
+msgid "%s remembers their training."
+msgstr "%s eğitimini hatırlıyor."
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "You focus on your training."
+msgstr "Eğitiminize odaklanıyorsunuz."
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Strike with the momentum of your previous movement."
+msgstr "Önceki hareketinin ivmesiyle vur."
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "The rhythm of combat is in your favor."
+msgstr "Savaşın ritmi senin lehine."
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Successful blocking has left you in a favorable position."
+msgstr "Başarılı bir bloklama, sizi avantajlı bir konuma getirdi."
+
 #: data/mods/Perk_melee/menu.data.lua
 msgid ""
 "Level <u_val:ma_current_level>.\n"
@@ -7974,12 +8727,20 @@ msgid "Learn [<trait_name:MELEE_PERK_COMBAT_TEMPO_2>]"
 msgstr "Öğren [<trait_name:MELEE_PERK_COMBAT_TEMPO_2>]"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Combat Tempo I"
+msgstr "Savaş Tempo I gerektirir"
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_TEMPO_SHIFT>]"
 msgstr "Öğren [<trait_name:MELEE_PERK_TEMPO_SHIFT>]"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_TEMPO_ASSAULT>]"
 msgstr "Öğren [<trait_name:MELEE_PERK_TEMPO_ASSAULT>]"
+
+#: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Combat Tempo I and Perfect Tempo"
+msgstr "Savaş Tempo I ve Mükemmel Tempo gerektirir"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_TEMPO_ZONING>]"
@@ -8014,12 +8775,20 @@ msgid "Learn [<trait_name:MELEE_PERK_MOMENTUM_2>]"
 msgstr "Öğren [<trait_name:MELEE_PERK_MOMENTUM_2>]"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Momentum I"
+msgstr "Momentum I gerektirir"
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_MOMENTUM_DUELIST>]"
 msgstr "Öğren [<trait_name:MELEE_PERK_MOMENTUM_DUELIST>]"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_MOMENTUM_BULLET_DODGE>]"
 msgstr "Öğren [<trait_name:MELEE_PERK_MOMENTUM_BULLET_DODGE>]"
+
+#: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Momentum I and Spry Footwork"
+msgstr "Momentum I ve Çevik Ayak Hareketi gerektirir"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_COILING_STRIKE>]"
@@ -8046,6 +8815,10 @@ msgid "Learn [<trait_name:MELEE_PERK_INSIGHT_INFINITE>]"
 msgstr "Öğren [<trait_name:MELEE_PERK_INSIGHT_INFINITE>]"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Insight I"
+msgstr "Insight I gerektirir"
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_TWILIGHT_FORM>]"
 msgstr "Öğren [<trait_name:MELEE_PERK_TWILIGHT_FORM>]"
 
@@ -8062,6 +8835,10 @@ msgid "Learn [<trait_name:MELEE_PERK_MYSTIC_SHOT_2>]"
 msgstr "Öğren [<trait_name:MELEE_PERK_MYSTIC_SHOT_2>]"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Insight I and Mystic Shot I"
+msgstr "Insight I ve Mystic Shot I gerektirir"
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_SIXTH_SENSE>]"
 msgstr "Öğren [<trait_name:MELEE_PERK_SIXTH_SENSE>]"
 
@@ -8070,12 +8847,20 @@ msgid "Learn [<trait_name:MELEE_PERK_BLIND_CALCULUS>]"
 msgstr "[<trait_name:MELEE_PERK_BLIND_CALCULUS>] öğren"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Insight I and Sixth Sense"
+msgstr "İçgörü I ve Altıncı His gerektirir"
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_POISE>]"
 msgstr "[<trait_name:MELEE_PERK_POISE>] öğren"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_SHRUG_OFF>]"
 msgstr "[<trait_name:MELEE_PERK_SHRUG_OFF>] öğren"
+
+#: data/mods/Perk_melee/menu.data.lua
+msgid "Requires defensive stance"
+msgstr "Savunma duruşu gerektirir"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_POISE_RECKLESS>]"
@@ -8152,6 +8937,10 @@ msgstr "Öğren [<trait_name:MELEE_PERK_EXECUTION>]"
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_BRUTALITY>]"
 msgstr "Öğren [<trait_name:MELEE_PERK_BRUTALITY>]"
+
+#: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Execution"
+msgstr "Yürütme Gerektirir"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid ""
@@ -10631,6 +11420,10 @@ msgid_plural "calculator watches"
 msgstr[0] "hesap makinesi saat"
 msgstr[1] "hesap makinesi saatleri"
 
+#: data/mods/classic_zombies/items/jewelry.data.lua
+msgid "A watch with a built-in calculator, for when you need to determine exactly how many zombies are in that horde."
+msgstr "İçinde hesap makinesi bulunan bir saat, o kalabalıkta tam olarak kaç zombi olduğunu belirlemeniz gerektiğinde."
+
 #: data/mods/classic_zombies/items/tools.data.lua
 msgid "portable cassette player (off)"
 msgid_plural "portable cassette players (off)"
@@ -10654,6 +11447,10 @@ msgstr "Bu kaset çalar açıldı ve harika melodiler çalıyor, yanınızda ike
 #: data/mods/classic_zombies/items/tools.data.lua
 msgid "The cassette player turns off."
 msgstr "Kaset çalar kapanıyor."
+
+#: data/mods/classic_zombies/logic/items.lua
+msgid "Use the calculator"
+msgstr "Hesap makinesini kullan"
 
 #: data/mods/classic_zombies/mod.lua
 msgid "Dark Days of the Dead"
@@ -11451,6 +12248,10 @@ msgstr "toz bulutu"
 #: data/mods/desert_region/weather/fd_dust.data.lua
 msgid "wall of dust"
 msgstr "toz duvarı"
+
+#: data/mods/desert_region/weather/weather_eoc.data.lua
+msgid "Causes dust storms."
+msgstr "Toz fırtınalarına sebep olur."
 
 #: data/mods/desert_region/weather_types.lua
 msgid "Early Dust Storm"
@@ -12812,38 +13613,6 @@ msgstr "Gölgelik Bodrum"
 #: data/mods/railroads/mod.lua
 msgid "Railroads"
 msgstr "Demiryolları"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad"
-msgstr "demiryolu"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad bridge"
-msgstr "demiryolu köprüsü"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad bridge (overpass)"
-msgstr "demiryolu köprüsü (üst geçit)"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad bridgehead (ground)"
-msgstr "demiryolu köprü başlığı (zemin)"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad bridgehead (ramp)"
-msgstr "demiryolu köprü başlığı (rampa)"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad level crossing"
-msgstr "demiryolu seviyeli geçiş"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad station"
-msgstr "demiryolu istasyonu"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad station parking lot"
-msgstr "demiryolu istasyonu otoparkı"
 
 #: data/mods/rural_biome/mod.lua
 msgid "Rural-Only Mapgen"

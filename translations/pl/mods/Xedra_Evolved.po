@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:38\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:24\n"
 "Last-Translator: None\n"
 "Language-Team: Polish\n"
 "Language: pl\n"
@@ -77,6 +77,7 @@ msgstr "Splot koagulantu"
 
 #: data/mods/Magiclysm/Spells/classless.data.lua
 #: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+#: data/mods/Xedra_Evolved/spells/classless_spells.data.lua
 msgid "Gives you the power to see in the dark."
 msgstr "Daje ci moc widzenia w ciemności."
 
@@ -99,6 +100,7 @@ msgstr "energia many"
 
 #: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
 #: data/mods/Xedra_Evolved/mutations/paraclesians/paraclesian_mutation_spells.data.lua
+#: data/mods/Xedra_Evolved/mutations/paraclesians/salamander_mutation_spells.data.lua
 msgid "Creates a magical light."
 msgstr "Tworzy magiczne światło."
 
@@ -191,6 +193,11 @@ msgstr "magiczne światło"
 #: data/mods/Xedra_Evolved/mutations/paraclesians/sylph_mutations.data.lua
 msgid "Eagle's Sight"
 msgstr "Wzrok orła"
+
+#: data/mods/Magiclysm/mod_interactions/bombastic_perks/perkmenu.data.lua
+#: data/mods/Xedra_Evolved/mod_interactions/bombastic_perks/perks/perk_menu.data.lua
+msgid "No requirements"
+msgstr "Brak wymagań"
 
 #: data/mods/Magiclysm/monsters/monsters.data.lua
 #: data/mods/Xedra_Evolved/monsters/elementals.data.lua
@@ -329,10 +336,6 @@ msgstr "9 x 21 mm"
 #: data/mods/Xedra_Evolved/ammunition_types.lua
 msgid "throwing knives"
 msgstr "noża do rzucania"
-
-#: data/mods/Xedra_Evolved/book_of_lies.lua
-msgid "Your sight darkens as the visions overtake you!"
-msgstr "Twój wzrok ciemnieje, gdy ogarniają cię wizje!"
 
 #: data/mods/Xedra_Evolved/damage_types.lua
 msgid "cold iron cut"
@@ -647,6 +650,16 @@ msgstr "Przyszłość"
 #: data/mods/Xedra_Evolved/dream_magic_class.lua
 msgid "It doesn't matter…"
 msgstr "To bez znaczenia..."
+
+#: data/mods/Xedra_Evolved/effects/core/general_consumables.lua
+msgctxt "memorial_female"
+msgid "Caught blood spiders."
+msgstr "Złapała pająki krwi."
+
+#: data/mods/Xedra_Evolved/effects/core/general_consumables.lua
+msgctxt "memorial_male"
+msgid "Caught blood spiders."
+msgstr "Złapał pająki krwi."
 
 #: data/mods/Xedra_Evolved/effects/core/general_consumables.lua
 msgid "Blood Spiders"
@@ -1411,28 +1424,52 @@ msgstr[3] "krakersa czystości"
 
 #: data/mods/Xedra_Evolved/items/tools.data.lua
 #: data/mods/Xedra_Evolved/mod_interactions/magiclysm/tools.data.lua
+#: data/mods/innawood/items/tool_tailoring.data.lua
 msgid "This is a high quality kit consisting of a variety of needles, some wooden spools for thread, some small scissors, and an awl.  Use a tailor's kit to customize your clothing and armor.  This uses your tailoring skill."
 msgstr "Jest to wysokiej jakości zestaw składający się z różnych igieł, kilku drewnianych szpulek na nici, małych nożyczek i szydła. Użyj zestawu krawieckiego, aby dostosować swoje ubrania i zbroje. Wykorzystuje to twoją umiejętność krawiectwa."
-
-#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
-msgid "longbow"
-msgstr "długi łuk"
-
-#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
-msgid "short bow"
-msgstr "krótki łuk"
-
-#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
-msgid "survival bow"
-msgstr "łuk surwiwalowy"
-
-#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
-msgid "wooden greatbow"
-msgstr "drewniany wielki łuk"
 
 #: data/mods/Xedra_Evolved/items/xedra_gear.data.lua
 msgid "zebra badge"
 msgstr "odznaka zebry"
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_arvore.lua
+#: data/mods/Xedra_Evolved/logic/paraclesians_earth_fire.lua
+msgid "Do nothing"
+msgstr "Nic nie rób"
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_arvore.lua
+#: data/mods/Xedra_Evolved/logic/paraclesians_earth_fire.lua
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Do nothing."
+msgstr "Nic nie rób."
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
+msgid "Bat"
+msgstr "Nietoperz"
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
+msgid "Raven"
+msgstr "Kruk"
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
+msgid "Deer"
+msgstr "Jeleń"
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
+msgid "Cougar"
+msgstr "Puma"
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "Select door or window."
+msgstr "Wybierz drzwi lub okno."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "Select where to appear."
+msgstr "Wybierz gdzie się pojawić."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "The spiders in your veins itch!"
+msgstr "Pająki w twoich żyłach cię swędzą!"
 
 #: data/mods/Xedra_Evolved/lunar_gifts.lua
 msgid "Learn <trait_name:WEREWOLF_SMELL_NEARBY_ENEMIES>"
@@ -2080,10 +2117,6 @@ msgstr "My?"
 msgid "Vampire"
 msgstr "Wampir"
 
-#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
-msgid "Do nothing."
-msgstr "Nic nie rób."
-
 #: data/mods/Xedra_Evolved/player/professions.data.lua
 msgctxt "profession_female"
 msgid "Xedra Response Team Member"
@@ -2163,6 +2196,18 @@ msgstr "„Mój ostatni kolega zrobił się czerwony i przestał się ruszać”
 #: data/mods/Xedra_Evolved/speech.lua
 msgid "\"You're it, I'm gonna catch you!\""
 msgstr "„Berek, złapię cię!”."
+
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
+msgid "Pierce"
+msgstr "Kłute"
+
+#: data/mods/Xedra_Evolved/statistics.lua
+msgid "changeling killed"
+msgid_plural "changelings killed"
+msgstr[0] "zabity zmiennokształtny"
+msgstr[1] "zabite zmiennokształtne"
+msgstr[2] "zabitych zmiennokształtnych"
+msgstr[3] "zabitego zmiennokształtnego"
 
 #: data/mods/Xedra_Evolved/ui/mana_widgets.data.lua
 msgid "Xedra Current/Max Mana"

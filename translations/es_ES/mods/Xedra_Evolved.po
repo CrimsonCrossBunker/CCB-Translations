@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:39\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:25\n"
 "Last-Translator: None\n"
 "Language-Team: Spanish\n"
 "Language: es\n"
@@ -79,11 +79,6 @@ msgstr "¡%1$s intenta morder tu %2$s , pero lo esquivas!"
 msgid "You smash %s with your tail!"
 msgstr "¡Golpeas con la cola a %s!"
 
-#: data/mods/Limb_WIP/limb_changing.lua
-#: data/mods/Xedra_Evolved/lilin_ability.lua
-msgid "Your legs are too tired to perform a jump."
-msgstr "Tus piernas están demasiado cansadas para realizar un salto."
-
 #: data/mods/MMA/mutations.data.lua
 #: data/mods/Xedra_Evolved/mutations/mutations.data.lua
 msgid "Drunken Master"
@@ -113,8 +108,16 @@ msgstr "Tejido coagulante"
 
 #: data/mods/Magiclysm/Spells/classless.data.lua
 #: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+#: data/mods/Xedra_Evolved/spells/classless_spells.data.lua
 msgid "Gives you the power to see in the dark."
 msgstr "Te da el poder de ver en la oscuridad."
+
+#: data/mods/Magiclysm/Spells/druid.data.lua
+#: data/mods/Magiclysm/effects/effects.lua
+#: data/mods/Xedra_Evolved/mutations/paraclesians/arvore_mutation_spells.data.lua
+#: data/mods/Xedra_Evolved/mutations/paraclesians/arvore_mutations.data.lua
+msgid "Traverse the Wilds"
+msgstr "Recorrido Salvaje"
 
 #: data/mods/Magiclysm/Spells/item_only.data.lua
 #: data/mods/Xedra_Evolved/spells/item_spells.data.lua
@@ -131,6 +134,7 @@ msgstr "Escalada de Araña"
 #: data/mods/Magiclysm/effects/effects.lua
 #: data/mods/Xedra_Evolved/effects/core/hedge_changeling.lua
 #: data/mods/Xedra_Evolved/mutations/playable_changeling.data.lua
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
 msgid "Cloak of Fog"
 msgstr "Manto de Niebla"
 
@@ -148,6 +152,7 @@ msgstr "energia de maná"
 
 #: data/mods/Magiclysm/book_items/items/spell_scrolls.lua
 #: data/mods/Xedra_Evolved/mutations/paraclesians/paraclesian_mutation_spells.data.lua
+#: data/mods/Xedra_Evolved/mutations/paraclesians/salamander_mutation_spells.data.lua
 msgid "Creates a magical light."
 msgstr "Crea una luz mágica."
 
@@ -408,11 +413,6 @@ msgstr "La niebla empieza a disiparse."
 msgid "The wind around you dies down."
 msgstr "El viento a tu alrededor amaina."
 
-#: data/mods/Magiclysm/effects/effects.lua
-#: data/mods/Xedra_Evolved/mutations/paraclesians/arvore_mutations.data.lua
-msgid "Traverse the Wilds"
-msgstr "Recorrido Salvaje"
-
 #: data/mods/Magiclysm/effects/shared.lua
 #: data/mods/Xedra_Evolved/effects/core/paraclesians_earth_plant.lua
 #: data/mods/Xedra_Evolved/effects/effects_mod_interact.lua
@@ -564,6 +564,16 @@ msgstr "Los secretos de la tierra viva se te revelan."
 msgid "Eagle's Sight"
 msgstr "Vista de Aguila"
 
+#: data/mods/Magiclysm/migration_and_obsoletion/temporary.data.lua
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Flap your wings and fly upward."
+msgstr "-"
+
+#: data/mods/Magiclysm/mod_interactions/bombastic_perks/perkmenu.data.lua
+#: data/mods/Xedra_Evolved/mod_interactions/bombastic_perks/perks/perk_menu.data.lua
+msgid "No requirements"
+msgstr "Sin requisitos"
+
 #: data/mods/Magiclysm/monsters/monsters.data.lua
 #: data/mods/Xedra_Evolved/monsters/elementals.data.lua
 msgid "A large, brightly colored butterfly with crystalline wings, fluttering incongruously through the air.  This one seems to be patterned with orange runes, and its wings look razor-sharp."
@@ -578,6 +588,10 @@ msgstr "%1$sde su cuerpo brotan llamas y calor por la herida."
 #: data/mods/Xedra_Evolved/enchantments.lua
 msgid "Flames and heat flash out from where you've been hit."
 msgstr "De donde te han dado el golpe brotan llamas y un destello de calor."
+
+#: data/mods/Magiclysm/mutations.lua data/mods/Xedra_Evolved/logic/lilin.lua
+msgid "You let out a piercing cry!"
+msgstr "¡Lanzaste un grito desgarrador!"
 
 #: data/mods/Magiclysm/mutations/mutation_paths/manatouched.data.lua
 #: data/mods/Magiclysm/mutations/mutations.data.lua
@@ -684,6 +698,16 @@ msgstr "Una última cosa: ¡no olvides asignar la tecla «Supernatural Powers» 
 #, lua-format
 msgid "You've already activated the %s, try throwing it instead."
 msgstr "Ya has activado el %s, intenta arrojarlo en su lugar."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/Xedra_Evolved/logic/hedge_magic.lua
+msgid "As you meditate, you feel your spirit slipping free from your body."
+msgstr "Mientras meditas, sientes cómo tu espíritu se libera de tu cuerpo."
+
+#: data/mods/MindOverMatter/logic/psionic_learning_triggers.lua
+#: data/mods/Xedra_Evolved/logic/dreams_bionics.lua
+msgid "You sense <npc_name> trying to enter your mind, but your magic protects you!"
+msgstr "Sientes que <npc_name> ntenta penetrar en tu mente, ¡pero tu magia te protege!"
 
 #: data/mods/MindOverMatter/materials.lua data/mods/Xedra_Evolved/materials.lua
 msgid "rippled"
@@ -1000,10 +1024,6 @@ msgid_plural "copies of Enemy of the World"
 msgstr[0] "Enemigo del Mundo"
 msgstr[1] "copias de Enemigo del Mundo"
 
-#: data/mods/Xedra_Evolved/book_of_lies.lua
-msgid "Your sight darkens as the visions overtake you!"
-msgstr "Tu vista se oscurece mientras las visiones te alcanzan."
-
 #: data/mods/Xedra_Evolved/dialogue/chronomancer_insight_menu.data.lua
 msgid "Level [<spell_name:xedra_chronomancer_time_freeze_target>]"
 msgstr "Nivel [<spell_name:xedra_chronomancer_time_freeze_target>]"
@@ -1012,9 +1032,21 @@ msgstr "Nivel [<spell_name:xedra_chronomancer_time_freeze_target>]"
 msgid "Level [<spell_name:xedra_chronomancer_normalize_time>]"
 msgstr "Nivel [<spell_name:xedra_chronomancer_normalize_time>]"
 
+#: data/mods/Xedra_Evolved/dialogue/vampire.lua
+msgid "The mentor vanishes in a fine mist."
+msgstr "El mentor se desvanece en una fina niebla."
+
+#: data/mods/Xedra_Evolved/dialogue/vampire.lua
+msgid "You learn how to expand your blood gifts and how to change your vampiric weaknesses."
+msgstr "Aprenderás a ampliar tus dones sanguíneos y a modificar tus debilidades vampíricas."
+
 #: data/mods/Xedra_Evolved/dialogue/xedra_generic.lua
 msgid "A loud alarm sounds!"
 msgstr "¡Suena una alarma muy fuerte!"
+
+#: data/mods/Xedra_Evolved/dialogue/xedra_generic.lua
+msgid "The glamour fails to take hold!"
+msgstr "¡El glamour no acaba de cuajar!"
 
 #: data/mods/Xedra_Evolved/dream_magic_artifacts.lua
 msgid "magician's hat"
@@ -1129,6 +1161,26 @@ msgstr "¡La niebla te está quemando!"
 #: data/mods/Xedra_Evolved/effects/core/general_consumables.lua
 msgid "Your wound closes up and covers over instantly."
 msgstr "La herida se cierra y se recubre al instante."
+
+#: data/mods/Xedra_Evolved/effects/core/general_consumables.lua
+msgctxt "memorial_female"
+msgid "Caught blood spiders."
+msgstr "Contrajó arañas de sangre."
+
+#: data/mods/Xedra_Evolved/effects/core/general_consumables.lua
+msgctxt "memorial_male"
+msgid "Caught blood spiders."
+msgstr "Contrajó arañas de sangre."
+
+#: data/mods/Xedra_Evolved/effects/core/general_consumables.lua
+msgctxt "memorial_female"
+msgid "Eradicated the spiders in their blood."
+msgstr "Erradicó las arañas en su sangre."
+
+#: data/mods/Xedra_Evolved/effects/core/general_consumables.lua
+msgctxt "memorial_male"
+msgid "Eradicated the spiders in their blood."
+msgstr "Erradicó las arañas en su sangre."
 
 #: data/mods/Xedra_Evolved/effects/core/general_consumables.lua
 msgid "Blood Spiders"
@@ -1252,6 +1304,7 @@ msgid "Your mind feels normal enough that you could focus on new alchemy ideas o
 msgstr "Tu mente se siente lo suficientemente normal como para que puedas volver a centrarte en nuevas ideas de alquimia."
 
 #: data/mods/Xedra_Evolved/effects/core/general_consumables.lua
+#: data/mods/Xedra_Evolved/spells/classless_spells.data.lua
 msgid "Night Sight"
 msgstr "Vista Nocturna"
 
@@ -1412,6 +1465,7 @@ msgid "Everything seems much quicker."
 msgstr "Todo parece mucho más rápido."
 
 #: data/mods/Xedra_Evolved/effects/core/lilin_chronomancer.lua
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
 msgid "Erosion"
 msgstr "Erosión"
 
@@ -1481,6 +1535,7 @@ msgid "You are walking on the winds."
 msgstr "Estás caminando con el viento."
 
 #: data/mods/Xedra_Evolved/effects/core/paraclesians_flame_sky_sea.lua
+#: data/mods/Xedra_Evolved/mutations/paraclesians/sylph_mutation_spells.data.lua
 #: data/mods/Xedra_Evolved/mutations/paraclesians/sylph_mutations.data.lua
 msgid "Breeze-Cutting Blows"
 msgstr "Golpes cortantes como el viento"
@@ -1494,6 +1549,7 @@ msgid "Your blows no longer split the air itself."
 msgstr "Tus golpes ya no rasgan el aire."
 
 #: data/mods/Xedra_Evolved/effects/core/paraclesians_flame_sky_sea.lua
+#: data/mods/Xedra_Evolved/mutations/paraclesians/sylph_mutation_spells.data.lua
 #: data/mods/Xedra_Evolved/mutations/paraclesians/sylph_mutations.data.lua
 msgid "Hindering Winds"
 msgstr "Vientos contrarios"
@@ -1501,6 +1557,26 @@ msgstr "Vientos contrarios"
 #: data/mods/Xedra_Evolved/effects/core/paraclesians_flame_sky_sea.lua
 msgid "The winds are swirling around you and slowing you down!"
 msgstr "¡Los vientos te rodean y te frenan!"
+
+#: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
+msgctxt "memorial_female"
+msgid "Contracted a bloodborne pathogen out of legend."
+msgstr "Contrajeron un patógeno de transmisión sanguínea fuera de la leyenda."
+
+#: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
+msgctxt "memorial_male"
+msgid "Contracted a bloodborne pathogen out of legend."
+msgstr "Contrajeron un patógeno de transmisión sanguínea fuera de leyenda."
+
+#: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
+msgctxt "memorial_female"
+msgid "Rid themselves of a horrific curse of the blood."
+msgstr "Librada de una horrible maldición de la sangre."
+
+#: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
+msgctxt "memorial_male"
+msgid "Rid themselves of a horrific curse of the blood."
+msgstr "Librado de una horrible maldición de la sangre."
 
 #: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
 msgid "You succumb to your deadly necrotic condition."
@@ -1527,6 +1603,16 @@ msgid "Your skin is pale and your eyes are thoroughly bloodshot."
 msgstr "Tu piel es pálida y sus ojos están completamente inyectados en sangre."
 
 #: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
+msgctxt "memorial_female"
+msgid "Willingly left their humanity behind."
+msgstr "Dejaron voluntariamente su humanidad."
+
+#: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
+msgctxt "memorial_male"
+msgid "Willingly left their humanity behind."
+msgstr "Dejaron voluntariamente su humanidad."
+
+#: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
 msgid "Terminal Porphyria"
 msgstr "Porfiria Terminal"
 
@@ -1537,6 +1623,26 @@ msgstr "Tu piel es mortalmente blanca y se enrojece y se quema cuando se expone 
 #: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
 msgid "You've chosen to embrace this illness and enhance your curse."
 msgstr "Tu piel es mortalmente blanca y se enrojece y se quema cuando se expone al sol."
+
+#: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
+msgctxt "memorial_female"
+msgid "Terrorized the remnants of humanity til there were none left."
+msgstr "Aterrorizó a los restos de la humanidad hasta que no quedó ninguno."
+
+#: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
+msgctxt "memorial_male"
+msgid "Terrorized the remnants of humanity til there were none left."
+msgstr "Aterrorizó a los restos de la humanidad hasta que no quedó ninguno."
+
+#: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
+msgctxt "memorial_female"
+msgid "Found a miracle in a world full of the dead."
+msgstr "Encontró un milagro en un mundo lleno de muertos."
+
+#: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
+msgctxt "memorial_male"
+msgid "Found a miracle in a world full of the dead."
+msgstr "Encontró un milagro en un mundo lleno de muertos."
 
 #: data/mods/Xedra_Evolved/effects/core/vampire_powers.lua
 msgid "Your skin is deathly white, your eyes are solid red except for a huge pupil, the only food you can consume is human blood, and if sunlight hits you that part of your body instantly burns."
@@ -1619,10 +1725,12 @@ msgid "Terrible Strength"
 msgstr "Fuerza Terrible"
 
 #: data/mods/Xedra_Evolved/effects/effects_changeling_seasonal_magic.lua
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
 msgid "You feel refreshed."
 msgstr "Te sientes refrescado."
 
 #: data/mods/Xedra_Evolved/effects/effects_monster_only.lua
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
 msgid "Dream Dagger"
 msgstr "Daga Onírica"
 
@@ -2872,6 +2980,16 @@ msgstr "Una armadura medieval invocada hecha de restos de ensueño. Brilla con l
 msgid "A magical light source that will light up a small area."
 msgstr "Una fuente de luz mágica que iluminará una pequeña área."
 
+#: data/mods/Xedra_Evolved/items/ethereal_items.data.lua
+msgid "Oneiric Hammer"
+msgid_plural "Oneiric Hammers"
+msgstr[0] "Martillo Onírico"
+msgstr[1] "Martillos Oníricos"
+
+#: data/mods/Xedra_Evolved/items/ethereal_items.data.lua
+msgid "The platonic embodiment of a blacksmiths hammer.  This hammer is necessary to forge or repair items made of forged dreamstuff."
+msgstr "La encarnación platónica de un martillo de herrero. Este martillo es necesario para forjar o reparar objetos hechos de material de ensueño forjado."
+
 #: data/mods/Xedra_Evolved/items/gun_magazine.data.lua
 msgid "SR-1 Vektor 18-round magazine"
 msgstr "cargador SR-1 Vektor de 18 cartuchos"
@@ -2930,6 +3048,10 @@ msgstr "sistema de torreta HAMMER dual AA-12"
 msgid "An electrically driven dual AA-12s mounted together to match to a turret."
 msgstr "Son dos AA-12 alimentadas por electricidad y montadas juntas en una torreta."
 
+#: data/mods/Xedra_Evolved/items/hedge_magic_items.data.lua
+msgid "A yarn contraption similar to a cat's cradle that looks like a three dimensional maze.  When placed properly, it can fascinate the changeling blooded."
+msgstr "Un artilugio de hilo similar a la cuna de un gato que parece un laberinto tridimensional. Bien colocado, puede fascinar a los de sangre cambiante."
+
 #: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
 msgid "helmet of creative juices"
 msgid_plural "helmets of creative juices"
@@ -2952,23 +3074,31 @@ msgid_plural "wolf's masks"
 msgstr[0] "máscara de lobo"
 msgstr[1] "máscaras de lobo"
 
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
+msgid "A bulky wristwatch that attaches to your arm.  Using it will revert the last injury that you have suffered.  Also tells the time."
+msgstr "Un reloj de pulsera voluminoso que se sujeta al brazo. Al usarlo, se revertirá la última lesión que hayas sufrido. Además, indica la hora."
+
 #: data/mods/Xedra_Evolved/items/inventor/cbms.data.lua
+#: data/mods/Xedra_Evolved/logic/items_bionics.lua
 msgid "Calorie Etherealization System"
 msgid_plural "Calorie Etherealization Systems"
 msgstr[0] "Sistema de eterealización de caloría"
 msgstr[1] "Sistemas de eterealización de calorías"
 
 #: data/mods/Xedra_Evolved/items/inventor/cbms.data.lua
+#: data/mods/Xedra_Evolved/logic/items_bionics.lua
 msgid "Creative-Electric Converter"
 msgid_plural "Creative-Electric Converters"
 msgstr[0] "Convertidor creativo-eléctrico"
 msgstr[1] "Convertidores creativos-eléctricos"
 
 #: data/mods/Xedra_Evolved/items/inventor/cbms.data.lua
+#: data/mods/Xedra_Evolved/logic/items_bionics.lua
 msgid "Blood is fuel?  More like everything is fuel.  This device drains your very creativity to produce power for your bionics.  It's somehow simultaneously among your best and worst ideas."
 msgstr "¿La sangre es combustible? Más bien todo es combustible. Este dispositivo agota tu propia creatividad para generar energía para tus implantes biónicos. De alguna manera, es a la vez una de tus mejores y peores ideas."
 
 #: data/mods/Xedra_Evolved/items/inventor/cbms.data.lua
+#: data/mods/Xedra_Evolved/logic/items_bionics.lua
 msgid "Probably the most selfish thing you ever made, constantly burning countless pieces of written media for fleeting knowledge.  You might think it is worth the price, but the false knowledge this so-called buddy fills you with will leave little room to learn anything else, coercing you to burn books further and forevermore for a simulacrum of smarts."
 msgstr "Probablemente sea lo más egoísta que hayas hecho jamás: quemar sin cesar innumerables soportes escritos en busca de un conocimiento efímero. Quizá pienses que vale la pena, pero el falso conocimiento con el que te llena este supuesto amigo te dejará poco margen para aprender nada más, obligándote a seguir quemando libros una y otra vez en busca de una mera apariencia de inteligencia."
 
@@ -3206,34 +3336,19 @@ msgid_plural "pairs of glasses"
 msgstr[0] "par de gafas"
 msgstr[1] "pares de gafas"
 
+#: data/mods/Xedra_Evolved/items/spell_learning_items/spell_learning_items_dreamer.data.lua
+msgid "A pair of a common glasses.  They have no lens or glass inside, only casing.  There is a strange engraving of vines, snakes, and foxes covering every surface of the frames.  You think that maybe the engravings are moving when you aren't looking at them."
+msgstr "Un par de gafas comunes. No tienen lentes o cristales dentro, solo el chasis. Tiene un extraño grabado con venas, serpientes y zorros cubriendo la superficie del chasis. Parece como si los grabados se movieran cuando no los miras."
+
 #: data/mods/Xedra_Evolved/items/tools.data.lua
 #: data/mods/Xedra_Evolved/mod_interactions/magiclysm/tools.data.lua
+#: data/mods/innawood/items/tool_tailoring.data.lua
 msgid "This is a high quality kit consisting of a variety of needles, some wooden spools for thread, some small scissors, and an awl.  Use a tailor's kit to customize your clothing and armor.  This uses your tailoring skill."
 msgstr "Un equipo de muy buena calidad que consiste en una variedad de agujas, algunos carretes de plástico para el hilo, tijeras pequeñas y un punzón.  Puedes usar un equipo de sastre para personalizar tu ropa y armadura.  Esto utiliza tu habilidad de confección."
 
 #: data/mods/Xedra_Evolved/items/vegetables.data.lua
 msgid "triffid heart chunk"
 msgstr "trozo de corazón de trífido"
-
-#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
-msgid "longbow"
-msgstr "arco largo"
-
-#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
-msgid "blackwood greatbow"
-msgstr "gran arco de madera negra"
-
-#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
-msgid "short bow"
-msgstr "arco corto"
-
-#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
-msgid "survival bow"
-msgstr "arco de supervivencia"
-
-#: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
-msgid "wooden greatbow"
-msgstr "gran arco de madera"
 
 #: data/mods/Xedra_Evolved/items/xedra_gear.data.lua
 msgid "zebra badge"
@@ -3244,16 +3359,233 @@ msgid "A white piece of plastic with a picture of an agent and a barcode underne
 msgstr "Un trozo de plástico blanco con la imagen de un agente y un código de barras debajo. La falta de otros detalles en insignias como ésta hizo que se las llamara \"Credenciales Cebra\". Podría conceder acceso básico a algunas zonas de Xedra."
 
 #: data/mods/Xedra_Evolved/lilin_ability.lua
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
 msgid "Your wings recede and you land on now-humanoid legs."
 msgstr "Tus alas se retraen y aterrizas sobre unas piernas que ahora tienen forma humana."
+
+#: data/mods/Xedra_Evolved/logic/changeling_courts_autumn_winter.lua
+msgid "You collapse to the ground as your chest ceases its movements."
+msgstr "Te desplomas al suelo mientras tu pecho deja de moverse."
+
+#: data/mods/Xedra_Evolved/logic/changeling_courts_autumn_winter.lua
+msgid "You collapse to the ground, but nothing seems fooled!"
+msgstr "¡Te desplomas en el suelo, pero parece que nada se lo ha tragado!"
+
+#: data/mods/Xedra_Evolved/logic/changeling_courts_autumn_winter.lua
+msgid "The target easily shatters the ice!"
+msgstr "¡El blanco rompe el hielo sin dificultad!"
 
 #: data/mods/Xedra_Evolved/logic/changeling_courts_autumn_winter.lua
 msgid "Select target."
 msgstr "Selecciona el objetivo."
 
+#: data/mods/Xedra_Evolved/logic/changeling_courts_autumn_winter.lua
+msgid "Ice and hail fall from the sky!"
+msgstr "¡Cae hielo y granizo del cielo!"
+
+#: data/mods/Xedra_Evolved/logic/changeling_courts_autumn_winter.lua
+msgid "The Tears of the Cailleach must fall outdoors."
+msgstr "Las lágrimas de la Cailleach caeran al aire libre."
+
+#: data/mods/Xedra_Evolved/logic/changeling_courts_autumn_winter.lua
+msgid "All light dies away."
+msgstr "Toda la luz se desvanece."
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_arvore.lua
+#: data/mods/Xedra_Evolved/logic/paraclesians_earth_fire.lua
+msgid "Do nothing"
+msgstr "No hacer nada"
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_arvore.lua
+#: data/mods/Xedra_Evolved/logic/paraclesians_earth_fire.lua
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "Do nothing."
+msgstr "No hacer nada."
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_arvore.lua
+msgid "Grow Wooden Wall"
+msgstr "Crecer Pared de Madera"
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_arvore.lua
+msgid "Grow a wall of solid wood from the earth, grow or remove bark from a wall, or turn one of your wooden floors into a bark wall."
+msgstr "Brota un muro de madera maciza, crece o extrae corteza de un muro, o convierte uno de tus suelos de madera en un muro de corteza."
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_arvore.lua
+msgid "Grow Wooden Floor"
+msgstr "Crecer Suelo de Madera"
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_arvore.lua
+msgid "Grow a floor of bark from the earth, roof over a bark floor, or turn one of your wooden walls into a bark floor."
+msgstr "Brota un suelo de corteza de la tierra, techa un suelo de corteza o convierte una de tus paredes de madera en un suelo de corteza."
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_arvore.lua
+msgid "Grow Wooden Door"
+msgstr "Crecer Puerta de Madera"
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_arvore.lua
+msgid "Grow a bramble door from a wooden wall or return the wall to solid wood."
+msgstr "Brota una puerta de zarza a partir de una pared de madera o convierte la pared en madera maciza."
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_arvore.lua
+msgid "Grow Leafy Branch"
+msgstr "Crecer Rama Frondosa"
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_arvore.lua
+msgid "Grow a leafy branch.  It won't provide shelter but it helps it feel like home."
+msgstr "Brota una rama frondosa. No le dará cobijo, pero le ayudará a sentirse como en casa."
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
+msgid "Bat"
+msgstr "Murciélago"
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
+msgid "You will be able to assume the form of a bat."
+msgstr "Podrás asumir la forma de un murciélago."
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
+msgid "You will be able to assume the form of a raven."
+msgstr "Podrás asumir la forma de un cuervo."
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
+msgid "You will be able to assume the form of a bear."
+msgstr "Podrás asumir la forma de un oso."
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
+msgid "Deer"
+msgstr "Ciervo"
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
+msgid "You will be able to assume the form of a deer."
+msgstr "Podrás asumir la forma de ciervo."
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
+msgid "You will be able to assume the form of a wolf."
+msgstr "Podrás asumir la forma de lobo."
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
+msgid "Cougar"
+msgstr "Puma"
+
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
+msgid "You will be able to assume the form of a cougar."
+msgstr "Podrás asumir la forma de puma."
+
+#: data/mods/Xedra_Evolved/logic/conditions.lua
+msgid "You are too close to a holy place!  You must flee its proximity immediately or you will die!"
+msgstr "¡Estás demasiado cerca de un lugar sagrado! ¡Debes alejarte de allí inmediatamente o morirás!"
+
+#: data/mods/Xedra_Evolved/logic/conditions.lua
+msgid "You are too close to a vast body of water!  You must flee its proximity immediately or you will die!"
+msgstr "¡Estás demasiado cerca de una gran masa de agua! ¡Debes alejarte de allí inmediatamente o morirás!"
+
+#: data/mods/Xedra_Evolved/logic/conditions.lua
+msgid "You're not a mentor, so you're not supposed to see this.  Please open a GitHub bug report."
+msgstr "No eres mentor, así que no deberías ver esto. Por favor, abre un informe de error en GitHub."
+
+#: data/mods/Xedra_Evolved/logic/dreams_inventors.lua
+msgid "You suddenly realize that your ability to sense the unnatural has expanded to a level beyond those of the normal five senses."
+msgstr "De repente te das cuenta de que tu capacidad para sentir lo antinatural se ha ampliado a un nivel superior al de los cinco sentidos normales."
+
+#: data/mods/Xedra_Evolved/logic/hedge_magic_spells.lua
+msgid "As you wake up from vivid dreams, you realize your subconscious has revealed to you a new secret of alchemy."
+msgstr "Al despertar de sueños vívidos, te das cuenta de que tu subconsciente te ha revelado un nuevo secreto de la alquimia."
+
+#: data/mods/Xedra_Evolved/logic/items_bionics.lua
+msgid "Reverse your last injury."
+msgstr "Recupérate de tu última lesión."
+
+#: data/mods/Xedra_Evolved/logic/labyrinth_world.lua
+msgid "The Anathema vanishes in a fine mist"
+msgstr "El anatema se desvanece en una fina niebla."
+
+#: data/mods/Xedra_Evolved/logic/labyrinth_world.lua
+msgid "…but they will come back."
+msgstr "…pero volverán."
+
 #: data/mods/Xedra_Evolved/logic/lilin.lua
-msgid "You let out a piercing cry!"
-msgstr "¡Lanzaste un grito desgarrador!"
+msgid "You feel a rush of warmth as you absorb the ruach."
+msgstr "Sientes una oleada de calor al absorber el ruach."
+
+#: data/mods/Xedra_Evolved/logic/paraclesians_earth_fire.lua
+msgid "From the fiery depths of your spirit, knowledge of how to turn various other water into strong alcohol fills your mind."
+msgstr "Desde lo más profundo de tu alma, tu mente se llena del conocimiento de cómo convertir otras aguas en alcohol fuerte."
+
+#: data/mods/Xedra_Evolved/logic/vampire_bloodthorne_dhampir.lua
+msgid "You've started feeling a bit better.  Maybe your unique condition has saved you from the zombie bite's inexorable death…this time."
+msgstr "Has empezado a sentirte un poco mejor. Quizás tu condición única te ha salvado de la muerte inexorable de la mordedura de zombi... esta vez."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "Some of your stolen blood is consumed by your body, making it a little less gaunt."
+msgstr "Tu cuerpo absorbe parte de la sangre que te han robado, lo que hace que parezcas un poco menos demacrado."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "You don't have enough blood to heal your wounds."
+msgstr "No tienes suficiente sangre para curarte las heridas."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "You feel a growing craving for blood.  If you do not drink blood soon, the craving will grow unbearable for a short time."
+msgstr "Sientes un deseo cada vez más intenso de beber sangre. Si no bebes sangre pronto, ese deseo se volverá insoportable en poco tiempo."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "The children of the night tell you what features of the map are nearby."
+msgstr "Los niños de la noche te dicen qué lugares del mapa están cerca."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "Without the ability to howl into the wilds of the night, there is no response."
+msgstr "Sin la capacidad de aullar a lo más salvaje de la noche, no hay respuesta."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "Your target is unaffected by your gaze!"
+msgstr "¡Tu objetivo no se ve afectado por tu mirada!"
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "The earth parts beneath you and you sink down into the soil."
+msgstr "El suelo se abre bajo tus pies y te hundes en la tierra."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
+msgid "You feel yourself rising until you stand in the clear air once again."
+msgstr "Sientes cómo vas subiendo hasta que vuelves a encontrarte en el aire puro."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "You must be on diggable soil to sink into it."
+msgstr "Para hundirte en la tierra, esta debe ser blanda."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "You bare your fangs and hiss at your target."
+msgstr "Muestras los colmillos y siseas a tu objetivo."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "You cannot use this power under the sun's rays."
+msgstr "No puedes usar este poder bajo los rayos del sol."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "Select door or window."
+msgstr "Selecciona una puerta o una ventana."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "Select where to appear."
+msgstr "Selecciona dónde quieres que aparezca."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "You must be near a door or window to seep through."
+msgstr "Debes estar cerca de una puerta o ventana para poder colarte."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "The scent of fresh blood fills your nostrils.  There is a human nearby."
+msgstr "El olor a sangre fresca te invade las fosas nasales. Hay un humano cerca."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "You do not smell any nearby human blood."
+msgstr "No percibes ningún olor a sangre humana en las inmediaciones."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "As you are about to die, your body instinctively turns to mist before reappearing nearby with some of its wounds closed."
+msgstr "Cuando estás a punto de morir, tu cuerpo se convierte instintivamente en niebla antes de reaparecer cerca de allí con algunas de tus heridas curadas."
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua
+msgid "The spiders in your veins itch!"
+msgstr "¡Las arañas en tus venas te pican!"
 
 #: data/mods/Xedra_Evolved/lunar_gifts.lua
 msgid "Learn <trait_name:WEREWOLF_SMELL_NEARBY_ENEMIES>"
@@ -3740,6 +4072,22 @@ msgstr "¡El renfield dispara su lanzallamas!"
 msgid "A renfield enhanced with cybernetic modules.  These bloodhunting monstrosities will crash through brick walls in search of their masters' foes.  Someone with enough surgical skills might be able to pull some useful bionics from their corpse.  Bionic claws snikt in and out until it finds a target for its hate."
 msgstr "Un renfield mejorado con módulos cibernéticos. Estas monstruosidades cazadoras de sangre atravesarán paredes de ladrillo en busca de los enemigos de sus amos. Alguien con suficientes habilidades quirúrgicas podría extraer algunos biónicos útiles de su cadáver. Sus garras biónicas entran y salen hasta que encuentran un objetivo para su odio."
 
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "This creature scarcely looks like the human you know they must once have been.  Red eyes lit by a faint inner glow, a pair of protruding fangs, fingers twisted into claws, clothes in tatters, and skin so covered in dirt and blood you have no idea what color it originally was.  They move like a wild animal, occasionally dropping on all fours and raising their head to sniff the air."
+msgstr "Esta criatura apenas se parece al ser humano que sabes que debió ser en otro tiempo. Ojos rojos iluminados por un tenue resplandor interior, un par de colmillos protuberantes, dedos retorcidos en forma de garras, ropa hecha jirones y piel tan cubierta de suciedad y sangre que no tienes ni idea de cuál era su color original. Se mueven como animales salvajes, ocasionalmente se ponen a cuatro patas y levantan la cabeza para olfatear el aire."
+
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "This creature looks more aware than most of the ferals you have seen and in fact you might even suspect them of being normal if it weren't for the dried blood caked around their mouth and down the front of their clothes.  The light glints against what look to be sharp fangs in their mouth.  They move with inhuman speed and fluidity."
+msgstr "Esta criatura parece más consciente que la mayoría de los salvajes que has visto y, de hecho, incluso podrías sospechar que son normales si no fuera por la sangre seca que se les ha secado alrededor de la boca y en la parte delantera de la ropa. La luz se refleja en lo que parecen ser colmillos afilados en su boca. Se mueven con una velocidad y fluidez inhumanas."
+
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "This creature looks more aware than most of the ferals you have seen and in fact you might even suspect them of being normal if it weren't for the dried blood caked around their mouth and down the front of their clothes.  The light glints against what look to be sharp fangs in their mouth.  Their skin has a waxen appearance and their muscles bulge oddly."
+msgstr "Esta criatura parece más consciente que la mayoría de los salvajes que has visto y, de hecho, incluso podrías sospechar que son normales si no fuera por la sangre seca que se les ha secado alrededor de la boca y en la parte delantera de la ropa. La luz se refleja en lo que parecen ser colmillos afilados en su boca. Su piel tiene un aspecto ceroso y sus músculos sobresalen de forma extraña."
+
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "This creature looks more aware than most of the ferals you have seen and in fact you might even suspect them of being normal if it weren't for the dried blood caked around their mouth and down the front of their clothes.  There is a red light in their eyes, and they hunch over almost as though they want to drop to all fours.  When they do open their mouth, every single one of their teeth is a jagged fang."
+msgstr "Esta criatura parece más consciente que la mayoría de los salvajes que has visto y, de hecho, incluso podrías sospechar que son normales si no fuera por la sangre seca que se les ha secado alrededor de la boca y en la parte delantera de la ropa. Hay una luz roja en sus ojos y se encorvan casi como si quisieran ponerse a cuatro patas. Cuando abren la boca, todos y cada uno de sus dientes son colmillos irregulares."
+
 #: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "changeling wanderer"
 msgid_plural "changeling wanderers"
@@ -3793,6 +4141,14 @@ msgstr[1] "Señores de la Marcha"
 #: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "Nearly seven feet tall and whip thin, this warlord of the border realm of the Nether is clothed in silks and silvery tightly woven chainmail.  It glares at you and an ethereal sword manifests in its hand."
 msgstr "De más de dos metros de alto y delgado como un látigo, este señor de la guerra del reino de la frontera del Nether está vestido con una cota de malla ajustada, entretejida de seda y plata. Te mira y se manifiesta una espada etérea en su mano."
+
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
+msgid "An enormous man-like form, wearing rough-spun clothing and almost twice as tall as a human.  It bears a club almost as big as a tree-trunk in one meaty, earth-brown hand."
+msgstr "Una enorme figura con aspecto humano, vestida con ropas toscas y casi el doble de alta que un ser humano. Sostiene un garrote casi tan grande como el tronco de un árbol en una mano carnosa y de color marrón tierra."
+
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
+msgid "An enormous man-like form, over twice as tall as a human and clad in a suit of faintly-shimmering armor that looks like it could stop an anti-tank round.  It carries a warhammer made of the same material that looks like it could destroy a brick wall in a single swing."
+msgstr "Una enorme figura con aspecto humano, más del doble de alta que un ser humano y vestida con una armadura ligeramente brillante que parece capaz de detener un proyectil antitanque. Lleva un martillo de guerra fabricado con el mismo material, que parece capaz de destruir un muro de ladrillos de un solo golpe."
 
 #: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "Shrouded in an obscuring cloak, this fae warrior is crowned with an impressive rack of antlers spreading through rents in its gossamer hood.  Two burning blue eyes are all that is visible of its features.  In one mailed hand, it holds a sword made of wood as black as ebony."
@@ -3903,6 +4259,20 @@ msgstr "Un enorme insecto verde que alcanza la mitad del tamaño de una jirafa. 
 msgid "Drifting lights in the distance, moving slowly, seeming to light the way.  But to what?"
 msgstr "Luces a la deriva en la distancia, moviéndose lentamente, pareciendo iluminar el camino. ¿Pero hacia dónde?"
 
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
+msgid "household brownie"
+msgid_plural "household brownies"
+msgstr[0] "brownie casero"
+msgstr[1] "brownies caseros"
+
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
+msgid "A small humanoid wearing old-fashioned clothing and seemingly covered in thick hair.  It looks at you in shock."
+msgstr "Un pequeño humanoide vestido con ropa antigua y aparentemente cubierto de pelo espeso. Te mira sorprendido."
+
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
+msgid "%1$s looks at you in shock."
+msgstr "%1$s te mira con sorpresa."
+
 #: data/mods/Xedra_Evolved/monsters/cryptids.data.lua
 msgid "Also known as the mongolian death worm, the olgoi-khorkhoi is a massive acid-spewing blood-red worm.  As you see it, you start hoping for the stories you've heard about the deadly poison coating its skin to be nothing but exaggerations."
 msgstr "También conocido como el gusano de la muerte mongol, el olgoi-khorkhoi es un enorme gusano rojo sangre que escupe ácido. Al verlo, empiezas a desear que las historias que has oído sobre el veneno mortal que recubre su piel no sean más que exageraciones."
@@ -3916,6 +4286,22 @@ msgid "Man of the Nineteenth Hour"
 msgid_plural "Man of the Nineteenth Hour"
 msgstr[0] "El Hombre de la Hora Diecinueve"
 msgstr[1] "El Hombre de la Hora Diecinueve"
+
+#: data/mods/Xedra_Evolved/monsters/cryptids.data.lua
+msgid "A tall and lanky old man wearing an old-fashioned winter coat carrying a cane in his hand and a bag over his shoulder.  He absently look at the horizon, as if waiting for something."
+msgstr "Un anciano alto y desgarbado, vestido con un abrigo de invierno anticuado, con un bastón en la mano y una bolsa al hombro. Mira distraídamente al horizonte, como si estuviera esperando algo."
+
+#: data/mods/Xedra_Evolved/monsters/cryptids.data.lua
+msgid "%1$s is blotted by shadows for an instant then reemerges, visibly angrier than before."
+msgstr "%1$s se ve ensombrecido por las sombras por un instante y luego reaparece, visiblemente más enfadado que antes."
+
+#: data/mods/Xedra_Evolved/monsters/cryptids.data.lua
+msgid "A tall and lanky old man wearing an old-fashioned winter coat carrying a cane in his hand and a bag over his shoulder.  As he notices that you are awake he prepares his bag and brandishes his cane, his visage warped by a twisted combination of anger, hunger and disapproval."
+msgstr "Un anciano alto y desgarbado, vestido con un abrigo de invierno anticuado, que lleva un bastón en la mano y una bolsa al hombro. Al darse cuenta de que estás despierto, prepara su bolsa y blande su bastón, con el rostro deformado por una retorcida combinación de ira, hambre y desaprobación."
+
+#: data/mods/Xedra_Evolved/monsters/cryptids.data.lua
+msgid "%1$s is blotted by shadows for an instant then reemerges, visibly calmer than before."
+msgstr "%1$s se ve ensombrecido por las sombras durante un instante y luego reaparece, visiblemente más tranquilo que antes."
 
 #: data/mods/Xedra_Evolved/monsters/dream_wound_monsters.data.lua
 msgid "%1$s's appears to become two dimensional."
@@ -4189,8 +4575,28 @@ msgid "Soil and stone."
 msgstr "Tierra y piedra."
 
 #: data/mods/Xedra_Evolved/mutation_categories.lua
+msgctxt "memorial_female"
+msgid "Returned to the earth."
+msgstr "Regresó a la tierra."
+
+#: data/mods/Xedra_Evolved/mutation_categories.lua
+msgctxt "memorial_male"
+msgid "Returned to the earth."
+msgstr "Regresó a la tierra."
+
+#: data/mods/Xedra_Evolved/mutation_categories.lua
 msgid "Wind and weather."
 msgstr "Viento y tiempo."
+
+#: data/mods/Xedra_Evolved/mutation_categories.lua
+msgctxt "memorial_female"
+msgid "Dissolved into the sea."
+msgstr "Disuelta en el mar."
+
+#: data/mods/Xedra_Evolved/mutation_categories.lua
+msgctxt "memorial_male"
+msgid "Dissolved into the sea."
+msgstr "Disuelto en el mar."
 
 #: data/mods/Xedra_Evolved/mutation_categories.lua
 msgid "Growth in adversity."
@@ -4269,6 +4675,7 @@ msgid "Your exhaust some of the blood in your veins to boost and recover some of
 msgstr "Agotas parte de la sangre de tus venas para aumentar y recuperar parte del vigor gastado."
 
 #: data/mods/Xedra_Evolved/mutations/mutations.data.lua
+#: data/mods/Xedra_Evolved/spells/vampire_spells.data.lua
 msgid "Learn from the Children of the Night"
 msgstr "Aprender de los Niños de la Noche"
 
@@ -4308,9 +4715,25 @@ msgstr "Ya no está limitado a los cinco sentidos comunes a la mayoría de los h
 msgid "Your fingers itch as jagged wood rapidly covers them."
 msgstr "Tus dedos pican mientras la madera dentada los cubre rápidamente."
 
+#: data/mods/Xedra_Evolved/mutations/paraclesians/homullus_mutation_spells.data.lua
+msgid "Fueled by the power charging your leylines, touch a target to restore some of the power in a vehicle or power grid."
+msgstr "Impulsado por la energía que cargan tus líneas de ley, toca un objetivo para restaurar parte de la energía de un vehículo o de la red eléctrica."
+
 #: data/mods/Xedra_Evolved/mutations/paraclesians/homullus_mutations.data.lua
 msgid "Upon gaining this ability the Homullus gains the ability to recharge vehicles or power grids."
 msgstr "Al obtener esta habilidad, el Homullus obtiene la capacidad de recargar vehículos o redes de electricidad."
+
+#: data/mods/Xedra_Evolved/mutations/paraclesians/ierde_mutation_spells.data.lua
+msgid "The earth is crisscrossed with fissures, with layers of rock and veins of metal, and deeper, with flows of molten rock.  The Ierde can flow along those paths, traveling deep within the earth to any point they have previously been to."
+msgstr "La tierra está surcada de fisuras, con capas de roca y vetas de metal, y a mayor profundidad, con flujos de roca fundida. Los Ierde pueden fluir por esos caminos, viajando por las profundidades de la tierra hasta cualquier punto en el que hayan estado anteriormente."
+
+#: data/mods/Xedra_Evolved/mutations/paraclesians/ierde_mutation_spells.data.lua
+msgid "While on living earth or stone, the Ierde may infuse their body with fae iron, slowing their movement and attacks but rendering them much safer from harm."
+msgstr "Cuando se encuentran sobre tierra viva o piedra, los Ierde pueden infundir su cuerpo con hierro de hada, lo que ralentiza sus movimientos y ataques, pero los hace mucho más resistentes."
+
+#: data/mods/Xedra_Evolved/mutations/paraclesians/ierde_mutation_spells.data.lua
+msgid "Commune with the earth, whispering to it to reveal its secrets to you.  This spell will reveal natural features within a large radius around the Ierde.  The spell must be cast while standing on the living earth."
+msgstr "Entras en comunión con la tierra y susúrrale para que te revele sus secretos. Este hechizo revelará características naturales en un amplio radio alrededor del Ierde. El hechizo debe lanzarse estando sobre tierra viva."
 
 #: data/mods/Xedra_Evolved/mutations/paraclesians/ierde_mutations.data.lua
 msgid "Ierde Eyes"
@@ -4352,6 +4775,14 @@ msgstr "Ganas de Charlar"
 msgid "The Dollkin casts this spell to force a conversation with anyone, once.  If they've heard the Dollkin out and decided they wish not to speak again it will not work."
 msgstr "El Dollkin lanza este hechizo para forzar una conversación con cualquier persona, una sola vez. Si la persona ha escuchado al Dollkin y ha decidido que no quiere volver a hablar, el hechizo no funcionará."
 
+#: data/mods/Xedra_Evolved/mutations/paraclesians/sylph_mutation_spells.data.lua
+msgid "Lightning crashes down from the heavens!"
+msgstr "¡Los relámpagos caen desde los cielos!"
+
+#: data/mods/Xedra_Evolved/mutations/paraclesians/undine_mutation_spells.data.lua
+msgid "whoosh!"
+msgstr "¡wow!"
+
 #: data/mods/Xedra_Evolved/mutations/paraclesians/undine_mutations.data.lua
 msgid "Like the babbling brook, the Undine flows over everything in their way.  +4 Dexterity.  However, they must also drink 15% more water."
 msgstr "Como el arroyo parlante, el Undine fluye sobre todo lo que se encuentra en su camino. +4 Destreza. Sin embargo, también debe beber un 15% más de agua."
@@ -4389,6 +4820,7 @@ msgid "Eating that goblin fruit has made you grow to enormous size!"
 msgstr "¡Comer esa fruta duende te ha hecho crecer hasta un tamaño descomunal!"
 
 #: data/mods/Xedra_Evolved/mutations/temporary.data.lua
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
 msgid "Ethereal Wings"
 msgstr "Alas Etéreas"
 
@@ -4401,6 +4833,7 @@ msgid "Ethereal hands appear behind your back, making you looks like an ancient 
 msgstr "Manos etéreas aparecen detrás de tu espalda, haciéndote parecer un dios antiguo."
 
 #: data/mods/Xedra_Evolved/mutations/temporary.data.lua
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
 msgid "Devil's Tail"
 msgstr "Cola del Demonio"
 
@@ -5992,9 +6425,78 @@ msgstr "Te concentras en enviar la sangre en tus venas hacia donde mejor asistan
 msgid "Turning your blood mastery inwards, magically enhancing your flesh.  Rather than strength of healing, it staves off blood loss and purges wounds before they can turn septic, at the cost of increased hunger and thirst."
 msgstr "Convierte tu dominio de la sangre hacia el interior, mejorando mágicamente tu carne. Más que fuerza de curación, detiene la pérdida de sangre y purga las heridas antes de que se vuelvan sépticas, a costa de aumentar el hambre y la sed."
 
-#: data/mods/Xedra_Evolved/paraclesian_abilities.lua
-msgid "Do nothing."
-msgstr "No hacer nada."
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Make The Battery Miracle"
+msgstr "Hacer la Batería Milagro"
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Make a gun that uses energy from almost any type of battery to shoot hot lasers."
+msgstr "Crea una pistola que utilice la energía de casi cualquier tipo de batería para disparar láseres calientes."
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Build a ray gun"
+msgstr "Construir arma de rayo"
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Make a gun that uses energy from batteries to shoot superhot rays of energy."
+msgstr "Crea una pistola que utilice la energía de las pilas para disparar rayos de energía supercalientes."
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Build a death ray"
+msgstr "Construir rayo de la muerte"
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Make The Wolf Sledge"
+msgstr "Fabricar Trineo de Lobos"
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Make The Bio Detonator"
+msgstr "Fabricar Biodetonador"
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "You know how to make a warhead for your humming mortar to fire."
+msgstr "Sabes cómo hacer un explosivo para que tu mortero zumbante dispare."
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Make The Vancian Bill"
+msgstr "Hacer el proyecto de ley Vancian"
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Somehow if you write some symbols on paper and cover it with mana, you can make a tool that allows you to tear a small part of reality.  You found paper dollar bills perfectly fit the required shape.  You find it hilarious that reality accepts US currency."
+msgstr "De alguna manera, si escribes algunos símbolos en papel y lo cubres con maná, puedes crear una herramienta que te permite rasgar una pequeña parte de la realidad. Descubriste que los billetes de dólar de papel se ajustan perfectamente a la forma requerida. Te resulta hilarante que la realidad acepte la moneda estadounidense."
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Helmet of Creative Juices"
+msgstr "Casco de Jugos Creativos"
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Make The Ion Rifle"
+msgstr "Fabricar el Rifle de Iones"
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Minor Spark of Inspiration"
+msgstr "Chispa Menor de Inspiración"
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Enters a manic creation episode in the appropriate workshop space and creates… something."
+msgstr "Ingresa un episodio maníaco de creación en el espacio apropiado del taller y crea… algo."
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Forge Dreamdross"
+msgstr "Forjar Ensueño"
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
+msgid "This ritual pulls a small amount of dreamdross into our world and makes it permanent.  These scraps of dreaming can then be used to make permanent objects."
+msgstr "Este ritual saca una cantidad pequeña de escoria de sueños y lo trae a tu mundo haciéndolo permanente. Estos pedacitos de sueños pueden usarse para hacer objetos permanentes."
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "Consume human blood"
+msgstr "Consumir sangre humana"
+
+#: data/mods/Xedra_Evolved/obsoletion_and_migration/spells.data.lua
+msgid "You consume human blood to keep the thirst at bay."
+msgstr "Consumes sangre humana para mantener controlada tu sed."
 
 #: data/mods/Xedra_Evolved/paraclesian_fae_bans.lua
 msgid "You feel a stabbing pain as your tools dig into the living earth.  Tools made of material torn from the earth by humans.  You should not be using them."
@@ -7414,6 +7916,34 @@ msgstr "\"¡Ven con nosotros si quieres vivir!\""
 msgid "\"Your government no longer exists, we will adopt you.\""
 msgstr "\"Tu gobierno ya no existe, te cuidaremos\"."
 
+#: data/mods/Xedra_Evolved/spells/changeling_seasonal_magic_winter.data.lua
+msgid "You open your eyes to the dark and the cold."
+msgstr "Abres los ojos y te encuentras con la oscuridad y el frío."
+
+#: data/mods/Xedra_Evolved/spells/changeling_seasonal_magic_winter.data.lua
+msgid "Infuse yourself with the cold and the stasis of iron, cutting off your fey powers.  You will no longer to be able to use any glamours, but can touch iron and steel without penalty.  This glamour's duration is <color_green>extended</color> in winter."
+msgstr "Imbúyete del frío y la rigidez del hierro, privándote de tus poderes feéricos. Ya no podrás usar ningún encantamiento, pero podrás tocar el hierro y el acero sin sufrir penalizaciones. La duración de este encantamiento <color_green>se prolonga</color> en invierno."
+
+#: data/mods/Xedra_Evolved/spells/changeling_seasonal_magic_winter.data.lua
+msgid "You feel an dull cold fill your entire body."
+msgstr "Sientes cómo un frío sordo te invade todo el cuerpo."
+
+#: data/mods/Xedra_Evolved/spells/changeling_seasonal_magic_winter.data.lua
+msgid "Tears of the Cailleach"
+msgstr "Las lágrimas de la Cailleach"
+
+#: data/mods/Xedra_Evolved/spells/changeling_seasonal_magic_winter.data.lua
+msgid "Cause a short but furious winter storm in a target location, dropping fist-sized hailstones and ice on your enemies.  The glamour leaves behind a field of ice that makes movement very treacherous.  This ice <color_red>melts immediately</color> in the summer."
+msgstr "Provoca una tormenta invernal breve pero violenta en un lugar determinado, haciendo caer granizo del tamaño de un puño y hielo sobre tus enemigos. El hechizo deja tras de sí un campo de hielo que dificulta enormemente el movimiento. Este hielo <color_red>se derrite al instante </color> en verano."
+
+#: data/mods/Xedra_Evolved/spells/changeling_seasonal_magic_winter.data.lua
+msgid "The Long Dark"
+msgstr "La Larga Oscuridad"
+
+#: data/mods/Xedra_Evolved/spells/changeling_seasonal_magic_winter.data.lua
+msgid "Draw on the power of winter to recreate the polar night, blotting out the sun and plunging the nearby area into darkness.  This glamour's duration is <color_yellow>greatly reduced</color> in summer."
+msgstr "Aprovecha el poder del invierno para recrear la noche polar, ocultando el sol y sumiendo la zona circundante en la oscuridad. La duración de este hechizo se <color_yellow>reduce considerablemente</color> en verano."
+
 #: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
 msgid "Develop New Glamours"
 msgstr "Crear nuevos encantos"
@@ -7461,6 +7991,110 @@ msgstr "Haces un gesto con la mano hacia tu objetivo."
 #: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
 msgid "Set a weapon to burn with the purifying light of Bealtaine's bonfires, illuminating your surroundings and causing the weapon to burn anything it strikes.  It does additional damage to creatures of the Nether.  The glamour will not work without a weapon to affect."
 msgstr "Haz que un arma arda con la luz purificadora de las hogueras de Bealtaine, iluminando tu entorno y haciendo que el arma queme todo lo que golpee. Inflige daño adicional a las criaturas del inframundo El hechizo no funcionará si no hay un arma a la que afectar."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "Summon the hosts of Samhain, the spirits of the victorious dead, to defeat your enemies.  The hosts of Samhain are mighty in battle but cannot abide the light of the sun."
+msgstr "Invoca a las hordas de Samhain, los espíritus de los muertos victoriosos, para derrotar a tus enemigos. Las hordas de Samhain son poderosas en la batalla, pero no soportan la luz del sol."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "As you gesture, shadowy figures appear around your target."
+msgstr "Al hacer el gesto, aparecen figuras sombrías alrededor de tu objetivo."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "With a stern word of command, you can glamour one of the common fae, the redcaps or brownies or pooka or bannermen, into defending you from your enemies."
+msgstr "Con una orden enérgica, puedes hechizar a uno de los duendes comunes —ya sean redcaps, brownies, pookas o bannermen— para que te defienda de tus enemigos."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "You snap out an order to your target."
+msgstr "Le das una orden tajante a tu objetivo."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "With a stern word of command or a whispered entreaty, you can glamour a human into defending you from your enemies."
+msgstr "Con una orden severa o una súplica susurrada, puedes hechizar a un humano para que te defienda de tus enemigos."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "You cast your glamour over your target."
+msgstr "Lanzas tu hechizo de encanto sobre tu objetivo."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "You have learned to speak the secret tongues of birds and beasts and may use it to ask them for aid.  Casting this spell on a mammal or a bird will ally them with you, causing them to defend you against your enemies."
+msgstr "Has aprendido a hablar el lenguaje secreto de las aves y los animales, y puedes utilizarlo para pedirles ayuda. Si lanzas este hechizo sobre un mamífero o un ave, se aliará contigo y te defenderá de tus enemigos."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "You whisper a few words in the language of beasts."
+msgstr "Susurras unas palabras en el lenguaje de las bestias."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "With a wink and a bit of fae glamour, you can enchant a target to defend you for a brief time.  This glamour only <color_yellow>only works</color> on humans."
+msgstr "Con un guiño y un poco de encanto feérico, puedes hechizar a un objetivo para que te defienda durante un breve periodo de tiempo. Este encanto <color_yellow>solo funciona</color> con humanos."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "Make a distant knocking sound, leading others astray."
+msgstr "Haz un ruido de golpes lejanos para despistar a los demás."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "A loud thump resounds."
+msgstr "Se oye un fuerte golpe."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "Enhance yourself or an ally with the athleticism and prowess of the dancers, runners, and hurlers of Lughnasadh.  This increases movement and attack speed, dodging ability, and allows the target to leap to a rooftop from a standing start."
+msgstr "Potencia tus habilidades o las de un aliado con la agilidad y destreza de los bailarines, corredores y lanzadores de Lughnasadh. Esto aumenta la velocidad de movimiento y de ataque, así como la capacidad de esquivar, y permite al objetivo saltar a un tejado desde el suelo sin tomar carrerilla."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "When in danger of being discovered, brownies can slip away in moments.  This glamour allows you to vanish and reappear elsewhere in the house.  It cannot be used outdoors."
+msgstr "Cuando corren el riesgo de ser descubiertos, los brownies pueden desaparecer en un santiamén. Este hechizo te permite desvanecerte y reaparecer en cualquier otro lugar de la casa. No se puede usar al aire libre."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "You always know your home and can return to it at need.  When standing in a doorway, you can use this glamour to return to the last place you slept, as long as you spent at least a day at that place previously and as long as you are unobserved."
+msgstr "Siempre sabes dónde está tu hogar y puedes volver a él cuando lo necesites. Cuando te encuentres en el umbral de una puerta, puedes usar este hechizo para regresar al último lugar en el que dormiste, siempre y cuando hayas pasado al menos un día allí anteriormente y nadie te esté observando."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "Call a thick fog from the surrounding air, breaking line of sight with your enemies and obscuring your presence.  Weave the glamour again to dispel it."
+msgstr "Convoca una espesa niebla a partir del aire circundante, cortando la línea de visión con tus enemigos y ocultando tu presencia. Vuelve a tejer el hechizo para disiparla."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "Thick fog billows up around you."
+msgstr "Una espesa niebla te envuelve."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "Chant of Obscuring Mists"
+msgstr "Canto de las Nieblas Oscuras"
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "Manipulate the weather, pulling the water from the air and cause a thick fog to form and blanket the countryside.  Weave the glamour again to dispel it."
+msgstr "Manipula el clima, extrae el agua del aire y haz que se forme una espesa niebla que cubra el campo. Vuelve a lanzar el hechizo para disiparla."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "Manipulate the weather, causing the sky to cloud over and rain to fall.  Weave the glamour again to dispel it.  You cannot control the weather if the temperature is too cold."
+msgstr "Manipula el tiempo para que el cielo se nuble y empiece a llover. Vuelve a lanzar el hechizo para disiparlo. No puedes controlar el tiempo si hace demasiado frío."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "Manipulate the weather, causing the sky to cloud over and heavy rains to fall.  Weave the glamour again to dispel it.  You cannot control the weather if the temperature is too cold."
+msgstr "Manipula el tiempo para que el cielo se nuble y caiga una lluvia torrencial. Vuelve a lanzar el hechizo para disiparlo. No puedes controlar el tiempo si hace demasiado frío."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "Manipulate the weather, transforming a rainstorm into a violent lightning storm.  It must already be raining heavily to transform the weather into a lightning storm, and a lightning storm cannot be controlled after the glamour is woven."
+msgstr "Manipula el tiempo y convierte una tormenta de lluvia en una violenta tormenta eléctrica. Para que el tiempo se convierta en una tormenta eléctrica, ya debe estar lloviendo intensamente, y una vez que se ha tejido el hechizo, la tormenta eléctrica ya no se puede controlar."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "You may spin a bit of fae magic into water, bringing forth a goblin fruit.  Goblin fruit have a variety of effects, never predictable but always at least somewhat beneficial.  This spell may only be cast near water or under the rain."
+msgstr "Puedes infundir un poco de magia feérica en el agua para hacer aparecer una fruta de duende. Las frutas de duende tienen diversos efectos, nunca predecibles, pero siempre, al menos en cierta medida, beneficiosos. Este hechizo solo se puede lanzar cerca del agua o bajo la lluvia."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "You may spin a bit of fae magic into the air, bringing forth a goblin fruit.  Goblin fruit have a variety of effects, never predictable but always at least somewhat beneficial.  This spell may only be cast indoors, when nobody is watching."
+msgstr "Puedes lanzar un poco de magia feérica al aire para hacer aparecer una fruta de duende. Las frutas de duende tienen diversos efectos, nunca predecibles, pero siempre, al menos en cierta medida, beneficiosos. Este hechizo solo se puede lanzar en interiores, cuando nadie está mirando."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "You may spin a bit of fae magic into the air, bringing forth a goblin fruit.  Goblin fruit have a variety of effects, never predictable but always at least somewhat beneficial.  This spell may only be cast near an animal."
+msgstr "Puedes lanzar un poco de magia feérica al aire para hacer aparecer una fruta de duende. Las frutas de duende tienen diversos efectos, nunca predecibles, pero siempre, al menos en cierta medida, beneficiosos. Este hechizo solo se puede lanzar cerca de un animal."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "You may spin a bit of fae magic into the earth, bringing forth a goblin fruit.  Goblin fruit have a variety of effects, never predictable but always at least somewhat beneficial.  This spell may only be cast underground or at night."
+msgstr "Puedes infundir un poco de magia feérica en la tierra para hacer brotar una fruta de duende. Las frutas de duende tienen diversos efectos, nunca predecibles, pero siempre, al menos en cierta medida, beneficiosos. Este hechizo solo se puede lanzar bajo tierra o por la noche."
+
+#: data/mods/Xedra_Evolved/spells/changeling_spells.data.lua
+msgid "You may spin a bit of fae magic into the air, bringing forth a goblin fruit.  Goblin fruit have a variety of effects, never predictable but always at least somewhat beneficial.  This spell may only be cast near a human or a Fae."
+msgstr "Puedes lanzar un poco de magia feérica al aire para hacer aparecer una fruta de duende. Las frutas de duende tienen diversos efectos, nunca predecibles, pero siempre, al menos en cierta medida, beneficiosos. Este hechizo solo se puede lanzar cerca de un humano o de un ser feérico."
 
 #: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
 msgid "Memorize Location"
@@ -7526,6 +8160,75 @@ msgstr "Entropía inversa (T)"
 msgid "Reverse the entropy on your equipment, repairing any damage it has taken or energy it has spent over time.  This power will remain active until toggled off."
 msgstr "Reverte la entropía de tu equipo, reparando cualquier daño que haya sufrido o la energía que haya consumido con el paso del tiempo. Este poder permanecerá activo hasta que se desactive."
 
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Entropic Burst"
+msgstr "Explosión entrópica"
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Dangerously destabilize local time in an area, flooding everything within with entropy.  This will destroy any areas of frozen time and steadily erode any creatures caught within."
+msgstr "Desestabiliza peligrosamente el tiempo local en una zona, inundándolo todo con entropía. Esto destruirá cualquier zona de tiempo congelado y erosionará progresivamente a cualquier criatura que quede atrapada en su interior."
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Time Bubble"
+msgstr "Burbuja de Tiempo"
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Create an impenetrable bubble of frozen time at your chosen location, freezing everything within."
+msgstr "Crea una burbuja impenetrable de tiempo congelado en el lugar que elijas, congelando todo lo que haya en su interior."
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
+msgid "You create a bubble of frozen time!"
+msgstr "¡Creas una burbuja en la que el tiempo se detiene!"
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Time Loop"
+msgstr "Bucle Temporal"
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Loop time around your person for a short duration, repeatedly resetting any changes to your person every few seconds."
+msgstr "Mantén el efecto sobre ti durante un breve periodo de tiempo, restableciendo los cambios que se produzcan en ti cada pocos segundos."
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Time Stop"
+msgstr "Detención del Tiempo"
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Temporarily halt the progression of time for everything but yourself.  Lasts roughly 2 seconds per level."
+msgstr "Detiene temporalmente el paso del tiempo para todo excepto para ti mismo. Dura aproximadamente 2 segundos por nivel."
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Revert Location"
+msgstr "Volver a la ubicación anterior"
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Revert yourself to a location you have previously memorized."
+msgstr "Vuelve al lugar que habías memorizado anteriormente."
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Revert Wound"
+msgstr "Reversión de la herida"
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Time Freeze"
+msgstr "Congelación del tiempo"
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Freeze your target in time, preventing them from acting but also preventing them from suffering harm."
+msgstr "Inmoviliza a tu objetivo, impidiéndole actuar, pero también evitando que sufra daño alguno."
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "You freeze your target in time!"
+msgstr "¡Congelas a tu objetivo en el tiempo!"
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Normalize Time"
+msgstr "Normalizar el tiempo"
+
+#: data/mods/Xedra_Evolved/spells/chronomancer.data.lua
+msgid "Fix the target area's timestream, unfreezing frozen targets and ending any active timeloops."
+msgstr "Estabiliza la línea temporal de la zona objetivo, desbloqueando los objetivos congelados y poniendo fin a cualquier bucle temporal activo."
+
 #: data/mods/Xedra_Evolved/spells/classless_spells.data.lua
 msgid "Weight of Dread"
 msgstr "Peso del Pavor"
@@ -7550,9 +8253,125 @@ msgstr "Transferencia de Daño"
 msgid "Pyroportation"
 msgstr "Piroportación"
 
+#: data/mods/Xedra_Evolved/spells/classless_spells.data.lua
+msgid "Your eyes glow lavender for a moment.  Now your sight can pierce the darkest shadows."
+msgstr "Tus ojos brillan morados por un momento. Ahora tu vista puede penetrar en las sombras más oscuras."
+
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
+msgid "Dream Blade"
+msgstr "Cuchilla Onírica"
+
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
+msgid "This ephemeral blade allows you to defend yourself with dreams brought out of your mind!"
+msgstr "¡Esta cuchilla efímera te permite defenderte con sueños traídos de tu mente!"
+
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
+msgid "Dream Armor"
+msgstr "Armadura Onírica"
+
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
+msgid "Armor that sits lightly on your body with little in the way of encumbrance and rests on top of whatever you are wearing."
+msgstr "Esta armadura se pone suavemente sobre tu cuerpo, de manera muy cómoda, y va sobre cualquier cosa que tengas puesta."
+
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
+msgid "Attempts to banish things clearly inimical to local physics back to their home dimension."
+msgstr "Intenta desvanecer cosas claramente perjudiciales a la física local y mandarlas de nuevo a su dimensión."
+
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
+msgid "Attempts to banish monsters crafted from the darkest of nights."
+msgstr "Intenta desvanecer monstruos creados en las más oscuras noches."
+
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
+msgid "All walls are obliterated before your eyes."
+msgstr "Todas las paredes se caen ante tus ojos."
+
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
+msgid "Hammering"
+msgstr "Martillear"
+
 #: data/mods/Xedra_Evolved/spells/dreamsmithing.data.lua
 msgid "Call Oneiric Hammer"
 msgstr "Llamar Martillo Onírico"
+
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
+msgid "Blood Boil"
+msgstr "Hervir Sangre"
+
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
+msgid "With a shouted ancient word, the target's blood temperature begins to increase dangerously."
+msgstr "Gritando una antigua palabra, la temperatura de la sangre del objetivo comienza a incrementarse peligrosamente."
+
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
+msgid "Trade dreams for health"
+msgstr "Cambiar sueños por salud"
+
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
+msgid "Absorbs some dross and heals damage to yourself."
+msgstr "Absorbe un poco de escoria y cura el daño que tengas."
+
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
+msgid "Spring-heeled Leap"
+msgstr "Salto Talón-resorte"
+
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
+msgid "Force pushes your feet off the ground and launches you several meters."
+msgstr "Una fuerza te empuja los pies desde el suelo y te lanza varias metros."
+
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
+msgid "Dark Vision"
+msgstr "Visión Nocturna"
+
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
+msgid "Don't let them spot you."
+msgstr "No dejes que te vean."
+
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
+msgid "Pierce"
+msgstr "Salas"
+
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
+msgid "Eat dreamdross"
+msgstr "Comer ensueño"
+
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
+msgid "Eat more dreamdross"
+msgstr "Comer más ensueño"
+
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
+msgid "Eat dreamdross ingots"
+msgstr "Comer lingotes de ensueño"
+
+#: data/mods/Xedra_Evolved/spells/hedge_magic_spells.data.lua
+msgid "To Vanish Amidst the Leaves"
+msgstr "Desvanecerse Entre las Hojas"
+
+#: data/mods/Xedra_Evolved/spells/vampire_spells.data.lua
+msgid "Your veins pulse as your body pushes some of your blood reserves to exhaustion and early dissolution."
+msgstr "Tus venas palpitan mientras tu cuerpo empuja algunas de tus reservas de sangre hasta su agotamiento y pronta disolución."
+
+#: data/mods/Xedra_Evolved/statistics.lua
+msgid "changeling killed"
+msgid_plural "changelings killed"
+msgstr[0] "cambiantes matados"
+msgstr[1] "cambiantes matados"
+
+#: data/mods/Xedra_Evolved/statistics.lua
+msgid "vampire killed"
+msgid_plural "vampires killed"
+msgstr[0] "vampiro matado"
+msgstr[1] "vampiros matados"
+
+#: data/mods/Xedra_Evolved/statistics.lua
+msgid "Investigation skill level 1 gained"
+msgid_plural "Investigation skill level 1 gained"
+msgstr[0] "Habilidad de investigación de nivel 1 ganada"
+msgstr[1] "Habilidad de investigación de nivel 1 ganada"
+
+#: data/mods/Xedra_Evolved/statistics.lua
+msgid "Investigation skill level 5 gained"
+msgid_plural "Investigation skill level 5 gained"
+msgstr[0] "Habilidad de investigación de nivel 5 ganada"
+msgstr[1] "Habilidad de investigación de nivel 5 ganada"
 
 #: data/mods/Xedra_Evolved/terrain_transforms.lua
 msgid "The numpad chirps happily at you as the door unlocks."
@@ -7626,6 +8445,218 @@ msgstr "Satisfecho"
 #: data/mods/Xedra_Evolved/ui/vamp_blood_levels.data.lua
 msgid "Overflowing"
 msgstr "Rebosante"
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to activate blood-driven speed."
+msgstr "No tienes suficiente sangre para activar la velocidad impulsada por la sangre."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You feel a momentary warmth as you maintain your superhuman speed."
+msgstr "Sientes un calor momentáneo mientras mantienes tu velocidad sobrehumana."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to maintain your blood-driven speed."
+msgstr "No tienes suficiente sangre para mantener tu velocidad impulsada por la sangre."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Your eyes gleam red momentarily as they drink in all available light."
+msgstr "Tus ojos brillan momentáneamente con un tono rojizo mientras absorben toda la luz que hay a su alrededor."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to activate your gleaming eyes."
+msgstr "No tienes suficiente sangre para activar tus ojos brillantes."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Your eyes lose their reddish glint as the darkness rolls back in."
+msgstr "Tus ojos pierden ese brillo rojizo a medida que vuelve a caer la oscuridad."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You feel a momentary warmth as you channel stolen blood into your eyes."
+msgstr "Sientes un calor momentáneo al hacer fluir la sangre robada hacia tus ojos."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to maintain your gleaming eyes."
+msgstr "No tienes suficiente sangre para mantener tus ojos brillantes."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to activate vigor mortis."
+msgstr "No tienes suficiente sangre para activar el rigor mortis."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Your muscles weaken as the stolen blood leaves them."
+msgstr "Tus músculos se debilitan a medida que la sangre que te han sustraído los abandona."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You feel a momentary warmth as you channel stolen blood into your muscles."
+msgstr "Sientes un calor momentáneo al canalizar la sangre robada hacia tus músculos."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to maintain your vigor mortis."
+msgstr "No tienes suficiente sangre para mantener tu rigidez cadavérica."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You feel a surge of power as blood fortifies your flesh."
+msgstr "Sientes una oleada de fuerza a medida que la sangre te llena el cuerpo."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to activate sanguine resilience."
+msgstr "No tienes suficiente sangre para activar la resistencia sanguínea"
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Your flesh loses its resilience as the stolen blood leaves it."
+msgstr "Tu cuerpo pierde su elasticidad a medida que la sangre que te han robado lo abandona."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You feel a momentary warmth as you channel stolen blood into your flesh."
+msgstr "Sientes un calor momentáneo al hacer circular la sangre robada por tu cuerpo."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to maintain your sanguine resilience."
+msgstr "No tienes suficiente sangre para mantener tu resistencia."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to activate coagulant weave."
+msgstr "No tienes suficiente sangre para activar el tejido coagulante."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Your blood flows more freely as your grip on it relaxes."
+msgstr "Tu sangre fluye con mayor facilidad a medida que aflojas la presión."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You feel a momentary warmth as you maintain your grip on your stolen blood."
+msgstr "Sientes un calor momentáneo mientras sigues aferrándote a la sangre que has robado"
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to maintain your coagulant weave."
+msgstr "No tienes suficiente sangre para mantener tu red coagulante"
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to activate flow like blood."
+msgstr "No tienes suficiente sangre para que fluya como la sangre."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Your movements slow as your lose your preternatural avoidance."
+msgstr "Tus movimientos se vuelven más lentos a medida que pierdes tu capacidad sobrenatural para esquivar."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You feel a momentary warmth as you maintain your preternatural dodging."
+msgstr "Sientes un calor momentáneo mientras sigues esquivando con una agilidad sobrenatural."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to maintain your flow like blood."
+msgstr "No tienes suficiente sangre para mantener el flujo sanguíneo."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "As your cloak of shadows fades, your presence becomes more obvious."
+msgstr "A medida que tu manto de sombras se desvanece, tu presencia se hace más evidente."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You feel a momentary warmth as you maintain your cloak of shadows."
+msgstr "Sientes un calor momentáneo mientras mantienes tu manto de sombras."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to maintain your cloak of shadows."
+msgstr "No tienes suficiente sangre para mantener tu manto de sombras."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to activate your claws of the beast."
+msgstr "No tienes suficiente sangre para activar tus garras de bestia."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Your fingers warp and twist as your claws vanish."
+msgstr "Tus dedos se deforman y se retuercen mientras tus garras desaparecen."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You feel a momentary warmth as you maintain your sharp claws."
+msgstr "Sientes un calor momentáneo mientras afilas tus garras."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to maintain your claws of the beast."
+msgstr "No tienes suficiente sangre para mantener tus garras de bestia."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to activate your rending jaws."
+msgstr "No tienes suficiente sangre para activar tus mandíbulas desgarradoras."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Your teeth and jaw recede back to a normal human size."
+msgstr "Tus dientes y tu mandíbula vuelven a su tamaño normal."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You feel a momentary warmth as you maintain your rending jaws."
+msgstr "Sientes un calor momentáneo mientras mantienes abiertas tus mandíbulas desgarradoras."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to maintain your rending jaws."
+msgstr "No tienes suficiente sangre para mantener tus mandíbulas desgarradoras."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Using your mastery over the Shadowed Path, you form a sun-proof shield of darkness around you.  But you can already see the hateful sun burning through the darkness; you had better find shelter immediately."
+msgstr "Gracias a tu dominio del Camino de las Sombras, creas a tu alrededor un escudo de oscuridad a prueba de sol. Pero ya puedes ver cómo el odioso sol atraviesa la oscuridad; será mejor que busques refugio de inmediato."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Using your mastery over the Shadowed Path, you form a sun-proof shield of darkness around you."
+msgstr "Gracias a tu dominio del Camino de las Sombras, creas a tu alrededor un escudo de oscuridad que te protege de la luz del sol."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to shroud yourself from the sun."
+msgstr "No tienes suficiente sangre para protegerte del sol."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "The darkness shielding you fades."
+msgstr "La oscuridad que te envuelve se desvanece."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You feel a momentary warmth as you maintain your shrouding shadows."
+msgstr "Sientes un calor momentáneo mientras mantienes las sombras que te envuelven."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to maintain your shrouding shadows."
+msgstr "No tienes suficiente sangre para mantener tus sombras envolventes."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Your eyes stop glowing and the shadows surrounding you dissipate."
+msgstr "Tus ojos dejan de brillar y las sombras que te rodean se disipan."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to transform into a bat."
+msgstr "No tienes suficiente sangre para convertirte en murciélago."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Your body splits into a multitude of bats and as your transformation completes, you take to the air on many wings."
+msgstr "Tu cuerpo se divide en multitud de murciélagos y, al completarse la transformación, te elevas en el aire con numerosas alas."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to transform into a wolf."
+msgstr "No tienes suficiente sangre para transformarte en lobo."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You reconstitute yourself from the billowing mists."
+msgstr "Te recompones a partir de las brumas ondulantes."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to transform into mist."
+msgstr "No tienes suficiente sangre para convertirte en niebla."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Your body falls apart into billowing mist."
+msgstr "Tu cuerpo se desintegra en una nube de niebla."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to maintain your mist form."
+msgstr "No tienes suficiente sangre para mantener tu forma de niebla."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to shroud yourself in shadow."
+msgstr "No tienes suficiente sangre para envolverte en la sombra."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "Shadows surround you until only your now-glowing eyes remain visible."
+msgstr "Las sombras te envuelven hasta que solo quedan visibles tus ojos, ahora resplandecientes."
+
+#: data/mods/Xedra_Evolved/vampire_abilities.lua
+msgid "You don't have enough blood to maintain the shadows surrounding you."
+msgstr "No tienes suficiente sangre para mantener las sombras que te rodean."
 
 #: data/mods/Xedra_Evolved/vampire_ascension.lua
 msgid "[Your mentor takes the components and engages in a complex ritual, before passing you a bowl filled with a red liquid].  Drink it, and you'll have completed the process of walking the path."
@@ -7738,3 +8769,15 @@ msgstr "Mutágeno Salamandra"
 #: data/mods/Xedra_Evolved/vitamins.lua
 msgid "Sylph Mutagen"
 msgstr "Mutágeno Silfo"
+
+#: data/mods/Xedra_Evolved/werewolf_abilities.lua
+msgid "Your claws shine like the moon."
+msgstr "Tus garras brillan como la luna."
+
+#: data/mods/Xedra_Evolved/werewolf_abilities.lua
+msgid "Your body shifts and grows as you fall on all fours, and enormous fangs and claws erupt from your skin and your mouth lengthens into a muzzle as you transform into an atavistic terror."
+msgstr "Tu cuerpo se transforma y crece mientras te pones a cuatro patas; unos colmillos y unas garras enormes brotan de tu piel y tu boca se alarga hasta convertirse en un hocico, mientras te transformas en un terror atávico."
+
+#: data/mods/Xedra_Evolved/werewolf_abilities.lua
+msgid "You don't have enough mana to transform into the primal form."
+msgstr "No tienes suficiente maná para transformarte en tu forma primigenia."

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:38\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:24\n"
 "Last-Translator: None\n"
 "Language-Team: Polish\n"
 "Language: pl\n"
@@ -27,6 +27,7 @@ msgstr "Martwe złote światło zalewa świat, a rzeczywistość staje w miejscu
 #: data/mods/Magiclysm/Spells/stormshaper.data.lua
 #: data/mods/Magiclysm/monster_attacks.data.lua
 #: data/mods/MindOverMatter/monsters/monsters_spells.data.lua
+#: data/mods/Xedra_Evolved/mutations/paraclesians/sylph_mutation_spells.data.lua
 #: data/mods/aftershock_exoplanet/spells/spells.data.lua
 msgid "a crackle"
 msgstr "trzask"
@@ -132,6 +133,7 @@ msgstr "wzium!"
 #: data/mods/Sky_Island/map_tiles.lua
 #: data/mods/Xedra_Evolved/mapgen/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "open air"
 msgstr "otwarte powietrze"
 
@@ -1125,10 +1127,6 @@ msgstr "piecyk na drewno"
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A raised metal dish in which to safely burn things."
 msgstr "Podwyższone metalowe naczynie, w którym można bezpiecznie spalać przedmioty."
-
-#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
-msgid "hobo stove"
-msgstr "kuchenka menela"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "fire ring"
@@ -2806,14 +2804,6 @@ msgid "A wall of tangled roots blocks the path here, you'd have destroy it to ge
 msgstr "Ścieżkę blokuje tu ściana splątanych korzeni, musiałbyś ją zniszczyć, aby przejść dalej."
 
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
-#: data/json/furniture_and_terrain/terrain-fungal.data.lua
-#: data/mods/Magiclysm/furniture_and_terrain/furniture.data.lua
-#: data/mods/XedraWood/furniture_and_terrain/furniture_plants.data.lua
-#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture-plants.data.lua
-msgid "smash"
-msgstr "uderzenie"
-
-#: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "composting midden"
 msgstr "kompostownik"
 
@@ -3260,6 +3250,7 @@ msgstr "zabite deskami uszkodzone drzwi z judaszem"
 
 #: data/json/furniture_and_terrain/terrain-doors.data.lua
 #: data/mods/Isolation-Protocol/Map/furniture-terrain/terrain.data.lua
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/terrain_habitat_doors.data.lua
 msgid "closed metal door"
 msgstr "zamknięte metalowe drzwi"
 
@@ -4057,6 +4048,7 @@ msgid "A large area mulched with shredded rubber.  It's a softer place to land t
 msgstr "Duży obszar mulczowany rozdrobnioną gumą. Jest to bardziej miękkie miejsce do lądowania niż zwykła ziemia."
 
 #: data/json/furniture_and_terrain/terrain-floors-outdoors.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 #: data/mods/innawood/furniture_and_terrain/terrain-floors-outdoors.data.lua
 msgid "pavement"
 msgstr "bruk"
@@ -10788,6 +10780,10 @@ msgstr[1] "przerośnięte rybiki"
 msgstr[2] "przerośniętych rybików"
 msgstr[3] "przerośniętego rybika"
 
+#: data/json/monsters/insect_spider.data.lua
+msgid "An oversized mutated silverfish the size of a small dog."
+msgstr "Przerośnięty zmutowany rybik wielkości małego psa."
+
 #: data/json/monsters/jabberwock.data.lua
 msgid "fleshy shambler"
 msgid_plural "fleshy shamblers"
@@ -10872,6 +10868,10 @@ msgstr "Niewielki czterośmigłowy dron, posiada widoczną kamerę i głośnik. 
 #: data/json/monsters/lab_security_drones.data.lua
 msgid "Remain still.  Scanning for authorization."
 msgstr "Nie ruszaj się. Skanowanie w celu autoryzacji."
+
+#: data/json/monsters/lab_security_drones.data.lua
+msgid "the drone scans for your ID badge."
+msgstr "dron skanuje twój identyfikator."
 
 #: data/json/monsters/lab_security_drones.data.lua
 msgid "OM security drone"
@@ -12804,6 +12804,18 @@ msgstr[1] "kawałki obcego mięsa"
 msgstr[2] "kawałków obcego mięsa"
 msgstr[3] "kawałka obcego mięsa"
 
+#: data/json/monsters/nether.data.lua
+msgid "amigara horror"
+msgid_plural "amigara horrors"
+msgstr[0] "horror amigara"
+msgstr[1] "horrory amigara"
+msgstr[2] "horrorów amigara"
+msgstr[3] "horroru amigara"
+
+#: data/json/monsters/nether.data.lua
+msgid "A hellish, vaguely humanoid horror, two stories tall.  Its face is grotesquely stretched out, its limbs deformed to unrecognizable outgrowths."
+msgstr "Piekielny, lekko humanoidalny potwór, wysoki na dwa piętra. Jego twarz jest groteskowo rozciągnięta, a kończyny zdeformowane do nierozpoznawalnych narośli."
+
 #: data/json/monsters/nether_animal.data.lua
 msgid "iridescent cat"
 msgid_plural "iridescent cats"
@@ -13817,6 +13829,10 @@ msgid "Once a majestic caribou, this undead creature barely resembles Santa's he
 msgstr "Niegdyś majestatyczny karibu, ten nieumarły stwór ledwie przypomina pomocnego renifera Mikołaja i wydaje się być zainteresowany jedynie ludzkim mięsem."
 
 #: data/json/monsters/zed-classic.data.lua
+msgid "A human body, swaying as it moves, an unstoppable rage visible in its oily black eyes."
+msgstr "Ludzkie ciało, zataczające się w ruchu, z niepohamowanym gniewem widocznym w jego oleistych czarnych oczach."
+
+#: data/json/monsters/zed-classic.data.lua
 msgid "scarred zombie"
 msgid_plural "scarred zombies"
 msgstr[0] "zombie pokryty bliznami"
@@ -14522,6 +14538,18 @@ msgstr[3] "brutala rdzawa pięść"
 msgid "This brute of a zombie is covered in rusted metal detritus.  Chunks of metal smashed through its arms have deformed them into hammers."
 msgstr "Ten brutalny zombie jest pokryty zardzewiałym metalowym złomem. Kawałki metalu wbite w jego ręce zdeformowały je w kształt młotów."
 
+#: data/json/monsters/zed_ferrous.data.lua
+msgid "rust urchin"
+msgid_plural "rust urchins"
+msgstr[0] "rdzawy jeżowiec"
+msgstr[1] "rdzawe jeżowce"
+msgstr[2] "rdzawych jeżowców"
+msgstr[3] "rdzawego jeżowca"
+
+#: data/json/monsters/zed_ferrous.data.lua
+msgid "A spiked horror of a zombie covered in long, rusty spikes.  A walking tetanus infection waiting to happen."
+msgstr "Kolczasty horror zombie pokryty długimi, rdzawymi kolcami. Chodząca infekcja tężcowa, która tylko czeka, by się wydarzyć."
+
 #: data/json/monsters/zed_fusion.data.lua
 msgid "crawler"
 msgid_plural "crawlers"
@@ -14646,6 +14674,18 @@ msgstr "Wielki stos zlepionych ciał i zmutowanego mięsa. Miota się w nierytmi
 msgid "A great lump of mutated flesh.  It resembles the innards of some gigantic creature, and is covered in a grid of diminutive veins."
 msgstr "Wielka bryła zmutowanego mięsa. Przypomina wnętrzności jakiegoś gigantycznego stworzenia i pokryta jest siatką drobnych żyłek."
 
+#: data/json/monsters/zed_fusion.data.lua
+msgid "dissoluted devourer"
+msgid_plural "dissoluted devourers"
+msgstr[0] "rozwiązły pożeracz"
+msgstr[1] "rozwiązłe pożeracze"
+msgstr[2] "rozwiązłych pożeraczy"
+msgstr[3] "rozwiązłego pożeracza"
+
+#: data/json/monsters/zed_fusion.data.lua
+msgid "Human bodies fused together into a colossus, with heads and limbs sticking out of its bloated body.  The nature of the thing makes it difficult to estimate how close it is to dying, and its capabilities might change if it manages to assimilate more zombies into itself."
+msgstr "Ludzkie ciała zlały się w kolosa, a z jego rozdętego ciała wystają głowy i kończyny. Natura tego czegoś sprawia, że trudno jest ocenić, jak blisko jest śmierci, a jego możliwości mogą się zmienić, jeśli uda mu się zasymilować więcej zombie do siebie."
+
 #: data/json/monsters/zed_lab.data.lua
 #: data/mods/MindOverMatter/monsters/zombies.data.lua
 msgid "zombie scientist"
@@ -14687,6 +14727,18 @@ msgstr "Pozostałość po naukowcu zagubionym w burzach portalowych, spaczona i 
 #: data/json/monsters/zed_lab.data.lua
 msgid "The shrike shifts and disappears amidst an electric surge!"
 msgstr "Potwór przesuwa się i znika w wyładowaniu elektrycznym!"
+
+#: data/json/monsters/zed_lab.data.lua
+msgid "zombie security guard"
+msgid_plural "zombie security guards"
+msgstr[0] "zombie ochroniarz"
+msgstr[1] "zombie ochroniarze"
+msgstr[2] "zombie ochroniarzy"
+msgstr[3] "zombie ochroniarza"
+
+#: data/json/monsters/zed_lab.data.lua
+msgid "A shambling human corpse wearing a gray uniform and a bulletproof vest with \"SECURITY\" emblazoned across the front.  It looks like this guard was quite physically fit before its death; it moves quickly and powerfully, albeit clumsily."
+msgstr "Zataczające się zwłoki noszące szary mundur i kamizelkę kuloodporną z napisem „OCHRONA” wyszytym na froncie. Wygląda na to że ten strażnik był całkiem sprawny fizycznie przed śmiercią i porusza się szybko i zdecydowanie, choć nieco niezbornie."
 
 #: data/json/monsters/zed_misc.data.lua
 msgid "slavering biter"
@@ -14750,6 +14802,18 @@ msgid "Somehow, this brute hides in the dark like some kind of boogeyman.  Very 
 msgstr "Jakimś sposobem ten brutal kryje się w ciemności jak jakieś straszydło. Bardzo zwinny jak na takiego dużego zombie."
 
 #: data/json/monsters/zed_misc.data.lua
+msgid "zombie brute"
+msgid_plural "zombie brutes"
+msgstr[0] "zombie brutal"
+msgstr[1] "zombie brutale"
+msgstr[2] "zombie brutali"
+msgstr[3] "zombie brutala"
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "This zombie's entire body bulges with distended muscles and swollen, festering wounds."
+msgstr "Ciało tego zombie opinają i rozpychają spuchnięte mięśnie i jątrzące się, gnijące rany."
+
+#: data/json/monsters/zed_misc.data.lua
 msgid "listener zombie"
 msgid_plural "listener zombies"
 msgstr[0] "nasłuchujący zombie"
@@ -14798,6 +14862,18 @@ msgid "This zombie's hollow black eyes survey its surroundings as it stretches a
 msgstr "Czarne puste oczy tego zombie świdrują otoczenie, gdy wyciąga się i gnie w sposób niemożliwy dla jakiegokolwiek stworzenia, do którego pierwotnie należało to ciało. Jedyna rzecz która wydaje się stała na tym elastycznym ciele z czarnymi żyłami to rzędy ostrych czarnych zębów. Masz wrażenie, że jedyna ludzka rzecz, która się ostała to skóra, noszona teraz jak ubranie."
 
 #: data/json/monsters/zed_misc.data.lua
+msgid "relentless hulk"
+msgid_plural "relentless hulks"
+msgstr[0] "nieustępliwy olbrzym"
+msgstr[1] "nieustępliwe olbrzymy"
+msgstr[2] "nieustępliwych olbrzymów"
+msgstr[3] "nieustępliwego olbrzyma"
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "A hulking zombie swollen to the size of six men.  Its inky black eyes are locked on you.  No matter how far you run, it always seems to find you."
+msgstr "Zwalisty zombie, spuchnięty do rozmiarów sześciu mężczyzn. Jego czarne, atramentowe oczy cały czas wpatrują się w ciebie. Nieważne jak daleko uciekasz, on zawsze cię znajdzie."
+
+#: data/json/monsters/zed_misc.data.lua
 msgid "zombie hunter"
 msgid_plural "zombie hunters"
 msgstr[0] "zombie łowca"
@@ -14820,6 +14896,18 @@ msgstr[3] "zombie kłapacza"
 #: data/json/monsters/zed_misc.data.lua
 msgid "With a crocodile-like snout and rows of protruding teeth, this swimwear-clad zombie lurks in the water."
 msgstr "Z krokodylim pyskiem i rzędami wystających zębiszczy, ten zombi w stroju pływackim czyha w wodzie."
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "zombie hulk"
+msgid_plural "zombie hulks"
+msgstr[0] "zombie olbrzym"
+msgstr[1] "zombie olbrzymy"
+msgstr[2] "zombie olbrzymów"
+msgstr[3] "zombie olbrzyma"
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "A human corpse swollen to the size of six men, with arms as wide as trash cans."
+msgstr "Ludzkie ciało nabrzmiałe do rozmiarów sześciu chłopa, z ramionami szerokimi jak kosze na śmieci."
 
 #: data/json/monsters/zed_misc.data.lua
 msgid "zombie master"
@@ -15249,6 +15337,18 @@ msgstr[3] "zombie weterana ocalonego"
 #: data/json/monsters/zed_survivor.data.lua
 msgid "This zombie once was a survivor like you, and a pretty good one at that.  Unfortunately they didn't make it, despite the custom-made, heavy armor pieces they wear and the gear that they are still lugging around."
 msgstr "Ten zombie był kiedyś ocalonym jak ty i dobrze sobie z tym radził. Niestety ostatecznie nie przetrwał, i to pomimo spersonalizowanego ciężkiego pancerza z osprzętem, który nadal dźwiga ze sobą."
+
+#: data/json/monsters/zed_survivor.data.lua
+msgid "survivor zombie"
+msgid_plural "survivor zombies"
+msgstr[0] "zombie ocalony"
+msgstr[1] "zombie ocaleni"
+msgstr[2] "zombie ocalonych"
+msgstr[3] "zombie ocalonego"
+
+#: data/json/monsters/zed_survivor.data.lua
+msgid "Still wearing the tattered remnants of improvised armor and weaponry, it is plain to see that this zombie was once a survivor like you."
+msgstr "Nadal noszący podarte resztki improwizowanej zbroi i uzbrojenia zombi, co do którego nie masz wątpliwości, że był kiedyś jednym z ocalonych takich jak ty."
 
 #: data/json/overmap/map_extras.data.lua
 msgid "Crater"
@@ -15681,6 +15781,7 @@ msgstr "przeżute przez otchłań pole"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain.data.lua
 #: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "city building"
 msgstr "budynek miejski"
 
@@ -15717,6 +15818,7 @@ msgstr "mała latarnia morska"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "island"
 msgstr "wyspa"
 
@@ -15785,6 +15887,7 @@ msgstr "piwnica domku myśliwskiego"
 #: data/json/overmap/overmap_terrain/overmap_terrain_special.data.lua
 #: data/mods/Magiclysm/worldgen/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "forest"
 msgstr "las"
 
@@ -15967,6 +16070,7 @@ msgstr "rozbity samolot pasażerski"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "wreckage"
 msgstr "wrak"
 
@@ -16096,6 +16200,7 @@ msgstr "domek garncarzy"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_agricultural.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "farm field"
 msgstr "pole uprawne"
 
@@ -17429,6 +17534,7 @@ msgstr "dach domu"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_hardcoded.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "swamp"
 msgstr "bagno"
 
@@ -17578,6 +17684,12 @@ msgstr "dach wejścia kopalni"
 #: data/mods/alt_map_key/overmap_terrain.data.lua
 msgid "mine shaft"
 msgstr "szyb górniczy"
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_industrial.data.lua
+#: data/json/overmap/overmap_terrain/overmap_terrain_microlab.data.lua
+#: data/mods/alt_map_key/overmap_terrain.data.lua
+msgid "subway station?"
+msgstr "stacja metra?"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_industrial.data.lua
 #: data/mods/Magiclysm/worldgen/overmap_terrain.data.lua
@@ -17775,11 +17887,6 @@ msgstr "dach konstrukcji mi-go"
 #: data/mods/alt_map_key/overmap_terrain.data.lua
 msgid "science lab"
 msgstr "laboratorium naukowe"
-
-#: data/json/overmap/overmap_terrain/overmap_terrain_microlab.data.lua
-#: data/mods/alt_map_key/overmap_terrain.data.lua
-msgid "subway station?"
-msgstr "stacja metra?"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_microlab.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
@@ -18527,6 +18634,7 @@ msgstr "labirynt z żywopłotu"
 #: data/json/overmap/overmap_terrain/overmap_terrain_retirement_community.data.lua
 #: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "basement"
 msgstr "piwnica"
 
@@ -20014,10 +20122,6 @@ msgstr "kajak wyścigowy"
 #: data/json/vehicles/boats.data.lua
 msgid "raft"
 msgstr "tratwa"
-
-#: data/json/vehicles/boats.data.lua
-msgid "inflatable boat"
-msgstr "nadmuchiwana łódka"
 
 #: data/json/vehicles/boats.data.lua
 msgid "motor boat"

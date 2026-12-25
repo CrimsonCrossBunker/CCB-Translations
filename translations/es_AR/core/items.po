@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:39\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:25\n"
 "Last-Translator: None\n"
 "Language-Team: Spanish, Argentina\n"
 "Language: es_AR\n"
@@ -15,6 +15,22 @@ msgstr ""
 "X-Crowdin-Language: es-AR\n"
 "X-Crowdin-File: /sources/core/items.pot\n"
 "X-Crowdin-File-ID: 14\n"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/med.data.lua
+msgid "cocaine"
+msgid_plural "cocaine"
+msgstr[0] "cocaína"
+msgstr[1] "cocaína"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/seed.data.lua
+msgid "cannabis"
+msgstr "cannabis"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/med.data.lua
+msgid "diazepam"
+msgid_plural "diazepam"
+msgstr[0] "diazepam"
+msgstr[1] "diazepam"
 
 #: data/json/furniture_and_terrain/appliances.data.lua
 #: data/json/furniture_and_terrain/furniture-tools.data.lua
@@ -1042,6 +1058,7 @@ msgstr "Encender"
 
 #: data/json/item_actions.data.lua data/json/items/gunmod/stock.data.lua
 #: data/json/items/gunmod/underbarrel.data.lua
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
 msgid "Unfold"
 msgstr "Desplegar"
 
@@ -1451,10 +1468,68 @@ msgstr[0] "pólvora sin humo mezclada"
 msgstr[1] "pólvora sin humo mezclada"
 
 #: data/json/items/ammo.data.lua
+msgid "Firearm-quality gunpowder, mixed without concern for composition, burn rate, or shape, making it thoroughly useless for reloading ammunition.  It has been slightly ground to make its properties more uniform."
+msgstr "Pólvora de calidad para armas de fuego, mezclada sin preocuparse por su composición, velocidad de combustión o forma, lo que la hace totalmente inútil para recargar munición. Se ha molido ligeramente para que sus propiedades sean más uniformes."
+
+#: data/json/items/ammo.data.lua
 msgid "oxidizer powder"
 msgid_plural "oxidizer powder"
 msgstr[0] "oxidante en polvo"
 msgstr[1] "oxidante en polvo"
+
+#: data/json/items/ammo.data.lua
+msgid "Volatile powdered chemical oxidizer."
+msgstr "Polvo volátil de oxidante químico."
+
+#: data/json/items/ammo.data.lua
+msgid "shotgun primer"
+msgid_plural "shotgun primers"
+msgstr[0] "detonador de cartucho"
+msgstr[1] "detonadores de cartucho"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a shotgun shell."
+msgstr "Un pistón para un cartucho de escopeta."
+
+#: data/json/items/ammo.data.lua
+msgid "small pistol primer"
+msgid_plural "small pistol primers"
+msgstr[0] "detonador de pistola pequeña"
+msgstr[1] "detonadores de pistola pequeña"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a small-caliber pistol round."
+msgstr "Un pistón para una bala de pistola de pequeño calibre."
+
+#: data/json/items/ammo.data.lua
+msgid "large pistol primer"
+msgid_plural "large pistol primers"
+msgstr[0] "detonador de pistola grande"
+msgstr[1] "detonadores de pistola grande"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a large-caliber pistol round."
+msgstr "Un pistón para una munición de pistola de gran calibre."
+
+#: data/json/items/ammo.data.lua
+msgid "small rifle primer"
+msgid_plural "small rifle primers"
+msgstr[0] "detonador de rifle pequeño"
+msgstr[1] "detonadores de rifle pequeño"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a small-caliber rifle round."
+msgstr "Un pistón para una munición de rifle de calibre pequeño."
+
+#: data/json/items/ammo.data.lua
+msgid "large rifle primer"
+msgid_plural "large rifle primers"
+msgstr[0] "detonador de rifle grande"
+msgstr[1] "detonadores de rifle grande"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a large-caliber rifle round."
+msgstr "Un pistón para una munición de rifle de gran calibre."
 
 #: data/json/items/ammo.data.lua data/mods/dda/ammunition_types.lua
 msgid "charcoal"
@@ -1541,6 +1616,7 @@ msgid "Potassium superoxide powder, used as oxygen regenerating agent in rebreat
 msgstr "Polvo de superóxido de potasio, utilizado como agente regenerador de oxígeno en rebreathers. Mantener alejado del agua."
 
 #: data/json/items/ammo.data.lua data/json/items/magazine/filter.data.lua
+#: data/mods/Migrated_Core/core_json_flags.lua
 #: data/mods/dda/ammunition_types.lua data/mods/dda/flags/world_and_ui.lua
 msgid "filter mask cartridge"
 msgstr "cartucho de barbijo"
@@ -1668,10 +1744,18 @@ msgstr[0] "dado de JDR"
 msgstr[1] "dados de JDR"
 
 #: data/json/items/ammo.data.lua
+msgid "A plastic die used to play various role-playing games."
+msgstr "Un dado de plástico utilizado para jugar a varios juegos de rol."
+
+#: data/json/items/ammo.data.lua
 msgid "metal RPG die"
 msgid_plural "metal RPG dice"
 msgstr[0] "dado metálico de JDR"
 msgstr[1] "dados metálicos de JDR"
+
+#: data/json/items/ammo.data.lua
+msgid "A metal die used to play various role-playing games."
+msgstr "Es un dado de metal que se utiliza en diversos juegos de rol."
 
 #: data/json/items/ammo.data.lua data/mods/dda/ammunition_types.lua
 msgid "glowstick juice"
@@ -1758,6 +1842,10 @@ msgid "match"
 msgid_plural "matches"
 msgstr[0] "fósforo"
 msgstr[1] "fósforos"
+
+#: data/json/items/ammo.data.lua
+msgid "A small stick with a red part at the end.  Strike it against a matchbook to light it."
+msgstr "Es un palito con la punta roja. Lo podés encender raspándolo contra la caja de fósforos."
 
 #: data/json/items/ammo/10mm.data.lua
 msgid "10mm Auto FMJ"
@@ -4649,11 +4737,82 @@ msgstr "bengala señalizadora"
 msgid "A heavy plastic cartridge made for use in flare guns.  It appears to be a modified 12 gauge shotgun shell."
 msgstr "Es un cartucho plástico pesado hecho para usar en las pistolas de bengala. Parece ser un cartucho de escopeta calibre 12 modificado."
 
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready Molotov cocktail"
+msgid_plural "sling-ready Molotov cocktails"
+msgstr[0] "cóctel molotov para honda"
+msgstr[1] "cócteles molotov para honda"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the Molotov cocktail!"
+msgstr "¡Encendiste el cóctel molotov!"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "Light rag"
+msgstr "Encender trapo"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready grenade"
+msgid_plural "sling-ready grenades"
+msgstr[0] "granada para honda"
+msgstr[1] "granadas para honda"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "You snap the retaining fuse on the grenade."
+msgstr "Le sacás el gancho de retención a la granada."
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready small homemade grenade"
+msgid_plural "sling-ready small homemade grenades"
+msgstr[0] "granada casera chica para honda"
+msgstr[1] "granadas caseras chicas para honda"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "An improvised explosive device cobbled together from spare parts and modified with a retaining fuse for use in a staff sling.  To throw this item without a sling, use it to snap the fuse and activate the grenade.  You will then have 5 seconds before it explodes; throwing it would be a good idea."
+msgstr "Un artefacto explosivo improvisado fabricado con piezas de repuesto, modificado con una espoleta de retención para su uso en un fustíbalo. Para arrojar este objeto sin honda, úsalo para hacer saltar la espoleta y activar la granada. Tendrás entonces 5 segundos antes de que explote; arrojarlo sería una buena idea."
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "You light the retaining fuse on the improvised grenade.  Throw it before it blows in your face!"
+msgstr "Encendés el detonador de retención de la granada improvisada. ¡Tirala antes de que te explote en la cara!"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "Light fuse"
+msgstr "Encender mecha"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready homemade grenade"
+msgid_plural "sling-ready homemade grenades"
+msgstr[0] "granada casera para honda"
+msgstr[1] "granadas caseras para honda"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready military explosive small homemade grenade"
+msgid_plural "sling-ready military explosive small homemade grenades"
+msgstr[0] "granada casera chica con explosivo militar para honda"
+msgstr[1] "granadas caseras chicas con explosivo militar para honda"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "An improvised explosive device cobbled together from parts and modified with a retaining fuse for use in a staff sling.  To throw this item without a sling, use it to snap the fuse and activate the grenade.  You will then have some amount of time before it explodes; throwing it would be a good idea."
+msgstr "Un artefacto explosivo improvisado, fabricado a partir de piezas, modificado con una espoleta de retención para su uso en un fustíbalo. Para arrojar este objeto sin honda, utilízalo para encajar la mecha y activar la granada. A continuación, tendrás cierto tiempo antes de que explote; arrojarlo sería una buena idea."
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready military explosive homemade grenade"
+msgid_plural "sling-ready military explosive homemade grenades"
+msgstr[0] "granada casera con explosivo militar para honda"
+msgstr[1] "granadas caseras con explosivo militar para honda"
+
 #: data/json/items/ammo/weldgas.data.lua
 msgid "oxyacetylene"
 msgid_plural "oxyacetylene"
 msgstr[0] "oxiacetileno"
 msgstr[1] "oxiacetileno"
+
+#: data/json/items/ammo/weldgas.data.lua
+msgid "Pressurized, dangerous acetylene gas.  Can be used for welding or cutting with a torch."
+msgstr "Gas de acetileno presurizado y peligroso. Se puede usar para soldar o cortar con un soplete."
 
 #: data/json/items/armor/ammo_pouch.data.lua
 #: data/mods/Generic_Guns/bandoliers/bandolier.data.lua
@@ -6566,6 +6725,7 @@ msgid "You turn the climate control on."
 msgstr "Encendés el control de clima."
 
 #: data/json/items/armor/bespoke_armor/custom_bodysuits.data.lua
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
 #: data/json/items/armor/suits_protection.data.lua
 msgid "Your internal reservoir is empty."
 msgstr "Tu reserva interna está vacía."
@@ -6701,6 +6861,28 @@ msgid_plural "nomad harnesses"
 msgstr[0] "arnés de nómada"
 msgstr[1] "arneses de nómada"
 
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "A custom-built lightweight set of weight distributing pouches over your entire body.  Its cunningly placed and stabilized pockets can store a remarkable amount of useful stuff without getting in the way or sacrificing balance.  Has a flashlight mounted on the shoulder and an internal reservoir for water purification in the field, both exclusively powered by your internal bionic energy."
+msgstr "Es un conjunto ligero de bolsas que distribuyen el peso por todo el cuerpo. Sus bolsillos inteligentemente ubicados y estabilizados pueden almacenar una cantidad notable de cosas útiles sin hacerse incómodo o sacrificar el equilibrio. Tiene una linterna montada en un hombro y una reserva interna para potabilización de agua, las dos alimentadas con tu energía biónica interna."
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "Liquid storage compartment."
+msgstr "Es un compartimento de almacenamiento de líquido."
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "Archaic holster."
+msgstr "Funda obsoleta."
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "You turn the shoulder mounted flashlight on."
+msgstr "Encendés la linterna del hombro."
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+#: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
+msgid "Attached with a carabiner or strap."
+msgstr "Enganchado con un mosquetón carabinero o correa."
+
 #: data/json/items/armor/bespoke_armor/custom_underwear.data.lua
 msgid "nomad bodyglove"
 msgstr "traje de nómada"
@@ -6714,6 +6896,10 @@ msgid "nomad bodymesh"
 msgid_plural "nomad bodymeshes"
 msgstr[0] "malla corporal de nómada"
 msgstr[1] "mallas corporales de nómada"
+
+#: data/json/items/armor/bespoke_armor/custom_underwear.data.lua
+msgid "A simple, thin, skintight layer of breathable fabric that protects your skin.  It has integrated feet and precisely placed rubberized pads to protect critical points from impact and abrasion, and has been reinforced with a loose mesh of advanced polymer threads."
+msgstr "Es una capa de tela transpirable fina y pegada al cuerpo, que protege tu piel. Trae integrada protección para los pies y pedazos de goma precisamente ubicados para proteger los puntos críticos del impacto y la abrasión, y ha sido reforzada con una malla de polímero avanzado."
 
 #: data/json/items/armor/bespoke_armor/cuttingroom.data.lua
 msgid "survivor fireboots (pair)"
@@ -7649,6 +7835,7 @@ msgstr[1] "medias rojas (pares)"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored red."
 msgstr "Estas son de color rojo."
 
@@ -7681,6 +7868,7 @@ msgstr[1] "medias amarillas (pares)"
 #: data/json/items/armor/boots.data.lua
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored yellow."
 msgstr "Estas son de color amarillo."
 
@@ -7694,6 +7882,7 @@ msgstr[1] "medias verdes (pares)"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored green."
 msgstr "Estas son de color verde."
 
@@ -7717,6 +7906,7 @@ msgstr[1] "medias azules (pares)"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored blue."
 msgstr "Estas son de color azul."
 
@@ -7803,6 +7993,7 @@ msgstr[1] "medias rosas (pares)"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored pink."
 msgstr "Estas son de color rosa."
 
@@ -10189,6 +10380,20 @@ msgid_plural "distorted air"
 msgstr[0] "aire distorsionador"
 msgstr[1] "aires distorsionadores"
 
+#: data/json/items/armor/cloaks.data.lua
+msgid "The empty air around you vibrates faintly."
+msgstr "El aire vacío a tu alrededor vibra débilmente."
+
+#: data/json/items/armor/cloaks.data.lua
+msgid "weak energy shield"
+msgid_plural "weak energy shields"
+msgstr[0] "escudo de energía débil"
+msgstr[1] "escudos de energía débiles"
+
+#: data/json/items/armor/cloaks.data.lua
+msgid "A weak energy shield that protects against ballistic damage."
+msgstr "Un escudo de energía débil que protege contra las balas."
+
 #: data/json/items/armor/coats.data.lua
 msgid "turnout coat"
 msgstr "campera de bombero"
@@ -11283,6 +11488,58 @@ msgstr "Negra como el carbón, desde el cuello mao hasta los dobladillos, esta c
 msgid "A loose-fitting, full-length outer garment generally worn over clothing by Muslim women."
 msgstr "Prenda exterior holgada y larga que las mujeres musulmanas suelen llevar sobre la ropa."
 
+#: data/json/items/armor/coats.data.lua
+msgid "jean jacket"
+msgid_plural "jean jackets"
+msgstr[0] "campera de jean"
+msgstr[1] "camperas de jean"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim."
+msgstr "Es una campera hecha de tela de jean."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim.  This one is haphazardly covered with patches featuring metal band logos."
+msgstr "Es una campera hecha de tela de jean. Está cubierta azarosamente con logos de bandas de metal."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim, dyed black."
+msgstr "Una chaqueta hecha de tela vaquera, teñida de negro."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A denim jacket ornamented with yellow filament patterns."
+msgstr "Una chaqueta de tela vaquera ornamentada con patrones de filamento amarillo."
+
+#: data/json/items/armor/coats.data.lua
+msgid "An old denim jacket.  It has wears in several places and has lost its blue color, but its overall integrity is preserved."
+msgstr "Una vieja chaqueta vaquera. Tiene desgastes en varios lugares y ha perdido su color azul, pero su integridad general se mantiene."
+
+#: data/json/items/armor/coats.data.lua
+msgid "jean vest"
+msgid_plural "jean vests"
+msgstr[0] "chaleco vaquero"
+msgstr[1] "chalecos vaqueros"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim."
+msgstr "Un chaleco hecho de tela vaquera."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim.  This one is haphazardly covered with patches featuring metal band logos."
+msgstr "Una chaqueta hecha de tela vaquera. Esta está cubierta azarosamente con parches con logotipos de bandas de metal."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim, dyed black."
+msgstr "Un chaleco hecho de tela vaquera, teñido de negro."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A stone washed blue vest made from denim."
+msgstr "Un chaleco azul piedra lavado hecho de tela vaquera."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim.  Its armholes have filament and torn fabric sticking out, as if someone just ripped the sleeves off."
+msgstr "Sus axilas tienen filamentos y tela rasgada sobresaliendo, como si alguien acabara de arrancarle las mangas."
+
 #: data/json/items/armor/combat_exoskeleton.data.lua
 msgid "Compartment for a tool battery."
 msgstr "Compartimento para batería de herramienta."
@@ -11646,6 +11903,10 @@ msgstr[0] "placa de carne cicatrizada"
 msgstr[1] "placas de carne cicatrizada"
 
 #: data/json/items/armor/exotic.data.lua
+msgid "A chunk of otherworldly flesh that seems to have been forced into the shape of a ballistic plate with a slightly concave profile.  There is no armor left on this plate, just a mass of writhing alien flesh oozing in pain.  However, it looks like it is slowly growing back."
+msgstr "Es un pedazo de carne sobrenatural que parece habérsele dado la forma de placa balística con un lado levemente cóncavo. Ya no queda nada de armadura en esta placa, es una masa de carne extraterrestre que se retuerce y supura de dolor. Sin embargo, parece como si estuviera regenerándose lentamente."
+
+#: data/json/items/armor/exotic.data.lua
 msgid "second skin"
 msgid_plural "second skins"
 msgstr[0] "segunda piel"
@@ -11664,6 +11925,8 @@ msgstr "El gorjal vibra y el líquido parece ser succionado hacia su interior."
 #: data/mods/aftershock_exoplanet/inherited_items/items/weapons.lua
 #: data/mods/aftershock_exoplanet/items/armor/exosuit/exosuit_modules.data.lua
 #: data/mods/aftershock_exoplanet/items/armor/jetpacks.data.lua
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+#: data/mods/aftershock_exoplanet/logic/items.lua
 msgid "Deactivate"
 msgstr "Desactivar"
 
@@ -18871,6 +19134,156 @@ msgid "An expensive silver toe ring."
 msgstr "Un costoso anillo de plata para el dedo del pie."
 
 #: data/json/items/armor/jewelry.data.lua
+msgid "handgun-cartridge necklace"
+msgid_plural "handgun-cartridge necklaces"
+msgstr[0] "collar de cartucho de pistola"
+msgstr[1] "collares de cartucho de pistola"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant."
+msgstr "Una pieza de joyería sencilla, aunque bastante tosca, posterior al Cataclismo: un casquillo de bala de pistola u otro tipo de munición similar ensartado en un trozo de cuerda, cordón o hilo para formar un colgante improvisado."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant.  The shell's neck has been daintily drilled through with two tiny holes on opposite sides, through which the cord has been fed and tied off to form a poor man's excuse for a chain, and from where the cartridge hangs, dimpled primer-down."
+msgstr "Una pieza de joyería sencilla, aunque bastante tosca, posterior al Cataclismo: un casquillo solitario de una bala de pistola u otro tipo de munición similar, ensartado en un trozo de cuerda, cordón o hilo para formar un colgante improvisado. El cuello del casquillo ha sido perforado con delicadeza con dos pequeños agujeros en lados opuestos, a través de los cuales se ha pasado el cordón y se ha atado para formar una cadena rudimentaria, y de donde cuelga el cartucho, con el cebador hacia abajo."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant.  The dimpled section of the shell's primer has been punched out, and a second hole has been drilled through the casing's side just shy of the base, with the ballistic accoutrement hanging from a section of tied-off cord that has been threaded through both entry points."
+msgstr "Una pieza de joyería sencilla, aunque bastante tosca, posterior al Cataclismo: un casquillo solitario de una bala de pistola u otro tipo de munición similar ensartado en un trozo de cuerda, cordón o hilo para formar un colgante improvisado. La sección abombada del cebador del casquillo ha sido perforada, y se ha hecho un segundo agujero en el lateral del casquillo, justo por debajo de la base, con el accesorio balístico colgando de un trozo de cordón atado que ha sido ensartado a través de ambos puntos de entrada."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant.  The shell's throat has been twisted closed by a set of pliers, creating a spiraled taper where the neck would be, while a hole has been drilled on opposite hemispheres of the pendant's sides, through which a length of string has been threaded.  The cord's loose ends have been wrapped several times around the casing before being tied off, forming a sort of little bullet cocoon."
+msgstr "Una pieza de joyería sencilla, aunque bastante tosca, posterior al Cataclismo: un casquillo solitario de una bala de pistola u otro tipo de munición similar ensartado en un trozo de cuerda, cordón o hilo para formar un colgante improvisado.La boca del casquillo ha sido cerrada con unos alicates, creando una espiral cónica donde estaría el cuello, mientras que se ha perforado un agujero en los hemisferios opuestos de los lados del colgante, a través del cual se ha pasado un trozo de cuerda. Los extremos sueltos de la cuerda se han enrollado varias veces alrededor de la carcasa antes de atarlos, formando una especie de pequeño capullo en forma de bala."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "light rifle-cartridge necklace"
+msgid_plural "light rifle-cartridge necklaces"
+msgstr[0] "collar de cartucho de rifle ligero"
+msgstr[1] "collares de cartucho de rifle ligero"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "revolver-cartridge necklace"
+msgid_plural "revolver-cartridge necklaces"
+msgstr[0] "collar de cartucho de revolver"
+msgstr[1] "collares de cartucho de revolver"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "automatic-cartridge necklace"
+msgid_plural "automatic-cartridge necklaces"
+msgstr[0] "collar de cartucho de automática"
+msgstr[1] "collares de cartucho de automática"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "magnum-cartridge necklace"
+msgid_plural "magnum-cartridge necklaces"
+msgstr[0] "collar de cartucho de magnum"
+msgstr[1] "collares de cartucho de magnum"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "rifle-cartridge necklace"
+msgid_plural "rifle-cartridge necklaces"
+msgstr[0] "colgante de casquillo de rifle"
+msgstr[1] "colgantes de casquillo de rifle"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace."
+msgstr "Bastante tosca y claramente elaborada con un presupuesto reducido, se trata de una pieza de joyería postapocalíptica —así llamada— que no es más que un casquillo de rifle sin pulir ensartado en un cordón, hilo o cordel para formar un collar colgante."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace.  The cartridge's neck has been carefully drilled through, leaving behind a tiny hole on either side of the shell's throat through which the cord has been fed and tied off, forming a pedestrian facsimile of a chain from where the round hangs, primer-down."
+msgstr "Bastante tosca y claramente elaborada con un presupuesto reducido, se trata de una pieza de joyería postapocalíptica —así llamada— que no es más que un casquillo de rifle sin pulir, ensartado en un cordón, cuerda o hilo para formar un collar colgante. El cuello del cartucho ha sido perforado cuidadosamente, dejando un pequeño orificio a cada lado de la garganta del casquillo por el que se ha pasado y atado el cordón, formando una réplica rudimentaria de una cadena de la que cuelga la bala, con el cebador hacia abajo."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace.  The primer's indented portion has been drilled away, with a second hole situated in the casing's side just shy of the base and a length of tied-off cordage looping through both entry points to form a makeshift chain for the apparel."
+msgstr "Bastante tosca y claramente elaborada con un presupuesto reducido, se trata de una pieza de joyería postapocalíptica —así llamada— que no es más que un casquillo de rifle sin pulir ensartado en un cordón, cuerda o hilo para formar un collar colgante. La parte dentada del cebador se ha perforado, con un segundo orificio situado en el lateral de la carcasa, justo por debajo de la base, y un trozo de cordaje atado que pasa por ambos puntos de entrada para formar una cadena improvisada para la prenda."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace.  The jaws of a set of pliers have twisted closed the cartridge's throat with a spiral flourish, while a hole has been drilled through opposite sides of the pendant's shoulder, through which a loop of cord has been threaded.  The string's loose ends have been wrapped several times around the casing in a vague X-pattern before being tied off, creating a form of mini-bullet cocoon."
+msgstr "Bastante tosca y claramente elaborada con un presupuesto reducido, se trata de una pieza de joyería postapocalíptica —así llamada— que no es más que un casquillo de rifle sin pulir ensartado en un cordón, cuerda o hilo para formar un collar colgante. Las mordazas de unos alicates han cerrado la garganta del cartucho con un movimiento espiral, mientras que se ha perforado un agujero a través de los lados opuestos del hombro del colgante, a través del cual se ha pasado un lazo de cordón. Los extremos sueltos del cordón se han enrollado varias veces alrededor de la carcasa en una vaga forma de X antes de atarse, creando una especie de mini capullo de bala."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "brush gun-cartridge necklace"
+msgid_plural "brush gun-cartridge necklaces"
+msgstr[0] "collar de cartucho de pulverizadora"
+msgstr[1] "collares de cartucho de pulverizadora"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "carbine-cartridge necklace"
+msgid_plural "carbine-cartridge necklaces"
+msgstr[0] "collar de cartucho de carabina"
+msgstr[1] "collares de cartucho de carabina"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "alien-cartridge necklace"
+msgid_plural "alien-cartridge necklaces"
+msgstr[0] "collar de cartucho alienígena"
+msgstr[1] "collares de cartucho alienígena"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Thumper-cartridge necklace"
+msgid_plural "Thumper-cartridge necklaces"
+msgstr[0] "collar de cartucho de atronadora"
+msgstr[1] "collares de cartucho de atronadora"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "ordnance-cartridge necklace"
+msgid_plural "ordnance-cartridge necklaces"
+msgstr[0] "collar de cartucho de artillería"
+msgstr[1] "collares de cartucho de artillería"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent."
+msgstr "Un medio oportuno de alardear de la propia destreza artillera, o un burdo intento de sobrecompensar asuntos que es mejor no describir. Este artículo de joyería artesanal es, esencialmente, una parte de cordaje y tres partes de casquillo de bala de mamut: el cartucho gigante, ya sea de una ronda de granada o de alguna otra forma de munición pesada, ensartada para que cuelgue del pecho como un colgante."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent.  The shell's neck has been carefully tapped, leaving a hole on either side of the casing's throat through which the makeshift neck chain has been fed and tied off."
+msgstr "Un medio oportuno de alardear de la propia destreza artillera, o un burdo intento de sobrecompensar asuntos que es mejor no describir. Este artículo de joyería artesanal es, esencialmente, una parte de cordaje y tres partes de casquillo de bala de mamut: el cartucho gigante, ya sea de una ronda de granada o de alguna otra forma de munición pesada, ensartada para que cuelgue del pecho como un colgante. El cuello del proyectil ha sido cuidadosamente perforado, dejando un agujero a cada lado de la garganta del casquillo a través del cual se ha introducido y atado la improvisada cadena para el cuello."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent.  The center of the shell's struck primer has been punched out, and a second hole has been drilled shy of the rim, with a section of tied-off cordage stringing through both entry points to form a makeshift neck chain."
+msgstr "Un medio conveniente para hacer alarde de la destreza con las armas, o un burdo intento de compensar en exceso asuntos que es mejor no describir, esta pieza de joyería artesanal está compuesta, esencialmente, por una parte de cordaje y tres partes de casquillos de bala gigantes: el cartucho gigante, ya sea de una granada u otro tipo de munición pesada, se ensarta para colgarlo del pecho como un colgante. Se ha perforado el centro del cebador del casquillo y se ha taladrado un segundo agujero cerca del borde, con un trozo de cordaje atado que atraviesa ambos puntos de entrada para formar una cadena improvisada para el cuello."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent.  The jaws of a set of pliers have been laid to work, with the shell's neck twisted closed in a tapered spiral, while a hole has been bored through opposite sides of the cartridge's base, through which a loop of cord has been tugged.  The string's loose ends have been wrapped around the casing in a serpentine pattern before being tied off, creating a manner of bullet cocoon."
+msgstr "Este artículo de joyería artesanal es, esencialmente, una parte de cordaje y tres partes de casquillo de bala de mamut: el cartucho gigante, ya sea de una granada o de otro tipo de munición pesada, colgado del pecho como un colgante. Las mordazas de un alicate se han puesto a trabajar y el cuello del proyectil se ha cerrado en una espiral cónica, mientras que se ha perforado un agujero en los lados opuestos de la base del cartucho, a través del cual se ha tirado de un lazo de cuerda. Los extremos sueltos del cordel se han enrollado alrededor del casquillo en forma de serpentina antes de ser atados, creando una especie de capullo de bala."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "grenade-cartridge necklace"
+msgid_plural "grenade-cartridge necklaces"
+msgstr[0] "collar de cartucho de granada"
+msgstr[1] "collares de cartucho de granada"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "shotgun-cartridge necklace"
+msgid_plural "shotgun-cartridge necklaces"
+msgstr[0] "collar de cartucho de escopeta"
+msgstr[1] "collares de cartucho de escopeta"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "alien-ordnance necklace"
+msgid_plural "alien-ordnance necklaces"
+msgstr[0] "collar de cartucho de artillería alienígena"
+msgstr[1] "collares de cartucho de artillería alienígena"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "refined pistol-cartridge necklace"
+msgid_plural "refined pistol-cartridge necklaces"
+msgstr[0] "collar con cartucho de pistola refinado"
+msgstr[1] "collares con cartucho de pistola refinado"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "The product of a gun nut and a fashionista proverbially shaking one another's hand, this plain, though elegant, necklace has been strung with a solitary, sparklingly polished casing from a handgun cartridge or other such form of ammunition."
+msgstr "Fruto de la unión entre un fanático de las armas y un amante de la moda, este collar sencillo, aunque elegante, está compuesto por una única vaina pulida y brillante procedente de un cartucho de pistola u otro tipo de munición similar."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "The product of a gun nut and a fashionista proverbially shaking one another's hand, this plain, though elegant, necklace has been strung with a solitary, sparklingly polished casing from a handgun cartridge or other such form of ammunition.  The shell's primer and rim have been neatly sawed away, and in place of the projectile, a little gemstone has been wrapped with a length of fine-gauge wire and bedded into the casing's throat.  The rest of the wire's length trails back through the cartridge's body, feeding out the base and entwining with a link in the chain."
+msgstr "Fruto de la unión entre un fanático de las armas y un amante de la moda, este collar sencillo, aunque elegante, está compuesto por una única vaina pulida y brillante procedente de un cartucho de pistola u otro tipo de munición similar. El cebador y el borde del casquillo se han serrado cuidadosamente y, en lugar del proyectil, se ha envuelto una pequeña piedra preciosa con un alambre de calibre fino y se ha colocado en la garganta del casquillo. El resto del alambre se extiende a través del cuerpo del cartucho, saliendo por la base y entrelazándose con un eslabón de la cadena."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "The product of a gun nut and a fashionista proverbially shaking one another's hand, this plain, though elegant, necklace has been strung with a solitary, sparklingly polished casing from a handgun cartridge or other such form of ammunition.  The teeth of a saw have been put to work upon this shell, whose base and primer have been neatly cut away, and in the throat of which has been seated a small, shining gem.  A length of fine wire has been tightly wrapped around both the cartridge and gemstone in a top-down pattern, with the cord's loose ends eventually tugged through a small drill hole at the cartridge's base and finally wrapped among the neck chain's links."
+msgstr "Fruto de la unión entre un fanático de las armas y un amante de la moda, este collar sencillo, aunque elegante, ha sido elaborado con una sola carcasa pulida y brillante de un cartucho de pistola u otro tipo de munición similar. Se ha utilizado una sierra para trabajar esta carcasa, cuya base y espoleta han sido cuidadosamente recortadas, y en cuya garganta se ha colocado una pequeña gema brillante. Se ha enrollado firmemente un trozo de alambre fino alrededor del cartucho y la gema en un patrón de arriba abajo, y los extremos sueltos del cordón se han pasado a través de un pequeño orificio perforado en la base del cartucho y finalmente se han enrollado entre los eslabones de la cadena del collar."
+
+#: data/json/items/armor/jewelry.data.lua
 msgid "Varmints' Bane"
 msgid_plural "Varmints' Bane"
 msgstr[0] "Azote de Alimaña"
@@ -18991,6 +19404,137 @@ msgstr[0] "El Gordo"
 msgstr[1] "Los Gordos"
 
 #: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s diamond necklace"
+msgid_plural "%s diamond necklaces"
+msgstr[0] "collar de diamante de %s"
+msgstr[1] "collares de diamante de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s garnet necklace"
+msgid_plural "%s garnet necklaces"
+msgstr[0] "collares de granate de %s"
+msgstr[1] "collares de granate de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s amethyst necklace"
+msgid_plural "%s amethyst necklaces"
+msgstr[0] "collares de amatista de %s"
+msgstr[1] "collares de amatista de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s aquamarine"
+msgid_plural "%s aquamarines"
+msgstr[0] "collar de aguamarinas de %s"
+msgstr[1] "collares de aguamarinas de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s emerald necklace"
+msgid_plural "%s emerald necklaces"
+msgstr[0] "collares de esmeralda de %s"
+msgstr[1] "collares de esmeralda de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s alexandrite necklace"
+msgid_plural "%s alexandrite necklaces"
+msgstr[0] "collar de alejandrita de %s"
+msgstr[1] "collares de alejandrita de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s malachite necklace"
+msgid_plural "%s malachite necklaces"
+msgstr[0] "collar de malaquita de %s"
+msgstr[1] "collares de malaquita de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s pearl necklace"
+msgid_plural "%s pearl necklaces"
+msgstr[0] "collar de perlas de %s"
+msgstr[1] "collares de perlas de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s ruby necklace"
+msgid_plural "%s ruby necklaces"
+msgstr[0] "collar de rubíes de %s"
+msgstr[1] "collares de rubíes de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s peridot necklace"
+msgid_plural "%s peridot necklaces"
+msgstr[0] "collar de peridoto de %s"
+msgstr[1] "collares de peridoto de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s sapphire necklace"
+msgid_plural "%s sapphire necklaces"
+msgstr[0] "collar de zafiros de %s"
+msgstr[1] "collares de zafiros de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s opal necklace"
+msgid_plural "%s opal necklaces"
+msgstr[0] "collar de ópalos de %s"
+msgstr[1] "collares de ópalos de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s tourmaline necklace"
+msgid_plural "%s tourmaline necklaces"
+msgstr[0] "collar de turmalina de %s"
+msgstr[1] "collares de turmalina de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s citrine necklace"
+msgid_plural "%s citrine necklaces"
+msgstr[0] "collar de citrino de %s"
+msgstr[1] "collares de citrino de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s topaz necklace"
+msgid_plural "%s topaz necklaces"
+msgstr[0] "collares de topacio de %s"
+msgstr[1] "collares de topacio de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s onyx necklace"
+msgid_plural "%s onyx necklaces"
+msgstr[0] "collar de ónice de %s"
+msgstr[1] "collares de ónice de %s"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "refined rifle-cartridge necklace"
+msgid_plural "refined rifle-cartridge necklaces"
+msgstr[0] "collar de cartucho de rifle refinado"
+msgstr[1] "collares de cartucho de rifle refinado"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A gentlemanly article of craft-produced jewelry for the most spiffy ladies and gentlemen of the post-apocalypse, this plain chain of precious metal has been retrofitted with a fired rifle cartridge that hangs from it as a pendant."
+msgstr "Un artículo caballeroso de joyería artesanal para las damas y caballeros más elegantes del postapocalipsis, esta sencilla cadena de metal preciosa ha sido readaptada con un cartucho de rifle disparado que cuelga de ella a modo de colgante."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A gentlemanly article of craft-produced jewelry for the most spiffy ladies and gentlemen of the post-apocalypse, this plain chain of precious metal has been retrofitted with a fired rifle cartridge that hangs from it as a pendant.  With its brass polished to a mirror-like sheen, the shell's primer and rim have been neatly extricated at the edge of a saw, with a little gemstone peeking out the casing's throat.  The gem's wrapped within the embrace of a length of fine-gauge wire, whose remaining length has been tugged back through the cartridge's body, fed out the base, and entwined with a link in the chain."
+msgstr "Una elegante pieza de joyería artesanal para las damas y caballeros más elegantes del apocalipsis, esta sencilla cadena de metal precioso ha sido modificada con un cartucho de rifle disparado que cuelga de ella como colgante. Con su latón pulido hasta alcanzar un brillo especular, el cebador y el borde del casquillo han sido cuidadosamente extraídos con una sierra, dejando que una pequeña piedra preciosa asome por la garganta de la carcasa. La gema está envuelta en un alambre de calibre fino, cuya longitud restante ha sido tirada hacia atrás a través del cuerpo del cartucho, sacada por la base y entrelazada con un eslabón de la cadena."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A gentlemanly article of craft-produced jewelry for the most spiffy ladies and gentlemen of the post-apocalypse, this plain chain of precious metal has been retrofitted with a fired rifle cartridge that hangs from it as a pendant.  With its brass polished to a mirror-like sheen, the shell has grown shorter by virtue of its base having been sawed away, and a glittering jewel has been seated comfortably within the throat.  A length of wire is tightly wrapped around both cartridge and gemstone in a top-down pattern, forming an X-grid as it wines, with the cord's loose ends trailing through a small drill hole at the cartridge's base and tied to the chain's links."
+msgstr "Una elegante pieza de joyería artesanal para las damas y caballeros más elegantes del apocalipsis, esta sencilla cadena de metal precioso ha sido modificada con un cartucho de rifle disparado que cuelga de ella como colgante. Con su latón pulido hasta alcanzar un brillo especular, el casquillo se ha acortado al serrar su base, y una joya brillante se ha colocado cómodamente en su interior. Un trozo de alambre envuelve firmemente tanto el cartucho como la gema en un patrón de arriba abajo, formando una rejilla en forma de X a medida que se enrolla, con los extremos sueltos del cordón pasando por un pequeño orificio perforado en la base del cartucho y atados a los eslabones de la cadena."
+
+#: data/json/items/armor/jewelry.data.lua
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
 msgid "Rising Sun"
 msgid_plural "Rising Sun"
 msgstr[0] "Sol Naciente"
@@ -19091,6 +19635,24 @@ msgid "Illegal Alien"
 msgid_plural "Illegal Alien"
 msgstr[0] "Alien Ilegal"
 msgstr[1] "Aliens Ilegales"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "refined ordnance-cartridge necklace"
+msgid_plural "refined ordnance-cartridge necklaces"
+msgstr[0] "collar de cartucho de artillería refinado"
+msgstr[1] "collares de cartucho de artillería refinado"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An article of hand-produced apparel that George Washington himself could look down upon with an approving smile, the daintiness of this necklace's precious metal chain looks rather comical when compared against the gargantuan pendant that hangs from it: an expended casing from a grenade round, shotgun cartridge, or some other form of sizable munition."
+msgstr "Un artículo hecho a mano que el propio George Washington podría despreciar con una sonrisa de aprobación, la delicadeza de la cadena de metal preciosa de este collar parece bastante cómica cuando se compara con la gargantilla gigantesca que cuelga de él: un casquillo gastado de una munición circular, cartucho de escopeta u otra forma de munición de gran tamaño."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An article of hand-produced apparel that George Washington himself could look down upon with an approving smile, the daintiness of this necklace's precious metal chain looks rather comical when compared against the gargantuan pendant that hangs from it: an expended casing from a grenade round, shotgun cartridge, or some other form of sizable munition.  With its brass polished to a mirror-like sheen and its rim cleanly extricated by the saw, a well-sized gemstone peers at the world from out of this shell's throat.  The jewel's wrapped within a length of fine-gauge wire, whose remaining length has been tugged through the cartridge's body, fed out the base, and entwined with a link in the chain."
+msgstr "Un artículo hecho a mano que el propio George Washington podría despreciar con una sonrisa de aprobación, la delicadeza de la cadena de metal preciosa de este collar parece bastante cómica cuando se compara con el colgante gigantesco que cuelga de él: un casquillo gastado de una munición circular, cartucho de escopeta u otra forma de munición de gran tamaño. Con su latón pulido hasta obtener un brillo similar al de un espejo y su borde limpiamente extraído con una sierra, una piedra preciosa de buen tamaño mira al mundo desde el interior de la garganta de esta carcasa. La joya está envuelta en un trozo de alambre de calibre fino, cuya longitud restante ha sido tirada a través del cuerpo del cartucho, sacada por la base y entrelazada con un eslabón de la cadena."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An article of hand-produced apparel that George Washington himself could look down upon with an approving smile, the daintiness of this necklace's precious metal chain looks rather comical when compared against the gargantuan pendant that hangs from it: an expended casing from a grenade round, shotgun cartridge, or some other form of sizable munition.  The shell has, essentially, been rendered into a tiny brass pipe: its base and primer are neatly sawed off, and its head is capped by a large, glittering gemstone that regards the Cataclysm from its seat within the throat.  A length of wire is tightly wrapped around both the cartridge and jewel, with the cord's loose ends trailing through a small drill hole at the shell's base and linked to the neck chain."
+msgstr "Un artículo producido a mano que George Washington mismo podría despreciar con una sonrisa de aprobación, la delicadeza de la cadena de metal preciosa de este collar parece bastante cómica cuando se compara con el colgante gigantesco que cuelga de él: un casquillo gastado de una munición circular, cartucho de escopeta u otra forma de munición de gran tamaño. La carcasa ha sido, en esencia, convertida en una pequeña tubería de latón: su base y pistón han sido cortados de forma ordenada, y su cabeza está cubierta por una gran piedra preciosa que contempla el Cataclismo desde su asiento dentro de la garganta. Un alambre está firmemente envuelto alrededor tanto del cartucho como de la joya, con los extremos sueltos del cordón arrastrándose a través de un pequeño agujero en la base de la carcasa y unidos a la cadena del cuello."
 
 #: data/json/items/armor/jewelry.data.lua
 msgid "Grenadier's"
@@ -20102,10 +20664,46 @@ msgstr[0] "vaquero antiguo"
 msgstr[1] "vaqueros antiguos"
 
 #: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of vintage jeans that has started to lose its color.  It appears to be slightly heavier and thicker; but hey, don't let that stop you from wearing the fashion of the olden days!"
+msgstr "Unos vaqueros vintage que han empezado a perder su color. Parece ligeramente más pesado y grueso; pero eh, ¡que eso no te impida llevar la moda de antaño!"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of vintage jeans that has been around for so long that very little remains of its once vibrant blue color.  Otherwise it's surprisingly well preserved though."
+msgstr "Unos vaqueros vintage que llevan tanto tiempo en el mercado que queda muy poco de su otrora vibrante color azul. Por lo demás, está sorprendentemente bien conservado."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A very old pair of black vintage jeans.  From paint marks here and there you assume this belonged to a painter."
+msgstr "Unos vaqueros negros vintage muy viejos. Por las marcas de pintura aquí y allá, supones que perteneció a un pintor."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A groovy pair of stone washed denim jeans from the 80s.  It gets baggy around the ankles.  Perfect for pretending as if Cataclysm never happened and you are on your way to dance floor."
+msgstr "Unos vaqueros geniales desgastados lavados a la piedra de los años 80. Se ensanchan alrededor de los tobillos. Perfectos para fingir que el Cataclismo nunca ha ocurrido y que te diriges a la pista de baile."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of vintage blue jeans that has been preserved perfectly.  You can see the leather brand on its behind of company that hasn't been around for a long while, even before the Cataclysm.  This would have made a fortune if; well, you know, it wasn't apocalypse."
+msgstr "Un par de vaqueros azules vintage que se han conservado perfectamente. Se puede ver la marca de cuero en su parte trasera de la empresa que no ha existido desde hace mucho tiempo, incluso antes del Cataclismo. Con esto se habría hecho una fortuna si; bueno, ya sabes, no hubiera ocurrido el Apocalipsis."
+
+#: data/json/items/armor/legs_clothes.data.lua
 msgid "skinny jeans"
 msgid_plural "skinny jeans"
 msgstr[0] "vaquero ajustado"
 msgstr[1] "vaqueros ajustados"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of skinny jeans with four pockets."
+msgstr "Unos vaqueros ajustados con cuatro bolsillos."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of blue skinny jeans with four pockets."
+msgstr "Unos vaqueros ajustados azules con cuatro bolsillos."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of black skinny jeans with four pockets."
+msgstr "Unos vaqueros ajustados negros con cuatro bolsillos."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of red skinny jeans with four pockets."
+msgstr "Unos vaqueros ajustados rojos con cuatro bolsillos."
 
 #: data/json/items/armor/legs_clothes.data.lua
 msgid "No true Scotsman would leave home without his kilt.  Kilts lack pockets and thus a belt and sporran are necessary accessories."
@@ -20356,6 +20954,34 @@ msgstr[0] "pantalón militar"
 msgstr[1] "pantalones militares"
 
 #: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of pants lined with pockets.  Favored by the military."
+msgstr "Son unos pantalones resistentes con bolsillos. De los favoritos de los soldados."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of pants.  Favored by the military.  This pair sports the US Army's gray, green and tan Universal Camouflage Pattern.  The pattern is notable for its lack of black."
+msgstr "Es un pantalón resistente, el favorito de los soldados. Este par tiene un camuflaje gris, verde y marrón claro, del ejército de Estados Unidos. Es notable la ausencia de negro en su estampado."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants patterned in desert camouflage.  They are lined with deep pockets."
+msgstr "Es un pantalón militar resistente, con camuflaje para el desierto. Tiene bolsillos grandes."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants with a black, green and tan pixel camouflage pattern.  Commonly seen worn by US Marines."
+msgstr "Es un pantalón militar resistente con un estampado de camuflaje negro, verde y marrón claro. Son vistos comúnmente por los marines de Estados Unidos."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants with the black, brown, green and tan Battle Dress camouflage pattern.  They look old."
+msgstr "Es un pantalón militar resistente con el estampado de camuflaje negro, marrón y marrón claro del Traje de Campaña. Parece viejo."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough and breathable pair of military pants in Operational Camouflage Pattern."
+msgstr "Unos pantalones militares resistentes y transpirables con patrón de camuflaje operativo."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants with a predominantly dark blue camouflage.  Favored by the US Navy."
+msgstr "Es un pantalón militar resistente con camuflaje predominantemente azul oscuro. Son los preferidos de la Marina de Estados Unidos."
+
+#: data/json/items/armor/legs_clothes.data.lua
 #: data/mods/hunvre/json/items/clothing/pants.data.lua
 msgid "cargo pants"
 msgid_plural "cargo pants"
@@ -20496,6 +21122,22 @@ msgstr[0] "pantalón corto vaqueros"
 msgstr[1] "pantalones cortos vaqueros"
 
 #: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of denim shorts."
+msgstr "Es un par de pantalones cortos de jean."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of stone wash denim shorts."
+msgstr "Es un short de jean lavado a la piedra."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "An old pair of denim jeans that have been cut down into shorts."
+msgstr "Es un viejo jean que ha sido cortado para quedar tamaño short."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of brand-name black denim shorts."
+msgstr "Es un short de jean negro de marca."
+
+#: data/json/items/armor/legs_clothes.data.lua
 msgid "jean skirt"
 msgstr "falda vaquera"
 
@@ -20589,6 +21231,18 @@ msgstr[1] "pantalones a rayas"
 #: data/json/items/armor/legs_clothes.data.lua
 msgid "A pair of pants with horizontal black and white stripes."
 msgstr "Es un par de pantalones con rayas horizontales blancas y negras."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of gray canvas work pants."
+msgstr "Es un par de pantalones de trabajo grises de lona."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of blue canvas work pants."
+msgstr "Es un par de pantalones de trabajo azules de lona."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of light-blue canvas work pants."
+msgstr "Es un par de pantalones de trabajo celestes de lona."
 
 #: data/json/items/armor/legs_clothes.data.lua
 msgid "army winter pants"
@@ -20712,6 +21366,26 @@ msgid "jeans"
 msgid_plural "jeans"
 msgstr[0] "jean"
 msgstr[1] "jeans"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of jeans with two deep pockets."
+msgstr "Un par de vaqueros con dos bolsillos grandes."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of blue jeans with two deep pockets."
+msgstr "Es un jean azul con dos bolsillos grandes."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of black jeans with two deep pockets."
+msgstr "Es un jean negro con dos bolsillos grandes."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A stylish pair of bleached denim jeans."
+msgstr "Es un jean desteñido y elegante."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of old baggy jeans.  The heels are all ripped up."
+msgstr "Es un jean viejo y ancho. Las mangas están despedazadas."
 
 #: data/json/items/armor/masks.data.lua
 msgid "balaclava"
@@ -21598,6 +22272,38 @@ msgstr[0] "bardas de cuero de caballo hervido con caparazón"
 msgstr[1] "bardas de cuero de caballo hervido con caparazón"
 
 #: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a battle between a monstrous dragon and regal griffin.  You could put this on a friendly horse."
+msgstr "Es una barda completa para caballo que consiste de cuero hervido y tela por dentro. La gualdrapa tiene la imagen de una batalla entre un dragón monstruoso y un grifo real. Podés ponerle esto a un caballo amaestrado."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a red dragon breathing fire on cities.  You could put this on a friendly horse."
+msgstr "Es una barda completa para caballo que consiste de cuero hervido y tela por dentro. La gualdrapa tiene la imagen de un dragón rojo escupiendo fuego sobre ciudades. Podés ponerle esto a un caballo amaestrado."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a bear standing on its hind legs, forelegs outstretched in a menacing manner.  You could put this on a friendly horse."
+msgstr "Es una barda completa para caballo que consiste de cuero hervido y tela por dentro. La gualdrapa tiene la imagen de un oso parado en sus patas traseras y con las delanteras estiradas de manera amenazante. Podés ponerle esto a un caballo amaestrado."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts an assortment of fruits and vegetables with a very large orange featured in the foreground.  You could put this on a friendly horse."
+msgstr "Es una barda completa para caballo que consiste de cuero hervido y tela por dentro. La gualdrapa tiene la imagen de una variedad de frutas y verduras con una naranja muy grande en primer plano. Podés ponerle esto a un caballo amaestrado."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a massive vulture perched on a mountain.  You could put this on a friendly horse."
+msgstr "Es una barda completa para caballo que consiste de cuero hervido y tela por dentro. La gualdrapa tiene la imagen de un enorme buitre posado en una montaña. Podés ponerle esto a un caballo amaestrado."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts the mythical Erymanthian boar in various artistic forms.  You could put this on a friendly horse."
+msgstr "Es una barda completa para caballo que consiste de cuero hervido y tela por dentro. La gualdrapa tiene la imagen del mítico Jabalí de Erimanto, en diversas formas artísticas. Podés ponerle esto a un caballo amaestrado."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison seems to be sponsored by Rycon Construction, with a tag line of \"From down under to your home, we play all the roles from start to finish!\".  You could put this on a friendly horse."
+msgstr "Es una barda completa para caballo que consiste de cuero hervido y tela por dentro. La gualdrapa parece estar esponsoreada por Construcciones Rycon, y tiene el texto \"¡Desde debajo de tu hogar, jugamos todos los roles desde principio a fin!\". Podés ponerle esto a un caballo amaestrado."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison seems to be sponsored by Core Generator Tech, with a tag line of \"Providing power solutions from culinary to graphic design, we have the magic touch for your problems!\".  You could put this on a friendly horse."
+msgstr "Es una barda completa para caballo que consiste de cuero hervido y tela por dentro. La gualdrapa parece estar esponsoreada por Core Generator Tech, y tiene el texto \"¡Brindando soluciones energéticas desde lo culinario hasta el diseño gráfico, tenemos el toque mágico para tus problemas!\". Podés ponerle esto a un caballo amaestrado."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
 msgid "saddle bags (pair)"
 msgid_plural "saddle bags (pair)"
 msgstr[0] "alforjas (par)"
@@ -21650,6 +22356,12 @@ msgid "RM13 combat armor (on)"
 msgid_plural "RM13 combat armors (on)"
 msgstr[0] "armadura de combate RM13 (enc.)"
 msgstr[1] "armaduras de combate RM13 (enc.)"
+
+#: data/json/items/armor/rm13_combat_armor.data.lua
+msgid "RM13 combat armor"
+msgid_plural "RM13 combat armors"
+msgstr[0] "armadura de combate RM13"
+msgstr[1] "armaduras de combate RM13"
 
 #: data/json/items/armor/robofac_armor.data.lua
 msgid "Hub 01 modular defense system"
@@ -22498,7 +23210,7 @@ msgstr "Es una funda larga y ajustable para espadas y otras armas blancas grande
 msgid "Sheath sword"
 msgstr "Enfundar espada"
 
-#: data/json/items/armor/sheath.data.lua
+#: data/json/items/armor/sheath.data.lua data/json/items/armor/storage.data.lua
 #: data/json/items/melee/swords_and_blades.data.lua
 #: data/mods/Magiclysm/items/enchanted_belts.data.lua
 #, lua-format
@@ -22568,6 +23280,7 @@ msgid "A small leather backpack.  Good storage for a little encumbrance."
 msgstr "Es una mochila pequeña de cuero. Buena capacidad y poca incomodidad."
 
 #: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
 msgid "Tucked between your back and the backpack."
 msgstr "Metido entre tu espalda y la mochila."
 
@@ -22578,6 +23291,16 @@ msgstr "mochila vaquera"
 #: data/json/items/armor/storage.data.lua
 msgid "A denim backpack.  Solid storage for few encumbrance.  The texture feels nice."
 msgstr "Una mochila de tela vaquera. Almacenamiento sólido por poca incomodidad. La textura se siente agradable."
+
+#: data/json/items/armor/storage.data.lua
+msgid "large tactical backpack"
+msgid_plural "large tactical backpacks"
+msgstr[0] "mochila táctica grande"
+msgstr[1] "mochilas tácticas grandes"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large tactical multi-compartment backpack that has great lower back support."
+msgstr "Es una mochila táctica grande con muchos compartimentos que tiene un excelente apoyo para la espalda."
 
 #: data/json/items/armor/storage.data.lua
 msgid "high-volume rucksack"
@@ -22594,6 +23317,16 @@ msgstr "hatillo"
 #: data/json/items/armor/storage.data.lua
 msgid "You're ready for a trip down some train tracks.  Also known as a hobo stick."
 msgstr "Es el típico palo con un trapo atado para cargar cosas, también se lo conoce como \"palo de vagabundo\". No te vayas, Chavo…"
+
+#: data/json/items/armor/storage.data.lua
+msgid "box backpack"
+msgid_plural "box backpacks"
+msgstr[0] "mochila caja"
+msgstr[1] "mochilas caja"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A makeshift backpack comprised of a wooden box and a pair of ropes."
+msgstr "Es una mochila improvisada que consta de una caja de madera y un par de sogas."
 
 #: data/json/items/armor/storage.data.lua
 msgid "briefcase"
@@ -22614,6 +23347,16 @@ msgstr "estuche de violín"
 #: data/json/items/armor/storage.data.lua
 msgid "Useful to carry your precious musical instrument around protected from any harm."
 msgstr "Es útil para llevar tu precioso instrumento musical protegido."
+
+#: data/json/items/armor/storage.data.lua
+msgid "daypack"
+msgid_plural "daypacks"
+msgstr[0] "mochilita"
+msgstr[1] "mochilitas"
+
+#: data/json/items/armor/storage.data.lua
+msgid "An ultralight nylon backpack intended for one-day hiking trips.  Waterproof, slim, and spacious."
+msgstr "Es una mochila ultraliviana de nailon, diseñada para viajes de un día. Es impermeable, fina y espaciosa."
 
 #: data/json/items/armor/storage.data.lua
 msgid "deployment bag"
@@ -22801,6 +23544,26 @@ msgid "A garishly colored red, white, and blue bag that can be worn on the thigh
 msgstr "Una bolsa de colores llamativos, rojo, blanco y azul, que se puede llevar en los muslos y las caderas mediante correas ajustables con hebillas, con la representación estilizada del rostro de George Washington mirando severamente de lado. Perfecta para llevar los sueños de los padres fundadores allá donde vayas."
 
 #: data/json/items/armor/storage.data.lua
+msgid "hide bag"
+msgid_plural "hide bags"
+msgstr[0] "bolso de pellejo"
+msgstr[1] "bolsos de pellejo"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The raw skin of an animal, quickly turned into a makeshift bag for storage.  It will still rot, and needs to be cured and tanned."
+msgstr "Es la piel cruda de un animal, convertida rápidamente en un bolso para llevar cosas. Igual se va a empezar a pudrir, necesita ser curada y curtida."
+
+#: data/json/items/armor/storage.data.lua
+msgid "tainted hide bag"
+msgid_plural "tainted hide bags"
+msgstr[0] "bolso de pellejo contaminado"
+msgstr[1] "bolsos de pellejo contaminado"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The raw skin of a monster, quickly turned into a makeshift bag for storage.  It will still rot, and needs to be cured and tanned."
+msgstr "Es la piel cruda de un monstruo, convertida rápidamente en un bolso para llevar cosas. Igual se va a empezar a pudrir, necesita ser curada y curtida."
+
+#: data/json/items/armor/storage.data.lua
 msgid "Adjust on the arm"
 msgstr "Ajustarlo en el brazo"
 
@@ -22861,6 +23624,51 @@ msgid "A bag woven together from strings, with straps to wear it on back.  Light
 msgstr "Es una bolsa tejida con cuerdas, y con correas para colgársela en la espalda. Es más liviana que una mochila convencional pero más incómoda de usar cuando está cargada, y no pueden meterse objetos pequeños o pesados."
 
 #: data/json/items/armor/storage.data.lua
+msgid "MOLLE assault pack"
+msgid_plural "MOLLE assault packs"
+msgstr[0] "bolso de asalto MOLLE"
+msgstr[1] "bolsos de asalto MOLLE"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military backpack.  Covered with pockets and straps, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "Es una mochila militar. Su nombre viene del acrónimo en inglés \"Modular Lightweight Load-carrying Equipment\". Está cubierta de bolsillos y bolsas. Tiene un equilibrio perfecto entre la capacidad de almacenamiento y su incomodidad. Se le pueden agregar accesorios en el aparejo exterior."
+
+#: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
+msgid "Pouch sized for a hydration pack."
+msgstr "Bolsa con el tamaño para un pack de hidratación."
+
+#: data/json/items/armor/storage.data.lua
+msgid "MOLLE medium rucksack"
+msgid_plural "MOLLE medium rucksacks"
+msgstr[0] "mochilón mediano MOLLE"
+msgstr[1] "mochilones medianos MOLLE"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military medium rucksack.  Covered with straps for modularity, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "Es un mochilón mediano militar. Su nombre viene del acrónimo en inglés \"Modular Lightweight Load-carrying Equipment\". Está cubierta de correas. Tiene un equilibrio perfecto entre la capacidad de almacenamiento y su incomodidad. Se le pueden agregar accesorios en el aparejo exterior."
+
+#: data/json/items/armor/storage.data.lua
+msgid "MOLLE large rucksack"
+msgid_plural "MOLLE large rucksacks"
+msgstr[0] "mochilón grande MOLLE"
+msgstr[1] "mochilones grandes MOLLE"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military large rucksack.  Covered with straps for modularity, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "Es un mochilón grande militar. Su nombre viene del acrónimo en inglés \"Modular Lightweight Load-carrying Equipment\". Está cubierta de correas. Tiene un equilibrio perfecto entre la capacidad de almacenamiento y su incomodidad. Se le pueden agregar accesorios en el aparejo exterior."
+
+#: data/json/items/armor/storage.data.lua
+msgid "petpack"
+msgid_plural "petpacks"
+msgstr[0] "mochila para mascota"
+msgstr[1] "mochilas para mascota"
+
+#: data/json/items/armor/storage.data.lua
+msgid "Before the Cataclysm this would allow your four-legged friend to see the world, now it's used to shield them from the world."
+msgstr "Antes del Cataclismo, esto podría permitirle a tu amiguito de cuatro patas ver el mundo, pero ahora se usa para protegerlos del mundo."
+
+#: data/json/items/armor/storage.data.lua
 msgid "plastic shopping bag"
 msgstr "bolsa de plástico de supermercado"
 
@@ -22885,6 +23693,16 @@ msgstr[1] "bolsos"
 #: data/json/items/armor/storage.data.lua
 msgid "A makeshift bag, cobbled together from rags.  Really gets in the way, but provides a decent amount of storage."
 msgstr "Es un bolso improvisado, hecho con trapos. Es bastante incómodo pero brinda una capacidad de almacenamiento decente."
+
+#: data/json/items/armor/storage.data.lua
+msgid "military rucksack"
+msgid_plural "military rucksacks"
+msgstr[0] "mochilón militar"
+msgstr[1] "mochilones militares"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A huge military rucksack, provides a lot of storage."
+msgstr "Es una mochila militar enorme. Tiene mucha capacidad de almacenamiento."
 
 #: data/json/items/armor/storage.data.lua
 msgid "runner pack"
@@ -23025,6 +23843,10 @@ msgstr[0] "presilla de soga"
 msgstr[1] "presillas de soga"
 
 #: data/json/items/armor/storage.data.lua
+msgid "A length of rope tied with a sliding knot into a loop.  You can slip all sorts of large objects in and carry them as a bundle; if you want to tie a single item more securely you'd have to disassemble this loop.  It takes a while to untie it and get things out, and attackers might pull the whole thing undone if you're not careful."
+msgstr "Es un pedazo de soga atado con un nudo corredizo formando una presilla. Podés meter toda clase de objetos grandes y llevarlos como un paquete; si querés atar un solo objeto de manera más seguro vas a tener que deshacer la presilla. Lleva un tiempo desatarla y sacar las cosas, los atacantes pueden desatar todo junto si no tenés cuidado."
+
+#: data/json/items/armor/storage.data.lua
 msgid "big trapper pack"
 msgstr "bolso grande de trampero"
 
@@ -23067,6 +23889,40 @@ msgstr "Una bolsa de lona enorme, impermeable y de color verde oliva que se usa 
 #: data/json/items/armor/storage.data.lua
 msgid "Tucked between your back and the seabag."
 msgstr "Metido entre tu espalda y la bolsa."
+
+#: data/json/items/armor/storage.data.lua
+msgid "backpack"
+msgid_plural "backpacks"
+msgstr[0] "mochila"
+msgstr[1] "mochilas"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A small backpack.  Good storage for a little encumbrance."
+msgstr "Es una mochila pequeña. Buena capacidad y poca incomodidad."
+
+#: data/json/items/armor/storage.data.lua
+msgid "hiking backpack"
+msgid_plural "hiking backpacks"
+msgstr[0] "mochila de excursión"
+msgstr[1] "mochilas de excursión"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large hiking backpack with plenty of storage space."
+msgstr "Es una mochila grande para excursiones, con mucha capacidad de almacenamiento."
+
+#: data/json/items/armor/storage.data.lua
+msgid "hunting backpack"
+msgid_plural "hunting backpacks"
+msgstr[0] "mochila de caza"
+msgstr[1] "mochilas de caza"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large hunting backpack with plenty of storage space and additional external space possible for large camping items or game bags."
+msgstr "Una gran mochila de caza con mucho espacio para almacenaje y espacio externo adicional útil para grandes objetos de acampada o bolsas de juego."
+
+#: data/json/items/armor/storage.data.lua
+msgid "The pack has been slid away from the frame leaving room to store large items."
+msgstr "El mochila se ha sido deslizado fuera del armazón dejando espacio para guardar grandes objetos."
 
 #: data/json/items/armor/storage_duffel.data.lua
 msgid "small gym bag"
@@ -23599,6 +24455,10 @@ msgid "denim overalls"
 msgid_plural "denim overalls"
 msgstr[0] "mono vaquero"
 msgstr[1] "monos vaqueros"
+
+#: data/json/items/armor/suits_clothes.data.lua
+msgid "The basic denim overalls that is the symbol of the Proletariat (and some hipsters).  It covers the legs and a large portion of the torso, secured around the shoulders with straps.  It has many pockets and is relatively protective."
+msgstr "El peto vaquero básico que es el símbolo del proletariado (y de algunos hipsters). Cubre las piernas y gran parte del torso, y se sujeta alrededor de los hombros con tirantes. Tiene muchos bolsillos y es bastante protector."
 
 #: data/json/items/armor/suits_protection.data.lua
 msgid "boiled leather armor"
@@ -26495,6 +27355,24 @@ msgid "A thick cotton shirt."
 msgstr "Es un buzo grueso hecho de algodón."
 
 #: data/json/items/armor/torso_clothes.data.lua
+msgid "work t-shirt"
+msgid_plural "work t-shirts"
+msgstr[0] "remera de trabajo"
+msgstr[1] "remeras de trabajo"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A gray work t-shirt with a small front pocket."
+msgstr "Es una remera gris de trabajo con un pequeño bolsillo adelante."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A blue work t-shirt with a small front pocket."
+msgstr "Es una remera azul de trabajo con un pequeño bolsillo adelante."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A light-blue work t-shirt with a small front pocket."
+msgstr "Es una remera celeste de trabajo con un pequeño bolsillo adelante."
+
+#: data/json/items/armor/torso_clothes.data.lua
 #: data/mods/hunvre/json/items/clothing/shirts.data.lua
 msgid "t-shirt"
 msgstr "remera"
@@ -26724,6 +27602,28 @@ msgstr "Este viene con una cola blanca y esponjosa."
 #: data/json/items/armor/torso_clothes.data.lua
 msgid "Also called qipao, it's a long, figure-fitting traditional chinese dress that covers the shoulders and features a standing collar, an asymmetric, left-over-right opening and two side slits."
 msgstr "También llamado qipao, es un vestido tradicional chino largo y ajustado que cubre los hombros y cuenta con cuello alto, abertura asimétrica de izquierda a derecha y dos aberturas laterales."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "denim shirt"
+msgid_plural "denim shirts"
+msgstr[0] "camisa vaquera"
+msgstr[1] "camisas vaqueras"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down shirt made from denim."
+msgstr "Una camisa de manga larga con botones hecha de tela vaquera."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down blue shirt made from denim."
+msgstr "Una camisa de manga larga con botones de color azul hecha de tela vaquera."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down shirt made from denim, dyed black."
+msgstr "Una camisa de manga larga con botones hecha de tela vaquera, teñida de negro."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down cowboy wash shirt made from denim."
+msgstr "Una camisa de manga larga con botones de estilo vaquero hecha de tela vaquera."
 
 #: data/json/items/armor/undergarment.data.lua
 msgid "arm warmers (pair)"
@@ -27385,7 +28285,8 @@ msgstr "Es una camiseta sencilla, blanca. Se usa debajo de la otra ropa para abr
 msgid "A skin-tight spandex garment resembling a crew-necked leotard combined with leggings.  Commonly used by gymnasts, dancers and equestrian vaulters, the unitard provides overall coverage with great flexibility."
 msgstr "Es una prenda de licra ajustada al cuerpo que parece unas calzas combinadas con un leotardo. Es comúnmente utilizado por gimnastas, bailarines y jinetes. El unitardo brinda una cobertura total y mucha flexibilidad."
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "ultra-light battery"
 msgid_plural "ultra-light batteries"
 msgstr[0] "pila botón"
@@ -27411,13 +28312,15 @@ msgid_plural "light batteries (disposable)"
 msgstr[0] "batería ligera (desechable)"
 msgstr[1] "baterías ligeras (desechables)"
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "light battery"
 msgid_plural "light batteries"
 msgstr[0] "pila AA"
 msgstr[1] "pilas AA"
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "medium battery"
 msgid_plural "medium batteries"
 msgstr[0] "batería mediana"
@@ -28708,6 +29611,16 @@ msgid "Large black pellets of rotting material."
 msgstr "Son bolitas grandes y negros de materia en descomposición."
 
 #: data/json/items/biosignatures.data.lua
+msgid "fetid goop"
+msgid_plural "fetid goops"
+msgstr[0] "pegote fétido"
+msgstr[1] "pegotes fétidos"
+
+#: data/json/items/biosignatures.data.lua
+msgid "A foul-smelling goop.  It has a disgusting texture and a powerful smell that overwhelms every other smell around it."
+msgstr "Es un pegote de olor horrendo. Tiene una textura desagradable y un olor tan potente que tapa cualquier otro olor cercano."
+
+#: data/json/items/biosignatures.data.lua
 msgid "chitin dust"
 msgid_plural "chitin dust"
 msgstr[0] "polvo de quitina"
@@ -28760,6 +29673,10 @@ msgid "bird litter"
 msgid_plural "bird litter"
 msgstr[0] "cagada de pájaro"
 msgstr[1] "cagada de pájaro"
+
+#: data/json/items/biosignatures.data.lua
+msgid "Bird droppings, feathers, and soiled bits of rubbish."
+msgstr "Son cagadas, plumas y pedazos de mugre de pájaro."
 
 #: data/json/items/chemicals_and_resources.data.lua
 #: data/mods/dda/ammunition_types.lua
@@ -29064,6 +29981,16 @@ msgid "Also called glycerin, this clear, odorless liquid is both a handy skin mo
 msgstr "También llamado glicerina, este líquido transparente y sin olor es tanto un humectante de piel como un ingrediente necesario para hacer dinamita."
 
 #: data/json/items/chemicals_and_resources.data.lua
+msgid "water purification tablet"
+msgid_plural "water purification tablets"
+msgstr[0] "pastilla de potabilización de agua"
+msgstr[1] "pastillas de potabilización de agua"
+
+#: data/json/items/chemicals_and_resources.data.lua
+msgid "Intended for the clarification and disinfection of unsafe drinking water while camping or traveling, this sodium dichloroisocyanurate-based purification tablet removes dangerous contaminants using powerful chemicals.  The label says to use one tablet per liter (4 units of water)."
+msgstr "Pensada para la clarificación y desinfección de agua no potable durante acampadas o viajes, esta tableta purificadora a base de dicloroisocianurato sódico elimina los contaminantes peligrosos mediante potentes sustancias químicas. La etiqueta indica que se debe utilizar una tableta por litro (4 unidades de agua)."
+
+#: data/json/items/chemicals_and_resources.data.lua
 msgid "latex"
 msgid_plural "latex"
 msgstr[0] "látex"
@@ -29080,10 +30007,18 @@ msgstr[0] "acetileno"
 msgstr[1] "acetileno"
 
 #: data/json/items/chemicals_and_resources.data.lua
+msgid "A flammable gas that explodes under pressure.  Combined with oxygen, acetylene makes a great welding gas."
+msgstr "Es un gas inflamable que explota bajo presión. Combinado con oxígeno, el acetileno es un buen gas para soldar."
+
+#: data/json/items/chemicals_and_resources.data.lua
 msgid "formic acid"
 msgid_plural "formic acid"
 msgstr[0] "ácido fórmico"
 msgstr[1] "ácido fórmico"
+
+#: data/json/items/chemicals_and_resources.data.lua
+msgid "Common in nature as an insect venom, this substance has a number of industrial uses such as preservation and manufacturing."
+msgstr "Común en la naturaleza como veneno de insecto, esta sustancia tiene una variedad de usos industriales para conservación y fabricación."
 
 #: data/json/items/chemicals_and_resources.data.lua
 msgid "wasp venom gland"
@@ -29259,6 +30194,10 @@ msgstr "Un adhesivo fuerte para usar en reparaciones estructurales u otras aplic
 #: data/mods/aftershock_exoplanet/items/gun/shot.data.lua
 msgid "single"
 msgstr "simple"
+
+#: data/json/items/classes/magazine.data.lua
+msgid "An ammo belt consisting of metal linkages which disintegrate upon firing."
+msgstr "Es una cinta cargadora de munición que consiste en uniones metálicas que se desintegran cuando se dispara."
 
 #: data/json/items/comestibles/alcohol.data.lua
 msgid "Mycus wine"
@@ -29498,10 +30437,18 @@ msgstr[0] "café Irlandés"
 msgstr[1] "café Irlandés"
 
 #: data/json/items/comestibles/alcohol.data.lua
+msgid "Sweetened coffee and whiskey topped with milk.  Start your day the closeted alcoholic way!"
+msgstr "Café dulce con whisky con un poco de leche arriba. ¡Empezá tu día como un alcohólico oculto!"
+
+#: data/json/items/comestibles/alcohol.data.lua
 msgid "karsk"
 msgid_plural "karsk"
 msgstr[0] "karsk"
 msgstr[1] "karsk"
+
+#: data/json/items/comestibles/alcohol.data.lua
+msgid "A cocktail made by mixing coffee and pure alcohol, typically moonshine, originating from Scandinavia.  Sometimes sugar is also added."
+msgstr "Es un trago hecho de la mezcla de café y alcohol puro, comúnmente aguardiente, originaria de la Escandinavia. A veces se le agrega azúcar."
 
 #: data/json/items/comestibles/alcohol.data.lua
 msgid "gunfire cocktail"
@@ -30956,6 +31903,10 @@ msgstr[0] "desechos"
 msgstr[1] "desechos"
 
 #: data/json/items/comestibles/carnivore.data.lua
+msgid "Eugh.  This is a mess of dirt, excreta, connective tissue, and bits of matter like hair and claws, leftover from the butchering process.  Eating it isn't even worth thinking about."
+msgstr "Uf. Es una mezcla de suciedad, excrementos, tejido conectivo y restos de materia como pelo y garras, sobras del proceso de despiece. Ni siquiera vale la pena pensar en comérselo."
+
+#: data/json/items/comestibles/carnivore.data.lua
 msgid "cooked meat"
 msgid_plural "cooked meat"
 msgstr[0] "carne cocinada"
@@ -32209,6 +33160,10 @@ msgid_plural "raw milk"
 msgstr[0] "leche sin pasteurizar"
 msgstr[1] "leche sin pasteurizar"
 
+#: data/json/items/comestibles/dairy.data.lua
+msgid "This is raw, unhomogenized and unpasteurized milk from a cow.  It couldn't be any fresher unless you drank it straight from the cow, which might upset it.  Depending on your dietary sensibilities, you might want to pasteurize or even boil this before drinking."
+msgstr "Es leche cruda de vaca, sin homogeneizar ni pasteurizar. Es lo más fresco que vas a verla, salvo que la tomés derecho de la vaca, lo que podría molestarle. Dependiendo de tu sensibilidad dietaria, podrías preferir pasteurizarla o hervirla antes de tomarla."
+
 #: data/json/items/comestibles/drink.data.lua
 msgid "apple cider"
 msgid_plural "apple cider"
@@ -33295,11 +34250,16 @@ msgstr "¡Contiene hasta 8 verduras! Nutritiva y sabrosa."
 
 #: data/json/items/comestibles/drink.data.lua
 #: data/mods/Xedra_Evolved/items/resources.data.lua
-#: data/mods/dda/ammunition_types.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/ammunition_types.lua
+#: data/mods/dda/overmap_visions.lua
 msgid "water"
 msgid_plural "water"
 msgstr[0] "agua"
 msgstr[1] "agua"
+
+#: data/json/items/comestibles/drink.data.lua
+msgid "Water, the stuff of life, necessary for all kinds of crafting, cleaning, and avoiding an agonizing death by dehydration.  You should boil or purify it before using it as drinking water."
+msgstr "Es agua, la cosa de la vida, necesaria para toda clase de fabricaciones, limpieza y evitar una muerte agonizante por deshidratación. Tendrías que hervirla o potabilizarla antes de usarla para tomar."
 
 #: data/json/items/comestibles/drink.data.lua
 #: data/mods/Xedra_Evolved/items/resources.data.lua
@@ -33309,10 +34269,18 @@ msgstr[0] "agua turbia"
 msgstr[1] "aguas turbias"
 
 #: data/json/items/comestibles/drink.data.lua
+msgid "Water, the stuff of life.  This water looks like it has quite a bit of life in it in fact, and not the good kind.  You should filter and sterilize it if you want to drink it."
+msgstr "El agua, la materia de la vida. Esta agua parece tener bastante vida, y no de la buena. Deberías filtrarla y esterilizarla si quieres beberla."
+
+#: data/json/items/comestibles/drink.data.lua
 msgid "clean water"
 msgid_plural "clean water"
 msgstr[0] "agua potable"
 msgstr[1] "agua potable"
+
+#: data/json/items/comestibles/drink.data.lua
+msgid "Fresh, clean water.  Truly the best thing to quench your thirst."
+msgstr "Es agua potable, fresca. Verdaderamente, lo mejor para calmar tu sed."
 
 #: data/json/items/comestibles/drink.data.lua
 msgid "spring water"
@@ -37966,12 +38934,6 @@ msgid "A mild opiate used in the suppression of pain, cough, and other ailments.
 msgstr "Es un opiáceo leve que se usa para calmar el dolor, la tos y otros achaques. Aunque es un narcótico relativamente débil, es adictivo y tiene el potencial de causar sobredosis."
 
 #: data/json/items/comestibles/med.data.lua
-msgid "cocaine"
-msgid_plural "cocaine"
-msgstr[0] "cocaína"
-msgstr[1] "cocaína"
-
-#: data/json/items/comestibles/med.data.lua
 msgid "Crystalline extract of the coca leaf, or at least, a white powder with some of that in it.  A topical analgesic, it is more commonly used for its stimulatory properties.  Highly addictive."
 msgstr "Extractos cristalinos de la hoja de coca, o por lo menos, polvo blanco con algo de eso. Un anestésico de contacto, es utilizado más comúnmente por sus propiedades estimulantes. Muy adictiva."
 
@@ -38039,12 +39001,6 @@ msgstr[1] "sedante recetado"
 #: data/json/items/comestibles/med.data.lua
 msgid "A strong benzodiazepine drug used to treat muscle spasms, anxiety, seizures, and panic attacks."
 msgstr "Es una poderosa droga benzodiazepina utilizada para tratar los espasmos musculares, la ansiedad, las convulsiones y los ataques de pánico."
-
-#: data/json/items/comestibles/med.data.lua
-msgid "diazepam"
-msgid_plural "diazepam"
-msgstr[0] "diazepam"
-msgstr[1] "diazepam"
 
 #: data/json/items/comestibles/med.data.lua
 msgid "cannabis shatter"
@@ -38347,10 +39303,18 @@ msgstr[0] "sueño de amapola"
 msgstr[1] "sueño de amapola"
 
 #: data/json/items/comestibles/med.data.lua
+msgid "A potent sleep aid extracted from mutated poppy seeds.  Effective, but as an opiate it can be addictive."
+msgstr "Es un potente somnífero extraído de semillas mutadas de amapola. Efectivo pero como es un opiáceo, puede ser adictivo."
+
+#: data/json/items/comestibles/med.data.lua
 msgid "poppy cough syrup"
 msgid_plural "poppy cough syrup"
 msgstr[0] "jarabe de amapola para la tos"
 msgstr[1] "jarabe de amapola para la tos"
+
+#: data/json/items/comestibles/med.data.lua
+msgid "Cough syrup made from mutated poppy.  Will make you sleepy."
+msgstr "Jarabe para la tos hecho de amapola mutada. Te va a dar sueño."
 
 #: data/json/items/comestibles/med.data.lua
 msgid "hemostatic powder"
@@ -38658,6 +39622,10 @@ msgid "broad-spectrum antibiotics"
 msgid_plural "broad-spectrum antibiotics"
 msgstr[0] "antibióticos de amplio espectro"
 msgstr[1] "antibióticos de amplio espectro"
+
+#: data/json/items/comestibles/med.data.lua
+msgid "A broad-spectrum antibacterial medication designed to prevent or stop the spread of infection.  It contains nearly toxic levels of antibiotics, but can treat any bacterial infections you may encounter.  One dose lasts twelve hours."
+msgstr "Es un medicamento antibacterial de amplio espectro usado para prevenir o detener una infección. Contiene niveles casi tóxicos de antibióticos pero puede tratar cualquier infección bacterial que puedas encontrar. Una dosis dura doce horas."
 
 #: data/json/items/comestibles/med.data.lua
 msgid "nicotine pouch"
@@ -43294,10 +44262,6 @@ msgid "Seeds of the cannabis plant.  Filled with vitamins, they can be roasted o
 msgstr "Semillas de la planta de cannabis. Llena de vitaminas, se pueden tostar o comer crudas."
 
 #: data/json/items/comestibles/seed.data.lua
-msgid "cannabis"
-msgstr "cannabis"
-
-#: data/json/items/comestibles/seed.data.lua
 msgid "fungal seeds"
 msgid_plural "fungal seeds"
 msgstr[0] "semilla de hongos"
@@ -43801,10 +44765,6 @@ msgstr[1] "semillas de calabaza botella"
 #: data/json/items/comestibles/seed.data.lua
 msgid "Some bottle gourd seeds."
 msgstr "Algunas semillas de calabaza botella."
-
-#: data/json/items/comestibles/seed.data.lua
-msgid "bottle gourd"
-msgstr "calabaza botella"
 
 #: data/json/items/comestibles/seed.data.lua
 msgid "eggplant seeds"
@@ -45693,6 +46653,136 @@ msgstr "odre grande"
 msgid "A large watertight leather bag with a carrying strap, can hold 5 liters of water."
 msgstr "Es una bolsa hermética grande de cuero con una correa para colgarla. Tiene una capacidad de 5 litros de agua."
 
+#: data/json/items/containers/containers.data.lua
+msgid "condom"
+msgid_plural "condoms"
+msgstr[0] "preservativo"
+msgstr[1] "preservativos"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A gentleman's balloon.  A single-use life preventer.  A thumbless latex mitten.  This could be used as a makeshift water container, but otherwise it's anyone's guess what it's for."
+msgstr "Un globito de caballero. Un salvavidas de un solo uso. Una manopla de látex sin pulgar. Podría utilizarse como contenedor de agua improvisado, pero por lo demás nadie sabe para qué sirve."
+
+#: data/json/items/containers/containers.data.lua
+msgid "This one is plain, no coloring or flavoring."
+msgstr "Ésta es natural, sin colorantes ni aromatizantes."
+
+#: data/json/items/containers/containers.data.lua
+msgid "blue condom"
+msgid_plural "blue condoms"
+msgstr[0] "condón azul"
+msgstr[1] "condones azules"
+
+#: data/json/items/containers/containers.data.lua
+msgid "red condom"
+msgid_plural "red condoms"
+msgstr[0] "condón rojo"
+msgstr[1] "condones rojos"
+
+#: data/json/items/containers/containers.data.lua
+msgid "green condom"
+msgid_plural "green condoms"
+msgstr[0] "condón verde"
+msgstr[1] "condones verdes"
+
+#: data/json/items/containers/containers.data.lua
+msgid "yellow condom"
+msgid_plural "yellow condoms"
+msgstr[0] "condón amarillo"
+msgstr[1] "condones amarillos"
+
+#: data/json/items/containers/containers.data.lua
+msgid "pink condom"
+msgid_plural "pink condoms"
+msgstr[0] "condón rosa"
+msgstr[1] "condones rosas"
+
+#: data/json/items/containers/containers.data.lua
+msgid "ribbed condom"
+msgid_plural "ribbed condoms"
+msgstr[0] "condón estriado"
+msgstr[1] "condones estriados"
+
+#: data/json/items/containers/containers.data.lua
+msgid "This one is ribbed for pleasure!"
+msgstr "¡Este tiene estrías para mayor placer!"
+
+#: data/json/items/containers/containers.data.lua
+msgid "cherry flavored condom"
+msgid_plural "cherry flavored condoms"
+msgstr[0] "condón con sabor a cereza"
+msgstr[1] "condones con sabor a cereza"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with cherry flavored lube, in red packaging to match."
+msgstr "Un condón con lubricante sabor a cereza, en un empaquetado rojo a juego."
+
+#: data/json/items/containers/containers.data.lua
+msgid "banana flavored condom"
+msgid_plural "banana flavored condoms"
+msgstr[0] "condón con sabor a plátano"
+msgstr[1] "condones con sabor a plátano"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with banana flavored lube, in yellow packaging to match."
+msgstr "Un condón con lubricante sabor a plátano, con un empaquetado amarillo a juego."
+
+#: data/json/items/containers/containers.data.lua
+msgid "strawberry flavored condom"
+msgid_plural "strawberry flavored condoms"
+msgstr[0] "condón con sabor a fresa"
+msgstr[1] "condones con sabor a fresa"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with strawberry flavored lube, in red packaging to match."
+msgstr "Un condón con lubricante sabor a fresa, en un empaquetado rojo a juego."
+
+#: data/json/items/containers/containers.data.lua
+msgid "orange flavored condom"
+msgid_plural "orange flavored condoms"
+msgstr[0] "condón con sabor a naranja"
+msgstr[1] "condones con sabor a naranja"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with orange flavored lube, in orange packaging to match."
+msgstr "Un condón con lubricante sabor a naranja, en un empaquetado naranja a juego."
+
+#: data/json/items/containers/containers.data.lua
+msgid "A hard, watertight container made from a dried bottle gourd.  Can be used similar to a canteen or just for storing liquids."
+msgstr "Un duro contenedor hermético hecho con una calabaza botella seca. Se puede usar como una cantimplora o simplemente para guardar líquidos."
+
+#: data/json/items/containers/containers.data.lua
+msgid "small tin can"
+msgid_plural "small tin cans"
+msgstr[0] "lata pequeña de estaño"
+msgstr[1] "latas pequeñas de estaño"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A small tin can, like what tuna comes in."
+msgstr "Es una lata chica de estaño, como las del atún."
+
+#: data/json/items/containers/containers.data.lua
+msgid "medium tin can"
+msgid_plural "medium tin cans"
+msgstr[0] "lata mediana de estaño"
+msgstr[1] "latas medianas de estaño"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A medium tin can, like what soup comes in."
+msgstr "Es una lata mediana de estaño, como las de tomate."
+
+#: data/json/items/corpses/corpses.data.lua
+#: data/mods/dda/generic_items/items/corpses/corpses.lua
+#: data/mods/dda/inherited_items/items/corpses/corpses.lua
+msgid "corpse"
+msgid_plural "corpses"
+msgstr[0] "cadáver"
+msgstr[1] "cadáveres"
+
+#: data/json/items/corpses/corpses.data.lua
+msgid "A dead body."
+msgstr "Es un cadáver."
+
 #: data/json/items/corpses/corpses.data.lua
 msgid "carcass"
 msgid_plural "carcasses"
@@ -45705,6 +46795,12 @@ msgid "skinned %s"
 msgid_plural "skinned %s"
 msgstr[0] " %s despellejado"
 msgstr[1] "%s despellejados"
+
+#: data/json/items/corpses/corpses.data.lua
+msgid "carcass quarter"
+msgid_plural "carcass quarters"
+msgstr[0] "cuarto de carcasa"
+msgstr[1] "cuartos de carcasa"
 
 #: data/json/items/corpses/dead_exodii.data.lua
 #: data/mods/Xedra_Evolved/mod_interactions/defense_mode/monster_corpses.data.lua
@@ -45798,6 +46894,16 @@ msgstr "tubo carnoso enorme"
 #: data/json/items/corpses/nether.data.lua
 msgid "An oversized tube of faintly green raw flesh of nondescript origin.  It is vaguely shaped like a yugg."
 msgstr "Un tubo sobredimensionado de carne cruda ligeramente verdosa de origen indeterminado. Tiene una forma vagamente parecida a la de un yugg."
+
+#: data/json/items/electronics.data.lua
+msgid "explosively pumped flux compression generator"
+msgid_plural "explosively pumped flux compression generators"
+msgstr[0] "generador de flujo comprimido por explosión"
+msgstr[1] "generadores de flujo comprimido por explosión"
+
+#: data/json/items/electronics.data.lua
+msgid "A large device consisting mainly of a tube of copper wire surrounding a large copper tube filled with high explosives.  When detonated properly, the explosives allow the device to produce large amounts of electrical energy in a very short time."
+msgstr "Un dispositivo de gran tamaño formado principalmente por un tubo de alambre de cobre que rodea un gran tubo de cobre relleno de explosivos de gran potencia. Cuando se detona correctamente, los explosivos permiten que el artefacto produzca grandes cantidades de energía eléctrica en muy poco tiempo."
 
 #: data/json/items/fake.data.lua
 msgid "WearMan Music"
@@ -46096,6 +47202,30 @@ msgid "A pile of dry grass.  Can be used to craft a straw bed if there is nothin
 msgstr "Es una pila de pasto seco. Se puede usar para hacer una cama de paja si no hay otra cosa en la que dormir."
 
 #: data/json/items/generic.data.lua
+msgid "nanofabricator template"
+msgid_plural "nanofabricator templates"
+msgstr[0] "plantilla para nanofabricador"
+msgstr[1] "plantillas para nanofabricador"
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system.  This small slate of transparent glass holds, inscribed as a miniature pattern, the instructions required to create an item through a nanofabricator."
+msgstr "Es un sistema óptico de almacenamiento de última generación. Esta pequeña pizarra de vidrio transparente tiene inscriptas en un patrón miniatura, las instrucciones para crear un objeto con el nanofabricador."
+
+#: data/json/items/generic.data.lua
+msgid "nanofabricator exoskeleton template"
+msgid_plural "nanofabricator exoskeleton templates"
+msgstr[0] "plantilla de exoesqueleto de nanofabricador"
+msgstr[1] "plantillas de exoesqueleto de nanofabricador"
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system.  This small slate of transparent glass holds, inscribed as a miniature pattern, the instructions required to create an item through a nanofabricator.  A small text at the bottom indicates that this one is specifically used to create combat exoskeletons."
+msgstr "Un sistema de almacenamiento óptico de última generación. Esta pequeña tablilla de cristal transparente contiene, inscritas como un patrón en miniatura, las instrucciones necesarias para crear un objeto mediante un nanofabricador. Un pequeño texto en la parte inferior indica que ésta se utiliza específicamente para crear exoesqueletos de combate."
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system, containing the instruction set to replicate itself."
+msgstr "Es un sistema de almacenamiento óptico de última tecnología, que contiene un grupo de instrucciones para replicarse a sí mismo."
+
+#: data/json/items/generic.data.lua
 msgid "The smoke billowing from this cigar has a sweet, musty odor."
 msgstr "El humo de este cigarro forma una nube con aroma dulce y húmedo."
 
@@ -46136,6 +47266,10 @@ msgid "autoclave pouch"
 msgid_plural "autoclave pouches"
 msgstr[0] "funda de autoclave"
 msgstr[1] "fundas de autoclave"
+
+#: data/json/items/generic.data.lua
+msgid "A medical device that bears the approval of the FDA (Food and Drug Administration).  If used properly, this pouch can keep things sterile indefinitely."
+msgstr "Un dispositivo médico que cuenta con la aprobación de la FDA (Food and Drug Administration). Si se utiliza correctamente, esta bolsa puede mantener las cosas estériles indefinidamente."
 
 #: data/json/items/generic.data.lua
 #: data/mods/aftershock_exoplanet/items/currency.data.lua
@@ -46353,6 +47487,7 @@ msgid "A ceramic dinner plate, unremarkable in every way."
 msgstr "Es un plato de cerámica, nada más."
 
 #: data/json/items/generic/dining_kitchen.data.lua
+#: data/mods/MMA/bludgeons.data.lua
 msgid "ladle"
 msgid_plural "ladles"
 msgstr[0] "cucharón"
@@ -48576,6 +49711,16 @@ msgstr "subfusil B&T APC9 PRO K"
 msgid "The Brügger & Thomet APC9 PRO K is a closed bolt blowback submachine gun in 9x19mm Parabellum.  It has a collapsible shoulder stock and a red dot sight."
 msgstr "El Brügger & Thomet APC9 PRO K es un subfusil de recámara cerrada y retroceso diferido, con calibre 9x19mm Parabellum. Tiene culata plegable para hombro y mirilla de punto rojo."
 
+#: data/json/items/gun/9mm.data.lua
+msgid "A hard-sided briefcase with a trigger in the handle and a concealed hole in the side.  To fire the internally mounted MP5K-PDW, one braces the briefcase at the waist, ensures the hole is pointed at the enemy, and squeezes the trigger.  Precision and handling are severely hampered by the shape of the briefcase, but if you need to 'hand over the goods' or look low profile while bodyguarding, this is your gun.  When the briefcase is open, the MP5 may be reloaded or dismounted."
+msgstr "Es un maletín rígido con un gatillo en la manija y un agujero oculto en el costado. Para disparar la MP5K-PDW interna, hay que apoyar el maletín a la cintura, asegurarse de estar apuntándolo hacia el enemigo y apretar el gatillo. La precisión y la maniobrabilidad están severamente dificultadas por la forma del maletín pero si necesitás 'entregar la mercancía' o tener un perfil bajo mientras estás cuidando a alguien, esta es tu arma. Cuando el maletín está abierto, el MP5 puede ser recargado o quitado."
+
+#: data/json/items/gun/9mm.data.lua
+msgid "H&K operational briefcase"
+msgid_plural "H&K operational briefcases"
+msgstr[0] "maletín operativo H&K"
+msgstr[1] "maletines operativos H&K"
+
 #: data/json/items/gun/9x18.data.lua
 msgid "Makarov pistol"
 msgstr "pistola Makarov"
@@ -48742,6 +49887,10 @@ msgstr "El arma más popular que usa el cartucho 12.3In es, obviamente, el PA Md
 msgid "fzzzt"
 msgstr "fzzzt"
 
+#: data/json/items/gun/exodii.data.lua
+msgid "Switch Firing Mode"
+msgstr "Cambiar Modo de Disparo"
+
 #: data/json/items/gun/flammable.data.lua
 msgid "DARPA flamethrower"
 msgstr "lanzallamas APIAD"
@@ -48749,6 +49898,24 @@ msgstr "lanzallamas APIAD"
 #: data/json/items/gun/flammable.data.lua
 msgid "A modernized flamethrower, using alloy components and composite pressure tanks.  Despite having been replaced by the M202 FLASH, due to the questionable effectiveness of the flamethrower in modern combat, it appears that someone, somewhere, needed a flamethrower for the modern age, as the date code on many of the components is within the past five years.  While this resembles the Vietnam War era M9-7, the wand ignition system has been improved with a piezoelectric one, in addition to the material improvements of the system overall."
 msgstr "Un lanzallamas modernizado, utilizando componentes de aleación y tanques de presión compuestos. A pesar de haber sido reemplazado por el M202 FLASH debido a la efectividad cuestionable del lanzallamas en el combate moderno, parece que alguien, en algún lugar, necesitaba un lanzallamas para la era moderna, ya que el código de fecha en muchos de los componentes está dentro de los últimos cinco años. Aunque esto se asemeja al M9-7 de la era de la Guerra de Vietnam, el sistema de encendido de varilla se ha mejorado con uno piezoeléctrico, además de las mejoras materiales en el sistema en general."
+
+#: data/json/items/gun/flammable.data.lua
+msgid "M9-7 flamethrower"
+msgid_plural "M9-7 flamethrowers"
+msgstr[0] "lanzallamas M9-7"
+msgstr[1] "lanzallamas M9-7"
+
+#: data/json/items/gun/flammable.data.lua
+msgid "A large flamethrower with substantial gas reserves.  The steel frame, with canvas accoutrements and aluminum cylinders, are all colored olive drab, like so many other pieces of equipment from the Vietnam War era."
+msgstr "Es un lanzallamas grande con mucha capacidad para gas. El marco de acero, con accesorios de lona y cilindros de aluminio, son todos de color verde oliva, como mucho equipamiento de la época de la guerra de Vietnam."
+
+#: data/json/items/gun/flammable.data.lua
+msgid "Jet"
+msgstr "Chorro"
+
+#: data/json/items/gun/flammable.data.lua
+msgid "Gout"
+msgstr "Gota"
 
 #: data/json/items/gun/flintlock.data.lua
 msgid "flintlock carbine"
@@ -53327,6 +54494,7 @@ msgid "A small-sized, replaceable filter cartridge for an air filtration mask."
 msgstr "Un pequeño cartucho filtro reemplazable para máscaras de filtración de aire."
 
 #: data/json/items/magazine/filter.data.lua
+#: data/mods/Migrated_Core/core_json_flags.lua
 #: data/mods/dda/flags/world_and_ui.lua
 msgid "CBRN filter canister"
 msgstr "recipiente de filtro CBRN"
@@ -53463,6 +54631,16 @@ msgstr "cargador de 5 balas M26-MASS"
 msgid "A small 5-round box magazine for the M26-MASS underbarrel shotgun."
 msgstr "Es un pequeño cargador de caja de 5 balas para la escopeta de bajocañón M26-MASS."
 
+#: data/json/items/magazine/shot.data.lua
+msgid "20-round shotshell belt"
+msgid_plural "20-round shotshell belts"
+msgstr[0] "cinta de 20 cartuchos"
+msgstr[1] "cintas de 20 cartuchos"
+
+#: data/json/items/magazine/shot.data.lua
+msgid "A non-disintegrating cloth ammo belt which can hold up to 20 shotgun shells.  Notably less reliable than metal ammo belts."
+msgstr "Es una cinta de munición de tela que no se desintegra, puede contener hasta 20 cartuchos de escopeta. Es bastante menos confiable que las cintas de metal."
+
 #: data/json/items/magazine/weldgas.data.lua
 msgid "small welding tank"
 msgstr "tanque pequeño de soldadura"
@@ -53490,7 +54668,7 @@ msgstr[1] "garrotes de madera"
 msgid "A plank of wood that's been snapped in half, with a crude handle whittled into one end.  It looks like a poorly-made cricket bat."
 msgstr "Es una tabla de madera partida al medio y con un mango rudimentario tallado en una punta. Parece un bate de cricket mal hecho."
 
-#: data/json/items/melee/bludgeons.data.lua
+#: data/json/items/melee/bludgeons.data.lua data/mods/MMA/bludgeons.data.lua
 #: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
 msgid "cudgel"
 msgid_plural "cudgels"
@@ -53710,6 +54888,18 @@ msgid "This huge steel knife makes an excellent tool for cutting down large vege
 msgstr "Este enorme cuchillo de acero sirve como una excelente herramienta para cortar grandes vegetaciones y otros 'obstáculos'."
 
 #: data/json/items/melee/swords_and_blades.data.lua
+msgid "tempered steel combat machete"
+msgid_plural "tempered steel combat machetes"
+msgstr[0] "machete de combate de acero templado"
+msgstr[1] "machetes de combate de acero templado"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "hazardous environment blade"
+msgid_plural "hazardous environment blades"
+msgstr[0] "cuchilla para entornos peligrosos"
+msgstr[1] "cuchillas para entornos peligrosos"
+
+#: data/json/items/melee/swords_and_blades.data.lua
 msgid "A curved sword associated with various Middle Eastern and Central Asian countries.  Designed for slashing, and quite deadly against unarmored targets."
 msgstr "Es una espada curvada, que se la asocia con varios países de Medio Oriente y de Asia Central. Diseñada para hacer daño cortante, y bastante letal contra los objetivos sin armadura."
 
@@ -53720,6 +54910,23 @@ msgstr[0] "estoque de acero medio"
 msgstr[1] "estoques de acero medio"
 
 #: data/json/items/melee/swords_and_blades.data.lua
+msgid "tempered steel shamshir"
+msgid_plural "tempered steel shamshirs"
+msgstr[0] "shamshir de acero templado"
+msgstr[1] "shamshirs de acero templado"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A curved sword associated with various Middle Eastern and Central Asian countries.  Designed for slashing, and quite deadly against unarmored targets.\n"
+"\n"
+"Made of tempered steel, this is a masterpiece.  The grip, the balance, the blade, all perfect.  This is the peak of the swordsmith's craft."
+msgstr ""
+"Una espada curvada, asociada con varios países de Oriente Medio y de Asia Central. Diseñada para cortar, y bastante letal contra objetivos sin armadura.\n"
+"\n"
+"Hecha de acero templado, es una obra maestra. La empuñadura, el equilibrio, la hoja, todo perfecto. Esta es la cima de la maestría del herrero."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+#: data/mods/MMA/swords_and_blades.data.lua
 #: data/mods/Magiclysm/inherited_items/items/melee.lua
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "longsword"
@@ -53730,6 +54937,16 @@ msgstr[1] "espadas largas"
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "A classic medieval sword, in between the lighter arming sword and later two-handed swords in size.  It's well-balanced and surprisingly easy to use due to its two-handed grip, but requires a larger baldric or scabbard compared to smaller swords."
 msgstr "Es una clásica espada medieval de un tamaño medio entre la espada de caballero que es más liviana, y la espada de dos manos. Está bien balanceada y es sorprendentemente fácil de usar debido a su empuñadura de dos manos pero necesita un gran tahalí o vaina, a diferencia de otras espadas más chicas."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A thin thrusting sword, a sort of predecessor to the rapier.  It requires a larger baldric or scabbard, compared to smaller swords.\n"
+"\n"
+"Made of hardened steel and with a molded grip that fits your hand perfectly, this weapon looks as good as any you might find in a museum.  The balance is perfect and the edge is as sharp as a razor."
+msgstr ""
+"Una espada de estoque fina, una especie de predecesora de la espada ropera. Requiere un baltéo o funda más grande que las espadas más pequeñas.\n"
+"\n"
+"La hoja esta hecha con acero endurecido y con una empuñadura moldeada que encaja perfectamente con tu mano, este arma es tan buena como las que te encuentras en los museos. El equilibrio es perfecto y el filo corta como una navaja de afeitar."
 
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "medium steel longsword"
@@ -53753,6 +54970,16 @@ msgstr[1] "xiphe"
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "A bronze sword of ancient Greek origin, wielded as a sidearm to the dory spear."
 msgstr "Es una antigua espada de bronce de origen griego, usada como arma de apoyo de la lanza dory."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A classic medieval sword, just the right size to use one-handed.\n"
+"\n"
+"Made of hardened steel and with a molded grip that fits your hand perfectly, this weapon looks as good as any you might find in a museum.  The balance is perfect and the edge is as sharp as a razor."
+msgstr ""
+"Una espada medieval clásica, del tamaño justo para usarla con una sola mano.\n"
+"\n"
+"La hoja esta hecha con acero endurecido y con una empuñadura moldeada que encaja perfectamente con tu mano, este arma es tan buena como las que te encuentras en los museos. El equilibrio es perfecto y el filo corta como una navaja de afeitar."
 
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "sword bayonet"
@@ -53783,6 +55010,7 @@ msgstr[0] "wakizashi de acero medio"
 msgstr[1] "wakizashi de acero medio"
 
 #: data/json/items/melee/swords_and_blades.data.lua
+#: data/mods/MMA/exemplar_weapons.data.lua
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "zweihänder"
 msgid_plural "zweihänders"
@@ -53808,6 +55036,22 @@ msgstr[1] "bastones huecos"
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "A cane designed to conceal a blade.  This was a popular fashion accessory for the wealthy during the 18th and 19th centuries."
 msgstr "Es un bastón diseñado para ocultar una cuchilla. Fue un accesorio popular de los ricos durante los siglos XVIII y XIX."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "tempered steel zweihänder"
+msgid_plural "tempered steel zweihänders"
+msgstr[0] "zweihänder de acero templado"
+msgstr[1] "zweihänders de acero templado"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A huge two-handed sword from Germany.  It packs a real wallop.\n"
+"\n"
+"Made of tempered steel, this is a masterpiece.  The grip, the balance, the blade, all perfect.  This is the peak of the swordsmith's craft."
+msgstr ""
+"Una enorme espada a dos manos de Alemania. Realmente potente.\n"
+"\n"
+"Hecha de acero templado, es una obra maestra. La empuñadura, el equilibrio, la hoja, todo perfecto. Esta es la cima de la maestría del herrero."
 
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "medium steel broadsword"
@@ -53845,6 +55089,16 @@ msgid "tempered steel katana"
 msgid_plural "tempered steel katana"
 msgstr[0] "katana de acero templado"
 msgstr[1] "katanas de acero templado"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A rare sword from Japan.  Deadly against unarmored targets, and still very effective against armor.\n"
+"\n"
+"Made of tempered steel, this is a masterpiece.  The grip, the balance, the blade, all perfect.  This is the peak of the swordsmith's craft."
+msgstr ""
+"Una rara espada japonesa. Es letal contra enemigos sin armadura pero igualmente eficaz contra las armaduras.\n"
+"\n"
+"Hecha de acero templado, es una obra maestra. La empuñadura, el equilibrio, la hoja, todo perfecto. Esta es la cima de la maestría del herrero."
 
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "Enfield No. 4 bayonet"
@@ -53903,10 +55157,18 @@ msgstr[0] "portal portátil"
 msgstr[1] "portal portátil"
 
 #: data/json/items/nether.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Looking at it you have a strange desire to call it a shelter."
+msgstr "Es algo difícil de describir, parece sólido pero su superficie está cediendo. Al mirarlo, uno siente un extraño deseo de llamarlo refugio."
+
+#: data/json/items/nether.data.lua
 msgid "unstable rift"
 msgid_plural "unstable rift"
 msgstr[0] "grieta inestable"
 msgstr[1] "grieta inestable"
+
+#: data/json/items/nether.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Looking at it you have a strange desire to call it a door."
+msgstr "Este desafía cualquier descripción sencilla, se siente sólido pero la superficie es flexible. Al mirarlo, sentís el extraño deseo de decirle puerta."
 
 #: data/json/items/ranged/archery.data.lua
 msgid "crude wooden arrow"
@@ -54021,16 +55283,96 @@ msgid "An extremely large, powerful compound bow, made with enormous limbs and a
 msgstr "Es un arco de poleas extremadamente grande y potente, hecho con palas enormes y una cuerda gruesa que puede soportar inmensas cantidades de energía. Se necesita una fuerza increíble para poder usarlo."
 
 #: data/json/items/ranged/archery.data.lua
+msgid "Olympic style target bow"
+msgid_plural "Olympic style target bows"
+msgstr[0] "arco de estilo olímpico"
+msgstr[1] "arcos de estilo olímpico"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A highly refined, modern bow, but not all that useful, as the draw weight is very low."
+msgstr "Es un arco moderno muy refinado pero no muy útil porque la resistencia de estiramiento es muy baja."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "flammable arrow"
+msgid_plural "flammable arrows"
+msgstr[0] "flecha inflamable"
+msgstr[1] "flechas inflamables"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "This arrow has a rag soaked in a flammable liquid wrapped around the shaft near the head.  You need to light it before shooting."
+msgstr "Esta flecha tiene un trapo envuelto cerca de la punta mojado en un líquido inflamable. Tenés que encenderlo fuego antes de dispararla."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You light the arrow."
+msgstr "Prendés fuego la flecha."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Light arrow"
+msgstr "Encender flecha"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "flaming arrow"
+msgid_plural "flaming arrows"
+msgstr[0] "flecha flameante"
+msgstr[1] "flechas flameantes"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "This arrow has a flaming rag wrapped around the shaft near the head.  You should shoot it soon before it burns through the rag and fuel."
+msgstr "Esta flecha tiene un trapo prendido fuego cerca de su punta. Tenés que dispararla rápido antes de que consuma el trapo y el combustible."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A weak bow crudely crafted from a single uncured wood stave.  Weak and wildly inaccurate, but easy to make."
+msgstr "Es un arco débil fabricado rudimentariamente con una sola vara de madera sin curar. Débil y poco preciso pero fácil de fabricar."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Emphasizing portability and agility over power, this all-wood bow is suitable for small game and harassing enemies."
+msgstr "Enfatizando la portabilidad y la agilidad por sobre la potencia, este arco todo de madera es adecuado para caza menor y molestar enemigos."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "compound hunting bow"
+msgid_plural "compound hunting bows"
+msgstr[0] "arco de caza de poleas"
+msgstr[1] "arcos de caza de poleas"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A high-powered bow with shaped cams and extra cables for high-velocity shots that can be used effectively by fairly strong archers.  Currently set to a medium weight."
+msgstr "Es un arco de alta potencia con levas y cables extras para disparos de mayor velocidad. Puede ser utilizado efectivamente por arqueros bastante fuertes. Actualmente, está establecido en un peso medio."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You tighten the limbs, increasing the strength of the bow."
+msgstr "Ajustás las palas, incrementando la potencia del arco."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Tighten Limbs"
+msgstr "Ajustar Palas"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "compound hunting bow (high)"
 msgid_plural "compound hunting bows (high)"
 msgstr[0] "arco de caza de poleas (alto)"
 msgstr[1] "arcos de caza de poleas (altos)"
 
 #: data/json/items/ranged/archery.data.lua
+msgid "A high-powered bow with shaped cams and extra cables for high-velocity shots that can be used effectively by very strong archers.  Currently set to a high weight, and ready to cause some real damage - if you can draw it."
+msgstr "Es un arco de alta potencia con levas y cables extras para disparos de mayor velocidad. Puede ser utilizado efectivamente por arqueros muy fuertes. Actualmente, está establecido en un peso alto y listo para causar mucho daño - si sos capaz de usarlo."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You loosen the limbs, decreasing the strength of the bow."
+msgstr "Aflojás las palas, disminuyendo la potencia del arco."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Loosen Limbs"
+msgstr "Aflojar Palas"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "compound hunting bow (low)"
 msgid_plural "compound hunting bows (low)"
 msgstr[0] "arco de caza de poleas (bajo)"
 msgstr[1] "arcos de caza de poleas (bajos)"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A high-powered bow with shaped cams and extra cables for high-velocity shots that can be used effectively by average archers.  Currently set to a low weight, making it much easier to draw."
+msgstr "Es un arco de alta potencia con levas y cables extras para disparos de mayor velocidad. Puede ser utilizado efectivamente por arqueros de fuerza normal. Actualmente, está establecido en un peso bajo, haciéndolo más fácil de utilizar."
 
 #: data/json/items/ranged/archery.data.lua
 #: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
@@ -54040,6 +55382,10 @@ msgstr[0] "arco compuesto (pesado)"
 msgstr[1] "arcos compuestos (pesados)"
 
 #: data/json/items/ranged/archery.data.lua
+msgid "A traditionally-constructed bow made from wood, bone, and sinew.  It has a rather high draw weight."
+msgstr "Es un arco construido tradicionalmente, hecho de madera, hueso y tendón. Tiene una resistencia de estiramiento bastante grande."
+
+#: data/json/items/ranged/archery.data.lua
 #: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
 msgid "composite bow (light)"
 msgid_plural "composite bows (light)"
@@ -54047,10 +55393,64 @@ msgstr[0] "arco compuesto (ligero)"
 msgstr[1] "arcos compuestos (ligeros)"
 
 #: data/json/items/ranged/archery.data.lua
+msgid "A traditionally-constructed bow made from wood, horn and sinew.  It has a moderate draw weight."
+msgstr "Es un arco construido tradicionalmente hecho de madera, cuerno y tendón. Tiene una resistencia moderada de estiramiento."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "modern recurve bow"
+msgid_plural "modern recurve bows"
+msgstr[0] "arco recurvado moderno"
+msgstr[1] "arcos recurvados modernos"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A modern fiberglass bow that can be used effectively by those of somewhat above-average strength."
+msgstr "Es un moderno arco de fibra de vidrio que puede ser usado efectivamente por aquellos con una fuerza levemente superior a lo normal."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "takedown recurve bow"
+msgid_plural "takedown recurve bows"
+msgstr[0] "arco recurvado desmontable"
+msgstr[1] "arcos recurvados desmontables"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A modern fiberglass bow that can be taken down for storage.  For use by those of somewhat above-average strength.  Use it to disassemble it for storage."
+msgstr "Es un arco moderno de fibra de vidrio que puede ser desarmado para su fácil almacenamiento. Es para usuarios que tengan una fuerza superior a la promedio. Se puede desarmar para almacenarlo con el comando Usar."
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/dda/inherited_items/items/tool/fishing.lua
+msgid "Disassemble"
+msgstr "Desensamblar"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "takedown recurve bow (folded)"
 msgid_plural "takedown recurve bows (folded)"
 msgstr[0] "arco recurvado desmontable (plegado)"
 msgstr[1] "arcos recurvados desmontables (plegados)"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A modern fiberglass bow that has been taken down for storage.  For use by those of somewhat above-average strength.  Use it to assemble it into shape."
+msgstr "Es un arco moderno de fibra de vidrio que ha sido desarmado para su fácil almacenamiento. Es para usuarios que tengan una fuerza superior a la promedio. Se puede armar para usarlo con el comando Usar."
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/dda/inherited_items/items/tool/fishing.lua
+msgid "Assemble"
+msgstr "Ensamblar"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "disassembled"
+msgstr "desarmado"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A six-foot wooden hunting bow in the English style.  It can be used effectively by those of above-average strength."
+msgstr "Es un arco de madera de casi dos metros para caza, de estilo inglés. Puede ser usado efectivamente por aquellos que tengan un poco más de fuerza que lo normal."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "An extremely large, stiff longbow, made with enormous limbs and a thick string to take an immense amount of energy.  Takes incredible strength to draw."
+msgstr "Es un arco largo extremadamente grande y rígido, hecho con palas enormes y una cuerda gruesa que puede soportar inmensas cantidades de energía. Se necesita una fuerza increíble para poder usarlo."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A tall bow made from very finely grained black wood.  Its large asymmetrical limbs are improperly shaped to fire arrows of regular length, and they require incredible strength to pull back."
+msgstr "Un arco alto de madera negra de grano muy fino. Sus grandes brazos asimétricos tienen una forma inadecuada para disparar flechas de longitud regular, y requiere para tensarlo una fuerza increíble."
 
 #: data/json/items/ranged/atlatl.data.lua
 msgid "steel tipped atlatl spear"
@@ -54562,6 +55962,16 @@ msgid "The skull of a beaver."
 msgstr "El cráneo de un castor."
 
 #: data/json/items/resources/bone.data.lua
+msgid "tainted human skull"
+msgid_plural "tainted human skulls"
+msgstr[0] "cráneo humano contaminado"
+msgstr[1] "cráneos humanos contaminados"
+
+#: data/json/items/resources/bone.data.lua
+msgid "The stained skull of what was once a human being.  It is rotted and noticeably warped from its lively form.  Carrying this around probably isn't going to win you any friends."
+msgstr "El cráneo manchado de lo que una vez fue un ser humano. Está podrido y notablemente deformado. Llevar esto no te hará ganar amigos."
+
+#: data/json/items/resources/bone.data.lua
 msgid "pig skull"
 msgid_plural "pig skulls"
 msgstr[0] "calavera de chancho"
@@ -54977,6 +56387,28 @@ msgstr[1] "hilos reforzados"
 msgid "Some tough canvas-weight thread, sturdier than ordinary thread.  You could meticulously weave this into a sheet of canvas cloth.  It would also be useful for stitching such sheets together, though it's fine to use for normal tailoring projects too."
 msgstr "Es un poco de hilo resistente de lona, más fuerte que el hilo común. Podrías tejerlo meticulosamente y hacer una tela de lona. También sería útil para coser esas telas aunque se puede usar para los trabajos de sastrería normales."
 
+#: data/json/items/software.data.lua
+msgid "recipe catalog"
+msgid_plural "recipe catalogs"
+msgstr[0] "catalogo de recetas"
+msgstr[1] "catalogos de recetas"
+
+#: data/json/items/software.data.lua
+msgid "This is a filtered collection of PDFs, images, and texts that contains instructions for making useful items.  Any electronic recipe catalogs will be added to this one."
+msgstr "Esta es una colección filtrada de PDF, imágenes y textos que contiene instrucciones para hacer objetos útiles. Cualquier manual de recetas electrónico se añadirá a esta colección."
+
+#: data/json/items/software.data.lua
+msgid "scientific recipe catalog"
+msgid_plural "scientific recipe catalogs"
+msgstr[0] "catalogo de recetas científicas"
+msgstr[1] "catalogos de recetas científicas"
+
+#: data/json/items/software.data.lua
+msgid "medical recipe catalog"
+msgid_plural "medical recipe catalogs"
+msgstr[0] "catalogo de recetas médicas"
+msgstr[1] "catalogos de recetas médicas"
+
 #: data/json/items/tool/cooking.data.lua
 msgid "electric carver (off)"
 msgid_plural "electric carvers (off)"
@@ -55012,6 +56444,14 @@ msgid "multi-cooker - cooking"
 msgid_plural "multi-cookers - cooking"
 msgstr[0] "multicocina - cocinando"
 msgstr[1] "multicocinas - cocinando"
+
+#: data/json/items/tool/cooking.data.lua
+msgid "A professional-grade multi-cooker, with a battery slot for camping trips or tailgating.  There is a dish cooking inside it."
+msgstr "Una multicocina de calidad profesional, con un compartimento de baterías para viajes de acampada o para ir de barbacoa. En su interior se cocina un plato."
+
+#: data/json/items/tool/deployable.data.lua
+msgid "A small, improvised wood stove, made from a metal can or similar container of the right size.  It's too small to fit anything much larger than splintered wood.  Activate it to deploy."
+msgstr "Una pequeña cocina de leña improvisada, hecha con una lata de metal o un recipiente similar de tamaño adecuado. Es demasiado pequeño para que quepa algo mucho más grande que madera astillada. Activar para Desplegar."
 
 #: data/json/items/tool/electronics.data.lua
 msgid "camera"
@@ -55196,6 +56636,26 @@ msgid_plural "smartphones (locked)"
 msgstr[0] "smartphone (bloqueado)"
 msgstr[1] "smartphones (bloqueados)"
 
+#: data/json/items/tool/electronics.data.lua
+msgid "laptop"
+msgid_plural "laptops"
+msgstr[0] "portátil"
+msgstr[1] "portátiles"
+
+#: data/json/items/tool/electronics.data.lua
+msgid "e-ink tablet"
+msgid_plural "e-ink tablets"
+msgstr[0] "tableta de tinta electrónica"
+msgstr[1] "tabletas de tinta electrónica"
+
+#: data/json/items/tool/electronics.data.lua
+#: data/mods/dda/generic_items/items/tool/electronics.lua
+#: data/mods/dda/inherited_items/items/tool/electronics.lua
+msgid "memory card"
+msgid_plural "memory cards"
+msgstr[0] "tarjeta de memoria"
+msgstr[1] "tarjetas de memoria"
+
 #: data/json/items/tool/explosives.data.lua
 msgid "C-4 explosive"
 msgid_plural "C-4 explosives"
@@ -55215,12 +56675,50 @@ msgid "The fuse on this dynamite is lit and hissing.  It'll explode any moment n
 msgstr "La mecha de esta dinamita está encendida y siseando. Va a explotar en cualquier momento."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "dynamite"
+msgid_plural "dynamites"
+msgstr[0] "dinamita"
+msgstr[1] "dinamitas"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "Several sticks of explosives, bundled together with a fuse attached.  Use this item to light the fuse.  You will, of course, need a lighter or matches in your inventory to do this.  Shortly after lighting the fuse, this item will explode, so get away!"
+msgstr "Varias cargas explosivas atadas con una mecha. Usa este objeto para encender la mecha. Por supuesto, necesitarás un mechero o cerillas en tu inventario. Poco después de encender la mecha, este objeto explotará, así que ¡aléjate!"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the dynamite."
+msgstr "Encendés la dinamita."
+
+#: data/json/items/tool/explosives.data.lua
 msgid "The fuse on this dynamite bomb is lit and hissing.  It'll explode any moment now."
 msgstr "La mecha de esta bomba de dinamita está encendida y siseando. Va a explotar en cualquier momento."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "dynamite bomb"
+msgid_plural "dynamite bombs"
+msgstr[0] "bomba de dinamita"
+msgstr[1] "bombas de dinamita"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "Several sticks of explosives stuffed inside a metal container and surrounded with shrapnel.  The fuse is sticking out through a small hole.  Use this item to light the fuse.  You will, of course, need a lighter or matches in your inventory to do this.  Shortly after lighting the fuse, this item will explode, so get away!"
+msgstr "Varias barras de explosivos metidas dentro de un contenedor metálico y rodeadas de metralla. La espoleta asoma por un pequeño agujero. Usar este objeto para encender la mecha. Necesitarás, por supuesto, un mechero o cerillas en tu inventario para hacerlo. Poco después de encender la mecha, este objeto explotará, así que ¡aléjate!"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "This EMP bomb is active and will shortly detonate, creating a large EMP field that damages robots and drains bionic energy, as well as a sizeable explosion.  You may not want to be holding it much longer."
 msgstr "Esta bomba PEM está activa y detonará en breve, creando un gran campo PEM que daña a los robots y drena la energía biónica, así como una explosión considerable. Puede que no quieras sostenerla mucho más tiempo."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "EMP bomb"
+msgid_plural "EMP bombs"
+msgstr[0] "bomba PEM"
+msgstr[1] "bombas PEM"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "This substantial device is a bomb that generates an electromagnetic pulse.  When activated, the plutonium fuel cell is drained into a flux compression generator, the detonation of which creates a strong magnetic field.  When this magnetic field is fed into the antenna, it creates a strong electro-magnetic pulse."
+msgstr "Este dispositivo es una bomba que genera un pulso electromagnético. Cuando está activada, la celda de plutonio es drenada hacia un generador de compresión de flujo, cuya detonación creará un campo magnético fuerte. Cuando el campo magnético está conectado a la antena, creará pulso electromagnético fuerte."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You activate the EMP bomb."
+msgstr "Activás la bomba PEM."
 
 #: data/json/items/tool/explosives.data.lua
 msgid "firecracker"
@@ -55324,14 +56822,6 @@ msgid "A bottle of flammable liquid with a rag inserted.  Use this item to light
 msgstr "Es una botella con líquido inflamable y un trapo metido adentro. Usalo para encender fuego el trapo. Vas a necesitar un encendedor o fósforos en tu inventario para usarlo. Después de encenderlo, tiralo para prender fuego en el impacto."
 
 #: data/json/items/tool/explosives.data.lua
-msgid "You light the Molotov cocktail!"
-msgstr "¡Encendiste el cóctel molotov!"
-
-#: data/json/items/tool/explosives.data.lua
-msgid "Light rag"
-msgstr "Encender trapo"
-
-#: data/json/items/tool/explosives.data.lua
 msgid "A bottle of flammable liquid with a flaming rag stoppered in its neck.  Throwing it will shatter the bottle on impact and ignite a fireball.  Dropping it will set you on fire, so don't do that unless you want to burn to death."
 msgstr "Es una botella con un líquido inflamable y un trapo llameante metido en el cuello. Al tirarlo se rompe la botella y se prende como una bola de fuego. Si se te cae, te va a prender fuego a vos, así que no hagas eso excepto que te quieras morir quemado."
 
@@ -55359,24 +56849,138 @@ msgid "The fuse on this improvised grenade is lit, and it will explode any secon
 msgstr "La mecha de esta granada improvisada está encendida y explotará en cualquier momento. ¡Mejor arrójala!"
 
 #: data/json/items/tool/explosives.data.lua
+msgid "military explosive small homemade grenade"
+msgid_plural "military explosive small homemade grenades"
+msgstr[0] "granada casera chica con explosivo militar"
+msgstr[1] "granadas caseras chicas con explosivo militar"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "An improvised explosive device cobbled together from parts.  Use this item to light the fuse.  You will then have five seconds before it explodes; throwing it would be a good idea."
+msgstr "Un artefacto explosivo improvisado, hecho de piezas sueltas. Usa este objeto para encender la mecha. Tendrás 5 segundos antes de que explote; arrojarlo sería una buena idea."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the fuse on the improvised grenade.  Throw it before it blows up in your face!"
+msgstr "Enciendes la mecha de la granada improvisada. ¡Arrójala antes de que te explote en la cara!"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive homemade grenade"
+msgid_plural "military explosive homemade grenades"
+msgstr[0] "granada casera con explosivo militar"
+msgstr[1] "granadas caseras con explosivo militar"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive pipebomb"
+msgid_plural "military explosive pipebombs"
+msgstr[0] "cañobomba con explosivo militar"
+msgstr[1] "cañobombas con explosivo militar"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A section of steel pipe filled with military explosives.  Use this item to pull the pin, giving you six seconds to get away from it before it detonates."
+msgstr "Una sección de tubo de acero lleno de explosivos militares. Usa este objeto para tirar de la anilla, lo que te dará seis segundos para alejarte antes de que detone."
+
+#: data/json/items/tool/explosives.data.lua
 msgid "A homemade explosive device, consisting of a large plastic jug filled with military explosives and scrap metal.  Its fuse has been lit, its final countdown starting."
 msgstr "Un artefacto explosivo de fabricación casera, consistente en una gran jarra de plástico llena de explosivos militares y restos de metal, cuya mecha se ha encendido, comenzando su cuenta atrás."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive bomb"
+msgid_plural "military explosive bombs"
+msgstr[0] "bomba con explosivo militar"
+msgstr[1] "bombas con explosivo militar"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A homemade explosive device, consisting of a large plastic jug filled with military explosives and scrap metal, equipped with a delayed fuse.  Use this item to pull the pin.  Once you do, it should explode after about 20 seconds."
+msgstr "Un artefacto explosivo casero, consistente en una gran jarra de plástico llena de explosivos militares y restos de metal, equipada con una espoleta retardada. Utiliza este objeto para tirar del pasador. Una vez que lo hagas, debería explotar al cabo de unos 20 segundos."
 
 #: data/json/items/tool/explosives.data.lua
 msgid "A metal keg filled with military explosives.  It has been activated and will soon explode, delivering its entire destructive power to everything in sight."
 msgstr "Un barril de metal lleno de explosivos militares. Ha sido activado y pronto explotará, descargando todo su poder destructivo sobre todo lo que haya a la vista."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "military explosive 50 L barrel bomb"
+msgid_plural "military explosive 50 L barrel bombs"
+msgstr[0] "barril bomba de 50L de explosivo militar"
+msgstr[1] "barriles bomba de 50L de explosivo militar"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A metal keg filled with military explosives.  Once it has been activated, it will explode after 100 seconds, raining fire and steel on everything in sight."
+msgstr "Un barril de metal lleno de explosivos militares. Una vez activado, explotará al cabo de 100 segundos, haciendo llover fuego y acero sobre todo lo que haya a la vista."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A 100 L metal barrel filled with military explosives.  Once it has been activated it will explode after 100 seconds, raining fire and steel on everything in sight."
+msgstr "Un barril metálico de 100L lleno de explosivos militares. Una vez activado, explotará al cabo de 100 segundos, haciendo llover fuego y acero sobre todo lo que haya a la vista."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "small homemade grenade"
+msgid_plural "small homemade grenades"
+msgstr[0] "granada casera chica"
+msgstr[1] "granadas caseras chicas"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "An improvised explosive device cobbled together from spare parts.  Use this item to light the fuse.  You will then have 5 seconds before it explodes; throwing it would be a good idea."
+msgstr "Un artefacto explosivo improvisado, hecho de piezas de repuesto. Usa este objeto para encender la mecha. Tendrás 5 segundos antes de que explote; arrojarlo sería una buena idea."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "homemade grenade"
+msgid_plural "homemade grenades"
+msgstr[0] "granada casera"
+msgstr[1] "granadas caseras"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "pipebomb"
+msgid_plural "pipebombs"
+msgstr[0] "cañobomba"
+msgstr[1] "cañobombas"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A section of steel pipe filled with explosives.  Use this item to light the fuse, giving you six seconds to get away from it before it detonates.  You'll need a lighter or some matches to use it."
+msgstr "Una sección de tubo de acero lleno de explosivos. Utiliza este objeto para encender la mecha, lo que te dará seis segundos para alejarte de ella antes de que detone. Necesitarás un mechero o unas cerillas para usarlo."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the fuse on the pipe bomb."
+msgstr "Encendés la mecha de la bomba caño."
+
+#: data/json/items/tool/explosives.data.lua
 msgid "A homemade explosive device, consisting of a large plastic jug filled with stable explosives and scrap metal.  Its fuse has been lit, its final countdown starting."
 msgstr "Un artefacto explosivo de fabricación casera, consistente en una gran jarra de plástico llena de explosivos militares y restos de metal. Su mecha se ha encendido, comenzando su cuenta atrás."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "homemade bomb"
+msgid_plural "homemade bombs"
+msgstr[0] "bomba casera"
+msgstr[1] "bombas caseras"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A homemade explosive device, consisting of a large plastic jug filled with stable explosives and scrap metal, equipped with a long fuse.  Use this item to light the fuse.  Once you do, it should explode after about 20 seconds."
+msgstr "Un artefacto explosivo de fabricación casera, que consiste en una gran jarra de plástico llena de explosivos estables y restos de metal, equipada con una mecha larga. Utiliza este objeto para encender la mecha. Una vez que lo hagas debería explotar en unos 20 segundos."
 
 #: data/json/items/tool/explosives.data.lua
 msgid "The fuse on this primitive demolition charge is lit and hissing.  It'll explode any moment now."
 msgstr "La mecha de esta carga primitiva para demolición está encendida y siseando. Va a explotar en cualquier momento."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "homemade demolition charge"
+msgid_plural "homemade demolition charges"
+msgstr[0] "carga de demolición casera"
+msgstr[1] "cargas de demolición caseras"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "An improvised demolition charge.  Use this item to light the fuse.  You will, of course, need a lighter or matches in your inventory to do this.  20 seconds after lighting the fuse, it will explode, so get away!"
+msgstr "Una carga de demolición improvisada. Usa este objeto para encender la mecha. Por supuesto, necesitarás un mechero o cerillas en tu inventario. 20 segundos después de encender la mecha, explotará, así que ¡aléjate!"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "A metal keg filled with stable explosives.  The fuse has been lit and once it ignites the primary explosive, the bomb will detonate and rain fire and steel on everything in sight."
 msgstr "Un barril de metal lleno de explosivos estables. La mecha se ha encendido y, una vez que prenda el explosivo primario, la bomba detonará y hará llover fuego y acero sobre todo lo que haya a la vista."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "50 L barrel bomb"
+msgid_plural "50 L barrel bombs"
+msgstr[0] "barril bomba de 50L"
+msgstr[1] "barriles bomba de 50L"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A metal keg filled with stable explosives.  Contains a volatile explosive core, so 100 seconds after the fuse has been lit the charge will detonate completely, delivering its entire destructive power to everything in sight."
+msgstr "Un barril de metal lleno de explosivos estables. Contiene un núcleo explosivo volátil, por lo que 100 segundos después de encender la mecha la carga detonará por completo, descargando todo su poder destructivo sobre todo lo que haya a la vista."
 
 #: data/json/items/tool/integrated.data.lua
 msgid "internal gasoline tank"
@@ -55435,12 +57039,21 @@ msgstr[0] "multiherramienta integrada"
 msgstr[1] "multiherramientas integradas"
 
 #: data/json/items/tool/integrated.data.lua
+msgid "Integrated bionic tools implanted in your fingers."
+msgstr "Herramientas biónicas integradas implantadas en tus dedos."
+
+#: data/json/items/tool/integrated.data.lua
 msgid "integrated welder"
 msgid_plural "integrated welder"
 msgstr[0] "soldador integrado"
 msgstr[1] "soldadores integrados"
 
+#: data/json/items/tool/integrated.data.lua
+msgid "Integrated bionic miniature welding tool implanted in your fingers."
+msgstr "Herramienta biónica integrada de soldadura en miniatura implantada en los dedos."
+
 #: data/json/items/tool/landscaping.data.lua
+#: data/mods/MMA/swords_and_blades.data.lua
 msgid "sickle"
 msgid_plural "sickles"
 msgstr[0] "hoz"
@@ -55659,6 +57272,16 @@ msgid "A sharpened piece of charcoal used as an improvised pencil.  Almost guara
 msgstr "Un trozo de carbón vegetal afilado utilizado como lápiz improvisado. Casi seguro que te manchas las manos de carboncillo. Activar para escribir algo."
 
 #: data/json/items/tool/misc.data.lua
+msgid "spray can"
+msgid_plural "spray cans"
+msgstr[0] "aerosol"
+msgstr[1] "aerosoles"
+
+#: data/json/items/tool/misc.data.lua
+msgid "An aerosol spray can filled with paint.  Activate it to make graffiti on the floor."
+msgstr "Un bote de aerosol lleno de pintura. Activar para hacer grafitis en el suelo."
+
+#: data/json/items/tool/misc.data.lua
 msgid "telescoping umbrella (collapsed)"
 msgid_plural "telescoping umbrellas (collapsed)"
 msgstr[0] "paraguas telescópico (plegado)"
@@ -55762,6 +57385,16 @@ msgid_plural "horse tacks"
 msgstr[0] "arreo"
 msgstr[1] "arreos"
 
+#: data/json/items/tool/pets.data.lua
+msgid "livestock scale"
+msgid_plural "livestock scales"
+msgstr[0] "balanza para ganado"
+msgstr[1] "balanzas para ganado"
+
+#: data/json/items/tool/pets.data.lua
+msgid "A giant electronic scale with a rubber mat meant for weighing a single horse, cow, or other large animal.  You could also weigh yourself with it."
+msgstr "Es una balanza gigante electrónica con una alfombra de goma diseñada para pesar un caballo, vaca o algún otro animal grande. También podés usarla para pesarte vos."
+
 #: data/json/items/tool/science.data.lua
 #: data/mods/innawood/items/electronics.data.lua
 msgid "electrolysis kit"
@@ -55810,6 +57443,10 @@ msgstr[0] "Biotecnología Mi-go"
 msgstr[1] "Biotecnología Mi-go"
 
 #: data/json/items/tool/science.data.lua
+msgid "A piece of mi-go biotechnology."
+msgstr "Es una herramienta de biotecnología mi-go."
+
+#: data/json/items/tool/science.data.lua
 #, lua-format
 msgid "%s (happy)"
 msgid_plural "%s (happy)"
@@ -55836,6 +57473,47 @@ msgid "%s (wake up)"
 msgid_plural "%s (wake up)"
 msgstr[0] "%s (despertar)"
 msgstr[1] "%s (despertar)"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "large tent"
+msgid_plural "large tents"
+msgstr[0] "carpa grande"
+msgstr[1] "carpas grandes"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A family sized tent in a storage bag.  It provides a large amount of space, but is very bulky."
+msgstr "Una tienda de campaña de tamaño familiar en una bolsa de almacenamiento. Proporciona una gran cantidad de espacio, pero es muy voluminosa."
+
+#: data/json/items/tool/shelters.data.lua
+msgid "shelter kit"
+msgid_plural "shelter kits"
+msgstr[0] "equipo de refugio"
+msgstr[1] "equipos de refugio"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A disassembled small shelter made of sticks and skins.  Activate it to set it up."
+msgstr "Un pequeño refugio desmontado hecho de palos y pieles. Activar para montar."
+
+#: data/json/items/tool/shelters.data.lua
+msgid "large shelter kit"
+msgid_plural "large shelter kits"
+msgstr[0] "equipo de refugio grande"
+msgstr[1] "equipos de refugio grandes"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A large disassembled shelter made of sticks and skins.  Activate it to set it up."
+msgstr "Un gran refugio desmontado hecho de palos y pieles. Activar para montarlo."
+
+#: data/json/items/tool/shelters.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
+msgid "tent"
+msgid_plural "tents"
+msgstr[0] "carpa"
+msgstr[1] "carpas"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A small personal tent in a storage bag.  It's just big enough to fit one person comfortably."
+msgstr "Una pequeña tienda de campaña personal en una bolsa de almacenamiento. Es lo suficientemente grande para que quepa una persona cómodamente."
 
 #: data/json/items/tool/stationery.data.lua
 msgid "pen"
@@ -55968,6 +57646,7 @@ msgstr "Un par de cizallas de alta resistencia adecuadas para cortar materiales 
 #: data/mods/Magiclysm/items/tools.data.lua
 #: data/mods/Xedra_Evolved/items/tools.data.lua
 #: data/mods/Xedra_Evolved/mod_interactions/magiclysm/tools.data.lua
+#: data/mods/innawood/items/tool_tailoring.data.lua
 msgid "tailor's kit"
 msgid_plural "tailor's kits"
 msgstr[0] "equipo de sastre"
@@ -55976,6 +57655,56 @@ msgstr[1] "equipos de sastre"
 #: data/json/items/tool/tailoring.data.lua
 msgid "A high-quality kit consisting of a variety of needles, some plastic spools for thread, scissors and shears, and an awl.  Use a tailor's kit on an article of clothing to attempt to repair or refit if applicable.  This uses your tailoring skill."
 msgstr "Un equipo de alta calidad con una variedad de agujas, carretes plásticos de hilo, tijeras, tijeras para esquilar y un punzón. Puedes usar el equipo de sastre para reparar un articulo de ropa o reajustar si se puede. Esto utiliza tu habilidad de confección."
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "bathroom scale"
+msgid_plural "bathroom scales"
+msgstr[0] "balanza de baño"
+msgstr[1] "balanzas de baño"
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "A small bathroom scale, meant to weigh a person while naked."
+msgstr "Una pequeña báscula de baño, pensada para pesar a una persona desnuda."
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "hair dye kit"
+msgid_plural "hair dye kits"
+msgstr[0] "equipo para teñir el pelo"
+msgstr[1] "equipos para teñir el pelo"
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "A kit featuring all the tools needed to dye hair, including an applicator brush, combs, and plastic gloves."
+msgstr "Un equipo con todas las herramientas necesarias para teñir el pelo, incluido un cepillo aplicador, peines y guantes de plástico."
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "folded Bicycle"
+msgid_plural "folded Bicycles"
+msgstr[0] "Bicicleta plegada"
+msgstr[1] "Bicicletas plegadas"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "A folded Bicycle."
+msgstr "Es una Bicicleta plegada."
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "folded wheelchair"
+msgid_plural "folded wheelchairs"
+msgstr[0] "silla de ruedas plegable"
+msgstr[1] "sillas de ruedas plegables"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "A folded Wheelchair."
+msgstr "Es una Silla de ruedas plegada."
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "This rubber rowboat (with oars included) is deflated for storage.  Activate it with an air pump in your inventory to inflate and launch it."
+msgstr "Este bote de remos de goma (con remos incluidos) se desinfla para guardarlo. Actívalo con una bomba de aire de tu inventario para inflarlo y botarlo."
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "skateboard"
+msgid_plural "skateboards"
+msgstr[0] "tabla de skate"
+msgstr[1] "tablas de skate"
 
 #: data/json/items/tool/woodworking.data.lua
 msgid "pole saw (off)"
@@ -56073,6 +57802,47 @@ msgstr[1] "soldadores portátiles"
 #: data/mods/Magiclysm/items/tools.data.lua
 msgid "A device with a metal tip that can get very hot.  It is necessary for advanced electronics crafting.  This one is a portable version, and contains a slot for a battery."
 msgstr "Un aparato con una punta metálica que puede calentarse mucho. Es necesario para la fabricación de electrónica avanzada. Esta es una versión portátil, y contiene una ranura para una batería."
+
+#: data/json/items/tool/workshop.data.lua
+msgid "arc welder"
+msgid_plural "arc welders"
+msgstr[0] "soldadora por arco"
+msgstr[1] "soldadoras por arco"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A cable-powered tool for welding metal pieces together using an electric arc.  It is an indispensable tool for construction or repair."
+msgstr "Una herramienta alimentada por cable para soldar piezas metálicas mediante un arco eléctrico. Es una herramienta indispensable para la construcción o la reparación."
+
+#: data/json/items/tool/workshop.data.lua
+msgid "makeshift arc welder"
+msgid_plural "makeshift arc welders"
+msgstr[0] "soldadora por arco improvisada"
+msgstr[1] "soldadoras por arco improvisadas"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A crude arc welder fashioned from a few small transformers, some wire, an improvised electrode holder, and a complete disregard for personal safety.  While it's not as efficient as a factory-made welder, it will serve in a pinch."
+msgstr "Un soldador de arco tosco diseñado a partir de unos pocos transformadores pequeños, algunos cables, un portaelectrodos improvisado y un total desprecio por la seguridad personal. Si bien no es tan eficiente como un soldador de fábrica, servirá en caso de necesidad."
+
+#: data/json/items/tool/workshop.data.lua
+msgid "high-temperature welding kit"
+msgid_plural "high-temperature welding kits"
+msgstr[0] "equipo de soldadura de altas temperaturas"
+msgstr[1] "equipos de soldadura de altas temperaturas"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A welder combined with a fireproof insulating blanket allows for advanced welds and repairs to tempered steels."
+msgstr "Es una soldadora combinada con una manta ignífuga aisladora que permite trabajos y reparaciones avanzadas en aceros templados."
+
+#: data/json/items/tool/workshop.data.lua
+#: data/mods/dda/inherited_items/items/fake.lua
+msgid "concrete mixer"
+msgid_plural "concrete mixers"
+msgstr[0] "mezcladora"
+msgstr[1] "mezcladoras"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A portable concrete mixer.  It is large and heavy, but it can be operated solo.  Unfold to use."
+msgstr "Una hormigonera portátil. Es grande y pesada, pero se puede manejar en solitario. Desplegar para usarla."
 
 #: data/json/items/tool_armor.data.lua
 msgid "arm splint"
@@ -58040,6 +59810,16 @@ msgstr "Un contenedor para almacenar combustible sólido. Contiene hasta 50L de 
 msgid "An electronic device that can convert solar radiation into electric power.  Useful for a vehicle or a static power grid."
 msgstr "Un dispositivo electrónico que puede convertir la radiación solar en energía eléctrica. Útil para un vehículo o una red eléctrica."
 
+#: data/json/items/vehicle/solar.data.lua
+msgid "solar suitcase"
+msgid_plural "solar suitcases"
+msgstr[0] "maletín solar"
+msgstr[1] "maletines solares"
+
+#: data/json/items/vehicle/solar.data.lua
+msgid "A large, ready-to-deploy set of solar panels, designed for portable off-the-grid use."
+msgstr "Un gran conjunto de paneles solares listos para instalar, diseñados para un uso portátil sin red."
+
 #: data/json/items/vehicle/wheel.data.lua
 msgid "wheel"
 msgid_plural "wheels"
@@ -58241,6 +60021,20 @@ msgid_plural "inflatable ghosts"
 msgstr[0] "fantasma inflable"
 msgstr[1] "fantasmas inflables"
 
+#: data/json/monsters/yrax.data.lua
+#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture.data.lua
+#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
+msgid "golden monolith"
+msgid_plural "golden monoliths"
+msgstr[0] "monolito dorado"
+msgstr[1] "monolito dorados"
+
+#: data/json/monsters/yrax.data.lua
+#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
+#: data/mods/dda/inherited_items/items/corpses/inactive_bots.lua
+msgid "A large golden monolith.  Carefully carved asymmetric edges betray its artificial origin."
+msgstr "Un gran monolito dorado. Los bordes asimétricos cuidadosamente tallados delatan su origen artificial."
+
 #: data/json/overmap/map_extras.data.lua data/mods/dda/item_categories.lua
 msgid "Corpses"
 msgstr "Cadáveres"
@@ -58252,6 +60046,13 @@ msgid "wind turbine"
 msgid_plural "wind turbines"
 msgstr[0] "turbina de viento"
 msgstr[1] "turbinas de viento"
+
+#: data/json/pet_slots/pet_slots.data.lua
+#: data/mods/dda/generic_items/items/vehicle/seating.lua
+msgid "saddle"
+msgid_plural "saddles"
+msgstr[0] "asiento"
+msgstr[1] "asientos"
 
 #: data/json/traps.data.lua data/mods/dda/inherited_items/items/tool/traps.lua
 msgid "bubble wrap"
@@ -58702,7 +60503,15 @@ msgid_plural "Security: black zone badges"
 msgstr[0] "Seguridad: tarjeta de zona negra"
 msgstr[1] "Seguridad: tarjetas de zona negra"
 
+#: data/mods/MMA/exemplar_weapons.data.lua
+#: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
+msgid "rapier"
+msgid_plural "rapiers"
+msgstr[0] "espada ropera"
+msgstr[1] "espadas roperas"
+
 #: data/mods/Magiclysm/active_items/items/enchanted_belts.lua
+#: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 #: data/mods/aftershock_exoplanet/active_items/items/armor/exosuit/exosuit_melee.lua
 #: data/mods/dda/active_items/items/fluff.lua
 #: data/mods/dda/active_items/items/melee/bludgeons.lua
@@ -58829,13 +60638,6 @@ msgstr "Es un grupo de grandes piernas puntiagudas, como las que tiene un trípo
 #: data/mods/dda/active_items/items/melee/bludgeons.lua
 msgid "Expand"
 msgstr "Expandir"
-
-#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture.data.lua
-#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
-msgid "golden monolith"
-msgid_plural "golden monoliths"
-msgstr[0] "monolito dorado"
-msgstr[1] "monolito dorados"
 
 #: data/mods/Xedra_Evolved/generic_items/items/inventor/spark_artifact_items.lua
 #: data/mods/dda/generic_items/artifact/artifact_item_types.lua
@@ -75032,13 +76834,6 @@ msgid "A badly mangled human body.  A giant puncture wound is visible on its upp
 msgstr "Es un cuerpo humano muy destrozado. Un herida punzante gigante se puede ver en la parte superior del pecho y algo le ha sacado casi toda la humedad del cadáver, dejándolo disecado y haciendo imposible determinar la edad del cuerpo."
 
 #: data/mods/dda/generic_items/items/corpses/corpses.lua
-#: data/mods/dda/inherited_items/items/corpses/corpses.lua
-msgid "corpse"
-msgid_plural "corpses"
-msgstr[0] "cadáver"
-msgstr[1] "cadáveres"
-
-#: data/mods/dda/generic_items/items/corpses/corpses.lua
 msgid "A lifeless human body."
 msgstr "Un cuerpo humano sin vida."
 
@@ -75110,11 +76905,6 @@ msgstr[1] "restos de triakis"
 #: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
 msgid "Its broken shell reveals an interior made from a single piece of quartz, intricately carved into a series of nested tetrahedra."
 msgstr "Su caparazón roto revela un interior hecho de una sola pieza de cuarzo, intrincadamente tallada en una serie de tetraedros anidados."
-
-#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
-#: data/mods/dda/inherited_items/items/corpses/inactive_bots.lua
-msgid "A large golden monolith.  Carefully carved asymmetric edges betray its artificial origin."
-msgstr "Un gran monolito dorado. Los bordes asimétricos cuidadosamente tallados delatan su origen artificial."
 
 #: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
 msgid "inert delta"
@@ -83898,13 +85688,6 @@ msgid "A waffle iron, generally used for making waffles."
 msgstr "Una gofrera, generalmente utilizada para hacer gofres."
 
 #: data/mods/dda/generic_items/items/tool/electronics.lua
-#: data/mods/dda/inherited_items/items/tool/electronics.lua
-msgid "memory card"
-msgid_plural "memory cards"
-msgstr[0] "tarjeta de memoria"
-msgstr[1] "tarjetas de memoria"
-
-#: data/mods/dda/generic_items/items/tool/electronics.lua
 msgid "memory card (XEDRA)"
 msgid_plural "memory cards (XEDRA)"
 msgstr[0] "tarjeta de memoria (XEDRA)"
@@ -85332,12 +87115,6 @@ msgid "leather bench seat"
 msgid_plural "leather bench seats"
 msgstr[0] "asiento de banco de cuero"
 msgstr[1] "asientos de banco de cuero"
-
-#: data/mods/dda/generic_items/items/vehicle/seating.lua
-msgid "saddle"
-msgid_plural "saddles"
-msgstr[0] "asiento"
-msgstr[1] "asientos"
 
 #: data/mods/dda/generic_items/items/vehicle/solar.lua
 msgid "solar cell"
@@ -87065,12 +88842,6 @@ msgid "heavy-duty hoist"
 msgid_plural "heavy-duty hoists"
 msgstr[0] "aparejo reforzado"
 msgstr[1] "aparejos reforzados"
-
-#: data/mods/dda/inherited_items/items/fake.lua
-msgid "concrete mixer"
-msgid_plural "concrete mixers"
-msgstr[0] "mezcladora"
-msgstr[1] "mezcladoras"
 
 #: data/mods/dda/inherited_items/items/farrier.lua
 msgid "hoof pick"
@@ -90903,12 +92674,6 @@ msgstr ""
 "Hecha de acero templado, es una obra maestra. La empuñadura, el equilibrio, la hoja, todo perfecto. Esta es la cima de la maestría del herrero."
 
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
-msgid "rapier"
-msgid_plural "rapiers"
-msgstr[0] "espada ropera"
-msgstr[1] "espadas roperas"
-
-#: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "A blunted, cheap replica of a thin sword with an ornate handguard.  It looks like the preferred weapon of gentlemen and swashbucklers.  Light and quick, it makes any battle a stylish battle."
 msgstr "Es una réplica berreta sin filo de una espada fina con la guarda decorada. Es como la que usaría un caballero o un espadachín. Ligera y rápida, hace que cualquier batalla sea con estilo."
 
@@ -92561,10 +94326,6 @@ msgid "A commercial two-piece fishing rod that has been disassembled for ease of
 msgstr "Una caña de pesca comercial de dos piezas que se ha desmontado para facilitar su transporte y almacenamiento."
 
 #: data/mods/dda/inherited_items/items/tool/fishing.lua
-msgid "Assemble"
-msgstr "Ensamblar"
-
-#: data/mods/dda/inherited_items/items/tool/fishing.lua
 msgid "You put together your two-piece fishing rod."
 msgstr "Montas tu caña de pescar de dos piezas."
 
@@ -92577,10 +94338,6 @@ msgstr[1] "cañas de pescar de dos piezas"
 #: data/mods/dda/inherited_items/items/tool/fishing.lua
 msgid "A commercial two-piece fishing rod, assembled and ready for use."
 msgstr "Una comercial caña de pescar de dos piezas, ensamblada y lista para usar."
-
-#: data/mods/dda/inherited_items/items/tool/fishing.lua
-msgid "Disassemble"
-msgstr "Desensamblar"
 
 #: data/mods/dda/inherited_items/items/tool/fishing.lua
 msgid "You take apart your two-piece fishing rod."

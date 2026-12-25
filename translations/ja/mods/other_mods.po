@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:38\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:24\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -184,6 +184,10 @@ msgstr "1枚の新聞紙です。日付を見るとここ数か月に印刷さ�
 msgid "almond water"
 msgid_plural "almond water"
 msgstr[0] "アーモンドウォーター"
+
+#: data/mods/Backrooms/items.data.lua
+msgid "A bottle of what looks like slightly-cloudy water."
+msgstr "少し濁った水のような液体です。"
 
 #: data/mods/Backrooms/map_extras.data.lua
 msgid "Red room"
@@ -607,6 +611,22 @@ msgstr[0] "ジーンズ(赤)"
 #: data/mods/CrazyCataclysm/crazy_items.data.lua
 msgid "A pair of tight-fitting candy-apple-red jeans with two deep pockets."
 msgstr "2つの深いポケットが付いた、キャンディアップルレッドのタイトなジーンズです。"
+
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "This is a katana with a nozzle just behind the cutting edge of the blade.  People love fire, and people love katana, so why not put them together?  The gas burners attached to this blade can really turn up the heat on your foes.  Use to ignite."
+msgstr "峰にノズルが取り付けられた日本刀です。人は火を好み、刀を好みます。なら合体させてしまえばいいのです。斬り付けると同時にバーナーから吐き出された炎が敵を燃やします。使用するには点火が必要です。"
+
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "The Sun rises."
+msgstr "「太陽」が昇りました。"
+
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "This is a katana that glows with the fury and heat of the SUN!  Well, okay it's not THAT hot, but getting hit with it still stings like the dickens.  Use to shut off the gas."
+msgstr "怒れる太陽の火を纏った日本刀です！いや、まあ、温度的に太陽はちょっと言い過ぎましたが、とにかく威力は折り紙付きですよ。使用することで火を消します。"
+
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "The Sun sets."
+msgstr "「太陽」は沈みました。"
 
 #: data/mods/CrazyCataclysm/crazy_items.data.lua
 msgid "Louisville Slaughterer"
@@ -2347,14 +2367,6 @@ msgid "You can't leave your fortress behind!"
 msgstr "拠点の外へは出られません！"
 
 #: data/mods/Defense_Mode/logic/defense_waves.lua
-msgid "You stop seeking trouble for now."
-msgstr "揉め事を探すのを止めました。"
-
-#: data/mods/Defense_Mode/logic/defense_waves.lua
-msgid "You start seeking trouble."
-msgstr "揉め事を探し始めました。"
-
-#: data/mods/Defense_Mode/logic/defense_waves.lua
 msgid "A caravan approaches!"
 msgstr "隊商がやって来ます！"
 
@@ -2384,6 +2396,10 @@ msgid "Gain [<trait_name:perk_money_maker_merc>]"
 msgstr "獲得 [<trait_name:perk_money_maker_merc>]"
 
 #: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must have completed a wave"
+msgstr "1回のウェーブ完了が必要"
+
+#: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_slice&dice>]"
 msgstr "獲得 [<trait_name:perk_slice&dice>]"
 
@@ -2400,8 +2416,16 @@ msgid "Gain [<trait_name:perk_melee_master>]"
 msgstr "獲得 [<trait_name:perk_melee_master>]"
 
 #: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Requires Slice & Dice, Bash & Mash, and Knifey"
+msgstr "「みじん切り」と「たこ殴り」と「めった刺し」が必要"
+
+#: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_gymrat_king>]"
 msgstr "獲得 [<trait_name:perk_gymrat_king>]"
+
+#: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Requires athletics 5 and Gym Rat"
+msgstr "運動5と「ジムの常連」が必要"
 
 #: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_extra_life>]"
@@ -3142,6 +3166,23 @@ msgstr "ランチャー(擲弾/ﾘﾎﾞﾙﾊﾞｰｸﾞﾚﾈｰﾄﾞﾗﾝ�
 msgid "Looking something like a large revolver from a cartoon this launcher is capable of firing six grenades in rapid succession.  Its huge cylinder is wound by a clock spring, which hastens firing, but slows reloading, as it must be re-wound.  Needless to say, six well placed shots is an incredible amount of firepower, depending on the cartridges loaded."
 msgstr "大型のリボルバーを戯画化したような姿の、6発の擲弾を連続して発射できるランチャーです。巨大なシリンダーはクロックスプリングで巻き上げる構造になっており、発射速度は速いですが装填には時間がかかります。使う弾薬にもよりますが、6発の擲弾が上手く命中すれば信じられない程のダメージを叩き出します。"
 
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "grenade pistol"
+msgid_plural "grenade pistols"
+msgstr[0] "ランチャー(擲弾/ｸﾞﾚﾈｰﾄﾞﾋﾟｽﾄﾙ)"
+
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "A stubby single shot pistol with a large bore barrel, suitable for launching grenades or flares.  This is a slightly more convenient way to transport a grenade launcher than mounted to one's rifle, a practice more common among special forces.  In more recent years, variants were sold commercially to ostensibly launch flares.  With the right cartridges, this would be devastating against hard or soft targets.  This could be attached to a suitable rifle, if so desired."
+msgstr "擲弾や信号弾の発射に適した、大口径の銃身を備えた短い単発ピストルです。グレネードランチャーをライフルに搭載するよりは使いやすく、特殊部隊では頻繁に使われています。近頃では、信号弾用という体で市販モデルが販売されていました。使う弾薬にもよりますが、装甲の有無にかかわらず敵に致命的なダメージを与えます。必要に応じてライフルに取り付けることも可能です。"
+
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "You make the launcher ready for attachment."
+msgstr "グレネードピストルを他の銃に取り付けられる状態にしました。"
+
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "Deploy as attachment"
+msgstr "銃器MOD化"
+
 #: data/mods/Generic_Guns/firearms/pistol.data.lua
 msgid "cowboy carbine"
 msgstr "ライフル(拳銃弾/ｶｳﾎﾞｰｲｶｰﾋﾞﾝ)"
@@ -3656,10 +3697,6 @@ msgid "A flush fitting magazine for use with target pistols, capable of feeding 
 msgstr "競技用ピストルに対応する、通常より短い弾倉です。小型拳銃弾を10発装填できます。"
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
-msgid "ammo belt"
-msgstr "弾帯"
-
-#: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "An ammo belt consisting of metal linkages which separate from the belt upon firing.  Holds rifle ammunition."
 msgstr "弾薬が長い帯状に連なった弾帯です。金属製の部品が発射時に分解され、空薬莢とともに地面にばら撒かれます。ライフル弾を装填します。"
 
@@ -4140,8 +4177,52 @@ msgid "You ram the %s with the shell of your tank treads."
 msgstr "履帯脚を勢いよく%sにぶつけました。"
 
 #: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
-msgid "Do nothing for now."
-msgstr "何も行いません。"
+msgid "Restore Right Leg"
+msgstr "右脚を再生"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Attempt to restore your right leg."
+msgstr "右脚の再生を試みます。"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "You have a right leg or equivalent thereof.  If it's a prosthetic, please take it off before restoring your leg."
+msgstr "右脚またはそれに相当する部位が存在します。大腿義足を着用している場合は、必ず外してから脚を再生してください。"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Restore Left Leg"
+msgstr "左脚を再生"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Attempt to restore your left leg."
+msgstr "左脚の再生を試みます。"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "You have a left leg or equivalent thereof.  If it's a prosthetic, please take it off before restoring your leg."
+msgstr "左脚またはそれに相当する部位が存在します。大腿義足を着用している場合は、必ず外してから脚を再生してください。"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Restore Right Arm"
+msgstr "右腕を再生"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Attempt to restore your right arm."
+msgstr "右腕の再生を試みます。"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "You have a right arm or equivalent thereof.  If it's a prosthetic, please take it off before restoring your arm."
+msgstr "右腕またはそれに相当する部位が存在します。上腕義手を着用している場合は、必ず外してから腕を再生してください。"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Restore Left Arm"
+msgstr "左腕を再生"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Attempt to restore your left arm."
+msgstr "左腕の再生を試みます。"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "You have a left arm or equivalent thereof.  If it's a prosthetic, please take it off before restoring your arm."
+msgstr "左腕またはそれに相当する部位が存在します。上腕義手を着用している場合は、必ず外してから腕を再生してください。"
 
 #: data/mods/Limb_WIP/mod.lua
 msgid "Work in Progress Limb Stuff"
@@ -4716,6 +4797,11 @@ msgctxt "start_name"
 msgid "Somewhere in New England"
 msgstr "ニューイングランド地方"
 
+#: data/mods/MMA/bludgeons.data.lua
+msgid "stick"
+msgid_plural "sticks"
+msgstr[0] "棒"
+
 #: data/mods/MMA/book_items/martial.lua
 msgid "Scorching Sirocco"
 msgid_plural "copies of Scorching Sirocco"
@@ -4851,6 +4937,11 @@ msgstr[0] "本(武術/五毒門・蛇功の極意)"
 msgid "A complete guide to Viper Kung Fu."
 msgstr "蛇功の全てを網羅した手引書です。"
 
+#: data/mods/MMA/exemplar_weapons.data.lua
+msgid "kukri"
+msgid_plural "kukris"
+msgstr[0] "ククリ"
+
 #: data/mods/MMA/martial.data.lua
 msgid "dragon hand scroll"
 msgid_plural "dragon hand scrolls"
@@ -4863,6 +4954,613 @@ msgstr "気を集中させて攻撃する方法が書かれています。"
 #: data/mods/MMA/martial.data.lua
 msgid "You unroll the dragon scroll…"
 msgstr "龍の手の巻物を広げました..."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Desert Wind"
+msgstr "砂漠の旋風"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Followers of the Desert Wind discipline learn to channel their inner strength into powerful spirals of fire.  Always on the move, Desert Wind students use their weapons as a conduit to burn their opponents with searing flames.  Furthermore, these flames expand outward with explosive force, damaging anyone nearby."
+msgstr "「砂漠の旋風」の信奉者は、内なる力を激しい炎の渦に変える技術を学びます。常に動き続け、武器での攻撃を起点として敵を灼熱の炎で焼き尽くします。更に、生み出された炎は爆発によって周囲に広がり、範囲ダメージを与えます。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You feel a wave of heat wash over you as you assume a running combat stance."
+msgstr "走りながら戦闘態勢を整えると、熱波が全身を包みました。"
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s assumes into a running combat stance."
+msgstr "%sは走りながら戦闘態勢を整えました。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your movement is hastened as if a strong wind is always at your back.\n"
+"\n"
+"+1.0 Dodging skill.\n"
+"Lasts 1 turn.  Stacks 2 times."
+msgstr ""
+"まるで強い追い風が吹いているかのように、回避動作が素早くなります。\n"
+"\n"
+"回避スキル+1.0\n"
+"1ターン継続、最大蓄積数2"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your graceful and fluid movements allow you to avoid attacks with ease.\n"
+"\n"
+"+1.0 Dodging skill, +1 dodge attempt.\n"
+"Lasts 2 turns."
+msgstr ""
+"素早く滑らかな身のこなしで、攻撃をたやすく回避します。\n"
+"\n"
+"回避スキル+1.0、回避試行数+1\n"
+"2ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Diamond Mind"
+msgstr "金剛石の心"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "A student of the Diamond Mind discipline has honed their mind to defeat any opponent.  With quick reflexes and surgical precision, they are able to move so fast that their opponents are unable react.  Marked by unparalleled confidence, those that hesitate for even a moment will fall before them in the blink of an eye."
+msgstr "「金剛石の心」の学び手は、敵を倒すために精神を磨きます。鋭い反射神経と外科的手法によって非常に素早く動き、付け入る隙を敵に与えません。比類のない自信を身に着けており、敵が一瞬でも躊躇すれば瞬く間に打ち倒します。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You concentrate and become very still for a moment."
+msgstr "集中力を高め、一瞬、しんと静まり返りました。"
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s becomes very still for a moment."
+msgstr "%sは一瞬、しんと静まり返りました。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your mind is clearer than normal.  This clarity allows you to move slightly faster in combat.\n"
+"\n"
+"-15% move cost."
+msgstr ""
+"通常よりも精神が澄み渡っており、戦闘でわずかに素早く立ち回れます。\n"
+"\n"
+"行動コスト-15%"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Taking a moment to concentrate, you surge forward with incredible speed and act in the blink of an eye.\n"
+"\n"
+"+50 speed.\n"
+"Lasts 1 turn."
+msgstr ""
+"しばらく集中した後、信じられないほどの速度で踏み込み、瞬きする暇すら与えません。\n"
+"\n"
+"速度+50\n"
+"1ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Each attack that misses you casts doubt on your opponents' skill.  It becomes more obvious with each failed attack how untouchable you are.\n"
+"\n"
+"+1 dodge attempt.\n"
+"Lasts 1 turn.  Stacks 2 times."
+msgstr ""
+"攻撃を避ける度に、敵の疑念は増幅されます。空振りさせ続け、触れることすら適わないと思わせます。\n"
+"\n"
+"回避試行数+1\n"
+"1ターン継続、最大蓄積数2"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your well trained mind allows you to briefly shrug off the effects of pain while in combat.\n"
+"\n"
+"+1 accuracy.\n"
+"Lasts 1 turn.  Stacks 2 times."
+msgstr ""
+"精神の鍛練によって、戦闘中の痛みが気にならなくなります。\n"
+"\n"
+"命中+1\n"
+"1ターン継続、最大蓄積数2"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Hylian Swordsmanship"
+msgstr "ハイリア剣術"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "This rare form of combat has been practiced by many legendary heroes throughout the ages.  Hylian Swordsmanship favors mobility for offense and defense by using spins, jumps, and flips to confuse enemies and strike from unexpected angles."
+msgstr "時代を超えて様々な伝説の英雄たちに受け継がれてきた、貴重な戦闘形態です。スピン、ジャンプ、宙返りを繰り出して敵を混乱させ、機動力を利用して予想外の角度から攻撃することで攻防を有利に進めます。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You begin to step lightly from side to side."
+msgstr "横に軽くステップを踏み始めました。"
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s begins to step lightly from side to side."
+msgstr "%sは横に軽くステップを踏み始めました。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Always stay light on your feet.  It is better to evade than be hit.\n"
+"\n"
+"+1 accuracy."
+msgstr ""
+"常に軽やかに飛び回ります。打たれそうなら避ければいいのです。\n"
+"\n"
+"命中+1"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"After a great deal of practice, you have become even more nimble in a battle.\n"
+"\n"
+"+1.0 Dodging skill."
+msgstr ""
+"訓練を重ね、戦闘時の動きが更に軽快になっています。\n"
+"\n"
+"回避スキル+1.0"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You have seen so much combat that your dodging skills have become top notch!\n"
+"\n"
+"+1.0 Dodging skill."
+msgstr ""
+"数多の戦闘経験を経て、一流の回避技術を身に着けました！\n"
+"\n"
+"回避スキル+1.0"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Taking advantage of momentum, you rush towards foes to deliver a powerful strike.\n"
+"\n"
+"+10% damage.\n"
+"Lasts 1 turn.  Stacks 3 times."
+msgstr ""
+"瞬発力を利用して敵に強力な攻撃を叩き込みます。\n"
+"\n"
+"与ダメージ+10%\n"
+"1ターン継続、最大蓄積数3"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"By taking a moment to prepare, you can unleash a strong, spinning slash!\n"
+"\n"
+"+20% damage.\n"
+"Enables \"Spin Attack\" technique.\n"
+"Lasts 1 turn."
+msgstr ""
+"回転しながら強烈な斬撃を放つために、ある程度勢いをつけます。\n"
+"\n"
+"与ダメージ+20%\n"
+"「回転斬り」有効化\n"
+"1ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"By charging a second time, you are able to keep on spinning with slightly less destructive force after the first spin.\n"
+"\n"
+"Lasts 1 turn."
+msgstr ""
+"更に力を溜めることで、回転時の威力が低下する代わりに継続力が上昇します。\n"
+"\n"
+"1ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You keep on spinning!  You can still move while spinning but it slows you down quite a bit.\n"
+"\n"
+"+25% move cost.\n"
+"Enables \"Spin Attack\" technique.\n"
+"Lasts 5 turns after your last spin."
+msgstr ""
+"回転し続けています！そのまま移動できますが、速度はかなり低下します。\n"
+"\n"
+"行動コスト+25%\n"
+"「回転斬り」有効化\n"
+"5ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"When you perfectly dodge an attack, you can attack rapidly for a short time.\n"
+"\n"
+"-25% move cost.\n"
+"Lasts 1 turn."
+msgstr ""
+"攻撃を完璧にかわした際に、すぐさま反撃に転じます。\n"
+"\n"
+"行動コスト-25%\n"
+"1ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Iron Heart"
+msgstr "鋼の意志"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "The Iron Heart discipline is the study of combat.  Nothing more but also nothing less.  Iron Heart students practice endlessly to achieve a complete and absolute mastery of their weapon.  Users of Iron Heart are easily able to disable and dispatch opponents with superior skill and technique.  Only the fool would attempt to fight an Iron Heart student head-on."
+msgstr "「鋼の意志」の教えは戦闘の研究です。それ以上でもそれ以下でもありません。鋼の心の学び手は、武器の完璧かつ絶対的な扱いを身に着けるため、ひたすら訓練を重ねます。優れた技法と腕前によって敵をたやすく行動不能にし、打ち倒します。鋼の心の学び手と正面から戦おうとするのは愚か者だけです。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You push away your fear and stand tall."
+msgstr "恐怖を排して背筋を伸ばしました。"
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s takes a bold and fearless stance."
+msgstr "%sは大胆不敵な構えをとりました。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Panzer Kunst"
+msgstr "機甲術"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Panzer Kunst or \"Armor Art\" is a futuristic martial art devised for cyborgs fighting in zero-gravity environments."
+msgstr "機甲術は、「パンツァークンスト」とも呼ばれる、無重力環境で戦うサイボーグ用に考案された革新的な格闘術です。"
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s adopts a panzer kunst stance."
+msgstr "%sは機甲術の構えをとりました。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You adopt a panzer kunst stance."
+msgstr "機甲術の構えをとりました。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"\"Shadow Tracking\"\n"
+"As a künstler, you are trained to stay in your target's blind spot.\n"
+"\n"
+"+1 dodge attempt, Dodging skill increased by 15% of Perception."
+msgstr ""
+"「シャッテン・フォルゲン」\n"
+"機甲術使いとして、常に標的の死角に立つよう訓練されています。\n"
+"\n"
+"回避試行数+1、感覚x15%の回避スキル上昇"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"\"Personal Wisdom\"\n"
+"Through your mastery of Panzer Kunst, you have earned the ability to manipulate deadly plasma into all of your attacks!\n"
+"\n"
+"Electric damage equal to 50% of Perception."
+msgstr ""
+"「ザイナーヴァイゼン」\n"
+"機甲術を会得したことで、全ての攻撃が致死性のプラズマをまとうようになりました！\n"
+"\n"
+"感覚x50%の電撃与ダメージ付与"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"\"Armor Penetration\"\n"
+"By attuning to the rhythm of your opponent, you can strike where their guard is the weakest.\n"
+"\n"
+"+1 accuracy, armor penetration increased by 50% of Perception.\n"
+"Lasts 3 turns."
+msgstr ""
+"「アインザッツリュトメン」\n"
+"相手のリズムに同調することで、特に防御が薄い位置を狙って攻撃します。\n"
+"命中+1、感覚x50%の装甲貫通上昇\n"
+"3ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Pokken"
+msgstr "ポッ拳"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Pokken or \"Pocket Fist\" is a strange martial art developed from the famous Pokémon video game series.  Somehow, a group of dedicated fans managed to combine the moves used by various Pokémon with multiple existing martial arts such as boxing and karate.  Amazingly, it actually works.  Some might even say it's a super effective way to fight."
+msgstr "ポッ拳あるいは「ポケット・フィスト」は、有名なテレビゲーム「ポケモン」シリーズから発展した、奇妙な格闘技です。熱心なファン達は努力を重ね、様々なポケモンの動きとボクシングや空手などの既存の格闘技を組み合わせることに成功しました。驚くべきことに、この格闘術は実戦的であり、非常に効果的だという人もいます。"
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s is about to challenge someone to a battle."
+msgstr "%sはバトルを挑む準備を整えました。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You get ready to battle."
+msgstr "バトルの準備を整えました。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Boosts your defense after you get hit.\n"
+"\n"
+"Bash, cut, and stab armor increased by 50% of Strength.\n"
+"Lasts 3 turns."
+msgstr ""
+"攻撃を受けると防御力が上昇します。\n"
+"\n"
+"筋力x50%の打撃/斬撃/刺突耐性上昇\n"
+"3ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Powers up your techniques after you score a critical hit.\n"
+"\n"
+"+50% damage.\n"
+"Lasts 1 turn."
+msgstr ""
+"会心攻撃が命中すると攻撃力が上昇します。\n"
+"\n"
+"与ダメージ+50%\n"
+"1ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Boosts your damage after defeating an opponent.\n"
+"\n"
+"+50% damage.\n"
+"Lasts 3 turns."
+msgstr ""
+"敵を倒すと攻撃力が上昇します。\n"
+"\n"
+"与ダメージ+50%\n"
+"3ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Setting Sun"
+msgstr "落陽"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "The Setting Sun discipline teaches its initiates to turn their opponents' advantages into disadvantages.  Students of this discipline are able to able to fool their opponents and then turn their strength against them with a powerful throw."
+msgstr "「落陽」の教えは、敵の長所を短所に変ずることを説いています。落葉の学び手は敵を騙し、向けられた力を強力な投げ技でそっくりお返しします。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You shift your weight and prepare to defend yourself."
+msgstr "重心をずらし、自身を守る準備を整えました。"
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s shifts their weight and assumes a new stance."
+msgstr "%sは重心をずらし、今までと異なる構えをとりました。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You ready yourself for your opponent attack while preparing to send them flying!\n"
+"\n"
+"Dodging skill increased by 20% of Intelligence.\n"
+"Enables \"Mighty Throw\" and \"Ballista Throw\" techniques.\n"
+"Lasts 2 turns."
+msgstr ""
+"敵の攻撃をかわし、投げ飛ばす用意を整えます！\n"
+"\n"
+"知性x20%の回避スキル上昇\n"
+"「全力投げ」「巨砲投げ」有効化\n"
+"2ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"By faking an opening, you able to throw your opponent off balance and act quicker for a short time.\n"
+"\n"
+"+20 speed.\n"
+"Lasts 1 turn."
+msgstr ""
+"意図的に防御態勢を解くことで相手のバランスを崩し、素早く次の行動に移ります。\n"
+"\n"
+"速度+20\n"
+"1ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You moved in such a deceptive way that you have turned your opponent's attack against them.\n"
+"\n"
+"+20% damage.\n"
+"Lasts 2 turns."
+msgstr ""
+"相手の攻撃を逆手に取るように、巧みに立ち回ります。\n"
+"\n"
+"与ダメージ+20%\n"
+"2ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Shii-Cho"
+msgstr "シャイ゠チョー"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Shii-Cho, \"The way of the Sarlacc\" was the first form lightsaber combat developed by the Jedi during their transition from metal weaponry to lightsabers.  Shii-Cho is regarded as a training form that all Jedi learn to understand the basics of armed combat.  Shii-Cho excels at fighting against groups but lacks the offensive power of the other lightsaber forms."
+msgstr "シャイ゠チョー、別名「サルラック戦法」は、ジェダイの武器が金属剣からライトセーバーへ移行する時期に開発された、ライトセーバーを用いる初の戦闘技術です。全てのジェダイが武器をもった戦闘の基本を理解するために学ぶ、訓練用のフォームとされています。集団戦を得意としていますが、他の戦法と比べると攻撃力に欠けています。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You place one foot back and hold your weapon vertically on your dominant side."
+msgstr "片足を一歩後ろに下げ、武器を利き手側に立てて構えました。"
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s places one foot back and hold their weapon vertically."
+msgstr "%sは片足を一歩後ろに下げ、武器を立てて構えました。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You are a determined warrior.  Your inner calm aids you in landing your strikes and protecting yourself.\n"
+"\n"
+"Blocked damage reduced by 100% of Strength, +1 accuracy."
+msgstr ""
+"戦士としての決意を高めました。澄みきった心は攻撃と防御の要です。\n"
+"\n"
+"筋力x100%のブロック時ダメージ軽減、命中+1"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your training in Shii-Cho teaches you how to combat multiple opponents.\n"
+"\n"
+"+1 block attempt, +1 blocking effectiveness."
+msgstr ""
+"シャイ゠チョーを使った訓練によって、複数の敵との戦い方を学びます。\n"
+"\n"
+"ブロック試行数+1、ブロック効果+1"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Further training in Shii-Cho improves your ability to combat multiple opponents.\n"
+"\n"
+"+1 block attempt, +1 blocking effectiveness."
+msgstr ""
+"シャイ゠チョーを使った更なる訓練によって、複数の敵との戦闘技術を向上させます。\n"
+"\n"
+"ブロック試行数+1、ブロック効果+1"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"As a master of Shii-Cho, your ability to fight against groups is second to none.\n"
+"\n"
+"+1 block attempt, +1 blocking effectiveness."
+msgstr ""
+"シャイ゠チョーをマスターしました。集団戦闘では誰にも負けません。\n"
+"\n"
+"ブロック試行数+1、ブロック効果+1"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You are able to deflect an attack and counter in the same motion.\n"
+"\n"
+"-25% move cost.\n"
+"Lasts 1 turn."
+msgstr ""
+"攻撃を受け流しながらカウンターを叩き込みます。\n"
+"\n"
+"行動コスト-25%\n"
+"1ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Stone Dragon"
+msgstr "岩龍"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Strength, endurance, and patience are the cornerstones of the Stone Dragon discipline.  Stone Dragon students are taught to end battles with a single, powerful blow.  By standing still for a moment, the user can fortify themselves with the power of stone."
+msgstr "筋力、持久力、そして忍耐力が「岩龍」の教えの柱です。岩龍の学び手は、一回の強力な打撃で決着をつけるよう教わります。その場にじっと留まることで、岩のように防御力を高めることができます。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You dig your heels into the ground and steady yourself."
+msgstr "踵で地面をしっかりと踏みしめ、体勢を安定させました。"
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s digs their heels into the ground."
+msgstr "%sは踵で地面をしっかりと踏みしめました。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You maintain a steady stance that improves your combat prowess.  However, moving too much will break your stance.\n"
+"\n"
+"+10% damage, +2 bash, cut, and stab armor."
+msgstr ""
+"安定した構えによって戦闘力を向上させます。ただし、動き過ぎると体勢が崩れてしまいます。\n"
+"\n"
+"与ダメージ+10%、打撃/斬撃/刺突耐性+2"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Moving too much will negate the effects of Surefoot Stance.  Stay still to avoid shattering your stance!\n"
+"\n"
+"Enables \"Shattered Stone\" buff.\n"
+"Lasts 1 turn."
+msgstr ""
+"動き過ぎると岩足の構えの効果が薄れてしまいます。姿勢を崩さないように、じっとしていましょう。\n"
+"\n"
+"「崩れた岩」有効化\n"
+"1ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You are unable to maintain your Surefoot Stance and must stop moving for a short time to regain its benefits.\n"
+"\n"
+"-10% damage, -2 bash, cut, and stab armor.\n"
+"Lasts 1 turn."
+msgstr ""
+"適切な体勢を維持できていません。構え直すためにしばらくその場でじっとしている必要があります。\n"
+"\n"
+"与ダメージ-10%、打撃/斬撃/刺突耐性-2\n"
+"1ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Each attack against your opponents slowly steels your defenses.\n"
+"\n"
+"+1 bash, cut, and stab armor.\n"
+"Lasts 3 turns.  Stacks 5 times."
+msgstr ""
+"敵に攻撃する度に、徐々に防御力が高まります。\n"
+"\n"
+"打撃/斬撃/刺突耐性+1\n"
+"3ターン継続、最大蓄積数5"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"With a powerful strike, you further fortify yourself again counterattacks!\n"
+"\n"
+"+5 bash, cut, and stab armor.\n"
+"Lasts 1 turn."
+msgstr ""
+"強力な攻撃を繰り出し、敵の反撃に備えます！\n"
+"\n"
+"打撃/斬撃/刺突耐性+5\n"
+"1ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "The Tiger Claw discipline embraces the fury and power of a wild beast.  Attacks from a Tiger Claw student are vicious and very few can stand against the might of a frenzied animal."
+msgstr "「虎の爪」の教えには、猛獣の怒りと力が内包されています。野性的で強烈な攻撃に太刀打ちできる者はほとんどいません。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You emit a low growl as you prepare for battle."
+msgstr "低い唸り声を発し、戦いに備えました。"
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s hunkers down like a wild animal."
+msgstr "%sは野生動物のように屈みこみました。"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Always strike with full force.  Never hold back anything unless you want to die.\n"
+"\n"
+"+5% critical hit chance."
+msgstr ""
+"どんな時も全力で攻撃します。死にたくないのなら、この衝動を押し込めてはいけません。\n"
+"\n"
+"会心発生+5%"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You recklessly throw yourself into battle to overpower your prey.  Strike first and strike hard.\n"
+"\n"
+"+2 accuracy, +10% damage.\n"
+"Lasts 1 turn."
+msgstr ""
+"がむしゃらに攻撃を繰り出し、獲物を叩きのめします。先手をとって強打をお見舞いしましょう。\n"
+"\n"
+"命中+2、与ダメージ+10%\n"
+"1ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"A cornered animal is a terrifying and dangerous creature.  You are no different.\n"
+"\n"
+"-20% move cost.\n"
+"Lasts 1 turn."
+msgstr ""
+"追いつめられた動物は恐ろしく危険です。今の状況はまさにそれです。\n"
+"\n"
+"行動コスト-20%\n"
+"1ターン継続"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"The scent of blood is near.  You want more.  NOW!\n"
+"\n"
+"+1 accuracy, +15% damage.\n"
+"Lasts 1 turn.  Stacks 2 times."
+msgstr ""
+"血の香りが漂っています。もっと欲しい。今すぐ欲しい！\n"
+"\n"
+"命中+1、与ダメージ+15%\n"
+"1ターン継続、最大蓄積数2"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You have started culling the herd.  It should be easier remove the rest now.\n"
+"\n"
+"+30 speed.\n"
+"Lasts 2 turns.  Stacks 2 times."
+msgstr ""
+"群れの淘汰を開始しました。残りも簡単に平らげてしまえそうです。\n"
+"\n"
+"速度+30\n"
+"2ターン継続、最大蓄積数2"
 
 #: data/mods/MMA/mod.lua
 msgid "Mythical Martial Arts"
@@ -5449,6 +6147,24 @@ msgstr "グリプトテリウムの装甲"
 #: data/mods/Megafauna/items/animal_products.data.lua
 msgid "A huge shell laboriously carved from a glyptotherium."
 msgstr "グリプトテリウムから取り外された、巨大な装甲です。"
+
+#: data/mods/Megafauna/items/tool/shelters.data.lua
+msgid "mammoth shelter kit"
+msgid_plural "mammoth shelter kits"
+msgstr[0] "マンモスシェルターキット"
+
+#: data/mods/Megafauna/items/tool/shelters.data.lua
+msgid "This is a small shelter, made of large bones, mammoth tusks, and skins.  Use it to place."
+msgstr "巨大な骨やマンモスの牙、皮などで作った、狭いシェルターです。使用すると設置します。"
+
+#: data/mods/Megafauna/items/tool/shelters.data.lua
+msgid "large mammoth shelter kit"
+msgid_plural "large mammoth shelter kits"
+msgstr[0] "大型マンモスシェルターキット"
+
+#: data/mods/Megafauna/items/tool/shelters.data.lua
+msgid "This is a big shelter, made of large bones, mammoth tusks, and skins.  Use it to place."
+msgstr "巨大な骨やマンモスの牙、皮などで作った、広いシェルターです。使用すると設置します。"
 
 #: data/mods/Megafauna/mf_weakpoint_sets.data.lua
 #, lua-format
@@ -6062,6 +6778,16 @@ msgstr "シュガーキン"
 #: data/mods/My_Sweet_Cataclysm/mutation_categories.lua
 msgid "How sweet!"
 msgstr "なんと甘いのでしょう！"
+
+#: data/mods/My_Sweet_Cataclysm/mutation_categories.lua
+msgctxt "memorial_female"
+msgid "Crystallized."
+msgstr "砂糖漬けになりました。"
+
+#: data/mods/My_Sweet_Cataclysm/mutation_categories.lua
+msgctxt "memorial_male"
+msgid "Crystallized."
+msgstr "砂糖漬けになりました。"
 
 #: data/mods/My_Sweet_Cataclysm/snippets.lua
 msgid "A flyer for some kind of candy.  It shows a picture of a gleaming human made of smooth candy looking at you in terror.  \"SugarKin the first life-size human candy!  Are you a real monster?  Will you be able to devour it all?\""
@@ -6736,6 +7462,30 @@ msgstr "ディープワンの死体です。額に大きな弾痕が残ってお
 #: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
 msgid "The upper half of a dead deep one body, as if torn apart with enormous force.  Some organs are hanging out."
 msgstr "強い力で引き裂かれたように見えるディープワンの上半身です。断面から臓器がはみ出しています。"
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one shot several times in the back with a low-caliber weapon."
+msgstr "ディープワンの死体です。小口径の銃で背中を数回撃たれたようです。"
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "A deep one corpse gored by arms fire chest to thighs, leaving the face eerily and fishily pristine."
+msgstr "ディープワンの死体です。胸から太股にかけて銃創でグチャグチャになっており、顔は不自然なほどに崩れています。"
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one.  It appears to have been shot in the forehead at a very close range leaving you a good view of its brain matter."
+msgstr "ディープワンの死体です。至近距離から額を撃たれたようで、脳が露出しています。"
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one, its legs and arms covered in blood.  It appears to have been shot in the thigh."
+msgstr "ディープワンの死体です。脚と腕は血にまみれており、太ももは銃で撃たれたようです。"
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one who appears to have been shot to death.  Its right arm is only barely still attached to his shoulder."
+msgstr "射殺されたと思われるディープワンの死体です。右腕が肩とかろうじて繋がっており、今にもちぎれそうです。"
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one unblemished but for the bloody hole atop its head, its bald scalp intermixed now with brain, viscera and shotgun pellets."
+msgstr "ディープワンの死体です。頭部に血塗れの穴が開いている以外は無傷です。禿げた頭部に脳や肉、ショットガンの弾がこびりついています。"
 
 #: data/mods/Mythos-Creatures/mod.lua
 msgid "Mythos Mod - Mythos Creatures Only"
@@ -7553,10 +8303,6 @@ msgid "gardening store"
 msgstr "園芸店"
 
 #: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
-msgid "underground"
-msgstr "地下"
-
-#: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
 msgid "sewer?"
 msgstr "下水道？"
 
@@ -8141,6 +8887,43 @@ msgstr "神域の一射"
 msgid "Insight empowers your ranged attacks with bows and crossbows."
 msgstr "洞察が弓とクロスボウによる遠距離攻撃を強化します。"
 
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Fighting Style"
+msgstr "我流"
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Fight in accordance with your training or lack thereof."
+msgstr "様々な鍛錬を組み合わせて完成させる戦闘スタイルです。"
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+#, lua-format
+msgid "%s remembers their training."
+msgstr "%sは鍛錬内容を思い浮かべました。"
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "You focus on your training."
+msgstr "鍛錬内容を心に思い浮かべました。"
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Momentum"
+msgstr "攻勢"
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Strike with the momentum of your previous movement."
+msgstr "勢いをつけて攻撃します。"
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Tempo"
+msgstr "緩急"
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "The rhythm of combat is in your favor."
+msgstr "戦闘を有利に進められるよう動きに緩急をつけます。"
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Successful blocking has left you in a favorable position."
+msgstr "ブロックが成功すると有利に立ち回れます。"
+
 #: data/mods/Perk_melee/menu.data.lua
 msgid ""
 "Level <u_val:ma_current_level>.\n"
@@ -8182,12 +8965,20 @@ msgid "Learn [<trait_name:MELEE_PERK_COMBAT_TEMPO_2>]"
 msgstr "習得 [<trait_name:MELEE_PERK_COMBAT_TEMPO_2>]"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Combat Tempo I"
+msgstr "「緩急I」の習得が必要"
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_TEMPO_SHIFT>]"
 msgstr "習得 [<trait_name:MELEE_PERK_TEMPO_SHIFT>]"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_TEMPO_ASSAULT>]"
 msgstr "習得 [<trait_name:MELEE_PERK_TEMPO_ASSAULT>]"
+
+#: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Combat Tempo I and Perfect Tempo"
+msgstr "「緩急I」と「完璧な緩急」の習得が必要"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_TEMPO_ZONING>]"
@@ -8222,12 +9013,20 @@ msgid "Learn [<trait_name:MELEE_PERK_MOMENTUM_2>]"
 msgstr "習得 [<trait_name:MELEE_PERK_MOMENTUM_2>]"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Momentum I"
+msgstr "「攻勢I」の習得が必要"
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_MOMENTUM_DUELIST>]"
 msgstr "習得 [<trait_name:MELEE_PERK_MOMENTUM_DUELIST>]"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_MOMENTUM_BULLET_DODGE>]"
 msgstr "習得 [<trait_name:MELEE_PERK_MOMENTUM_BULLET_DODGE>]"
+
+#: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Momentum I and Spry Footwork"
+msgstr "「攻勢I」と「軽快な足捌き」の習得が必要"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_COILING_STRIKE>]"
@@ -8254,6 +9053,10 @@ msgid "Learn [<trait_name:MELEE_PERK_INSIGHT_INFINITE>]"
 msgstr "習得 [<trait_name:MELEE_PERK_INSIGHT_INFINITE>]"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Insight I"
+msgstr "「洞察I」の習得が必要"
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_TWILIGHT_FORM>]"
 msgstr "習得 [<trait_name:MELEE_PERK_TWILIGHT_FORM>]"
 
@@ -8270,6 +9073,10 @@ msgid "Learn [<trait_name:MELEE_PERK_MYSTIC_SHOT_2>]"
 msgstr "習得 [<trait_name:MELEE_PERK_MYSTIC_SHOT_2>]"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Insight I and Mystic Shot I"
+msgstr "「神域の一射I」の習得が必要"
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_SIXTH_SENSE>]"
 msgstr "習得 [<trait_name:MELEE_PERK_SIXTH_SENSE>]"
 
@@ -8278,12 +9085,20 @@ msgid "Learn [<trait_name:MELEE_PERK_BLIND_CALCULUS>]"
 msgstr "習得 [<trait_name:MELEE_PERK_BLIND_CALCULUS>]"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Insight I and Sixth Sense"
+msgstr "「神域の一射I」「第六感」の習得が必要"
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_POISE>]"
 msgstr "習得 [<trait_name:MELEE_PERK_POISE>]"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_SHRUG_OFF>]"
 msgstr "習得 [<trait_name:MELEE_PERK_SHRUG_OFF>]"
+
+#: data/mods/Perk_melee/menu.data.lua
+msgid "Requires defensive stance"
+msgstr "「防御体勢」の習得が必要"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_POISE_RECKLESS>]"
@@ -8360,6 +9175,10 @@ msgstr "習得 [<trait_name:MELEE_PERK_EXECUTION>]"
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_BRUTALITY>]"
 msgstr "習得 [<trait_name:MELEE_PERK_BRUTALITY>]"
+
+#: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Execution"
+msgstr "「処刑」の習得が必要"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid ""
@@ -11219,6 +12038,10 @@ msgid "calculator watch"
 msgid_plural "calculator watches"
 msgstr[0] "電卓付き腕時計"
 
+#: data/mods/classic_zombies/items/jewelry.data.lua
+msgid "A watch with a built-in calculator, for when you need to determine exactly how many zombies are in that horde."
+msgstr "電卓を内蔵した腕時計です。群れるゾンビの数を正確に計算したいときに役立つかもしれません。"
+
 #: data/mods/classic_zombies/items/tools.data.lua
 msgid "portable cassette player (off)"
 msgid_plural "portable cassette players (off)"
@@ -11244,6 +12067,10 @@ msgstr "カセットプレーヤーの電源が入っており、素敵な曲を
 #: data/mods/classic_zombies/items/tools.data.lua
 msgid "The cassette player turns off."
 msgstr "カセットプレーヤーの電源を切りました。"
+
+#: data/mods/classic_zombies/logic/items.lua
+msgid "Use the calculator"
+msgstr "電卓を使用する"
 
 #: data/mods/classic_zombies/mod.lua
 msgid "Dark Days of the Dead"
@@ -12088,6 +12915,15 @@ msgstr "砂塵"
 #: data/mods/desert_region/weather/fd_dust.data.lua
 msgid "wall of dust"
 msgstr "濃い砂塵"
+
+#: data/mods/desert_region/weather/weather_eoc.data.lua
+msgid "test dust storm causer"
+msgid_plural "test dust storm causers"
+msgstr[0] "テスト用砂嵐発生装置"
+
+#: data/mods/desert_region/weather/weather_eoc.data.lua
+msgid "Causes dust storms."
+msgstr "砂嵐を発生させます。"
 
 #: data/mods/desert_region/weather_types.lua
 msgid "Early Dust Storm"
@@ -13454,38 +14290,6 @@ msgstr "怪しい地下室"
 #: data/mods/railroads/mod.lua
 msgid "Railroads"
 msgstr "追加 - 鉄道路線"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad"
-msgstr "鉄道線路"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad bridge"
-msgstr "鉄道橋"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad bridge (overpass)"
-msgstr "鉄道高架橋"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad bridgehead (ground)"
-msgstr "鉄道橋頭(地上)"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad bridgehead (ramp)"
-msgstr "鉄道橋頭(傾斜)"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad level crossing"
-msgstr "踏切"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad station"
-msgstr "鉄道駅"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad station parking lot"
-msgstr "鉄道駅(駐車場)"
 
 #: data/mods/rural_biome/mod.lua
 msgid "Rural-Only Mapgen"

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:37\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:23\n"
 "Last-Translator: None\n"
 "Language-Team: Turkish\n"
 "Language: tr\n"
@@ -483,10 +483,6 @@ msgstr "Matriks kristalinin minik miktarları, zarar vermek isteyen canlıların
 #: data/mods/MindOverMatter/bionics.lua
 msgid "Tlacuallichicahualiztli Transformer"
 msgstr "Tlacuallichicahualiztli Dönüştürücü"
-
-#: data/mods/MindOverMatter/bionics.lua
-msgid "Your digestive system and power supply are interconnected; bionic energy is replenished by burning calories.  Can be toggled on and off at will."
-msgstr "Sindirim sisteminiz ve enerji kaynağınız birbiriyle bağlantılıdır; biyonik enerji kalori yakılarak yenilenir. İstediğiniz zaman açılıp kapatılabilir."
 
 #: data/mods/MindOverMatter/bionics.lua
 msgid "Teōchicāhualiztli Booster"
@@ -4005,6 +4001,16 @@ msgid "Use a laptop to access the data."
 msgstr "Verilere erişmek için bir dizüstü bilgisayar kullanın."
 
 #: data/mods/MindOverMatter/damage_types.lua
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "For a moment, you feel exhausted."
+msgstr "Bir an için, yorgun hissetmeye başlıyorsun."
+
+#: data/mods/MindOverMatter/damage_types.lua
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "You feel your life draining away!"
+msgstr "Hayatının akıp gittiğini hissediyorsun!"
+
+#: data/mods/MindOverMatter/damage_types.lua
 msgctxt "damage_type"
 msgid "focused light"
 msgstr "odaklanmış ışık"
@@ -4026,6 +4032,28 @@ msgstr "yeniden kalibre etme"
 #: data/mods/MindOverMatter/damage_types.lua
 msgid "enervating"
 msgstr "tükenmişlik"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "Your telepathy attempt failed!"
+msgstr "Telepati denemeniz başarısız oldu!"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You touch <npc_name> and reach out with your powers, looking for the illness within them.  You soon find it, a shadow over their lungs, and draw it into yourself.  It tries to find purchase in your lungs, but it can't; plastic and steel are immune to the weaknesses of the flesh.  Denied purchase there, it settles into the surrounding tissue."
+msgstr "<npc_name> ile temas ediyorsun ve içlerindeki hastalığı aramak için güçlerini kullanıyorsun. Kısa süre içinde onu buluyorsun, akciğerlerinin üzerinde bir gölge, ve onu kendine çekiyorsun. Vücudunda tutunmaya çalışıyor, ama başaramıyor; plastik ve çelik etin zayıflıklarına karşı bağışık. Orada tutunamayan, çevresindeki dokuya yerleşiyor."
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid ""
+"<npc_name> seems ready to attack you but suddenly freezes in place.  For a moment, caught between worlds, they stare straight ahead.  As the cold and the darkness of a teleport begin to overtake them and the air around them wavers like summer heat, they open their mouth to scream.\n"
+"\n"
+"And then, they are gone."
+msgstr ""
+"<npc_name> sana saldırmaya hazır gibi görünüyor ama aniden yerinde donup kalıyor. Bir anlığına, dünyalar arasında sıkışmış, doğrudan ileriye bakıyorlar. Soğuk ve bir teleportun karanlığı onları ele geçirmeye başladığında ve etraflarındaki hava yaz sıcağı gibi dalgalanırken, çığlık atmak için ağızlarını açıyorlar.\n"
+"\n"
+"Ve sonra, kayboluyorlar."
+
+#: data/mods/MindOverMatter/dimensions/mycus_world/comestibles.data.lua
+msgid "Water, the stuff of life.  Specifically, fungal life.  This water is cloudy, transformed into a fungal sea.  You probably should not drink this."
+msgstr "Su, yaşamın maddesi. Özellikle, fungal yaşam. Bu su bulanık, fungal bir denize dönüşmüş. Bunu içmemelisin."
 
 #: data/mods/MindOverMatter/dimensions/mycus_world/furniture_and_terrain.data.lua
 msgid "fungal tree trunk"
@@ -4093,6 +4121,7 @@ msgstr "Hareket etmek biraz daha kolaylaşıyor."
 #: data/mods/MindOverMatter/effects/effects_artifact.lua
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Hardened Skin"
 msgstr "Sertleşmiş Cilt"
 
@@ -4157,6 +4186,7 @@ msgstr "Etrafındaki hava ısısını kaybediyor."
 
 #: data/mods/MindOverMatter/effects/effects_artifact.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Levitation"
 msgstr "Havada Süzülme"
 
@@ -4255,6 +4285,7 @@ msgid "The torrent of Nether power finally ceases."
 msgstr "Nether gücünün akışı nihayet sona eriyor."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Physical Enhancement"
 msgstr "Fiziksel Geliştirme"
 
@@ -4264,6 +4295,7 @@ msgstr "Normalden daha dayanıklısınız."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/XedraWood/effects/psi_effects.lua
 msgid "Heightened Reflexes"
 msgstr "Artırılmış Refleksler"
@@ -4276,6 +4308,7 @@ msgstr "Hızınızı ve duyularınızı artırıyorsunuz."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Heightened Senses"
 msgstr "Artırılmış Duyular"
 
@@ -4284,6 +4317,7 @@ msgid "Your base senses are heightened."
 msgstr "Temel duyularınız güçleniyor."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Combat Sense"
 msgstr "Savaş Duyusu"
 
@@ -4316,6 +4350,7 @@ msgid "You are immune to fire."
 msgstr "Ateşe karşı bağışıklığınız var."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Momentum Alteration"
 msgstr "Momentum Değişimi"
 
@@ -4325,6 +4360,7 @@ msgstr "Yakındaki nesnelerin hareketini lehinize değiştiriyorsunuz."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Inertial Barrier"
 msgstr "Atalet Bariyeri"
 
@@ -4343,6 +4379,7 @@ msgstr "Telepatik tespiti ve saldırıyı önlemek için bir kalkanınız var."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Reactive Displacement"
 msgstr "Reaktif Yer Değiştirme"
 
@@ -4353,6 +4390,7 @@ msgstr "Sizi vuran düşmanları otomatik olarak kendinizden uzaklaştıracaksı
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Warped Strikes"
 msgstr "Değişmiş Vuruşlar"
 
@@ -4440,11 +4478,6 @@ msgstr "Gizemli Parıltı"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/XedraWood/effects/psi_effects.lua
-msgid "Your skin tingles."
-msgstr "Cildin kaşınıyor."
-
-#: data/mods/MindOverMatter/effects/effects_monster.lua
-#: data/mods/XedraWood/effects/psi_effects.lua
 msgid "A faint glow springs up around you!"
 msgstr "Etrafınızda soluk bir parıltı belirdi!"
 
@@ -4463,6 +4496,11 @@ msgstr "Anlayış eşiğinin hemen altında bir fısıldama korosu zihninizi dol
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 msgid "The whispers finally fall silent"
 msgstr "Fısıldamalar nihayet sessizliğe bürünüyor."
+
+#: data/mods/MindOverMatter/effects/effects_monster.lua
+#: data/mods/MindOverMatter/effects/effects_psionic.lua
+msgid "You are in constant communication with your allies, looking out for each other in combat."
+msgstr "Müttefiklerinle sürekli iletişim halindesin, savaşta birbirinize göz kulak oluyorsunuz."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 msgid "Revivified"
@@ -4615,6 +4653,7 @@ msgid "Feverish"
 msgstr "Ateşli"
 
 #: data/mods/MindOverMatter/effects/effects_nether_attunement.lua
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
 msgid "You feel feverish and weak."
 msgstr "Ateşli ve zayıf hissediyorsun."
 
@@ -5041,6 +5080,7 @@ msgid "Your powers are enormously lessening the pain you feel."
 msgstr "Güçlerin hissettiğin acıyı muazzam bir şekilde azaltıyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Oxygen Absorption"
 msgstr "Oksijen Emilimi"
 
@@ -5089,6 +5129,7 @@ msgid "Your gear suddenly seems to weigh you down."
 msgstr "Ekipmanınız aniden sizi ağırlaştırıyor gibi görünüyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Hammerhand"
 msgstr "Çekiç Eli"
 
@@ -5133,6 +5174,7 @@ msgid "Your stomach rumbles."
 msgstr "Miden karnıldıyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Combat Dance"
 msgstr "Savaş Dansı"
 
@@ -5157,6 +5199,7 @@ msgid "Netherium energy surges through your cells, changing them in an unknowabl
 msgstr "Netherium enerjisi hücrelerinden geçiyor, onları bilinmeyen bir şekilde değiştiriyor. Bir şey değişmek üzere."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Guided Evolution"
 msgstr "Yönlendirilmiş Evrim"
 
@@ -5169,6 +5212,7 @@ msgid "You are no longer controlling your evolution."
 msgstr "Artık evriminizi kontrol etmiyorsunuz."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Perfected Motion"
 msgstr "Mükemmelleştirilmiş Hareket"
 
@@ -5217,6 +5261,7 @@ msgid "Your senses are overwhelmed!"
 msgstr "Duyuların aşırı yükleniyor!"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Night Eyes"
 msgstr "Gece Gözleri"
 
@@ -5229,6 +5274,7 @@ msgid "The darkness hides your surroundings again."
 msgstr "Karanlık, çevreni tekrar gizliyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Speed Reader"
 msgstr "Hızlı Okuyucu"
 
@@ -5237,6 +5283,7 @@ msgid "You are absorbing knowledge from books like a sponge absorbs water."
 msgstr "Kitaplardan bilgi emiyorsun, bir süngerin suyu emmesi gibi."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Aura Sight"
 msgstr "Aura Görüşü"
 
@@ -5293,6 +5340,7 @@ msgid "Your ability to sense radiation is fading."
 msgstr "Radyasyonu hissetme yeteneğin azalıyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Sense Hostility"
 msgstr "Düşmanlığı Hissetme"
 
@@ -5353,6 +5401,7 @@ msgid "Your senses snap back to your physical body."
 msgstr "Duyuların fiziksel bedenine geri dönüyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Voltaic Strikes"
 msgstr "Voltaj Darbeleri"
 
@@ -5381,6 +5430,7 @@ msgid "Your spasms stop."
 msgstr "Spazmlarınız duruyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Pain Suppression"
 msgstr "Ağrı Bastırma"
 
@@ -5417,6 +5467,7 @@ msgid "You are enhancing your nervous system."
 msgstr "Sinir sistemini güçlendiriyorsun."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Galvanic Aura"
 msgstr "Galvanik Aura"
 
@@ -5469,6 +5520,7 @@ msgid "You are outlined in light."
 msgstr "Işıkla çevrelenmişsiniz."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Trick of the Light"
 msgstr "Işığın Hilesi"
 
@@ -5481,6 +5533,7 @@ msgid "The illusions around you suddenly vanish!"
 msgstr "Etrafınızdaki illüzyonlar aniden kayboluyor!"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Chameleoflage"
 msgstr "Kamuflaj"
 
@@ -5493,6 +5546,7 @@ msgid "You stop bending light around your location."
 msgstr "Bulunduğunuz yerin etrafındaki ışığı bükmeyi bırakıyorsunuz."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Lucent Barrier"
 msgstr "Parlak Engeller"
 
@@ -5505,6 +5559,7 @@ msgid "The surrounding air shimmers once more as your light barrier fades."
 msgstr "Işık barajınız sönmeye başladıkça etrafınızdaki hava bir kez daha parıldıyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Mirror-Mask"
 msgstr "Ayna Maskesi"
 
@@ -5517,6 +5572,7 @@ msgid "The illusions around you fall away."
 msgstr "Etrafınızdaki illüzyonlar kayboluyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Radio Transception"
 msgstr "Radyo Alımı"
 
@@ -5557,6 +5613,7 @@ msgid "You are blinded!"
 msgstr "Kör oldunuz!"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Blinding Radiance"
 msgstr "Kör Edici Işık"
 
@@ -5577,6 +5634,7 @@ msgid "You used your powers to cauterize a wound here.  Whether it worked or not
 msgstr "Burada bir yarayı koterize etmek için güçlerinizi kullandınız. Başarılı olup olmadığına bakılmaksızın, hala korkunç bir şekilde acıyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Banked Flames"
 msgstr "Biriken Alevler"
 
@@ -5589,6 +5647,7 @@ msgid "The air around you has its temperature controlled."
 msgstr "Etrafınızdaki havanın sıcaklığı kontrol altında."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Incandescent Lance"
 msgstr "Parlayan Mızrak"
 
@@ -5597,6 +5656,7 @@ msgid "A thin beam of searing plasma extends from one finger."
 msgstr "Bir parmağınızdan ince bir alevli plazma ışını uzanıyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Blazing Aura"
 msgstr "Alevli Aura"
 
@@ -5633,6 +5693,7 @@ msgid "Your feet are firm on the ground."
 msgstr "Ayaklarınız yere sağlam basıyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Lifting Field"
 msgstr "Kaldırma Alanı"
 
@@ -5713,10 +5774,6 @@ msgid "Telepathic Network"
 msgstr "Telepatik Ağ"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
-msgid "You are in constant communication with your allies, looking out for each other in combat."
-msgstr "Müttefiklerinle sürekli iletişim halindesin, savaşta birbirinize göz kulak oluyorsunuz."
-
-#: data/mods/MindOverMatter/effects/effects_psionic.lua
 msgid "Silence fills your mind."
 msgstr "Zihinini sessizlik kaplıyor."
 
@@ -5729,6 +5786,7 @@ msgid "The inner voices of your allies begin to fade."
 msgstr "Müttefiklerinin iç sesleri kaybolmaya başlıyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Ephemeral Walk"
 msgstr "Geçici Yürüyüş"
 
@@ -5741,6 +5799,7 @@ msgid "The surrounding matter feels real again."
 msgstr "Etrafındaki madde tekrar gerçek gibi hissediliyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Loci Establishment"
 msgstr "Loci Kurulumu"
 
@@ -5753,6 +5812,7 @@ msgid "You've forgotten your locus!"
 msgstr "Lokusunu unuttun!"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Extended Stride"
 msgstr "Uzun Adım"
 
@@ -5769,6 +5829,7 @@ msgid "Your reach goes back to normal."
 msgstr "Uzanma mesafen normal hale dönüyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Flickerflash Stance"
 msgstr "Titrek Pozisyon"
 
@@ -5781,11 +5842,13 @@ msgid "Your constant teleporting slows to a stop."
 msgstr "Sürekli teleport etmeniz yavaşlayarak duruyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/MindOverMatter/obsolete/effects.lua
 msgid "Coagulation"
 msgstr "Koagülasyon"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Healthy Glow"
 msgstr "Sağlıklı Parıltı"
 
@@ -5798,6 +5861,7 @@ msgid "The surge of vitality leaves you in a rush."
 msgstr "Canlanma dalgası sizi aceleyle sarıyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Leukocyte Accumulation"
 msgstr "Lökosit Birikimi"
 
@@ -5843,6 +5907,7 @@ msgid "You are using your powers to cleanse yourself of radiation, but there are
 msgstr "Radyasyondan arınmak için güçlerinizi kullanıyorsunuz, ancak bazı yan etkiler var."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Anabolic Rejuvenation"
 msgstr "Anabolik Yenilenme"
 
@@ -5871,6 +5936,7 @@ msgid "The energy of your accelerated resuscitation is preventing you from feeli
 msgstr "Hızlandırılmış canlandırma enerjiniz, o anda hissetmeniz gereken acıyı hissetmenizi engelliyor."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Accelerated Resuscitation"
 msgstr "Hızlandırılmış Yeniden Canlandırma"
 
@@ -6582,6 +6648,7 @@ msgid "Concentrated matrix crystal dust.  It seems to completely absorb any ligh
 msgstr "Yoğunlaştırılmış matris kristal tozu. Üzerine düşen her ışığı tamamen emiyor gibi görünüyor."
 
 #: data/mods/MindOverMatter/generic_items/items/psions_summon_items.lua
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "[Ψ]Robotic Interface"
 msgid_plural "[Ψ]Robotic Interfaces"
 msgstr[0] "[Ψ]Robotik Arayüz"
@@ -8562,6 +8629,10 @@ msgid_plural "black liquid"
 msgstr[0] "siyah sıvı"
 msgstr[1] "siyah sıvılar"
 
+#: data/mods/MindOverMatter/items/comestibles.data.lua
+msgid "You don't know what this is but now that you've gotten a closer look it's definitely not water.  It's completely opaque and freezing cold to the touch, but when you pull your fingertip out of it, your skin is dry as a bone."
+msgstr "Bunun ne olduğunu bilmiyorsun ama şimdi daha yakından baktığında kesinlikle su değil. Tamamen opak ve dokunulduğunda dondurucu soğuk, ama parmağını içinden çıkardığında, cildin kemik gibi kuru."
+
 #: data/mods/MindOverMatter/items/matrix_crystals.data.lua
 msgid "strange crystal, pink"
 msgid_plural "strange crystal, pink"
@@ -8630,6 +8701,10 @@ msgstr[1] "OS647-P etiketli cihazlar"
 msgid "A small plastic device about the size of two smartphones stacked on top of each other, with a toggle on one end and \"OS647-P\" written prominently on one side above the XEDRA logo.  Parts of the device seem melted and the toggle no longer moves."
 msgstr "Üst üste konmuş iki akıllı telefon boyutunda küçük bir plastik cihaz, bir ucunda bir anahtar ve bir tarafında XEDRA logosunun üzerinde \"OS647-P\" yazılı. Cihazın bazı parçaları erimiş görünüyor ve anahtar artık hareket etmiyor."
 
+#: data/mods/MindOverMatter/items/misc.data.lua
+msgid "A small plastic device about the size of two smartphones stacked on top of each other, with a toggle on one end and \"OS647-P\" written prominently on one side above the XEDRA logo.  There is an indentation on the other side the right size to contain a matrix crystal."
+msgstr "Üst üste konmuş iki akıllı telefon boyutunda küçük bir plastik cihaz, bir ucunda bir anahtar ve bir tarafında XEDRA logosunun üzerinde \"OS647-P\" yazılı. Diğer tarafta bir matris kristalini tutacak kadar büyük bir çöküntü var."
+
 #: data/mods/MindOverMatter/items/psions_summon_items.data.lua
 msgid "[Ψ]hammerhand"
 msgid_plural "[Ψ]hammerhand"
@@ -8685,6 +8760,14 @@ msgstr[1] "foton düzenlemeleri"
 #: data/mods/MindOverMatter/items/psions_summon_items.data.lua
 msgid "With a little concentration, you can control the light your eyes accept.  Protects you from glare and welding arcs."
 msgstr "Biraz konsantrasyon ile gözlerinizin kabul ettiği ışığı kontrol edebilirsiniz. Parlak ışık ve kaynak arklarından sizi korur."
+
+#: data/mods/MindOverMatter/items/psions_summon_items.data.lua
+msgid "Dancing flames hovering over your hand.  You can use this to provide heat and light when necessary."
+msgstr "Elinizin üzerinde dans eden alevler. Gerekli olduğunda ısı ve ışık sağlamak için bunu kullanabilirsiniz."
+
+#: data/mods/MindOverMatter/items/psions_summon_items.data.lua
+msgid "A thin, searing beam, almost too bright to look at.  You can use this to weld or cut through things."
+msgstr "Neredeyse bakılması için çok parlak, ince ve yakıcı bir ışın. Bunu kaynak yapmak veya bir şeyleri kesmek için kullanabilirsiniz."
 
 #: data/mods/MindOverMatter/items/psions_summon_items.data.lua
 msgid "You can lift one thing with your powers, removing its effect on your encumbrance."
@@ -8951,10 +9034,18 @@ msgid "Simple black leather boots."
 msgstr "Basit siyah deri botlar."
 
 #: data/mods/MindOverMatter/items/teleporter_start_items.data.lua
+msgid "Your trustworthy connection to the local mātlatzālantli, the māchīuhpōhualhuaztli allows you to store and read texts through tonaltēzcatl projection, look up info, keep track of your biometrics, play games, record visuals or sound, connect with far-distant friends and family, act as a calendar and event planner, and even identify you to agents of the government or, gods forbid, the Tlamachchiuhqueh, should that become necessary.  There's nothing to connect to on this blighted world, but the other functions should still work."
+msgstr "Yerel mātlatzālantli ile güvenilir bağlantınız olan māchīuhpōhualhuaztli, tonaltēzcatl projeksiyonu aracılığıyla metinleri depolayıp okumayı, bilgi aramayı, biyometrik verilerinizi takip etmeyi, oyun oynamayı, görsel veya ses kaydetmeyi, uzak arkadaşlar ve aile ile bağlantı kurmayı, takvim ve etkinlik planlayıcı olarak hareket etmeyi ve hatta gerekirse sizi hükümetin ajanlarına veya Tanrı korusun, Tlamachchiuhqueh'e tanıtmayı sağlar. Bu lanetli dünyada bağlanacak hiçbir şey yok, ama diğer işlevlerin yine de çalışması gerekir."
+
+#: data/mods/MindOverMatter/items/teleporter_start_items.data.lua
 msgid "strange watch"
 msgid_plural "strange watches"
 msgstr[0] "garip saat"
 msgstr[1] "garip saatler"
+
+#: data/mods/MindOverMatter/items/teleporter_start_items.data.lua
+msgid "This looks like a smartwatch but it doesn't have a screen.  There are two buttons on each side, and when you press one of them, a series of glowing holograms spring up over your wrist.  They depict what looks like a menu, but everything is written in blobby symbols that look vaguely…Mayan?  You've never seen anything like this before."
+msgstr "Bu bir akıllı saat gibi görünüyor ama ekranı yok. Her iki tarafta iki düğme var ve bunlardan birine bastığınızda, bileğinizin üzerinde bir dizi parlayan hologram beliriyor. Bunlar bir menü gibi görünüyor, ama her şey belirsiz bir şekilde… Maya yazısı gibi görünen bulanık sembollerle yazılmış. Daha önce böyle bir şey görmedin."
 
 #: data/mods/MindOverMatter/items/teleporter_start_items.data.lua
 msgid "Itzcuāuhtli Corps combat uniform pants"
@@ -9067,16 +9158,28 @@ msgstr[0] "kristalleşmiş hareket"
 msgstr[1] "kristalleşmiş hareketler"
 
 #: data/mods/MindOverMatter/items/tools/nether_items.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Its edges blur when you look at it, but it feels perfectly still when you hold it."
+msgstr "Bu kolayca tanımlanamaz, katı gibi hissediyor ama yüzeyi esnek. Ona baktığınızda kenarları bulanıklaşıyor ama onu tuttuğunuzda tamamen hareketsiz hissediyorsunuz."
+
+#: data/mods/MindOverMatter/items/tools/nether_items.data.lua
 msgid "inverted barrier"
 msgid_plural "inverted barrier"
 msgstr[0] "ters engel"
 msgstr[1] "ters engeller"
 
 #: data/mods/MindOverMatter/items/tools/nether_items.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Looking at it, static creeps in on the edges of your vision."
+msgstr "Bu kolay bir tanıma meydan okuyor, katı hissediliyor ama yüzey esnek. Ona bakarken, görüş açınızın kenarlarında statik hissediliyor."
+
+#: data/mods/MindOverMatter/items/tools/nether_items.data.lua
 msgid "energy locus"
 msgid_plural "energy locus"
 msgstr[0] "enerji noktası"
 msgstr[1] "enerji noktaları"
+
+#: data/mods/MindOverMatter/items/tools/nether_items.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  The skin on your entire body tingles when you touch it."
+msgstr "Bu kolay bir tanıma meydan okuyor, katı hissediliyor ama yüzey esnek. Dokunduğunuzda vücudunuzun tamamında bir karıncalanma hissi var."
 
 #: data/mods/MindOverMatter/items/tools/pseudo.data.lua
 msgid "nether crystal outcropping"
@@ -9137,6 +9240,10 @@ msgid "transporter remote (searching)"
 msgid_plural "transporter remote (searching)"
 msgstr[0] "transporter uzaktan kumandası (arama)"
 msgstr[1] "transporter uzaktan kumandaları (arama)"
+
+#: data/mods/MindOverMatter/items/tools/travel.data.lua
+msgid "A blocky item, like an old feature cellphone crossed with a radio.  A matrix channeling array is sticking out of the side like an antenna.  There is a small screen on the front, currently running what looks like a series of mathematical calculations."
+msgstr "Küçük bir ekranın önünde, şu anda matematiksel hesaplamalardan oluşan bir dizi gösteren, eski bir özellikli cep telefonuyla bir radyo arasında kalmış blokumsu bir nesne. Yanında bir anten gibi dışarıya çıkmış bir matris kanallama dizisi var."
 
 #: data/mods/MindOverMatter/items/weapons.data.lua
 msgid "inferno grenade"
@@ -9269,17 +9376,1194 @@ msgstr[1] "LV429-P Pulse Tüfekleri"
 msgid "The LV429 fires a series of extremely short high-energy laser pulses, more like bullets than a traditional laser beam, greatly reducing dwell time and increasing weapon effectiveness.  Matrix crystal technology has made the weapon compact enough to be man-portable and provided it with enough power for essentially unlimited operation.  This is a prototype, obvious from the bright red coloration of the barrel and grip, as well as the word \"prototype\" written in large letters on the stock and the flammable symbol next to it."
 msgstr "LV429, geleneksel bir lazer ışınından çok mermilere benzeyen, son derece kısa yüksek enerjili lazer darbeleri ateşleyen bir silah. Bekleme süresini büyük ölçüde azaltır ve silahın etkinliğini artırır. Matris kristali teknolojisi, silahı insan taşınabilirliği için yeterince kompakt hale getirmiştir ve esasen sınırsız operasyon için yeterli güç sağlamıştır. Bu bir prototip, namlu ve tutacak üzerindeki parlak kırmızı renk ile \"prototip\" kelimesinin büyük harflerle yazılı olması ve yanında yanıcı sembol ile belirgin hale gelmektedir."
 
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "As you seal your lips, your chest still rises and falls."
+msgstr "Dudaklarınızı kapattığınızda, göğsünüz hala inip kalkıyor."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You feel much more comfortable."
+msgstr "Kendinizi çok daha rahat hissediyorsunuz."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "A surge of power fills your body and you begin moving with terrible purpose!"
+msgstr "Bir güç dalgası bedeninizi dolduruyor ve korkunç bir amaçla hareket etmeye başlıyorsunuz!"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "Your gear doesn't seem to encumber you as much."
+msgstr "Ekipmanınız sizi o kadar da ağırlaştırmıyor gibi görünüyor."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You begin targeting your future mutations."
+msgstr "Gelecekteki mutasyonlarınızı hedef almaya başlıyorsunuz."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You flex your fingers."
+msgstr "Parmaklarınızı esnetiyorsunuz."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "Your skin itches slightly and takes on a waxy appearance."
+msgstr "Cildiniz hafifçe kaşınıyor ve mumlu bir görünüm alıyor."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You supercharge your metabolism."
+msgstr "Metabolizmanızı süper şarj ediyorsunuz."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You breathe deeply and your pain lessens."
+msgstr "Derin bir nefes alıyorsun ve acın azalıyor."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "The world around you slows down to a crawl"
+msgstr "Etrafınızdaki dünya yavaşlıyor."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You enhance your physical prowess."
+msgstr "Fiziksel yeteneklerinizi artırıyorsunuz."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You enhance your speed and sensory prowess."
+msgstr "Hızınızı ve duyusal yeteneklerinizi artırıyorsunuz."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You already have a surge of adrenaline in your system!"
+msgstr "Zaten sisteminde bir adrenalin patlaması var!"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "Your throat and stomach feel warm."
+msgstr "Boğazın ve karnın sıcak hissediyor."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/MindOverMatter/logic/electrokinesis_battery.lua
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/MindOverMatter/logic/telepathy.lua
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "Your powers rage out of control!"
+msgstr "Güçlerin kontrolden çıkıyor!"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "All of your senses are enhanced."
+msgstr "Tüm duyularınız güçleniyor."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Your senses sharpen and all distractions vanish."
+msgstr "Duyularınız keskinleşiyor ve tüm dikkat dağıtıcılar kayboluyor."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "As the visions overtake you, you start involuntarily calling out warnings to your allies."
+msgstr "Vizyonlar sizi ele geçirdiğinde, müttefiklerinize uyarılar yapmaya istemeden başlıyorsunuz."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You open your senses to the world."
+msgstr "Duyularınızı dünyaya açıyorsunuz."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Swirling colors coalesce around others' bodies"
+msgstr "Diğerlerinin bedenleri etrafında dönen renkler bir araya geliyor"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You open your senses to the dangers of the world."
+msgstr "Dünyanın tehlikelerine duyularınızı açıyorsunuz."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You feel like sitting down with a good book."
+msgstr "İyi bir kitapla oturmak istiyorsun."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You can't perform that activity while astrally projecting."
+msgstr "Astral projeksiyon yaparken bu etkinliği gerçekleştiremezsin."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "The strange object has an otherworldly resonance about it (about <color_light_cyan><context_val:artifact_resonance></color> resonance )."
+msgstr "Garip nesnenin etrafında başka bir dünyaya ait bir rezonans var (yaklaşık <color_light_cyan><context_val:artifact_resonance></color> rezonansı)."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You have a sense of vast distances from this object, as though it came from a place you would never find on any map.  For a moment, you see an eagle stooping over a snake, wings flashing in the sun, and a vast shape moving through the void between the stars."
+msgstr "Bu nesneden, herhangi bir haritada asla bulamayacağınız bir yerden gelmiş gibi, geniş mesafelerin hissini alıyorsunuz. Bir an için, güneşte parlayan kanatlarıyla bir yılanın üzerine dalan bir kartal görüyorsunuz ve yıldızlar arasındaki boşluktan geçen devasa bir şekil."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Cast your subtle senses over yourself, seeing if you are contaminated with radiation."
+msgstr "Kendinize ince duyularınızı yayarak, radyasyonla kirlenip kirlenmediğinizi görün."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Check yourself"
+msgstr "Kendinizi kontrol edin"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Check your surroundings"
+msgstr "Etrafınızı kontrol edin"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Open your inner eye, searching your environment for dangerous radiation."
+msgstr "İç gözünüzü açın, çevrenizde tehlikeli radyasyon arayın."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a steady glow all along your muscles and bones.  You are in real trouble if you don't deal with your radiation immediately."
+msgstr "Duyularınızı kendinize çevirdiğinizde, kaslarınızın ve kemiklerinizin boyunca sürekli bir parıltı görüyorsunuz. Radyasyonunuzu hemen halletmezseniz gerçek bir belada olacaksınız."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a glow along your bones.  You had best seek treatment, and soon."
+msgstr "Duyularınızı kendinize çevirdiğinizde, kemikleriniz boyunca bir parıltı görüyorsunuz. En iyisi tedavi aramanız, ve yakında."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a faint glow spreading outward from your core to your limbs.  You're getting closer to dangerous levels--you should deal with it before it gets worse."
+msgstr "Duyularınızı kendinize çevirdiğinizde, merkezinizden uzuvlarınıza doğru yayılan hafif bir parıltı görüyorsunuz. Tehlikeli seviyelere yaklaşıyorsunuz - daha da kötüleşmeden bununla ilgilenmelisiniz."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a dull glow along your core.  Your radiation is climbing, though it's still not in the danger zone."
+msgstr "Duyularınızı kendinize çevirdiğinizde, merkeziniz boyunca mat bir parıltı görüyorsunuz. Radyasyon seviyeniz yükseliyor, ama hala tehlike bölgesinde değil."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a few dull glimmers, hidden deep in your flesh.  The damage is minimal for now, but you had best not let it fester."
+msgstr "Duyularınızı kendinize çevirdiğinizde, etinizin derinliklerinde gizlenmiş birkaç mat parıltı görüyorsunuz. Hasar şu an için minimal, ama bunun yayılmasına izin vermemelisiniz."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see none of the insidious glow typical of radiation.  You are in the clear, for now."
+msgstr "Duyularınızı kendinize çevirdiğinizde, radyasyona özgü sinsi parıltılardan hiçbirini görmüyorsunuz. Şu an için güvendesiniz."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "As you unleash your powers, your vision blurs!"
+msgstr "Güçlerini serbest bıraktığında, görüşün bulanıklaşıyor!"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "Lightning crackles between your fingers!"
+msgstr "Parmaklarınızın arasında yıldırımlar çakıyor!"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "The aches and pains of post-Cataclysmic life fade, just a little."
+msgstr "Post-Kataklizmik yaşamın acıları ve sancıları, biraz olsun azalıyor."
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "You enhance the functioning of your neurons."
+msgstr "Nöronlarınızın işlevselliğini artırıyorsunuz."
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "Your control over your own nerve impulses prevent the attack from taking hold."
+msgstr "Kendi sinir impulsların üzerindeki kontrolün saldırının etkisini engelliyor."
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "You are already under the effects of Analgesic Block!"
+msgstr "Zaten Analjezik Blok etkisi altındasın!"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "You overload the target's neurons!"
+msgstr "Hedefin nöronlarını aşırı yükledin!"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "You attempt to overload the target's neurons but nothing happens!"
+msgstr "Hedefin nöronlarını aşırı yüklemeye çalışıyorsunuz ama hiçbir şey olmuyor!"
+
+#: data/mods/MindOverMatter/logic/electrokinesis_battery.lua
+msgid "The power you channel vanishes into nothingness."
+msgstr "Yönlendirdiğin güç yokluğa karışıyor."
+
+#: data/mods/MindOverMatter/logic/electrokinesis_battery.lua
+#: data/mods/MindOverMatter/matrix_awakening.lua
+msgid "Your muscles suddenly seize up!"
+msgstr "Kasların aniden kasılıyor!"
+
+#: data/mods/MindOverMatter/logic/electrokinesis_battery.lua
+msgid "Your skin breaks out in goosebumps."
+msgstr "Cildin ürperiyor."
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Insert a black matrix crystal and flip the toggle."
+msgstr "Siyah bir matris kristalini yerleştirin ve anahtarı çevirin."
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Seems like movement in solid form."
+msgstr "Katı formda hareket gibi görünüyor."
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Seems like a localized disruption."
+msgstr "Görünüşe göre yerel bir bozulma."
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Seems like compressed power."
+msgstr "Görünüşe göre sıkıştırılmış güç."
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Activate the remote"
+msgstr "Uzaktan kumandayı etkinleştir"
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Begin the transportation process.  It will take several minutes for the remote to zero in on the beacon location."
+msgstr "Taşınma sürecini başlatın. Uzaktan kumandanın işaret konumuna odaklanması birkaç dakika alacak."
+
+#: data/mods/MindOverMatter/logic/matrix_awakening.lua
+msgid "The matrix crystal cracks into pieces as the device activates!"
+msgstr "Matrix kristali parçalar halinde çatlıyor, cihaz aktif hale geliyor!"
+
+#: data/mods/MindOverMatter/logic/matrix_awakening.lua
+msgid "The device makes a whining sound and there is a sharp smell of burnt plastic!"
+msgstr "Cihaz bir vızıldama sesi çıkarıyor ve yanmış plastik keskin bir kokusu var!"
+
+#: data/mods/MindOverMatter/logic/matrix_awakening.lua
+msgid "Without a matrix crystal to power it, flipping the toggle does nothing."
+msgstr "Onu çalıştıracak bir matrix kristali olmadan, anahtarı çevirmek hiçbir şey yapmıyor."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_core.lua
+msgid "As you unleash your powers, you feel a burning sensation in your veins!"
+msgstr "Güçlerini serbest bıraktığında, damarlarında yanıcı bir his hissediyorsun!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_core.lua
+msgid "As you concentrate on your powers, you feel a burning sensation in your veins!"
+msgstr "Güçlerine odaklandığında, damarlarında yanıcı bir his hissediyorsun!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Your concentration wavers for just a moment."
+msgstr "Konsantrasyonun bir an için sarsılıyor."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Your adjusted chance is <context_val:reality_tear_adjustment>."
+msgstr "Ayarlanmış şansın <context_val:reality_tear_adjustment>."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The hairs rise on the back of your neck as you feel a sudden sense of menace."
+msgstr "Ani bir tehdit hissiyle birlikte boynundaki tüyler diken diken oluyor."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "A chill aura emanates from the silent one."
+msgstr "Sessiz olandan soğuk bir aura yayılıyor."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a sudden wave of fatigue!"
+msgstr "Ani bir yorgunluk dalgası hissediyorsun!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a strange tingling sensation."
+msgstr "Garip bir karıncalanma hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Your head begins to throb."
+msgstr "Başın ağrımaya başlıyor."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel filled with vigor."
+msgstr "Enerji dolu hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel drained of vitality."
+msgstr "Canının tükendiğini hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Blood drips from your nose."
+msgstr "Kan burunundan damlıyor."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a surge of strength!"
+msgstr "Bir güç patlaması hissediyorsun!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a sudden wave of exhaustion and stifle a yawn."
+msgstr "Aniden bir bitkinlik dalgası hissediyorsun ve bir esneme tutuyorsun."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a sudden wave of fatigue."
+msgstr "Aniden bir yorgunluk dalgası hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Your muscles tremble and weaken."
+msgstr "Kasların titriyor ve zayıflıyor."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The flow of Netherum energy resists your control."
+msgstr "Netherum enerjisinin akışı kontrolüne direniyor."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a strange tingling sensation that does not go away."
+msgstr "Geçmeyen garip bir karıncalanma hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You gasp and your breath gives out."
+msgstr "Nefesin kesiliyor ve boğazın daralıyor."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The temperature suddenly drops!"
+msgstr "Sıcaklık aniden düşüyor!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "As you unleash your powers, your stomach rumbles!"
+msgstr "Güçlerini serbest bıraktığında, karnın guruldar!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a stabbing pain!"
+msgstr "Bıçak gibi bir ağrı hissediyorsun!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "A soundless explosion hurls you off your feet."
+msgstr "Sesiz bir patlama seni ayaklarından fırlatıyor."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You begin to feel a sudden sense of dread and paranoia!"
+msgstr "Aniden bir korku ve paranoya hissi hissetmeye başlıyorsun!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Power floods into your mind, washing away all other thought!"
+msgstr "Güç zihnine akıyor, diğer tüm düşünceleri silip süpürüyor!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel an internal wrenching sensation."
+msgstr "İçinde bir kıvrılma hissi hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Crackling energy erupts all around you!"
+msgstr "Çatırdayan enerji etrafında patlıyor!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The flow of Nether energy is suddenly cut off!"
+msgstr "Nether enerjisinin akışı aniden kesiliyor!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel like you're being watched."
+msgstr "İzleniyormuş gibi hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The air around you twists and warps in on itself."
+msgstr "Etrafındaki hava bükülüyor ve kendine doğru kıvrılıyor."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+#: data/mods/MindOverMatter/portal_active_effects.lua
+msgid "The nearby air cracks."
+msgstr "Yakındaki hava çatırdıyor."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "As you unleash your powers, your stomach churns!"
+msgstr "Güçlerini serbest bıraktığında, karnın bulanıyor!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "As you unleash your powers, you feel a strange tingling sensation."
+msgstr "Güçlerini serbest bıraktığında, garip bir karıncalanma hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The hairs stand up on the back of your neck.  You have a strong feeling that you're being watched."
+msgstr "Boynundaki tüyler diken diken oluyor. İzleniyormuş gibi güçlü bir his var."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You begin glowing as brightly as the sun!"
+msgstr "Güneş kadar parlak bir şekilde parlamaya başlıyorsun!"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You twist nearby light to help conceal you from distant observers."
+msgstr "Yakınlardaki ışığı bükerek uzak gözlemcilerden saklanmana yardımcı olursun."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You shroud your true form behind unassuming illusions."
+msgstr "Gerçek formunu aldatıcı illüzyonların arkasına gizliyorsun."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "Suddenly, the world around you seems like it's on the other side of the surface of water."
+msgstr "Aniden, etrafınızdaki dünya su yüzeyinin diğer tarafındaymış gibi görünüyor."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You are surrounded by shifting illusions."
+msgstr "Etrafınız değişen illüzyonlarla sarılmış durumda."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "A soft glow springs up around you."
+msgstr "Etrafında yumuşak bir parıltı belirmeye başlıyor."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You attune your senses to passing radio waves."
+msgstr "Geçen radyo dalgalarına duyularınızı ayarlıyorsunuz."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "The air around you shimmers as an invisible barrier of light forms around you."
+msgstr "Etrafınızdaki hava, etrafınızda görünmez bir ışık bariyerinin oluşmasıyla parıldıyor."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "There's a sudden burst of light and your hair stands on end!"
+msgstr "Aniden bir ışık patlaması oluyor ve saçların diken diken oluyor!"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "What food or drink do you want to sterilize?"
+msgstr "Hangi yiyecek veya içeceği sterilize etmek istersin?"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "As you run, a shower of light outlines your path, revealing your position!"
+msgstr "Koşarken, bir ışık yağmuru yolunu belirler, konumunu açığa çıkarır!"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "As you move, light scatters around you in coruscating shards, revealing your position!"
+msgstr "Hareket ettikçe, etrafında ışık parlayan parçalar halinde dağılır, konumunu açığa çıkarır!"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "The remaining light duplicates disappear."
+msgstr "Kalan ışık kopyaları kayboluyor."
+
+#: data/mods/MindOverMatter/logic/psionic_learning.lua
+msgid "Welcome to wave <global_val:wave_number>!"
+msgstr "Dalga <global_val:wave_number>'ya hoş geldin!"
+
+#: data/mods/MindOverMatter/logic/psionic_learning.lua
+msgid "You feel a multitude of foes coming for you, bleary-eyed and full of bloodlust.  Steel yourself, for the horde is coming."
+msgstr "Sana doğru gelen bir çok düşmanı, bulanık gözlerle ve kan arzusu dolu olarak hissediyorsun. Kendini hazırlaman gerekiyor, çünkü kalabalık geliyor."
+
+#: data/mods/MindOverMatter/logic/psionic_learning.lua
+msgid "Some <npc_name> tries to intrude into your thoughts, but your telepathic shield reflects it!"
+msgstr "Bazı <npc_name> düşüncelerinize müdahale etmeye çalışıyor, ama telepatik kalkanınız bunu yansıtıyor!"
+
+#: data/mods/MindOverMatter/logic/psionic_learning_triggers.lua
+msgid "A shiver runs down your spine as the golden shape suddenly looms out of the impenetrable abyss.  This is beyond anything possible on this primitive world.  It is beyond even anything in the huecachane civilizations known to the Ēxcan Tlahtōlōyan.  This is a thing of the First Sun, and before it you are as an ant at the feet of the gods."
+msgstr "Sırtınızda bir ürperti hissediyorsunuz, altın şekil aniden geçilemez boşluktan beliriyor. Bu, bu ilkel dünyada mümkün olan her şeyin ötesinde. Ēxcan Tlahtōlōyan'a bilinen huecachane medeniyetlerinden bile öte. Bu, İlk Güneş'in bir şeyidir ve onun önünde tanrıların ayakları altında bir karınca gibisiniz."
+
+#: data/mods/MindOverMatter/logic/psionic_learning_triggers.lua
+msgid "Your head begins to pound."
+msgstr "Başın vurmaya başlıyor."
+
+#: data/mods/MindOverMatter/logic/psionic_learning_triggers.lua
+msgid "You feel feverish."
+msgstr "Ateşli hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/psionic_learning_triggers.lua
+msgid "You involuntarily let out a psychic shriek."
+msgstr "İstemeden psişik bir çığlık attın."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+#: data/mods/MindOverMatter/psychic_concentration.lua
+msgid "The pressure on your mind lightens.  It's easier to concentrate now."
+msgstr "Zihnindeki baskı hafifliyor. Şimdi odaklanmak daha kolay."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "You are concentrating on <context_val:debug_maintained_powers> / <context_val:debug_concentration_calculations> powers (current/limit)."
+msgstr "<context_val:debug_maintained_powers> / <context_val:debug_concentration_calculations> güçlerine (mevcut/sınır) odaklanıyorsun."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+#: data/mods/MindOverMatter/mental_engineering.lua
+msgid "cancel"
+msgstr "iptal et"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "Stop concentrating on which power?"
+msgstr "Hangi güce odaklanmayı bırakıyorsun?"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "You feel a sudden emptiness."
+msgstr "Ani bir boşluk hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "An icy dagger seems to stab into your brain."
+msgstr "Buz gibi bir hançer beynine saplanıyormuş gibi görünüyor."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "Icy fingers crawl across your brain for a moment."
+msgstr "Buz gibi parmaklar bir anlığına beyninde sürünüyor."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "Icy fingers crawl across the surface of your mind, but your powers repel them."
+msgstr "Buz gibi parmaklar zihninin yüzeyinde sürünüyor, ama güçlerin onları geri itiyor."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "You feel a wave of bone-deep weariness."
+msgstr "Kemiklerine kadar derin bir yorgunluk hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "As you concentrate on your powers, you feel a strange tingling sensation."
+msgstr "Güçlerine odaklandığında, garip bir karıncalanma hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "You set the air around yourself ablaze."
+msgstr "Kendini çevreleyen havayı alevlendiriyorsun."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Flames begin dancing in the air above your hand."
+msgstr "Alevler elinin üzerinde havada dans etmeye başlıyor."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The nearby air loses any heat."
+msgstr "Yakınlardaki hava tüm ısısını kaybediyor."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "A searing line of flame springs forth from your finger."
+msgstr "Parmağından alevli bir çizgi fışkırıyor."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "You heat the nearby air to a comfortable temperature."
+msgstr "Yakınlardaki havayı rahat bir sıcaklığa ısıtıyorsun."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "There is a moment of searing pain, and when you look at the wound, The bleeding has stopped."
+msgstr "Bir anlık yanıcı bir acı hissediyorsunuz ve yaraya baktığınızda, kanama durmuş."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "There is a moment of searing pain, but when you look at the wound, you're still bleeding.  You'll have to try again."
+msgstr "Alev gibi bir acı anı var, ama yaraya baktığında hala kanıyorsun. Yeniden denemek zorundasın."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The bleeding is too much for you to stop with your powers."
+msgstr "Kanama, güçlerinle durdurman için çok fazla."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the left arm."
+msgstr "Sol kol üzerindeki yaraları cauterize edin."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Left Arm"
+msgstr "Sol Kol"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the right arm."
+msgstr "Sağ kol üzerindeki yaraları cauterize edin."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Right Arm"
+msgstr "Sağ Kol"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the head."
+msgstr "Baş üzerindeki yaraları cauterize edin."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the left leg."
+msgstr "Sol bacak üzerindeki yaraları cauterize edin."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Left Leg"
+msgstr "Sol Bacak"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the right leg."
+msgstr "Sağ bacak üzerindeki yaraları cauterize edin."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Right Leg"
+msgstr "Sağ Bacak"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the torso."
+msgstr "Gövde üzerindeki yaraları cauterize edin."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The heated air you have been maintaining returns to normal."
+msgstr "Sürdürdüğünüz ısıtılmış hava normale döner."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The air nearby grows slightly warmer."
+msgstr "Yakındaki hava hafifçe ısınır."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Warm air swirls from the spot."
+msgstr "Sıcak hava noktadan döner."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Hot air swirls from the spot."
+msgstr "Ateşli hava noktadan döner."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The air grows as hot as a summer day."
+msgstr "Hava, bir yaz günü kadar sıcak hale gelir."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Minor thermogenesis"
+msgstr "Küçük termogenez"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Raise the temperature a few degrees."
+msgstr "Sıcaklığı birkaç derece artır."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Lesser thermogenesis"
+msgstr "Daha az termogenez"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Raise the temperature from a summer night to a summer day."
+msgstr "Sıcaklığı bir yaz gecesinden bir yaz gününe çıkar."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Greater thermogenesis"
+msgstr "Daha fazla termogenez"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Raise the temperature from winter to early fall."
+msgstr "Sıcaklığı kıştan erken sonbahara çıkar."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Major thermogenesis"
+msgstr "Büyük termogenez"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Raise the temperature from winter to summer."
+msgstr "Sıcaklığı kıştan yaza çıkar."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Banish all thermogenesis nodes"
+msgstr "Tüm termogenez düğümlerini yasakla"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Stop all current thermogenesis."
+msgstr "Tüm mevcut termogenezi durdur."
+
 #: data/mods/MindOverMatter/logic/pyrokinesis.lua
 msgid "Choose target."
 msgstr "Hedefi seçin."
 
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Your skin feels a cycle of hot and cold flashes as the temperature drops and humidity rises."
+msgstr "Cildin sıcak ve soğuk dalgalarının döngüsünü hissediyor, sıcaklık düşerken nem artıyor."
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Overcome Pain"
+msgstr "Ağrıyı yen!"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Temperature Adaptability"
+msgstr "Sıcaklık Uyum Yeteneği"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Enhance Mobility"
+msgstr "Hareketliliği Artır"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Metabolic Hyperefficiency"
+msgstr "Metabolik Aşırı Verimlilik"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Marksman's Eye"
+msgstr "Nişancı Gözlüğü"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Intuitive Artisan"
+msgstr "Sezgisel Zanaatkar"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Clarity"
+msgstr "Açıklık"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Prescient Tactician"
+msgstr "Öngörücü Taktisyen"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Neuro-acceleration"
+msgstr "Nöro-hızlandırma"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Candle's Glow"
+msgstr "Mum'un Işığı"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Veil of Light"
+msgstr "Işık Peçesi"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Flameshield"
+msgstr "Alev Kalkanı"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Water Walking"
+msgstr "Su Yürüyüşü"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Enhance Strength"
+msgstr "Gücü Artır"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Lift Vehicle"
+msgstr "Araç Kaldır"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Concentration Trance"
+msgstr "Konsantrasyon Transı"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Mood Stabilization"
+msgstr "Ruh Hali Dengeleme"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Sense Minds"
+msgstr "Zihinleri Hisset"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Immunostimulus"
+msgstr "İmmünostimülan"
+
 #: data/mods/MindOverMatter/logic/telekinesis.lua
-msgid "Select direction."
-msgstr "Yönü seçin."
+msgid "You begin floating a hand's breadth above the ground."
+msgstr "Yerden bir el genişliği kadar yukarıda süzülmeye başlıyorsun."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "You prepare to hover an item close to hand."
+msgstr "Elden düşürmeye yakın bir nesneyi havada tutmaya hazırlanıyorsun."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "The air around you shimmers slightly."
+msgstr "Etrafındaki hava hafifçe parıldıyor."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "You concentrate and prepare to lift something heavy."
+msgstr "Konsantre oluyorsun ve ağır bir şeyi kaldırmaya hazırlanıyorsun."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "You ready yourself to lift a car just enough to work on it."
+msgstr "Üzerinde çalışmak için bir arabayı kaldırmaya hazır oluyorsun."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "Your steps feel very light on the ground."
+msgstr "Adımların yerde çok hafif hissediliyor."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "The weight ratio is <u_val:weight_ratio>."
+msgstr "Ağırlık oranı <u_val:weight_ratio>."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "The effective spell level is <u_val:telekinesis_shove_spell_level>."
+msgstr "Etkin büyü seviyesi <u_val:telekinesis_shove_spell_level>."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "The effective spell level for pulling is <u_val:telekinesis_shove_spell_level>."
+msgstr "Çekme için etkili büyü seviyesi <u_val:telekinesis_shove_spell_level>’dir."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "Shove a target in a particular direction."
+msgstr "Bir hedefi belirli bir yöne it."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "Pull something toward you."
+msgstr "Bir şeyi kendine doğru çek."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "Your vision narrows to what is directly in front of you as you concentrate."
+msgstr "Konsantre olurken görüşün, doğrudan önündekiyle sınırlanıyor."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "Your target resists the mesmerism!"
+msgstr "Hedefin büyülemeye karşı direniyor!"
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "You reach in and, with a deft touch, sooth your target's negative emotions."
+msgstr "İçeri uzanıyorsun ve ustaca bir dokunuşla, hedefinin olumsuz duygularını yatıştırıyorsun."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "You attempt to edit the target's mood, but your powers slam into a smooth, unyielding barrier and slide off."
+msgstr "Hedefin ruh halini değiştirmeye çalışıyorsun, ama güçlerin pürüzsüz, katı bir engelle çarpışıyor ve kayıp gidiyor."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "You don't want to risk affecting the target's mind too quickly, and withdraw."
+msgstr "Hedefin zihnini çok hızlı etkileme riskini almak istemiyorsun ve geri çekiliyorsun."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "You now have an instinctive awareness of your allies, and they of you."
+msgstr "Artık müttefiklerinizin ve onların da sizinle ilgili içgüdüsel bir farkındalığı var."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "With no nearby allies, there is no one to network with."
+msgstr "Yakınlarda müttefik yoksa, iletişim kuracak kimse yok."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Destination coordinates are <u_val:gateway_destination_2>."
+msgstr "Hedef koordinatlar <u_val:gateway_destination_2>."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Attune to Area"
+msgstr "Bölgeye İlişkilendir"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Attune to a new destination."
+msgstr "Yeni bir hedefe İlişkilendir."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "The items in your hands vanish with a faint pop sound."
+msgstr "Ellerindeki eşyalar hafif bir patlama sesiyle kaybolur."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "The items in your hands flicker and appear to shrink before returning to normal.  Nothing else happens."
+msgstr "Ellerindeki eşyalar titrer ve normal hale dönmeden önce küçülüyormuş gibi görünür. Başka bir şey olmaz."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Teleport/Attune to a destination."
+msgstr "Bir hedefe Teleport/İlişkilendir."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Try as you might, you cannot teleport nothing."
+msgstr "Ne kadar denesen de, hiçbir şeyi teleport edemezsin."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Teleport items to a destination."
+msgstr "Eşyaları bir hedefe teleporte et."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Teleport target to a destination."
+msgstr "Bir hedefe teleport et."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "…but it's because the hunters have found you."
+msgstr "...ama bu, avcıların seni bulmuş olmasından kaynaklanıyor."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "The world around you abruptly vanishes, and you careen wildly through a darkness so cold you feel like your bones will freeze before abruptly emerging somewhere unfamiliar."
+msgstr "Etrafındaki dünya aniden kayboluyor ve kendini tanımadığın bir yerde aniden ortaya çıkmadan önce o kadar soğuk bir karanlıkta çılgınca savruluyorsun."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "You feel a horrible sensation of watching eyes."
+msgstr "Korkunç bir gözle izlenme hissi duyuyorsun."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "The transporter remote emits a small beep."
+msgstr "Taşıyıcı uzaktan kumandası küçük bir bip sesi çıkarıyor."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Instead of confirming the destination, you press the button and turn the transporter remote off."
+msgstr "Hedefi onaylamak yerine, düğmeye basıyorsun ve taşıyıcı uzaktan kumandayı kapatıyorsun."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "And as you look around, you notice you're not the only one who stepped out of the Nether."
+msgstr "Etrafa bakarken, Nether'dan çıkan tek kişi olmadığını fark ediyorsun."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "There is a long moment of darkness and terrible cold that seems like it will freeze your heart, all the while filled with the sensation of watchful eyes, and then you are somewhere else.  When you arrive, you can't help but glance over your shoulder."
+msgstr "Kalbini donduracak gibi görünen uzun bir karanlık ve korkunç soğuk anı var, her an gözlerin seni izliyormuş gibi bir hisle dolu, ve sonra başka bir yerde buluyorsun kendini. Geldiğinde, omzunun üzerinden bakmaktan kendini alamıyorsun."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "There is a long moment of darkness and terrible cold that seems like it will freeze your heart, and then you are somewhere else."
+msgstr "Kalbini donduracak gibi görünen uzun bir karanlık ve korkunç soğuk anı var, ve sonra başka bir yerde buluyorsun kendini."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Confirm the Coordinates"
+msgstr "Koordinatları Onayla"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Activate the remote and transport yourself to your destination."
+msgstr "Uzaktan kumandayı etkinleştir ve kendini hedefine taşı."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Turn the remove off"
+msgstr "Uzaktan kumandayı kapat"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Turn the remote off for now."
+msgstr "Şimdilik uzaktan kumandayı kapat."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "You attempt to teleport to your destination, but your skin merely tingles and nothing happens.  You're carrying too much."
+msgstr "Hedefinize ışınlanmayı deniyorsunuz, ama cildiniz sadece karıncalanıyor ve hiçbir şey olmuyor. Çok fazla yük taşıyorsunuz."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "With a tremendous mental exertion, you hurl your target…elsewhere."
+msgstr "Büyük bir zihinsel çaba ile hedefinizi… başka bir yere fırlatıyorsunuz."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Your target wavers for a moment, but nothing happens."
+msgstr "Hedefiniz bir an için dalgalanıyor, ama hiçbir şey olmuyor."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "As you come out of the darkness and the cold of the teleport, you feel the prickling sensation of watching eyes and see wisps of swirling fog in the corners of your vision.  They're still on your trail."
+msgstr "Karanlıktan ve teleportun soğukluğundan çıktığında, izleyen gözlerin iğneleyici hissini hissediyorsun ve görüş açının köşelerinde dönen sis parçacıklarını görüyorsun. Hala peşindeler."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You feel a strange coolness as matter around you feels somehow less solid."
+msgstr "Etrafınızdaki maddelerin bir şekilde daha az katı hissettirmesiyle garip bir serinlik hissediyorsunuz."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You are prepared to displace your attackers."
+msgstr "Saldırganlarınızı yerlerinden etmeye hazırsınız."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "Your steps are taking you further than your eyes tell you they should."
+msgstr "Adımların seni gözlerinin söylemesi gerekenin ötesine götürüyor."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You are ready to momentarily warp space to coincide with your attacks."
+msgstr "Saldırılarınla örtüşecek şekilde anlık olarak uzayı bükmeye hazırsın."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "The world jerks as you start continually blinking from place to place."
+msgstr "Dünya, yerinden sürekli olarak bir yerden bir yere göz kırpmaya başladığınızda sarsılıyor."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "Your skin feels tight!"
+msgstr "Cildin gergin hissediyor!"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "Your body has as much substance as smoke!"
+msgstr "Vücudun duman kadar hafif!"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You have successfully memorized the local area, and may now return to it with your powers."
+msgstr "Yerel bölgeyi başarıyla ezberlediniz ve artık güçlerinizle geri dönebilirsiniz."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You concentrate and begin memorizing every detail of the current area you are in."
+msgstr "Konsantre oluyorsunuz ve bulunduğunuz bölgenin her detayını ezberlemeye başlıyorsunuz."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You touch <u_name> but nothing happens.  They are too big to teleport."
+msgstr "<u_name> ile temas ediyorsun ama hiçbir şey olmuyor. Teleport için çok büyükler."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "<u_name> vanishes!"
+msgstr "<u_name> kayboldu!"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "You must be holding something to apport it."
+msgstr "Taşımak için bir şey tutmalısın."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "The air around the item wavers, but nothing happens.  The item is too large."
+msgstr "Eşyanın etrafındaki hava dalgalanıyor, ama hiçbir şey olmuyor. Eşya çok büyük."
 
 #: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
 msgid "Select apport location."
 msgstr "Taşınma konumunu seç."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "You cannot apport an item inside a solid object."
+msgstr "Sert bir nesnenin içinde bir eşyayı taşıyamazsın."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "The item in your hands grows freezing cold for a moment before vanishing."
+msgstr "Ellerindeki eşya bir anlığına dondurucu soğuk oluyor ve sonra kayboluyor."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "Your carried volume is <u_val:teleport_total_carried_volume>."
+msgstr "Taşıdığınız hacim <u_val:teleport_total_carried_volume>.'dır."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "You vanish and reappear nearby."
+msgstr "Yakınlarda kaybolup yeniden belirsin."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "There is a moment of darkness and terrible cold, and you are somewhere else."
+msgstr "Karanlık ve korkunç bir soğuk anı var, ve siz başka bir yerde bulunuyorsunuz."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "You are currently not concentrating on [Ψ]Loci Establishment!"
+msgstr "Şu anda [Ψ]Loci Kurulumu'na odaklanmıyorsun!"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "There is a brief moment of darkness and terrible cold, and you are somewhere else."
+msgstr "Kısa bir karanlık ve korkunç soğuk anı var ve sen başka bir yerdesin."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "You feel a warmth throughout your entire body."
+msgstr "Tüm vücudunuzda bir sıcaklık hissediyorsunuz."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "Your skin prickles and you feel like you're bursting with energy."
+msgstr "Cildin diken diken oluyor ve enerjiyle dolup taştığını hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "No disease is going to keep you down."
+msgstr "Hiçbir hastalık seni yere sermeyecek."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "Your injuries itch."
+msgstr "Yaraların kaşınıyor."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "You feel a sudden sensation of fatigue and your wounds itch."
+msgstr "Aniden bir yorgunluk hissediyorsun ve yaraların kaşınıyor."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "You prepare yourself to return from near-death."
+msgstr "Ölümden dönmeye hazırlanıyorsun."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "As the wounds overtake you, you feel your powers go into overdrive."
+msgstr "Yaralar sizi ele geçirdiğinde, güçlerinizin aşırı hızda çalıştığını hissediyorsunuz."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "You're feeling refreshed and have no need to meditate."
+msgstr "Tazelenmiş hissediyorsun ve meditasyona ihtiyaç duymuyorsun."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_feral.lua
+msgid "Your flesh begins decaying before your eyes!"
+msgstr "Etin gözlerinizin önünde çürümeye başlıyor!"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_feral.lua
+msgid "Your target's flesh begins decaying before your eyes!"
+msgstr "Hedefinizin eti gözlerinizin önünde çürümeye başlıyor!"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_feral.lua
+msgid "Your target has no biology to affect!"
+msgstr "Hedefinizin etkilenecek biyolojisi yok!"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Minor Ailments"
+msgstr "Küçük Hastalıkları Temizle"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your minor illnesses."
+msgstr "Küçük hastalıklarını tedavi etmeye çalış."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You're not sick.  There is nothing to cure."
+msgstr "Hasta değilsiniz.  Yatıştıracak bir şey yok."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Asthma"
+msgstr "Astımı Temizle"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your asthma."
+msgstr "Astımını tedavi etmeye çalış."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have asthma.  There is no need to attempt to cure it."
+msgstr "Astımınız yok.  Onu yatıştırmaya çalışmanıza gerek yok."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Chemical Imbalance"
+msgstr "Kimyasal Dengesizliği Temizle"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your chemical imbalance."
+msgstr "Kimyasal dengesizliğini tedavi etmeye çalış."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have a chemical imbalance.  There is no need to attempt to cure it."
+msgstr "Kimyasal dengeniz yok.  Onu yatıştırmaya çalışmanıza gerek yok."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Kaluptic Psychosis"
+msgstr "Kaluptik Psikozu Temizle"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your kaluptic psychosis."
+msgstr "Kaluptik psikozunu tedavi etmeye çalış."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have kaluptic psychosis.  There is no need to attempt to cure it."
+msgstr "Kaluptik psikozun yok. Onu tedavi etmeye çalışmana gerek yok."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Jitters"
+msgstr "Jitterları Temizle"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your jitters."
+msgstr "Sinirlerinizi yatıştırmaya çalışın."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have muscle jitters.  There is no need to attempt to cure it."
+msgstr "Kas titremelerin yok. Onu tedavi etmeye çalışmana gerek yok."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Mood Swings"
+msgstr "Duygu Dalgalanmalarını Temizle"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your mood swings."
+msgstr "Duygu dalgalanmalarınızı yatıştırmaya çalışın."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have mood swings.  There is no need to attempt to cure it."
+msgstr "Duygu dalgalanmaların yok. Onu tedavi etmeye çalışmana gerek yok."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Wasting Sickness"
+msgstr "İsraf Hastalığını Temizle"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your weakening sickness."
+msgstr "Zayıflayan hastalığınızı yatıştırmaya çalışın."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have a weakening sickness.  There is no need to attempt to cure it."
+msgstr "Zayıflatıcı bir hastalığın yok. Onu tedavi etmeye çalışmana gerek yok."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Narcolepsy"
+msgstr "Narcolepsiyi Temizle"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your narcolepsy.  This meditation is extremely intensive, and is correspondingly more draining."
+msgstr "Narcolepsinizi yatıştırmaya çalışın.  Bu meditasyon son derece yoğundur ve dolayısıyla daha fazla enerji tüketir."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have narcolepsy.  There is no need to attempt to cure it."
+msgstr "Narcolepsin yok. Onu tedavi etmeye çalışmana gerek yok."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Seasonal Allergies"
+msgstr "Mevsimsel Alerjileri Temizle"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your seasonal allergies."
+msgstr "Mevsimsel alerjilerinizi yatıştırmaya çalışın."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have seasonal allergies.  There is no need to attempt to cure it."
+msgstr "Mevsimsel alerjin yok. Onu tedavi etmeye çalışmana gerek yok."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Seasonal Affective Disorder"
+msgstr "Mevsimsel Duygusal Bozukluğu Temizle"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your seasonal affective disorder."
+msgstr "Mevsimsel duygusal bozukluğunuzu yatıştırmaya çalışın."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have seasonal affective disorder.  There is no need to attempt to cure it."
+msgstr "Mevsimsel duygusal bozukluğunuz yok. Bunu iyileştirmeye çalışmanıza gerek yok."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Strange Blood Disorder"
+msgstr "Garip Kan Bozukluğunu Temizle"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your strange blood disorder."
+msgstr "Garip kan hastalığınızı yatıştırmaya çalışın."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the left arm."
+msgstr "Sol kol üzerindeki yaraları iyileştirmeye odaklan."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the right arm."
+msgstr "Sağ kol üzerindeki yaraları iyileştirmeye odaklan."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the head."
+msgstr "Baş üzerindeki yaraları iyileştirmeye odaklan."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the left leg."
+msgstr "Sol bacak üzerindeki yaraları iyileştirmeye odaklan."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the right leg."
+msgstr "Sağ bacak üzerindeki yaraları iyileştirmeye odaklan."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the torso."
+msgstr "Gövde üzerindeki yaraları iyileştirmeye odaklan."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Choose body part."
+msgstr "Vücut parçasını seç."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You feel a severe itching sensation."
+msgstr "Şiddetli bir kaşıntı hissediyorsun."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Your eyes burn and your nose is clogged with mucus."
+msgstr "Gözlerin yanıyor ve burnun mukusla tıkanmış."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You begin to sweat."
+msgstr "Terlemeye başlıyorsun."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Your skin tingles as the poison begins to work its way out of your body."
+msgstr "Cildin, zehir vücudundan çıkmaya başladıkça karıncalanıyor."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You're not suffering from poisoning and have nothing to detoxify."
+msgstr "Zehirlenme yaşamıyorsun ve detoksifiye edecek bir şeyin yok."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You have no radiation in your body, and so no need to do anything."
+msgstr "Vücudunda radyasyon yok, bu yüzden hiçbir şey yapmana gerek yok."
 
 #: data/mods/MindOverMatter/mapgen/hospital_lab/hospital_lab_basement_normal.data.lua
 msgid "Centrifuge"
@@ -9342,10 +10626,6 @@ msgstr "Garip kristale bakıyorsun ve ışık yavaşça daha parlak hale geliyor
 #: data/mods/MindOverMatter/matrix_awakening.lua
 msgid "You gaze into the strange crystal and the light slowly grows brighter.  You become aware of your skin, of every cut and bruise and scrape, of the food sitting in your stomach and the air moving in and out of your lungs.  The sensation grows rapidly until your stomach feels like it will burst and every brush of clothing on your skin is like rasping sandpaper.  As the light fades from the crystal, a searing pains fills your head."
 msgstr "Garip kristale bakıyorsun ve ışık yavaş yavaş parlamaya başlıyor. Cildinin, her kesik ve morluk ve sıyrığın, midenin içindeki yiyeceğin ve akciğerlerinden içeri ve dışarı hareket eden havanın farkına varıyorsun. His, hızla büyüyor, ta ki miden patlayacak gibi hissedene kadar ve giysinin cildine her dokunuşu, zımpara kağıdı gibi geliyor. Kristalden ışık solarken, başını keskin bir acı dolduruyor."
-
-#: data/mods/MindOverMatter/matrix_awakening.lua
-msgid "Your muscles suddenly seize up!"
-msgstr "Kasların aniden kasılıyor!"
 
 #: data/mods/MindOverMatter/matrix_awakening_data.lua
 msgid "You gaze into the strange crystal and the light slowly grows brighter.  As it fills your vision, you become aware of the sound of your heartbeat, of the blood rushing through your veins, of the oxygen fueling your muscles.  You see the connections between them all and, only partially aware of how you're doing it, you reach out and adjust the flow.  Strength and power suddenly fill your body, and as you watch the connections with your inner eye, you see what exactly you did and you know how to do it again.  As the light from the crystal fades, leaving it dull and colorless, your vision clears."
@@ -10309,10 +11589,6 @@ msgid "You feel that you need to be an incredibly powerful telepath to make this
 msgstr "Bunun çalışması için inanılmaz derecede güçlü bir telepat olman gerektiğini hissediyorsun."
 
 #: data/mods/MindOverMatter/mental_engineering.lua
-msgid "cancel"
-msgstr "iptal et"
-
-#: data/mods/MindOverMatter/mental_engineering.lua
 msgid "You begin rewiring your brain to change your way of looking at the world."
 msgstr "Beynini yeniden yapılandırmaya başlıyorsun, dünyaya bakış açını değiştirmek için."
 
@@ -10787,6 +12063,26 @@ msgstr[1] "fısıldayan birleşimler"
 msgid "A smooth, round body skittering around on seven jointed legs, this abomination does not seem to have any sensory organs at all.  When you look at it, you hear faint whispers in the back of your mind."
 msgstr "Yedi eklemli bacak üzerinde kayarak hareket eden pürüzsüz, yuvarlak bir beden, bu iğrenç varlığın hiç duyusal organı yok gibi görünüyor. Ona baktığınızda, zihninizin arka planında hafif fısıldamalar duyuyorsunuz."
 
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+msgid "enervating amalgamation"
+msgid_plural "enervating amalgamations"
+msgstr[0] "yıpratıcı birleşim"
+msgstr[1] "yıpratıcı birleşimler"
+
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+msgid "An elongated body moving irregularly on five legs, with two flexible tentacles waving in the air as it moves.  It seems to have no head, with a ring of black spots on top that might be sensory organs.  Its skin is perfectly smooth and greyish-white, without a single spot or blemish."
+msgstr "Beş bacak üzerinde düzensiz hareket eden uzun bir beden, hareket ederken havada dalgalanan iki esnek tentakleye sahip. Başının olmadığı görünüyor, üstünde duyusal organ olabilecek siyah lekelerden oluşan bir halka var. Derisi tamamen pürüzsüz ve gri-beyaz, tek bir leke veya kusur yok."
+
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+msgid "%1$s touches you and you feel weaker!"
+msgstr "%1$s sana dokunuyor ve kendini daha zayıf hissediyorsun!"
+
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+msgid "%1$s touches <npcname> and they flinch!"
+msgstr "%1$s <npcname>'a dokunuyor ve onlar irkilerek tepki veriyor!"
+
 #: data/mods/MindOverMatter/monsters/animal_psychics.data.lua
 msgid "hidebehind"
 msgid_plural "hidebehinds"
@@ -11008,6 +12304,16 @@ msgstr "%1$s'nin etrafındaki alan bozulur."
 msgid "The air around %3$s wavers and shapes appear!"
 msgstr "%3$s etrafındaki hava dalgalanıyor ve şekiller beliriyor!"
 
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "mathematician A57"
+msgid_plural "mathematician A57s"
+msgstr[0] "matematikçi A57"
+msgstr[1] "matematikçi A57'ler"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "No one could mistake this person for a human; they move with astonishing speed and grace, but every motion is precisely controlled.  As they catch sight of you, a momentary grimace mars the perfection of their unnaturally beautiful face, and as they move quickly toward you, they make a quick gesture and some debris on the floor moves out of their way."
+msgstr "Bu kişiyi bir insanla karıştırmak imkansız; şaşırtıcı bir hız ve zarafetle hareket ediyorlar, ancak her hareketleri tam olarak kontrol altında.  Sizi gördüklerinde, anlık bir grimasa, doğaüstü güzel yüzlerinin mükemmelliğini bozan bir ifade ekleniyor ve hızlı bir şekilde size doğru hareket ederken, hızlı bir jest yapıyorlar ve yerdeki bazı molozlar yolundan çekiliyor."
+
 #: data/mods/MindOverMatter/monsters/civilian_psychics.data.lua
 msgid "bellicose brawler"
 msgid_plural "bellicose brawlers"
@@ -11104,6 +12410,7 @@ msgid "This person mutters to themselves, glancing to and fro with bloodshot eye
 msgstr "Bu kişi kendine mırıldanıyor, kan çanağına dönmüş gözleriyle sağa sola bakıyor. Kıyametin ortasında olan birine göre oldukça sağlam görünüyorlar."
 
 #: data/mods/MindOverMatter/monsters/death_effects.data.lua
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "The air nearby fractures and something comes through!"
 msgstr "Yakındaki hava çatlıyor ve bir şey içeri giriyor!"
 
@@ -11510,6 +12817,44 @@ msgid "%1$s looks at %3$s and the world lurches."
 msgstr "%1$s %3$s'ya bakıyor ve dünya sarsılıyor."
 
 #: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "unstoppable force"
+msgid_plural "unstoppable forces"
+msgstr[0] "dur durak bilmeyen güç"
+msgstr[1] "dur durak bilmeyen güçler"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "Hovering half a meter off the ground, this feral human is surrounded by a whirling cloud of rock, dust, splintered wood, and various household objects.  As they move, the ground occasionally shakes."
+msgstr "Yerden yarım metre yükseklikte süzülen bu vahşi insan, etrafında dönen bir taş, toz, parçalanmış ahşap ve çeşitli ev eşyaları bulutuyla çevrilidir. Hareket ettikçe, zemin ara sıra sarsılır."
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "feral slider"
+msgid_plural "feral sliders"
+msgstr[0] "feral kayıcı"
+msgstr[1] "feral kayıcılar"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "Every time you blink, this debris-wielding feral is in a different place.  They are always in motion without actually crossing the intervening space."
+msgstr "Her göz kırpışınızda, bu enkaza sahip vahşi başka bir yerde bulunur. Her zaman hareket halindedirler, ancak aradaki mesafeyi geçmeden."
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "ephemeral riftwalker"
+msgid_plural "ephemeral riftwalkers"
+msgstr[0] "geçici yırtık yürüyücü"
+msgstr[1] "geçici yırtık yürüyücüler"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "This feral barely seems to exist in the real world.  They constantly vanish and reappear, weird light and strange mist following in their wake."
+msgstr "Bu vahşi varlık gerçek dünyada neredeyse var olmuyor gibi görünüyor. Sürekli kaybolup yeniden ortaya çıkıyorlar, tuhaf bir ışık ve garip bir sis peşlerinden geliyor."
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "Other than the intense expression, this feral human looks to be the picture of health.  They could have starred in a healthcare advertisement before the Cataclysm.  Only the jagged bit of wood clutched like a club indicates something is wrong."
+msgstr "Yoğun ifadenin dışında, bu vahşi insan sağlık timsali gibi görünüyor. Kıyamet öncesi bir sağlık reklamında rol almış olabilir. Sadece bir sopayı andıran çarpık odun parçası, bir şeylerin yanlış olduğunu gösteriyor."
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "This feral human doesn't even have bloodshot eyes.  Their skin shines, their eyes are clear, and they move with a relaxed confidence among the apocalypse.  Only the indifference of the nearby zombies indicates something is deeply wrong."
+msgstr "Bu vahşi insanın gözleri bile kan çanağı değil. Derisi parlıyor, gözleri berrak ve kıyamet ortamında rahat bir güvenle hareket ediyorlar. Yakındaki zombilerin kayıtsızlığı, bir şeylerin derin bir şekilde yanlış olduğunu gösteriyor."
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 msgid "This is the healthiest person you've even seen, especially after the end of the world.  Their skin positively glows, and as you watch them brush past a jagged chunk of wood to get to you, the wound they receive immediately stops bleeding and rapidly begins to close."
 msgstr "Bu, gördüğünüz en sağlıklı kişi, özellikle dünyanın sonundan sonra. Derisi gerçekten parlıyor ve onlara çarpan çarpık odun parçasını izlerken, aldıkları yara hemen kanamayı durduruyor ve hızla kapanmaya başlıyor."
 
@@ -11570,14 +12915,6 @@ msgstr "%s sana bakıyor ve bir an için ezici bir baskı hissediyorsun, sonra b
 #, lua-format
 msgid "%s stares at <npcname> but nothing happens!"
 msgstr "%s <npcname>'e bakıyor ama hiçbir şey olmuyor!"
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-msgid "%1$s touches you and you feel weaker!"
-msgstr "%1$s sana dokunuyor ve kendini daha zayıf hissediyorsun!"
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-msgid "%1$s touches <npcname> and they flinch!"
-msgstr "%1$s <npcname>'a dokunuyor ve onlar irkilerek tepki veriyor!"
 
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s touches you but only hits your armor."
@@ -13125,10 +14462,6 @@ msgstr "PHAVIAN laboratuvarı"
 msgid "Your head tingles and the world suddenly lurches!"
 msgstr "Başın karıncalanıyor ve dünya aniden sarsılıyor!"
 
-#: data/mods/MindOverMatter/portal_active_effects.lua
-msgid "The nearby air cracks."
-msgstr "Yakındaki hava çatırdıyor."
-
 #: data/mods/MindOverMatter/portal_awakening_data.lua
 msgid "A roar fills your mind, louder even than the screaming madness of the portal storm.  New strength and vigor suddenly fill you.  You stand up straight and tall, heedless of the wind and the kaleidoscoping sky, and clench your fists.  You feel like you could take on the world, like you could sprint for an hour without stopping, like you could wrestle one of those giant insects to the ground and pin it, like you could dodge bullets.  You unclench your fists and shake your head, but the sense of strength remains."
 msgstr "Bir kükreme zihnini dolduruyor, portal fırtınasının çığlık atan deliliğinden bile daha yüksek. Yeni bir güç ve canlılık aniden seni sarıyor. Düz ve uzun bir şekilde ayağa kalkıyorsun, rüzgarı ve kaleidoskopik gökyüzünü umursamadan, yumruklarını sıkıyorsun. Dünyayla yüzleşebileceğini, durmadan bir saat boyunca koşabileceğini, o dev böceklerden birini yere yatırıp onu tutabileceğini, mermilerden kaçabileceğini hissediyorsun. Yumruklarını açıyorsun ve başını sallıyorsun, ama güç hissi kalıyor."
@@ -13205,6 +14538,14 @@ msgstr "Bir kükreme zihninizi dolduruyor, portal fırtınasının çığlık at
 msgid "The air hums like a wire stretched taut and on the verge of breaking.  Any moment, something is going to snap."
 msgstr "Hava, gerilmiş bir tel gibi vınlıyor ve kopma eşiğinde. Her an, bir şey patlayacak."
 
+#: data/mods/MindOverMatter/powers/artifacts.data.lua
+msgid "The crystal pulses heat for moment."
+msgstr "Kristal bir an için ısı yayıyor."
+
+#: data/mods/MindOverMatter/powers/artifacts.data.lua
+msgid "You hear the roar of blood through your veins."
+msgstr "Kanınızda kanın kükreyişini duyuyorsunuz."
+
 #: data/mods/MindOverMatter/powers/biokinesis.data.lua
 msgid "[Ψ]Sealed System"
 msgstr "[Ψ]Mühürlü Sistem"
@@ -13222,6 +14563,247 @@ msgstr ""
 #: data/mods/MindOverMatter/powers/biokinesis.data.lua
 msgid "You take a deep breath and seal your lips."
 msgstr "Derin bir nefes alır ve dudaklarını kapatırsın."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Hurricane Blows"
+msgstr "[Ψ]Hurricane Esiyor"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can now strike so quickly that you don't even seem to move at all.  Before an opponent can even finish blinking, you can strike them multiple times, executing your final blow before they feel the pain of the first.  Moving while using Hurricane Blows will disrupt your concentration, ending the effect.\n"
+"\n"
+"Hurricane Blows <color_red>cannot be active</color> with Perfected Motion."
+msgstr ""
+"Artık o kadar hızlı vurabilirsiniz ki, neredeyse hiç hareket ediyormuşsunuz gibi görünmüyor. Bir rakip göz kırpma işlemini tamamlamadan, onlara birden fazla kez vurabilir, ilk acıyı hissetmeden son darbeyi gerçekleştirebilirsiniz. Kasırga Vuruşları'nı kullanırken hareket etmek, konsantrasyonunuzu bozacak ve etkisini sona erdirecektir.\n"
+"\n"
+"Kasırga Vuruşları <color_red>aktif olamaz</color> Mükemmelleştirilmiş Hareket ile."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "The world around you slows down to a stop."
+msgstr "Etrafınızdaki dünya yavaşlayarak durur."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Flexibility"
+msgstr "[Ψ]Esneklik"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You can make your limbs move far beyond the normal human range of motion, allowing you to twist out of others' grasp and reduce fall damage."
+msgstr "Uzuvlarınızı normal insan hareket aralığının çok ötesinde hareket ettirebilirsiniz, bu da başkalarının tutuşundan kurtulmanıza ve düşme hasarını azaltmanıza olanak tanır."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You body begins twisting in unbelievable ways."
+msgstr "Vücudun inanılmaz şekillerde kıvrılmaya başlıyor."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Burst of Speed"
+msgstr "[Ψ]Hız Patlaması"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "Like a cheetah, you can run with incredible speed for a short distance."
+msgstr "Bir çita gibi, kısa mesafelerde inanılmaz bir hızla koşabilirsin."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You move almost faster than the eye can see."
+msgstr "Gözün görebileceğinden neredeyse daha hızlı hareket ediyorsunuz."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Metabolic Hyperefficiency (C)"
+msgstr "[Ψ]Metabolik Hiper Verimlilik (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can supercharge your metabolism, allowing you to eat, drink, and sleep much less than normal.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"Metabolizmanızı süper şarj edebilir, normalden çok daha az yemek, içmek ve uyumak için sizi mümkün kılar.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>. <color_red>Savaşmakla iptal edilir</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Vitaminosis"
+msgstr "[Ψ]Vitaminozis"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "Enter a trance and hyper focus on a narrow segment of your metabolism, supercharging your body's ability to create vitamins and expanding it beyond its normal range.  These vitamins will be created directly from your stored calories."
+msgstr "Bir transa girin ve metabolizmanızın dar bir segmentine hiper odaklanın, vücudunuzun vitamin üretme yeteneğini süper şarj edin ve bunu normal aralığının ötesine genişletin. Bu vitaminler, depoladığınız kalorilerden doğrudan üretilecektir."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You enter a trance and submerge your awareness into your body."
+msgstr "Bir transa giriyorsun ve bilincini bedenine daldırıyorsun."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Guided Evolution (C)"
+msgstr "[Ψ]Rehberli Evrim (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"With a large amount of focus, you can maintain a targeted control over any alterations to your body.  Whenever you mutate, you will have additional options to select from.  This power does not cause you to mutate on its own.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"Büyük bir odaklanma ile, bedeninizdeki herhangi bir değişiklik üzerinde hedeflenmiş bir kontrolü sürdürebilirsiniz. Ne zaman mutasyona uğrasanız, seçebileceğiniz ek seçenekleriniz olacaktır. Bu güç, kendi başına mutasyona uğramanızı sağlamaz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>. <color_red>Savaşmakla iptal edilir</color>. Normalden <color_yellow>daha fazla odaklanma</color> gerektirir."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Combat Dance (C)"
+msgstr "[Ψ]Savaş Dansı (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You can flood your body with psionic power to enhance your combat prowess."
+msgstr "Bedensel gücünüzü artırmak için psiyonik güçle doldurabilirsiniz."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Perfected Motion (C)"
+msgstr "[Ψ]Mükemmel Hareket (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"Your control over your body allows you to move incredibly quickly.  While this does not allow you to attack more quickly, you can cross distances in the blink of an eye and outrun a cheetah.  You could even run on water, though not walk on it.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual.\n"
+"\n"
+"Perfected Motion <color_red>cannot be active</color> with Hurricane Blows."
+msgstr ""
+"Vücudunuz üzerindeki kontrolünüz, inanılmaz derecede hızlı hareket etmenizi sağlar. Bu, daha hızlı saldırmanıza izin vermese de, göz açıp kapayıncaya kadar mesafeleri kat edebilir ve bir çita gibi hızla koşabilirsiniz. Hatta suyun üzerinde koşabilirsiniz, ama üzerinde yürüyemezsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>. Normalden <color_yellow>daha fazla odaklanma</color> gerektirir.\n"
+"\n"
+"Mükemmelleştirilmiş Hareket <color_red>aktif olamaz</color> Kasırga Darbeleri ile."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Physical Enhancement (C)"
+msgstr "[Ψ]Fiziksel Geliştirme (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can improve your strength and agility with your powers.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Güçlerinle gücünü ve çevikliğini artırabilirsin.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>kesilebilir</color> eğer <color_yellow>odaklanma kesilirse</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Overcome Pain (C)"
+msgstr "[Ψ]Ağrıyı Yenmek (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can lessen the impact of pain on your performance, though this has no effect on the underlying injuries.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Ağrının performans üzerindeki etkisini azaltabilirsiniz, ancak bu, altta yatan yaralanmalar üzerinde hiçbir etkiye sahip değildir.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Oxygen Absorption (C)"
+msgstr "[Ψ]Oksijen Emilasyonu (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can make the entire surface of your skin selectively permeable, allowing you to 'breathe' through it.  You can breathe in low-oxygen environments or underwater, but are more vulnerable to toxic gas.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  Oxygen Absorption <color_red>cannot be active</color> with Sealed System."
+msgstr ""
+"Cildinizin tamamını seçici olarak geçirgen hale getirebilirsiniz, bu da onunla 'nefes almanızı' sağlar. Düşük oksijenli ortamlarda veya su altında nefes alabilirsiniz, ancak toksik gazlara karşı daha savunmasızsınız.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>. Oksijen Emme <color_red>Kapalı Sistemle aktif olamaz</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Flesh of Clay"
+msgstr "[Ψ]Kil Et"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You can reshape your physical appearance, changing hair, skin, or eye color.  Your own mother wouldn't recognize you when you're done."
+msgstr "Fiziksel görünümünü yeniden şekillendirebilir, saç, cilt veya göz rengini değiştirebilirsin. İşin bittiğinde kendi annen seni tanımayacak."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You physical appearance shifts!"
+msgstr "Fiziksel görünümünüz değişiyor!"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Hardened Skin (C)"
+msgstr "[Ψ]Sertleşmiş Cilt (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can increase the strength of your skin, making it almost like armor while still allowing you to move freely.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Cildinizin gücünü artırabilir, böylece hareket etmenize izin verirken neredeyse zırh gibi olmasını sağlayabilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>başarısız olabilir</color> eğer <color_yellow>odaklanma kesilirse</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Adrenaline Trigger"
+msgstr "[Ψ]Adrenalin Tetikleyici"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "With a moment of concentration, you can trigger a surge of adrenaline.  This provides a speed boost, albeit at a draining cost when the boost expires."
+msgstr "Bir anlık konsantrasyonla, bir adrenalin patlaması tetikleyebilirsiniz. Bu, bir hız artışı sağlar, ancak artış sona erdiğinde yıpratıcı bir maliyetle."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "Your heartbeat surges as your body floods with adrenaline."
+msgstr "Kalbiniz hızlanırken vücudunuz adrenalinle dolup taşıyor."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Temperature Adaptability (C)"
+msgstr "[Ψ]Sıcaklık Uyum Yeteneği (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can increase the heat dissipation and retention of your body, allowing you to function in a much wider range of temperatures.  Temperature Adaptability and Sealed System <color_red>will cancel each other</color>.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Vücut ısısı dağıtımını ve tutulumunu artırabilir, böylece çok daha geniş bir sıcaklık aralığında işlev gösterebilirsiniz. Sıcaklık Uyumluluğu ve Kapalı Sistem <color_red>birbirini iptal edecektir</color>.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülmektedir</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Enhance Mobility (C)"
+msgstr "[Ψ]Hareketliliği Artır (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"Increase your range of motion and flexibility such that you can move more easily even in encumbering gear.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Hareket alanınızı ve esnekliğinizi artırın, böylece ağır zırhlar içinde bile daha kolay hareket edebilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"Who needs tools?  You can apply enough raw force or torque with your bare hands to substitute for many simple tools.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Araçlara kim ihtiyaç duyar? Basit araçların yerini almak için çıplak ellerinizle yeterince ham güç veya tork uygulayabilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Heightened Reflexes (C)"
+msgstr "[Ψ]Artırılmış Refleksler (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can improve your sensory acuity and the speed at which your brain processes sensory inputs.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Duyusal algınızı ve beyninizin duyusal girdileri işleme hızını artırabilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>başarısız olabilir</color> eğer <color_yellow>odaklanma kesilirse</color>."
 
 #: data/mods/MindOverMatter/powers/clairsentience.data.lua
 msgid "[Ψ]Clairvoyance"
@@ -13260,20 +14842,178 @@ msgid "You close your eyes and concentrate, and you can see the landscape spread
 msgstr "Gözlerini kapatıp konsantre oluyorsun ve manzaranın, sanki kanat çırpan bir kuşmuşsun gibi yayıldığını görebiliyorsun."
 
 #: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Combat Sense (C)"
+msgstr "[Ψ]Savaş Duyusu (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"By gazing just a few moments into the future, you can be wherever your enemies are not attacking.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Geleceğe sadece birkaç dakika bakarak, düşmanlarınızın saldırmadığı her yerde olabilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Clarity (C)"
+msgstr "[Ψ]Açıklık (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"Thanks to your powers, nothing can stop you from seeing the world as it is.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Güçlerin sayesinde, dünyayı olduğu gibi görmeni engelleyecek hiçbir şey yok.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülmektedir</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Astral Projection"
+msgstr "[Ψ]Astral Projeksiyon"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "After a short period of concentration and meditation, cast your spirit forth from your body, wandering the world disembodied.  You will move at the speed of thought but cannot use further powers or interact with the world while your spirit is wandering.  Follow your silver cord to return back to your body."
+msgstr "Kısa bir konsantrasyon ve meditasyon döneminin ardından, ruhunuzu bedeninizden çıkarın ve bedensiz olarak dünyayı dolaşın. Düşünce hızıyla hareket edeceksiniz ancak ruhunuz dolaşırken daha fazla güç kullanamaz veya dünya ile etkileşime geçemezsiniz. Bedeninize geri dönmek için gümüş ipinizi takip edin."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Follow the Silver Cord"
+msgstr "[Ψ]Gümüş Kordonu Takip Et"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Prescient Tactician (C)"
+msgstr "[Ψ]Öngörücü Taktisyen (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"Gazing into the near future, you can call out warnings to your followers so they can avoid attacks before they occur.  This will greatly increase their defensive capability, though it will be harder for you to defend yourself.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"Yakın geleceğe bakarak, takipçilerinize saldırılardan önce kaçınmaları için uyarılar verebilirsiniz. Bu, onların savunma yeteneklerini büyük ölçüde artıracaktır, ancak sizin kendinizi savunmanız daha zor olacaktır.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülmektedir</color> ve <color_red>başarısız olabilir</color> eğer <color_yellow>odaklanma kesilirse</color>. Bu, <color_yellow>alışılmıştan daha fazla odaklanma</color> gerektirir."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
 msgid "Extend your senses to a supernal degree, perceiving everything within the nearby area.  Every creature, every object, every blade of grass, everything.  <color_red>EVERYTHING</color>."
 msgstr "Duyularınızı yüce bir dereceye kadar genişletin, yakın çevredeki her şeyi algılayın. Her yaratık, her nesne, her bir çimen, her şey. <color_red>HER ŞEY</color>."
 
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "[Ψ]Static Touch"
-msgstr "[Ψ]Statik Dokunuş"
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"With your enhanced senses, you can increase the effective range and accuracy of your ranged attacks.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Gelişmiş duyularınızla, menzil ve atışlarınızın doğruluğunu artırabilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
 
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "Unleash a shock when touching a target, doing a small amount of damage and dazing them."
-msgstr "Bir hedefe dokunduğunda bir şok açığa çıkararak az miktarda hasar verir ve onları sersemletir."
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Psychometry"
+msgstr "[Ψ]Psikometri"
 
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "Your hands crackle with sparks!"
-msgstr "Ellerin kıvılcımlar saçıyor!"
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "You can examine an item and use your enhanced senses to determine its properties that may not be obvious to the eye."
+msgstr "Bir eşyayı inceleyebilir ve gözle belirgin olmayan özelliklerini belirlemek için geliştirilmiş duyularınızı kullanabilirsiniz."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Sense Hostility (C)"
+msgstr "[Ψ]Duygu Düşmanlığı (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"You can sense the presence of the things that wish to do you harm.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Sana zarar vermek isteyen şeylerin varlığını hissedebilirsin.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Heightened Senses (C)"
+msgstr "[Ψ]Yükseltilmiş Duyular (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"All of your senses are heightened, allowing you to see further and hear better, and at higher levels even see in murky water or use minor vibrations and small sounds to determine moving creatures nearby.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Tüm duyularınız keskinleşir, böylece daha uzağı görebilir ve daha iyi duyabilirsiniz, daha yüksek seviyelerde ise bulanık suda bile görebilir veya yakınlardaki hareket eden yaratıkları belirlemek için küçük titreşimler ve sesler kullanabilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesintiye uğrarsa</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Speed Reader (C)"
+msgstr "[Ψ]Hızlı Okuyucu (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Night Eyes (C)"
+msgstr "[Ψ]Gece Gözleri (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"You are able to sense your surroundings in areas of low light, and you can even \"see\" in pitch darkness.  Strictly speaking, this is not vision, and you cannot discern fine details or read.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Düşük ışıkta çevrenizi hissedebilir ve tamamen karanlıkta bile \"görebilirsiniz\". Teknik olarak bu bir görüş değildir ve ince detayları ayırt edemez veya okuyamazsınız.\n"
+"\n"
+"Bu güç <color_yellow>konsantrasyonla sürdürülür</color> ve <color_red>konsantrasyon kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Discern Weakness"
+msgstr "[Ψ]Zayıflığı Belirle"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "Your powers let you pinpoint exactly where your enemies are weak."
+msgstr "Güçleriniz, düşmanlarınızın nerede zayıf olduğunu tam olarak belirlemenizi sağlıyor."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "The vulnerabilities of your enemy are revealed."
+msgstr "Düşmanınızın zayıflıkları açığa çıktı."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Aura Sight (C)"
+msgstr "[Ψ]Aura Görüşü (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"You can see people's emotions and physical state as a hazy swirl of color around their body.  This makes it much easier to get them to do what you want.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"İnsanların duygularını ve fiziksel durumlarını bedenlerinin etrafında bulanık bir renk girdabı olarak görebilirsiniz. Bu, onların istediklerinizi yapmalarını sağlamak için çok daha kolay hale getirir.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>. <color_red>Savaşmakla iptal edilir</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Radiation Sense"
+msgstr "[Ψ]Radyasyon Duyusu"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "You can open your tenses to the tell-tale glow of radiation."
+msgstr "Radyasyonun belirgin parıltısına açabilirsiniz."
+
+#: data/mods/MindOverMatter/powers/classless.data.lua
+msgid "[Ψ]Stop Concentrating (Individual)"
+msgstr "[Ψ]Konsantrasyonu Durdur (Bireysel)"
+
+#: data/mods/MindOverMatter/powers/classless.data.lua
+msgid ""
+"End your concentration on a specific power.\n"
+"\n"
+"Channeling this power <color_green>always succeeds</color>."
+msgstr ""
+"Belirli bir güce olan konsantrasyonunu sona erdir.\n"
+"\n"
+"Bu gücü yönlendirmek <color_green>her zaman başarılı olur</color>."
+
+#: data/mods/MindOverMatter/powers/classless.data.lua
+msgid "You stop concentrating on one of your powers."
+msgstr "Bir güçlerinden birine odaklanmayı bırakıyorsun."
 
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "[Ψ]Electrocutioner"
@@ -13288,18 +15028,6 @@ msgid "You unleash a bolt of lightning."
 msgstr "Bir yıldırım çarpması serbest bırakıyorsun."
 
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "[Ψ]Re-energize"
-msgstr "[Ψ]Yeniden enerji ver"
-
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "Turn your own energy into power for a vehicle or appliance.  You need merely touch the vehicle or any part of the power grid to recharge the batteries."
-msgstr "Kendi enerjinizi bir araç veya cihaz için güce dönüştürün. Bataryaları şarj etmek için araca veya enerji şebekesinin herhangi bir parçasına dokunmanız yeterlidir."
-
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "Power flows into your target."
-msgstr "Güç hedefinize akıyor."
-
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "[Ψ]Short Circuit"
 msgstr "[Ψ]Kısa Devre"
 
@@ -13310,6 +15038,60 @@ msgstr "Bir robota veya sibernauta büyük bir güç dalgalanması yarat, onu de
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "You channel a surge of power into your target!"
 msgstr "Hedefinize bir güç dalgası gönderiyorsunuz!"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Analgesic Block"
+msgstr "[Ψ]Ağrı Kesici Blok"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"By clamping down on all pain signals you can completely eliminate your ability to feel pain briefly.  This does not eliminate the source of pain, and when the power ends all of the original pain and more will return.\n"
+"\n"
+"Analgesic Block is <color_red>incompatible</color> with Neuro-Acceleration."
+msgstr ""
+"Tüm ağrı sinyallerini bastırarak, ağrı hissetme yeteneğinizi kısa bir süreliğine tamamen ortadan kaldırabilirsiniz. Bu, ağrının kaynağını ortadan kaldırmaz ve güç sona erdiğinde, tüm orijinal ağrı ve daha fazlası geri dönecektir.\n"
+"\n"
+"Ağrı Kesici Blok, <color_red>uyumsuzdur</color> Neuro-Hızlandırma ile."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "The pain just… disappears."
+msgstr "Ağrı sadece... kayboluyor."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Neuro-acceleration"
+msgstr "[Ψ]Nöro-hızlandırma"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"You can improve the efficiency of your or an ally's nervous system, allowing for much faster response times.  This also increases the target's ability to retain information.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  Neuro-acceleration is <color_red>incompatible</color> with Analgesic Block.  When used on <color_green>allies</color>, the power has <color_yellow>one-half the normal duration</color>."
+msgstr ""
+"Kendi veya bir müttefikin sinir sisteminin verimliliğini artırabilir, bu da çok daha hızlı tepki süreleri sağlar. Bu aynı zamanda hedefin bilgi tutma yeteneğini artırır.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>.  Nöro-hızlandırma <color_red>Analjezik Blok ile uyumsuzdur</color>.  <color_green>Müttefikler</color> üzerinde kullanıldığında, gücün <color_yellow>normal süresinin yarısı kadar</color> süresi vardır."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "Use your powers to remotely interface with a robot's internal circuitry, allowing you to hack it if you have the skill."
+msgstr "Güçlerinizi kullanarak bir robotun iç devreleriyle uzaktan etkileşim kurun, eğer yeteneğiniz varsa onu hacklemenizi sağlar."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Galvanic Aura (C)"
+msgstr "[Ψ]Galvanik Aura (C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"Charge the air around you with power, unleashing blasts at anyone nearby.  This power does not discriminate between friend and foe.  It will also protect you from electricity while active.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>"
+msgstr ""
+"Etrafınızdaki havayı güçle doldurun, yakındaki herkese patlamalar gönderin. Bu güç, dost ve düşman arasında ayrım yapmaz. Aktifken sizi elektriğe karşı da koruyacaktır.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "The air around you hums with power."
+msgstr "Etrafınızdaki hava güçle vızıldıyor."
 
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "[Ψ]Ion Blast"
@@ -13334,6 +15116,66 @@ msgstr "Bir cesedin sinir sistemini manipüle ederek onun kalkmasını ve seni k
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "You charge a nearby corpse with lightning."
 msgstr "Yakındaki bir cesedi yıldırımla şarj ediyorsun."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Electrical Discharge (C)"
+msgstr "[Ψ]Elektrik Deşarjı (C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"Build up a charge in your body, zapping anyone who attempts to attack you.  It will also protect you from EMP attacks.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Vücudunuzda bir yük oluşturun, size saldırmaya çalışan herkesi çarparak etkisiz hale getirin. Ayrıca EMP saldırılarından da sizi koruyacaktır.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Voltaic Strikes (C)"
+msgstr "[Ψ]Voltaik Darbeler (C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"Unleash electrical blasts on those you strike in melee.  It also provides protection against electrical damage.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Yakın dövüşte vurduğunuz düşmanlara elektrik patlamaları salın. Ayrıca elektrik hasarına karşı koruma sağlar.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"Generate power for battery-powered devices on your person.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Üzerinizdeki pille çalışan cihazlar için enerji üretin.\n"
+"\n"
+"Bu enerji <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Neural Spasms"
+msgstr "[Ψ]Nöro Spazmlar"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "Cause an electrical burst in the target's nervous system (or the remains of it), incapacitating them briefly.  It will only work on targets that have, or had, a nervous system."
+msgstr "Hedefin sinir sisteminde (veya onun kalıntılarında) bir elektrik patlaması meydana getirerek onları kısa bir süreliğine etkisiz hale getirir. Bu, yalnızca bir sinir sistemine sahip olan veya daha önce sahip olmuş hedeflerde işe yarayacaktır."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Pain Suppression (C)"
+msgstr "[Ψ]Ağrı Bastırma (C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"With your control over electricity, reduce the strength of the pain signals in your own body.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Elektrik üzerindeki kontrolünüzle, kendi bedeninizdeki ağrı sinyallerinin gücünü azaltın.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
 
 #: data/mods/MindOverMatter/powers/learning_eocs/biokinesis.lua
 msgid "Use of your powers has led to an insight.  You could use your powers to make your skin selectively permeable to oxygen, allowing you to breathe underwater, if you can figure out the proper technique."
@@ -13909,6 +15751,20 @@ msgid "You fire a searing beam of light!"
 msgstr "Kavurucu bir ışık huzmesi ateşliyorsun!"
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Trick of the Light (C)"
+msgstr "[Ψ]Işık Hilesi (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Manipulate the light around your body, creating shifting illusions, blurring your outline and position, and becoming harder to hit.  An enemy successfully hitting you will pinpoint your location and <color_red>disrupt the power</color>.\n"
+"\n"
+"his power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Vücudunuzun etrafındaki ışığı manipüle ederek, değişen illüzyonlar yaratın, siluetinizi ve konumunuzu bulanıklaştırın ve vurulması daha zor hale gelin. Bir düşmanın sizi başarıyla vurması, konumunuzu belirleyecek ve <color_red>gücü bozacaktır</color>.\n"
+"\n"
+"bu güç <color_yellow>odaklanma ile sürdürülmektedir</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Refracted Arms"
 msgstr "[Ψ]Kırılmış Kollar"
 
@@ -13919,6 +15775,34 @@ msgstr "Düşmanlarınızı kandırmak için ekstra kollar ve kullanılmış eş
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "Light around your arms shimmers and refracts, creating the illusion of multiple arms."
 msgstr "Kollarınızın etrafındaki ışık parıldıyor ve kırılıyor, çoklu kolların yanılsamasını yaratıyor."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Chameleoflage (C)"
+msgstr "[Ψ]Kamuflaj (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"By blending the light reflecting from you with the light reflecting from nearby surfaces, you can make yourself much harder to spot from a distance.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Sizden yansıyan ışığı, yakın yüzeylerden yansıyan ışıkla birleştirerek, uzaktan daha zor fark edilir hale gelebilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Lucent Barrier (C)"
+msgstr "[Ψ]Parlak Engelleyici (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Create a barrier of light around yourself to protect against radiation and light damage.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Kendinizi radyasyon ve ışık hasarına karşı korumak için etrafınızda bir ışık bariyeri oluşturun.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "Create a concentration of photons and EM radiation and then allow them to burst outward, creating a bright flash of light accompanied by a loud sound, producing a flashbang effect."
@@ -13937,6 +15821,20 @@ msgid "Identical copies of you suddenly appear!"
 msgstr "Aniden senin özdeş kopyaların ortaya çıkıyor!"
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Mirror-Mask (C)"
+msgstr "[Ψ]Ayna-Maskesi (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Hide your true form behind unassuming illusions, preventing baseline humans from reacting poorly to your presence if you are mutated or a cyborg.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"Gerçek formunu aldatıcı illüzyonların arkasında sakla, eğer mutant veya sibernetik isen, sıradan insanların varlığına kötü tepki vermesini engelle.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>. Bu <color_red>mücadeleye girmekle iptal edilir</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Sensor Jamming"
 msgstr "[Ψ]Sensör Karıştırma"
 
@@ -13947,6 +15845,28 @@ msgstr "Yerel bir elektromanyetik radyasyon patlaması serbest bırakın, alanda
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "You unleash an electromagnetic wave!"
 msgstr "Elektromanyetik bir dalga salıyorsun!"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Radio Transception (C)"
+msgstr "[Ψ]Radyo Transception (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Attune your senses to radio waves, allowing you to listen to transmissions and send them yourself.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"Radyo dalgalarına duyularınızı ayarlayın, böylece iletileri dinleyebilir ve kendiniz de gönderebilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>.  <color_red>Savaşmakla iptal edilir</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Gamma Sterilization"
+msgstr "[Ψ]Gamma Sterilizasyonu"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "Use a focused emission of high-power radiation to eliminating microorganisms in food and allowing it to last much longer before rotting.  This power is <color_red>extremely taxing</color>."
+msgstr "Yiyeceklerde mikroorganizmaları ortadan kaldırmak ve bozulmadan önce çok daha uzun süre dayanmasını sağlamak için yüksek güçlü radyasyonun odaklanmış bir yayılımını kullanın. Bu güç <color_red>son derece yorucu</color>."
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Star Flash"
@@ -13961,6 +15881,20 @@ msgid "You fire a searing wave of light!"
 msgstr "Ateşli bir ışık dalgası gönderiyorsun!"
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Veil of Light (C)"
+msgstr "[Ψ]Işık Perdesi (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Refract light around yourself to become invisible.  Moving too quickly has a chance to disrupt the effect, and attacking in melee will invariably do so.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Işıkları etrafında kırarak görünmez ol. Çok hızlı hareket etmek etkisini bozma ihtimali taşır ve yakın dövüşte saldırmak bunu kesinlikle yapar.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Luminous Disintegration"
 msgstr "[Ψ]Işıltılı Parçalanma"
 
@@ -13971,6 +15905,56 @@ msgstr "Büyük bir miktarda ışığı tek bir hedefe yoğunlaştırarak onun p
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "You focus a pointpoint burst of light on your target!"
 msgstr "Hedefinize bir nokta patlaması ışığı odaklıyorsunuz!"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Blinding Radiance (C)"
+msgstr "[Ψ]Kör Edici Işık (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"You can emit so much light that anyone trying to attack you risks being blinded.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"O kadar çok ışık yayabilirsiniz ki, size saldırmaya çalışan herkes kör olma riski taşır.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Phantom Legion (C)"
+msgstr "[Ψ]Hayalet Lejyonu (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Create a myriad of illusions around yourself to mislead and confuse your enemies.  The illusions will explode into blinding flashes if damaged.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual.  Concentration will <color_green>automatically end</color> if all illusions are destroyed."
+msgstr ""
+"Kendinizin etrafında düşmanlarınızı yanıltmak ve kafalarını karıştırmak için sayısız illüzyon yaratın. İllüzyonlar hasar aldığında kör edici patlamalarla yok olacak.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>. Normalden <color_yellow>daha fazla odaklanma</color> gerektirir. Tüm illüzyonlar yok edilirse, odaklanma <color_green>otomatik olarak sona erecektir</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Illuminate"
+msgstr "[Ψ]Aydınlat"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Candle's Glow (C)"
+msgstr "[Ψ]Mum'un Işığı (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Create a simple patch of light nearby, sufficient to read or perform simple tasks with.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"Yakınlarda, okumak veya basit görevler yapmak için yeterli basit bir ışık yaması oluşturun.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>. <color_red>Savaşmakla iptal edilir</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "Sudden light bursts forth!"
+msgstr "Ani bir ışık patlaması meydana geliyor!"
 
 #: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
 msgid "[Ψ]Fountain of Flames"
@@ -14017,6 +16001,70 @@ msgid "You hurl a spray of flames."
 msgstr "Alevlerden bir sprey fırlatıyorsun."
 
 #: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Cloak of Warmth (C)"
+msgstr "[Ψ]Sıcaklık Pelerini (C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Control the temperature of the nearby air, warming you and protecting you against flames.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Yakındaki havanın sıcaklığını kontrol edin, sizi ısıtarak alevlerden korur.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Incandescent Lance (C)"
+msgstr "[Ψ]Parlak Mızrak (C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Concentrate heat into a thin, searing beam capable of cutting through solid metal or welding it together.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"Isıyı ince, yakıcı bir ışın haline yoğunlaştırarak katı metali kesebilen veya birleştirebilen bir güç.\n"
+"\n"
+"Bu güç <color_yellow>yoğunlaşma ile sürdürülür</color> ve <color_red>yoğunlaşma kesintiye uğrarsa</color> <color_yellow>başarısız olabilir</color>. <color_red>Savaşmaya girildiğinde iptal edilir</color>."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Thermogenesis"
+msgstr "[Ψ]Termojenezis"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "Heat the air nearby and maintain it, taking off the chill or turning winter to warm summer."
+msgstr "Yakındaki havayı ısıtın ve bunu sürdürün, soğukluğu giderin veya kışı sıcak bir yaza çevirin."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Blazing Aura (C)"
+msgstr "[Ψ]Alevlenen Aura (C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Surround yourself with a cloud of flames, damaging anyone in melee combat with you.  The flames also produce light.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Kendinizi alevler bulutuyla sarın, sizinle yakın dövüşte olan herkese zarar verin. Alevler ayrıca ışık da üretir.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Flameshield (C)"
+msgstr "[Ψ]Ateş Kalkanı (C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Your power over fire is such that you can now step directly into raging flames and walk through them unharmed, feeling no more than a pleasant warmth.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Ateş üzerindeki gücün öyle ki, artık öfkeli alevlerin içine doğrudan adım atabilir ve zarar görmeden içlerinden geçebilirsin, sadece hoş bir sıcaklık hissederek.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülmektedir</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
 msgid "[Ψ]Conflagration"
 msgstr "[Ψ]Alevlenme"
 
@@ -14027,10 +16075,6 @@ msgstr "Birden fazla hedefi peşinden sürükleyen genişleyen bir ateş topu ol
 #: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
 msgid "You call forth a raging inferno!"
 msgstr "Öfkeli bir ateşi çağırıyorsun!"
-
-#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
-msgid "the roar of flames!"
-msgstr "alevlerin kükremesi!"
 
 #: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
 msgid "[Ψ]Hellfire"
@@ -14056,6 +16100,32 @@ msgstr "Tüm gücünü tek bir beyaz sıcak noktaya yoğunlaştır, hedefini bir
 msgid "You focus all of your power onto a single point!"
 msgstr "Tüm gücünü tek bir noktaya odaklıyorsun!"
 
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Cauterize"
+msgstr "[Ψ]Koterizasyon"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "Using an extremely focused application of pyrokinesis, sear a wound shut to stop the bleeding.  This is liable to be painful and is almost certainly likely to just cause more damage if you don't have any medical knowledge.  If the bleeding is too strong, cauterization will be ineffective, and there is a <color_red>chance of infection</color> whether you are successful or not."
+msgstr "Son derece odaklanmış bir pyrokinesis uygulaması kullanarak, kanamayı durdurmak için bir yarayı kapatın. Bu acı verici olabilir ve tıbbi bilginiz yoksa muhtemelen daha fazla hasara yol açacaktır. Kanama çok güçlü ise, cauterizasyon etkisiz olacaktır ve başarılı olsanız da olmasanız da bir <color_red>enfeksiyon riski</color> vardır."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Call up flames over your outstretched hand.  You can use them to heat up food, boil water, start fires, or anything else fire can accomplish.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"Açıkta uzatılmış elinizin üzerinde alevleri çağırın.  Onları yiyecekleri ısıtmak, su kaynatmak, ateş yakmak veya ateşin başarabileceği başka her şey için kullanabilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>.  <color_red>Savaşmakla iptal edilir</color>."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Intensify Flames"
+msgstr "[Ψ]Ateşleri Yoğunlaştır"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "Manipulate an existing fire, increasing its heat.  This can turn small flames into raging conflagrations or spread fire through the area.  If used on a target that is on fire, the increased flames will cause additional damage."
+msgstr "Mevcut bir ateşi manipüle ederek ısısını artır. Bu, küçük alevleri öfkeli yangınlara dönüştürebilir veya ateşi bölgeye yayabilir. Eğer yanmakta olan bir hedefe uygulanırsa, artan alevler ek hasara neden olacaktır."
+
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "[Ψ]Noisemaker"
 msgstr "[Ψ]Gürültücü"
@@ -14067,10 +16137,6 @@ msgstr "Odaklanmış bir telekinezi patlaması kullanarak, iki nesneyi bir araya
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "You lash out at the ground with your powers."
 msgstr "Güçlerinizle yere saldırıyorsunuz."
-
-#: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "a loud thump"
-msgstr "yüksek bir gürültü"
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "[Ψ]Knockdown"
@@ -14097,20 +16163,46 @@ msgid "You feel lighter."
 msgstr "Daha hafif hissediyorsun."
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "[Ψ]Mindhammer"
-msgstr "[Ψ]Zihin Çekiç"
+msgid "[Ψ]Water Walking (C)"
+msgstr "[Ψ]Su Yürüyüşü (C)"
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "Smash a single target or small area with a fist of telekinetic force."
-msgstr "Tek bir hedefi veya küçük bir alanı telekinetik güçle yumrukla parçala."
+msgid ""
+"Lift yourself enough to counteract your mass, allowing the surface tension of liquids to support you, enabling you to walk on water.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"Kütleni dengelemek için kendini yeterince kaldır, sıvıların yüzey geriliminin seni desteklemesine izin ver, böylece su üzerinde yürüyebilirsin.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>.  Normalden <color_yellow>daha fazla odaklanma</color> gerektirir."
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "You smash your target with a fist of force."
-msgstr "Hedefini bir güç yumruğuyla parçalıyorsun."
+msgid "[Ψ]Lifting Field (C)"
+msgstr "[Ψ]Kaldırma Alanı (C)"
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "a heavy thud!"
-msgstr "ağır bir gürültü!"
+msgid ""
+"Hover a single object next to you, freeing your hands for other tasks and making it easy to access.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Yanınızda tek bir nesneyi havada tutarak, ellerinizi diğer görevler için serbest bırakır ve erişimi kolaylaştırır.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Enhance Strength (C)"
+msgstr "[Ψ]Gücü Artır (C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid ""
+"Focus your powers to allow you to move much heavier objects and smash through walls.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"Güçlerinizi, çok daha ağır nesneleri hareket ettirmenizi ve duvarları aşmanızı sağlamak için odaklayın.\n"
+"\n"
+"Bu güç <color_yellow>konsantrasyonla sürdürülür</color> ve <color_red>konsantrasyon kesilirse</color> <color_yellow>başarısız olabilir</color>. <color_red>Savaşmakla iptal edilir</color>."
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "[Ψ]Wrecking Ball"
@@ -14123,6 +16215,42 @@ msgstr "Hedef konumdaki araziyi ve içinde yakalanan her şeyi parçalayan bir t
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "You indiscriminately blast your targets!"
 msgstr "Hedeflerinizi ayırt etmeden vuruyorsunuz!"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Lift Vehicle (C)"
+msgstr "[Ψ]Asansör Aracı (C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Inertial Barrier (C)"
+msgstr "[Ψ]İnerte Bariyer (C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid ""
+"Create a telekinetic barrier around yourself to protect you from damage.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Kendinizi hasardan korumak için etrafınıza telekinetik bir bariyer oluşturun.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Levitation (C)"
+msgstr "[Ψ]Havada Süzülme (C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid ""
+"Use your telekinesis and lift yourself up, defying gravity.  While not true flight, you can cross open air and descend safely.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"Telekinezinizi kullanın ve kendinizi yukarı kaldırarak yer çekimine meydan okuyun. Gerçek bir uçuş olmasa da, açık havayı geçebilir ve güvenle inebilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>. <color_red>Savaşmaya girmekle iptal edilir</color>. Normalden <color_yellow>daha fazla odaklanma</color> gerektirir."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "Telekinesis on a grand scale, this power allows you to move truly enormous amounts of weight, hurling a human-sized target at lethal speeds or picking up and throwing something monstrously large.  The amount of weight you can move is dependent on the power level."
+msgstr "Büyük ölçekli telekinezi, bu güç size gerçekten devasa miktarlarda ağırlık hareket ettirme imkanı tanır, insan boyutundaki bir hedefi ölümcül hızlarda fırlatabilir veya devasa bir şeyi alıp atabilirsiniz. Hareket ettirebileceğiniz ağırlık miktarı güç seviyesine bağlıdır."
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "Create a shield impenetrable to physical damage around yourself.  It will <color_yellow>only last a few moments</color>.  You will be <color_red>unable to move</color> while the power is in effect."
@@ -14144,30 +16272,13 @@ msgstr "Yakındaki toprağı güçlerinle ele geçir ve *sars* onu, binaları de
 msgid "The earth shakes!"
 msgstr "Toprak sarsılıyor!"
 
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-msgid "[Ψ]Synaptic Overload"
-msgstr "[Ψ]Siyaptik Aşırı Yük"
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "Pickup items at a distance or push them away from you."
+msgstr "Eşyaları uzaktan alın veya onları kendinizden uzaklaştırın."
 
 #: data/mods/MindOverMatter/powers/telepathy.data.lua
 msgid "Short-circuit and overwhelm a target's brain, causing extreme damage or death."
 msgstr "Bir hedefin beynini kısa devre yaparak aşırı hasar veya ölüme neden olacak şekilde bunaltın."
-
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-msgid "You assault the mind of your target!"
-msgstr "Hedefinin zihnine saldırıyorsun!"
-
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-msgid "[Ψ]Sensory Deprivation"
-msgstr "[Ψ]Duyusal Yoksunluk"
-
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-#: data/mods/XedraWood/magic/monster_magic/mi-go.data.lua
-msgid "Disconnect a target's brain from its senses, leaving it blinded and confused."
-msgstr "Bir hedefin beynini duyularından ayırarak onu kör ve kafası karışmış halde bırakır."
-
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-msgid "You lock your target's mind away!"
-msgstr "Hedefinin zihnini kilitledin!"
 
 #: data/mods/MindOverMatter/powers/telepathy.data.lua
 msgid "[Ψ]Obscurity"
@@ -14219,6 +16330,70 @@ msgstr "Hedefin zihnini ele geçir, onları senin isteklerini yerine getirmeye z
 msgid "You take control of your target's mind!"
 msgstr "Hedefinin zihnini kontrol altına alıyorsun!"
 
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Primal Terror"
+msgstr "[Ψ]Primal Korku"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "Use a target's own inner fears against them, paralyzing them with overwhelming terror.  The effect will not last long, but is completely immobilizing while it does, and it leaves a lingering horror behind in the target."
+msgstr "Bir hedefin kendi iç korkularını aleyhine kullanarak, onları ezici bir dehşetle felç et. Etki uzun sürmeyecek, ancak sürdüğü süre boyunca tamamen hareketsiz bırakır ve hedefte kalıcı bir korku bırakır."
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "You unleash your target's fears."
+msgstr "Hedefinizin korkularını serbest bırakıyorsunuz."
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Network Effect"
+msgstr "[Ψ]Ağ Etkisi"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "Forge an unconscious telepathic network between you and nearby allies, allowing you all to send and receive information about nearby dangers and react more quickly in combat.  The network requires at least one ally nearby to be effective."
+msgstr "Seninle yakınındaki müttefikler arasında bilinçsiz bir telepatik ağ oluştur, böylece hepiniz yakın tehlikeler hakkında bilgi gönderip alabilir ve savaşta daha hızlı tepki verebilirsiniz. Ağın etkili olması için en az bir müttefik yakınında olmalıdır."
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Beastmaster"
+msgstr "[Ψ]Canavarmaster"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "Take control of an animal's mind, forcing it to obey you.  This power will not work on insects, spiders, or similar beings."
+msgstr "Bir hayvanın zihnini kontrol altına al, onu sana itaat etmeye zorla. Bu güç böcekler, örümcekler veya benzeri varlıklar üzerinde çalışmayacaktır."
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Concentration Trance (C)"
+msgstr "[Ψ]Konsantrasyon Transı (C)"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid ""
+"You can protect your mind from the dangers of the post-Cataclysmic world.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Zihninizi Kıyamet sonrası dünyanın tehlikelerinden koruyabilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Mesmerize"
+msgstr "[Ψ]Büyüle"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "Hypnotize a target, causing them to stand in a trance or wander around in a small area.  Any damage taken will snap the target out of their trance.  Some targets are more resistant to mesmerism than others."
+msgstr "Bir hedefi hipnotize et, onu transa sokarak ya da küçük bir alanda dolaşmasını sağla. Alınan herhangi bir hasar, hedefin transından çıkmasına neden olur. Bazı hedefler, diğerlerine göre hipnoza daha dirençlidir."
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Mood Stabilization (C)"
+msgstr "[Ψ]Mod Dengeleme (C)"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid ""
+"With the ability to edit others' thoughts comes the ability to edit your own, removing negative moods to a degree.  You have also learned to do this more subtly on others, calming their anger or assuaging their fears.\n"
+"\n"
+"When used on yourself, this power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Başka insanların düşüncelerini düzenleme yeteneği, kendi düşüncelerini düzenleme yeteneğini de beraberinde getirir ve olumsuz ruh hallerini bir dereceye kadar ortadan kaldırır. Ayrıca, bu yeteneği başkaları üzerinde daha ince bir şekilde kullanmayı öğrenmişsinizdir, onların öfkesini yatıştırarak veya korkularını hafifleterek.\n"
+"\n"
+"Kendinize uygulandığında, bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
 #: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "[Ψ]Stutterstep"
 msgstr "[Ψ]Dondurucu Adım"
@@ -14230,6 +16405,14 @@ msgstr "Hedef etrafındaki göreceli mesafeyi artırmak için alanı manipüle e
 #: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "You warp the space around your enemies!"
 msgstr "Düşmanlarınızın etrafındaki alanı büküyorsunuz!"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Phase"
+msgstr "[Ψ]Aşama"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "By stepping for a moment into the void between dimensions, you can bypass a wall or walk from the ground to the roof of a house."
+msgstr "Boyutlar arasındaki boşluğa bir anlık adım atarak, bir duvarı aşabilir veya yerden bir evin çatısına yürüyebilirsiniz."
 
 #: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "[Ψ]Transposition"
@@ -14244,6 +16427,72 @@ msgid "There is a moment of darkness and terrible cold, and you are somewhere el
 msgstr "Karanlık ve korkunç bir soğuk anı var, ve sen başka bir yerdesin, hedefin de öyle."
 
 #: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Apportation"
+msgstr "[Ψ]Taşınma"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Rather than teleporting yourself, you could teleport an item you're holding somewhere nearby without having to follow it to its destination.\n"
+"\n"
+"Items that are <color_yellow>too large</color> cannot be apported."
+msgstr ""
+"Kendinizi teleport etmek yerine, elinizde tuttuğunuz bir eşyayı yakındaki bir yere teleport edebilir ve onun varış noktasını takip etmek zorunda kalmazsınız.\n"
+"\n"
+"<color_yellow>Çok büyük</color> olan eşyalar taşınamaz."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Extended Stride (C)"
+msgstr "[Ψ]Genişletilmiş Adım (C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"By warping space to shorten distances, you can make each of your movements carry you much further.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Mesafeleri kısaltmak için uzayı bükerek, her hareketinizin sizi çok daha ileriye taşımasını sağlayabilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Your steps devour the distance."
+msgstr "Adımların mesafeyi yutar."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Displacement"
+msgstr "[Ψ]Yer Değiştirme"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "With a touch, you can send your target through the void to re-emerge somewhere nearby, further away from you.  Targets that are <color_yellow>too large</color> cannot be displaced."
+msgstr "Bir dokunuşla, hedefinizi boşluğa gönderip, sizi daha uzakta bir yerde yeniden ortaya çıkarmasını sağlayabilirsiniz. <color_yellow>Çok büyük</color> olan hedefler yerinden edilemez."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Reactive Displacement (C)"
+msgstr "[Ψ]Reaktif Yer Değiştirme (C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Maintain a field of unstable space around you, allowing you to effortlessly teleport enemies that strike you further away.  Unfortunately, their attacks will still hurt you as normal.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Etrafınızda dengesiz bir alanı koruyun, böylece size saldıran düşmanları zahmetsizce daha uzağa teleport edebilirsiniz. Ne yazık ki, saldırıları normal şekilde size zarar vermeye devam edecektir.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Spacial Vortex"
+msgstr "[Ψ]Uzamsal Vorteks"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Affect the fabric of space, changing relative distance around a point so that everything moving within finds themselves moving towards it."
+msgstr "Uzayın dokusunu etkileyin, bir nokta etrafındaki göreceli mesafeyi değiştirerek, içinde hareket eden her şeyin ona doğru hareket etmesini sağlayın."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "The air around your enemies shimmers as their forward motion carries them rapidly towards each other."
+msgstr "Düşmanlarınızın etrafındaki hava, ileri hareketleri onları hızla birbirlerine doğru taşırken parıldıyor."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "[Ψ]Farstep"
 msgstr "[Ψ]Uzak Adım"
 
@@ -14256,6 +16505,130 @@ msgstr ""
 "Boyutlar arasındaki boşlukta kayarak, yakınlardaki belirli bir yere hareket et.  \n"
 "\n"
 "Taşınan ekipmanının hacmi çok büyükse <color_red>güç başarısız olacaktır</color>."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Relocation"
+msgstr "[Ψ]Taşınma"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Transport items in your hands through the Nether to an attuned location."
+msgstr "Eşyaları ellerinizle Nether üzerinden ayarlanmış bir yere taşıyın."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Warped Strikes (C)"
+msgstr "[Ψ]Savaşan Vuruşlar (C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"By warping space as you attack, you can allow your melee attacks to reach much further than normal.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Saldırırken uzayı bükerek, yakın dövüş saldırılarınızın normalden çok daha uzağa ulaşmasını sağlayabilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Ephemeral Walk (C)"
+msgstr "[Ψ]Geçici Yürüyüş (C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "By moving slightly into the void between dimensions, you can exist in a state that allows effortless travel through obstacles."
+msgstr "Boyutlar arasındaki boşluğa hafifçe hareket ederek, engellerin üzerinden zahmetsizce seyahat etmeyi sağlayan bir durumda var olabilirsiniz."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Teleport the target through the nether to some other dimension.  They are technically not dead, but they are no longer your concern.  Oubliette will occasionally fail when used against very powerful enemies, or succeed but cause damage to the teleporter."
+msgstr "Hedefi cehennemden başka bir boyuta teleport et. Teknik olarak ölü değiller, ama artık senin sorunun değiller. Oubliette, çok güçlü düşmanlara karşı kullanıldığında ara sıra başarısız olabilir veya başarılı olsa bile teleport cihazına zarar verebilir."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Loci Establishment (C)"
+msgstr "[Ψ]Loci Kurulumu (C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Start concentrating on your current location, allowing you to return here at will with the [Ψ]Loci Technique power.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Mevcut konumunuza odaklanmaya başlayın, böylece [Ψ]Loci Tekniği gücüyle buraya istediğiniz zaman dönebilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülmektedir</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Loci Technique"
+msgstr "[Ψ]Loci Tekniği"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Transport yourself through the nether to your established loci location.  You must currently be concentrating on your [Ψ]Loci Establishment (C) for this to function."
+msgstr "Kendinizi nether üzerinden belirlediğiniz loci konumuna taşıyın. Bunun çalışması için şu anda [Ψ]Loci Establishment (C) üzerinde yoğunlaşmalısınız."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Gateway"
+msgstr "[Ψ]Geçit"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Transport yourself through the Nether to an attuned location.  You must attune yourself to the place you wish to travel to.\n"
+"\n"
+"The power <color_red>will fail</color> if the volume of your carried gear is too great."
+msgstr ""
+"Kendinizi Nether üzerinden uyumlu bir yere taşıyın. Seyahat etmek istediğiniz yere uyum sağlamalısınız.\n"
+"\n"
+"Taşıdığınız ekipmanın hacmi çok büyükse <color_red>güç başarısız olacaktır</color>."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Dilated Gateway"
+msgstr "[Ψ]Genişletilmiş Geçit"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Transport yourself and every adjacent creature to a chosen location.  You must have already attuned an area with [Ψ]Gateway."
+msgstr "Kendinizi ve bitişik her yaratığı seçilen bir konuma taşıyın. Öncelikle [Ψ]Gateway ile bir alanı uyumlu hale getirmiş olmalısınız."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Breach"
+msgstr "[Ψ]İhlal"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Open a brief passage to the Nether using yourself or an enemy as an anchor and allow one (or more) of its inhabitants to come through.  You have no control over what finds the doorway and no ability to command it when it arrives.\n"
+"\n"
+"Remember that some denizens of the Nether die instantly in sunlight."
+msgstr ""
+"Kendinizi veya bir düşmanı bir çapa olarak kullanarak Nether'a kısa bir geçit açın ve oradaki bir (veya daha fazla) sakinlerin geçmesine izin verin. Kapıyı bulan şey üzerinde hiçbir kontrolünüz yoktur ve geldiğinde onu komuta etme yeteneğiniz yoktur.\n"
+"\n"
+"Nether'ın bazı sakinlerinin güneş ışığında anında öldüğünü unutmayın."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Flickerflash Stance"
+msgstr "[Ψ]Flickerflash Duruşu"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Through constant contraction and expansion of nearby space, as well as near-constant micro-teleports less than decimeter in distance, you can increase the effective momentum behind your strikes, make your exact position nearly impossible to determine, and your blows nearly impossible to stop.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"Yakınlardaki alanın sürekli daralması ve genişlemesi ile birlikte, santimetreden daha kısa mesafelerdeki sürekli mikro-teleportlar sayesinde, saldırılarınızın arkasındaki etkili ivmeyi artırabilir, tam konumunuzu neredeyse imkansız hale getirebilir ve darbelerinizi neredeyse durdurulamaz hale getirebilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>.  Normalden <color_yellow>daha fazla odaklanma</color> gerektirir."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Reality Tear"
+msgstr "[Ψ]Gerçeklik Yırtığı"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Make your own contribution to the Cataclysm by opening a rift in reality, allowing all manners of netherium creatures access to Earth.  The rift is temporary…hopefully."
+msgstr "Kendi katkınızı Cataclysm'e yaparak gerçeklikte bir yarık açın, böylece her türlü netherium yaratığına Dünya'ya erişim izni verin. Yarık geçicidir... umarım."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Step briefly into the void between dimensions and emerge at a random nearby location.\n"
+"\n"
+"The power <color_red>will fail</color> if the volume of your carried gear is too great."
+msgstr ""
+"Boyutlar arasındaki boşluğa kısaca adım atın ve rastgele bir yakın konumda ortaya çıkın.\n"
+"\n"
+"Taşınan ekipmanınızın hacmi çok büyükse <color_red>güç başarısız olacaktır</color>."
 
 #: data/mods/MindOverMatter/powers/vitakinesis.data.lua
 msgid "[Ψ]Enervating Touch"
@@ -14282,6 +16655,52 @@ msgid "Your touch your target and they seem to perk up."
 msgstr "Dokunuşun hedefini etkiliyor ve sanki canlanıyorlar gibi görünüyor."
 
 #: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Detoxification"
+msgstr "[Ψ]Detoksifikasyon"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "When poisoned, you can isolate the poison and move it to your sweat glands where you will harmlessly sweat it out.  While doing so, your flesh will be toxic to any creatures that take a bite."
+msgstr "Zehirlenmişken, zehiri izole edebilir ve onu ter bezlerinize taşıyabilirsiniz; burada zararsız bir şekilde terleyerek dışarı atarsınız. Bunu yaparken, etiniz ısıran herhangi bir yaratık için toksik hale gelecektir."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Wakeful Rest"
+msgstr "[Ψ]Uyanık Dinlenme"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "In lieu of sleep, you can meditate.  As long as you maintain your meditations, you will rarely need to spend a night sleeping."
+msgstr "Uyku yerine meditasyon yapabilirsiniz. Meditasyonlarınızı sürdürdüğünüz sürece, nadiren bir gece uyumanız gerekecek."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You begin meditating."
+msgstr "Meditasyona başlıyorsun."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Immunostimulus (C)"
+msgstr "[Ψ]İmmunostimülan (C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"Kick your immune system into overdrive in order to overcome any illnesses you may be suffering from.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Bağışıklık sisteminizi hızlandırarak yaşadığınız hastalıkların üstesinden gelin.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile korunur</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Allay Infection"
+msgstr "[Ψ]Allay Enfeksiyonu"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "Before you could stop your bleeding with but a thought.  Now, you can treat infected wounds with your powers as well."
+msgstr "Kanamanızı sadece bir düşünceyle durdurmadan önce. Artık, enfekte yaraları da güçlerinizle tedavi edebilirsiniz."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You concentrate on the injuries, and the itching eases."
+msgstr "Yaralarınıza odaklanıyorsunuz ve kaşıntı azalıyor."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
 msgid "[Ψ]Lacerating Touch"
 msgstr "[Ψ]Yaralayıcı Dokunuş"
 
@@ -14294,6 +16713,14 @@ msgid "You touch your target and wounds open on their flesh."
 msgstr "Hedefinize dokunuyorsunuz ve etlerinde yaralar açılıyor."
 
 #: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Revitalizing Meditation"
+msgstr "[Ψ]Yenileyici Meditasyon"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "Enter a trance state and heal your injuries many times faster than they would heal naturally."
+msgstr "Bir trans haline girin ve yaralarınızı doğal olarak iyileşeceğinden çok daha hızlı iyileştirin."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
 msgid "[Ψ]Blood Purge"
 msgstr "[Ψ]Kan Arındırma"
 
@@ -14304,6 +16731,132 @@ msgstr "Zihninizi kan dolaşımınıza daldırın ve orada bulduğunuz safsızl�
 #: data/mods/MindOverMatter/powers/vitakinesis.data.lua
 msgid "Your power flows through your veins, cleansing your blood."
 msgstr "Gücünüz damarlarınızdan akıyor, kanınızı temizliyor."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Radiation Decontamination"
+msgstr "[Ψ]Radyasyon Temizliği"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "Use your powers to isolate and flush radiation from your body.  Depending on your level of contamination, this power may have serious side effects."
+msgstr "Güçlerinizi kullanarak radyasyonu vücudunuzdan izole edin ve temizleyin. Kontaminasyon seviyenize bağlı olarak, bu gücün ciddi yan etkileri olabilir."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You focus your powers on the corruption infusing your flesh."
+msgstr "Güçlerinizi etinizi saran bozulmaya odaklıyorsunuz."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Banish Illness"
+msgstr "[Ψ]Hastalığı Defet"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "Enter a deep meditative trance and purge your body of illness, even serious ones like cancer or multiple sclerosis.  It will not cure mutation.  Some illnesses are more difficult to successfully eradicate than others."
+msgstr "Derin bir meditasyon transına girin ve bedeninizi hastalıklardan, kanser veya multipl skleroz gibi ciddi hastalıklardan arındırın.  Mutasyonu tedavi etmez.  Bazı hastalıkları başarıyla ortadan kaldırmak diğerlerinden daha zordur."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You attempt to cure your afflictions."
+msgstr "Sıkıntılarınızı iyileştirmeye çalışıyorsunuz."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Anabolic Rejuvenation (C)"
+msgstr "[Ψ]Anabolik Yenileme (C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"You draw on your body's reserves to speed your healing a hundredfold.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"Vücudunuzun rezervlerinden yararlanarak iyileşmenizi yüz kat hızlandırıyorsunuz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>. Normalden <color_yellow>daha fazla odaklanma</color> gerektirir."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Ameliorate Extremity"
+msgstr "[Ψ]Uç Noktayı İyileştir"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You sink your mind the deepest within yourself you can possibly get and enter a meditative trance to rejuvenate lost limbs, one at a time.  Be sure to remove any prosthetics before doing this, it's hard to work around them."
+msgstr "Zihninizi en derinlere, ulaşabileceğiniz en derin noktaya daldırın ve kaybolmuş uzuvları birer birer yenilemek için meditasyon transına girin. Bunu yapmadan önce herhangi bir protezi çıkardığınızdan emin olun, etraflarında çalışmak zor."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You sink your mind deep within your body and enter a trance."
+msgstr "Zihnini bedeninin derinliklerine daldırır ve bir transa girersin."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Degenerating Touch"
+msgstr "[Ψ]Bozulma Teması"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "The ultimate expression of a vitakinetic's ability to reverse vital processes, this power induces massive cellular breakdown in the target, causing severe injury, weakness, and possible death."
+msgstr "Bir vitakinetik yeteneğinin hayati süreçleri tersine çevirme konusundaki nihai ifadesi olan bu güç, hedefte büyük hücresel parçalanmaya neden olarak ciddi yaralanma, zayıflık ve olası ölüme yol açar."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Accelerated Resuscitation (C)"
+msgstr "[Ψ]Hızlandırılmış Yeniden Canlandırma (C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"While this power is active, if you suffer potentially fatal damage, your vitakinesis will go into overdrive to keep you alive.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Bu güç aktifken, eğer potansiyel olarak ölümcül hasar alırsanız, vitakineziğiniz sizi hayatta tutmak için aşırı hızlanacaktır.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülmektedir</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Leukocyte Accumulation (C)"
+msgstr "[Ψ]Lökosit Birikimi (C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"By rerouting blood and stem cells from more lightly damaged areas, you can speed the healing of your most grievous wounds at the cost of lessened healing elsewhere.  You may also use this to control an asthma attack.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  Leucocyte Acculumation <color_red>cannot be active</color> with Healthy Glow"
+msgstr ""
+"Daha az hasar görmüş alanlardan kan ve kök hücreleri yönlendirerek, en ciddi yaralarınızın iyileşmesini hızlandırabilirsiniz, ancak bu diğer yerlerde iyileşmenin azalması pahasına olacaktır. Ayrıca bunu bir astım atağını kontrol etmek için de kullanabilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülmektedir</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>.  Beyaz Kan Hücresi Birikimi <color_red>aktif olamaz</color> Sağlıklı Parıltı ile"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Healthy Glow (C)"
+msgstr "[Ψ]Sağlıklı Parıltı (C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"Your powers can keep you in the bloom of health.  This can also stop or prevent an asthma attack.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  Healthy Glow <color_red>cannot be active</color> with Leucocyte Acculumation"
+msgstr ""
+"Güçleriniz sağlığınızın zirvesinde kalmanızı sağlayabilir. Bu, astım atağını da durdurabilir veya önleyebilir.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülmektedir</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>. Sağlıklı Parıltı <color_red>Leukosit Birikimi ile aktif olamaz</color>"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Coagulation (C)"
+msgstr "[Ψ]Koagülasyon (C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"By increasing the efficiency of your platelets and speeding their movement, you can slow your rate of bleeding and even prevent it before it starts.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"Trombositlerinizin verimliliğini artırarak ve hareketlerini hızlandırarak, kanama hızınızı yavaşlatabilir ve hatta başlamadan önce önleyebilirsiniz.\n"
+"\n"
+"Bu güç <color_yellow>odaklanma ile sürdürülür</color> ve <color_red>odaklanma kesilirse</color> <color_yellow>başarısız olabilir</color>."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Staunch Wound"
+msgstr "[Ψ]Sert Yaralı"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You concentrate on your injuries, and they close and the blood flow stops."
+msgstr "Yaralarınıza odaklanıyorsunuz ve kapanıyorlar, kan akışı duruyor."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You summon up the energy to close your wounds!"
+msgstr "Yaralarınızı kapatmak için enerjinizi topluyorsunuz!"
 
 #: data/mods/MindOverMatter/practice_recipes.lua
 msgid "meditation (beginner)"
@@ -14584,14 +17137,6 @@ msgid "naturalist"
 msgstr "doğa bilimci"
 
 #: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "It's taking you a lot of concentration to maintain your powers.  You're not sure you'll be able to do it for very long."
-msgstr "Güçlerinizi korumak için çok fazla konsantrasyona ihtiyacınız var. Bunu çok uzun süre yapabileceğinizden emin değilsiniz."
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "The pressure on your mind lightens.  It's easier to concentrate now."
-msgstr "Zihnindeki baskı hafifliyor. Şimdi odaklanmak daha kolay."
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
 msgid "The world now seems separated from you by a thin veil."
 msgstr "Dünya şimdi sizden ince bir perdeyle ayrılmış gibi görünüyor."
 
@@ -14612,30 +17157,8 @@ msgid "You let the vehicle settle gently to the ground."
 msgstr "Aracın yavaşça yere oturmasına izin veriyorsun."
 
 #: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "[Ψ]Stop Concentrating"
-msgstr "[Ψ]Konsantre Olmayı Durdur"
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
-msgid ""
-"End your concentration on all of your maintained powers.\n"
-"\n"
-"Channeling this power <color_green>always succeeds</color>."
-msgstr ""
-"Tüm sahip olduğun güçlere olan konsantrasyonunu sona erdir.\n"
-"\n"
-"Bu gücü yönlendirmek <color_green>her zaman başarılı olur</color>."
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
 msgid "You stop concentrating on your powers."
 msgstr "Güçlerine odaklanmayı bırakıyorsun."
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "As your head rings and your mind reels, you lose control of your powers!"
-msgstr "Başınız çınlarken ve zihniniz karışırken, güçlerinizin kontrolünü kaybediyorsunuz!"
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "You are almost too tired to think, and can't concentrate on maintaining your powers"
-msgstr "Düşünmek için neredeyse çok yorgunsunuz ve güçlerinizi korumaya konsantre olamıyorsunuz."
 
 #: data/mods/MindOverMatter/psychic_contemplation.lua
 msgid "You are too exhausted to contemplate anything."
@@ -17271,6 +19794,24 @@ msgstr "\"Sadece yetkili personel!\""
 #: data/mods/MindOverMatter/speech.lua
 msgid "\"Leave!\""
 msgstr "\"Git!\""
+
+#: data/mods/MindOverMatter/statistics.lua
+msgid "Metaphysics skill level 4 gained"
+msgid_plural "Metaphysics skill level 4 gained"
+msgstr[0] "Metafizik beceri seviyesi 4 kazanıldı"
+msgstr[1] "Metafizik beceri seviyesi 4 kazanıldı"
+
+#: data/mods/MindOverMatter/statistics.lua
+msgid "Metaphysics skill level 7 gained"
+msgid_plural "Metaphysics skill level 7 gained"
+msgstr[0] "Metafizik beceri seviyesi 7 kazanıldı"
+msgstr[1] "Metafizik beceri seviyesi 7 kazanıldı"
+
+#: data/mods/MindOverMatter/statistics.lua
+msgid "Metaphysics skill level 10 gained"
+msgid_plural "Metaphysics skill level 10 gained"
+msgstr[0] "Metafizik beceri seviyesi 10 kazanıldı"
+msgstr[1] "Metafizik beceri seviyesi 10 kazanıldı"
 
 #: data/mods/MindOverMatter/terrain_transforms.lua
 msgid "You spend some time memorizing your location."

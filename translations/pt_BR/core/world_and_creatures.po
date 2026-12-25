@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:39\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:25\n"
 "Last-Translator: None\n"
 "Language-Team: Portuguese, Brazilian\n"
 "Language: pt\n"
@@ -27,6 +27,7 @@ msgstr "Luzes douradas fracas inundam o mundo, e a realidade para."
 #: data/mods/Magiclysm/Spells/stormshaper.data.lua
 #: data/mods/Magiclysm/monster_attacks.data.lua
 #: data/mods/MindOverMatter/monsters/monsters_spells.data.lua
+#: data/mods/Xedra_Evolved/mutations/paraclesians/sylph_mutation_spells.data.lua
 #: data/mods/aftershock_exoplanet/spells/spells.data.lua
 msgid "a crackle"
 msgstr "um estalo"
@@ -97,6 +98,7 @@ msgstr "Esta parede se tessela enquanto você a observa."
 #: data/mods/Sky_Island/map_tiles.lua
 #: data/mods/Xedra_Evolved/mapgen/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "open air"
 msgstr "ar aberto"
 
@@ -1768,10 +1770,6 @@ msgstr "Uma tigela de metal erguida, em que se pode queimar coisas com seguranç
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A metal bucket with holes, in which you can safely start a fire.  It's too small to fit any fuel item larger than some splintered wood."
 msgstr "Um balde de metal com furos, dentro do qual você pode acender uma fogueira com segurança. É pequeno demais para caber qualquer combustível maior que lascas de madeira."
-
-#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
-msgid "hobo stove"
-msgstr "fogão de latinha"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A small improvised wood stove, made from a metal can.  It's too small to fit any fuel much larger than splintered wood."
@@ -3584,6 +3582,14 @@ msgstr "Um palete de madeira, contendo carga e com a cobertura rasgada. Você co
 msgid "An imposing kiln produced by the Exodii, used to produce their ceramic armor."
 msgstr "Um forno imponente produzido pelos Exodii, usado para produzir sua armadura de cerâmica."
 
+#: data/json/furniture_and_terrain/furniture-storage.data.lua
+msgid "map board"
+msgstr "quadro de mapa"
+
+#: data/json/furniture_and_terrain/furniture-storage.data.lua
+msgid "A secure metal board with a locked glass panel used to display a map."
+msgstr "Um quadro de metal seguro com um painel de vidro trancado usado para exibir um mapa."
+
 #: data/json/furniture_and_terrain/furniture-surfaces.data.lua
 msgid "counter"
 msgstr "balcão"
@@ -4867,14 +4873,6 @@ msgid "A wall of tangled roots blocks the path here, you'd have destroy it to ge
 msgstr "Uma parede de raízes emaranhadas bloqueia o caminho aqui; você teria que destruí-la para passar."
 
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
-#: data/json/furniture_and_terrain/terrain-fungal.data.lua
-#: data/mods/Magiclysm/furniture_and_terrain/furniture.data.lua
-#: data/mods/XedraWood/furniture_and_terrain/furniture_plants.data.lua
-#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture-plants.data.lua
-msgid "smash"
-msgstr "estrondo"
-
-#: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "composting midden"
 msgstr "monte de compostagem"
 
@@ -4925,6 +4923,14 @@ msgstr "Gerador grande e potente, pintado em camuflagem."
 #: data/json/furniture_and_terrain/furniture_generators.data.lua
 msgid "Big and powerful, yet portable generator."
 msgstr "Gerador grande e potente, mas ainda assim portátil."
+
+#: data/json/furniture_and_terrain/furniture_military.data.lua
+msgid "M224 mortar"
+msgstr "morteiro M224"
+
+#: data/json/furniture_and_terrain/furniture_military.data.lua
+msgid "Deployed and ready to be used 60 mm mortar.  You are lucky you don't need to scavenge actual firing tables, as they are clipped tightly to the mortar itself.  However you can use it only for indirect fire, with a substantial precision loss."
+msgstr "Morteiro de 60 mm posicionado e pronto para uso. Você tem sorte de não precisar procurar tabelas de tiro de verdade, pois elas estão firmemente presas ao próprio morteiro. No entanto, você só pode usá-lo para tiro indireto, com uma perda substancial de precisão."
 
 #: data/json/furniture_and_terrain/furniture_misc.data.lua
 msgid "ATM"
@@ -6439,6 +6445,7 @@ msgstr "Uma porta destruída feita de madeira comum, exceto que esta tem um olho
 
 #: data/json/furniture_and_terrain/terrain-doors.data.lua
 #: data/mods/Isolation-Protocol/Map/furniture-terrain/terrain.data.lua
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/terrain_habitat_doors.data.lua
 msgid "closed metal door"
 msgstr "porta de metal fechada"
 
@@ -7750,6 +7757,7 @@ msgid "A large area mulched with shredded rubber.  It's a softer place to land t
 msgstr "Uma grande área coberta com borracha triturada. É um lugar mais macio para cair do que a terra comum."
 
 #: data/json/furniture_and_terrain/terrain-floors-outdoors.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 #: data/mods/innawood/furniture_and_terrain/terrain-floors-outdoors.data.lua
 msgid "pavement"
 msgstr "pavimento"
@@ -14896,6 +14904,7 @@ msgstr "%1$s tenta acertar <npcname>, mas se esquiva!"
 #: data/mods/Magiclysm/monsters/orcs.data.lua
 #: data/mods/XedraWood/monsters/undead.data.lua
 #: data/mods/Xedra_Evolved/monster_special_attacks/monster_special_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "%1$s hits your %2$s without penetrating your armor."
 msgstr "%1$s acerta seu %2$s sem penetrar sua armadura."
 
@@ -14907,6 +14916,7 @@ msgstr "%1$s acerta seu %2$s sem penetrar sua armadura."
 #: data/mods/Magiclysm/monsters/orcs.data.lua
 #: data/mods/XedraWood/monsters/undead.data.lua
 #: data/mods/Xedra_Evolved/monster_special_attacks/monster_special_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "%1$s hits <npcname>'s %2$s without penetrating their armor."
 msgstr "%1$s acerta o %2$s de <npcname> sem penetrar a armadura."
 
@@ -15254,11 +15264,15 @@ msgid "%1$s bites <npcname>'s %2$s and latches on tightly!"
 msgstr "%1$s morde o %2$s de <npcname> e se prende com força!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
 msgid "%1$s tries to bite you, but you dodge!"
 msgstr "%1$s tenta te morder, mas você se esquiva!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/json/monsters/nether.data.lua
 #: data/mods/Xedra_Evolved/monster_special_attacks/monster_special_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
 msgid "%1$s tries to bite <npcname>, but they dodge!"
 msgstr "%1$s tenta morder <npcname>, mas ele(a) se esquiva!"
 
@@ -15625,29 +15639,35 @@ msgid "%s slashes at <npcname>, but they duck!"
 msgstr "%s golpeia <npcname>, mas se abaixa!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "%1$s takes a powerful swing at your %2$s, pulverizing it!"
 msgstr "%1$s desfere um golpe poderoso em seu %2$s, pulverizando-o!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "%1$s takes a powerful swing at <npcname>!"
 msgstr "%1$s desfere um golpe poderoso em <npcname>!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 #, lua-format
 msgid "%s takes a swing at you, but it's blunted by your armor."
 msgstr "%s desfere um golpe em você, mas sua armadura amortece o impacto."
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 #, lua-format
 msgid "%s takes a swing at <npcname>, but they appear unharmed."
 msgstr "%s desfere um golpe em <npcname>, que parece ileso."
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 #, lua-format
 msgid "%s takes a powerful swing at you, but you dodge it!"
 msgstr "%s desfere um golpe poderoso em você, mas você desvia!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 #, lua-format
 msgid "%s takes a powerful swing at <npcname>, who dodges it!"
 msgstr "%s desfere um golpe poderoso em <npcname>, que desvia!"
@@ -16090,11 +16110,13 @@ msgid "%1$s touches <npcname>'s %2$s and unleashes a massive burst of electricit
 msgstr "%1$s toca o %2$s de <npcname> e libera uma descarga elétrica massiva!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s tries to touch you, but you dodge!"
 msgstr "%1$s tenta te tocar, mas você desvia!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s tries to touch <npcname>, but they dodge!"
 msgstr "%1$s tenta tocar <npcname>, mas se esquiva!"
@@ -16123,6 +16145,14 @@ msgstr "Raio de Destruição do Labirinto"
 #: data/json/monster_special_attacks/netherum_labyrinth.data.lua
 msgid "Destruction ray for turret in labyrinthine structures."
 msgstr "Raio de destruição para torreta em estruturas labirínticas."
+
+#: data/json/monster_special_attacks/netherum_labyrinth.data.lua
+msgid "Nether Phase Goo"
+msgstr "Gosma de Fase do Nether"
+
+#: data/json/monster_special_attacks/netherum_labyrinth.data.lua
+msgid "Phase Goo effect in labyrinthine structures."
+msgstr "Efeito de Gosma de Fase em estruturas labirínticas."
 
 #: data/json/monster_special_attacks/spells.data.lua
 msgid "a loud tearing!"
@@ -21132,6 +21162,10 @@ msgid_plural "oversized silverfish"
 msgstr[0] "traça avantajada"
 msgstr[1] "traças avantajadas"
 
+#: data/json/monsters/insect_spider.data.lua
+msgid "An oversized mutated silverfish the size of a small dog."
+msgstr "Uma traça mutante enorme, do tamanho de um cachorro pequeno."
+
 #: data/json/monsters/jabberwock.data.lua
 msgid "fleshy shambler"
 msgid_plural "fleshy shamblers"
@@ -21210,6 +21244,10 @@ msgstr "Um pequeno drone com quatro rotores, tem uma câmera e alto-falante vis�
 #: data/json/monsters/lab_security_drones.data.lua
 msgid "Remain still.  Scanning for authorization."
 msgstr "Fique imóvel. Escaneando autorização."
+
+#: data/json/monsters/lab_security_drones.data.lua
+msgid "the drone scans for your ID badge."
+msgstr "o drone escaneia você, procurando por um cartão de identificação."
 
 #: data/json/monsters/lab_security_drones.data.lua
 msgid "OM security drone"
@@ -23076,6 +23114,26 @@ msgid "The distortion fades as the %s crumbles."
 msgstr "A distorção se dissipa enquanto o %s se desfaz."
 
 #: data/json/monsters/nether.data.lua
+msgid "hanging maw"
+msgid_plural "hanging maws"
+msgstr[0] "fauce pendente"
+msgstr[1] "fauces pendentes"
+
+#: data/json/monsters/nether.data.lua
+msgid "An explosion of glistening fangs, itself a small fragment of a greater horror."
+msgstr "Uma explosão de presas reluzentes, ela própria um pequeno fragmento de um horror maior."
+
+#: data/json/monsters/nether.data.lua
+msgid "hanging limb"
+msgid_plural "hanging limbs"
+msgstr[0] "membro pendente"
+msgstr[1] "membros pendentes"
+
+#: data/json/monsters/nether.data.lua
+msgid "Strands of shadow snap from their ordained positions, briefly reaching out before recoiling back into the darkness."
+msgstr "Fios de sombra se desprendem de suas posições predeterminadas, estendendo-se brevemente antes de recuarem para a escuridão."
+
+#: data/json/monsters/nether.data.lua
 msgid "weaver juvenile"
 msgid_plural "weaver juveniles"
 msgstr[0] "tecelão juvenil"
@@ -23306,6 +23364,115 @@ msgstr[1] "corpos retorcidos"
 #: data/json/monsters/nether.data.lua
 msgid "A human body, but with its limbs, neck, and hair impossibly twisted.  It clambers around swiftly, making awful screeching sounds."
 msgstr "Um corpo humano, mas com seus membros, pescoço e cabelo impossivelmente torcidos. Ele se agita rapidamente, fazendo sons estridentes horríveis."
+
+#: data/json/monsters/nether.data.lua
+msgid "star vampire"
+msgid_plural "star vampires"
+msgstr[0] "vampiro estelar"
+msgstr[1] "vampiros estelares"
+
+#: data/json/monsters/nether.data.lua
+msgid "Originally invisible, you can now see the myriad thin tentacles tipped with gnashing maws that make up this creature.  The small central body is dominated by an enormous fanged mouth from which emerges a near-constant high-pitched tittering."
+msgstr "Originalmente invisível, agora é possível ver os inúmeros tentáculos finos com pontas afiadas que compõem esta criatura. O pequeno corpo central é dominado por uma enorme boca repleta de presas, da qual emerge um risinho agudo quase constante."
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s bites your %2$s with its fang-filled maw!"
+msgstr "%1$s morde seu %2$s com sua fauce cheia de presas!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to bite your %2$s, but can't penetrate your armor."
+msgstr "%1$s tenta morder seu %2$s, mas não consegue perfurar sua armadura."
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s bites <npcname>'s %2$s with its fang-filled maw!"
+msgstr "%1$s morde o %2$s de <npcname> com sua fauce cheia de presas!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to bite <npcname>'s %2$s, but can't penetrate their armor."
+msgstr "%1$s tenta morder o %2$s de <npcname>, mas não consegue perfurar sua armadura."
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s fastens onto your %2$s and greedily drinks your blood!"
+msgstr "%1$s se prende ao seu %2$s e bebe seu sangue avidamente!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto you, but you dodge!"
+msgstr "%1$s tenta se prender a você, mas você se esquiva!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto your %2$s, but can't penetrate your armor."
+msgstr "%1$s tenta se prender ao seu %2$s, mas não consegue perfurar sua armadura."
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s fastens onto <npcname>'s %2$s and greedily drinks their blood!"
+msgstr "%1$s se prende ao %2$s de <npcname> e bebe seu sangue avidamente!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto you <npcname>, but they dodge!"
+msgstr "%1$s tenta se prender a <npcname>, mas se esquiva!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto <npcname>'s %2$s, but can't penetrate their armor."
+msgstr "%1$s tenta se prender ao %2$s de <npcname>, mas não consegue perfurar sua armadura."
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto <npcname>, but they dodge!"
+msgstr "%1$s tenta se prender a <npcname>, mas se esquiva!"
+
+#: data/json/monsters/nether.data.lua
+msgid "Originally invisible, you can now see the thick coiling tentacles tipped with rather flat maws that make up this creature.  The small central body is dominated by an enormous mouth from which emerges a near-constant high-pitched tittering."
+msgstr "Originalmente invisível, agora é possível ver os grossos tentáculos sinuosos com extremidades em forma de bocas achatadas que compõem esta criatura. O pequeno corpo central é dominado por uma boca enorme, da qual emerge um risinho agudo quase constante."
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s bites your %2$s with its maw!"
+msgstr "%1$s morde seu %2$s com sua fauce!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s bites <npcname>'s %2$s with its maw!"
+msgstr "%1$s morde o %2$s de <npcname> com sua fauce!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s clutches onto your %2$s and starts sucking up your blood!"
+msgstr "%1$s se agarra ao seu %2$s e começa a sugar seu sangue!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s tries to clutch onto you, but you dodge!"
+msgstr "%1$s tenta se agarrar a você, mas você se esquiva!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s tries to clutch onto your %2$s, but can't penetrate your armor."
+msgstr "%1$s tenta se agarrar ao seu %2$s, mas não consegue perfurar sua armadura."
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s clutches onto <npcname>'s %2$s and starts sucking up their blood!"
+msgstr "%1$s se agarra ao %2$s de <npcname> e começa a sugar seu sangue!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s tries to clutch onto you <npcname>, but they dodge!"
+msgstr "%1$s tenta se agarrar a <npcname>, mas se esquiva!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s tries to clutch onto <npcname>'s %2$s, but can't penetrate their armor."
+msgstr "%1$s tenta se agarrar ao %2$s de <npcname>, mas não consegue perfurar sua armadura."
+
+#: data/json/monsters/nether.data.lua
+msgid "A huge, slimy worm-like creature.  Its pale, flattened head drips an oily mucus as it breaches the ground, searching for prey.  Its pinkish mouth opens and closes, revealing long fangs glistening with ropey strands of saliva, which leave smoldering stains wherever they drip."
+msgstr "Uma criatura enorme, viscosa e semelhante a uma minhoca. Sua cabeça pálida e achatada goteja um muco oleoso enquanto emerge do solo em busca de presas. Sua boca rosada abre e fecha, revelando longas presas que brilham com fios viscosos de saliva, deixando manchas fumegantes por onde pingam."
+
+#: data/json/monsters/nether.data.lua
+msgid "The yugg launches a viscous barb!"
+msgstr "O yugg lança um espinho viscoso!"
 
 #: data/json/monsters/nether.data.lua
 msgid "vortex"
@@ -23767,6 +23934,16 @@ msgid "A writhing mass of strange flesh and something that oddly resembles tenta
 msgstr "Uma massa contorcida de carne estranha e algo que lembra estranhamente tentáculos. Está ficando mais pálida a cada minuto."
 
 #: data/json/monsters/nether.data.lua
+msgid "waterbed skulker"
+msgid_plural "waterbed skulkers"
+msgstr[0] "espreitador de leito aquático"
+msgstr[1] "espreitadores de leito aquático"
+
+#: data/json/monsters/nether.data.lua
+msgid "Pink and translucent, with all of its otherworldly organs visible through its skin, this meter-high conical creature creeps along the seabed with its stubby, furry legs.  It retracts some sort of barbed filaments into an orifice at its rear as it aims at potential prey."
+msgstr "Rosa e translúcida, com todos os seus órgãos de outro mundo visíveis através da pele, esta criatura cônica de um metro de altura rasteja pelo fundo do mar com suas pernas curtas e peludas. Ela retrai algum tipo de filamento farpado para dentro de um orifício na parte traseira enquanto mira em uma possível presa."
+
+#: data/json/monsters/nether.data.lua
 msgid "glowing mass of strings"
 msgid_plural "glowing masses of strings"
 msgstr[0] "massa brilhante de fios"
@@ -23795,6 +23972,26 @@ msgstr "Uma massa de incontáveis ​​halos brilhantes, cada um grande o sufic
 #, lua-format
 msgid "The %s implodes upon itself with a deafening crack!"
 msgstr "O %s implode sobre si mesmo com um estalo ensurdecedor!"
+
+#: data/json/monsters/nether.data.lua
+msgid "dish-head"
+msgid_plural "dish-heads"
+msgstr[0] "cabeça-de-prato"
+msgstr[1] "cabeças-de-prato"
+
+#: data/json/monsters/nether.data.lua
+msgid "This creature would look almost like a small human, except for its proportions.  Its emaciated body sits below a massive, bloated head.  In place of a face is a deep divot, almost like a satellite dish - surrounding it is a thin line of razor sharp, fang-like teeth.  When stopped, it stands eerily still.  When it moves, it takes several small measured steps at a time, rotating slowly to scan its surroundings, as if it were performing a practiced dance."
+msgstr "Essa criatura se assemelharia a um pequeno humano, não fosse pelas proporções. Seu corpo emaciado repousa sob uma cabeça enorme e inchada. No lugar do rosto, há uma profunda depressão, quase como uma antena parabólica, circundada por uma fina fileira de dentes afiados como navalhas, semelhantes a presas. Quando parada, permanece estranhamente imóvel. Ao se mover, dá vários passos curtos e calculados, girando lentamente para observar os arredores, como se estivesse executando uma dança ensaiada."
+
+#: data/json/monsters/nether.data.lua
+msgid "amigara horror"
+msgid_plural "amigara horrors"
+msgstr[0] "horror de amigara"
+msgstr[1] "horrores de amigara"
+
+#: data/json/monsters/nether.data.lua
+msgid "A hellish, vaguely humanoid horror, two stories tall.  Its face is grotesquely stretched out, its limbs deformed to unrecognizable outgrowths."
+msgstr "Um horror infernal, vagamente humanoide, com dois andares de altura. Seu rosto está grotescamente esticado, e seus membros deformados a dimensões irreconhecíveis."
 
 #: data/json/monsters/nether_animal.data.lua
 msgid "iridescent cat"
@@ -25396,6 +25593,25 @@ msgid "Short-snakelike limbs seamlessly extend from an aggressively faceted body
 msgstr "Membros curtos, semelhantes a cobras, estendem-se sem emendas de um corpo agressivamente facetado.  Seus movimentos o mantêm rente ao chão, enrodilhado como uma armadilha à espera de disparar."
 
 #: data/json/monsters/yrax.data.lua
+msgid "Manipulator arrays seamlessly protract from asymmetric facets, their testing spaces undisturbed by the forces affixing it to the sky."
+msgstr "Conjuntos de manipuladores se projetam sem emendas a partir de facetas assimétricas, seus espaços de teste imperturbados pelas forças que o fixam ao céu."
+
+#: data/json/monsters/yrax.data.lua
+#, lua-format
+msgid "The %s abruptly falls to the ground!"
+msgstr "%s cai abruptamente no chão!"
+
+#: data/json/monsters/yrax.data.lua
+#, lua-format
+msgid "Shards of gleaming alloy detach from the %s's surface!"
+msgstr "Estilhaços de liga reluzente se desprendem da superfície de %s!"
+
+#: data/json/monsters/yrax.data.lua
+#, lua-format
+msgid "The %s unfolds into an alien robot!"
+msgstr "%s se desdobra em um robô alienígena!"
+
+#: data/json/monsters/yrax.data.lua
 msgid "Its uncountable surfaces flow against each other in a dazzling sea of gold."
 msgstr "Suas incontáveis superfícies fluem umas contra as outras em um mar deslumbrante de ouro."
 
@@ -25413,6 +25629,28 @@ msgstr "Uma lâmina de metal em formato de pipa, lançando-se pelo ar e através
 #, lua-format
 msgid "A bolt of electricity arcs from %s!"
 msgstr "Um raio de eletricidade dispara em arco de %s!"
+
+#: data/json/monsters/yrax.data.lua
+msgid "A gleaming, burnished gold, four legged structure the size of a small vehicle, but much taller; this looks vaguely robotic, but too smooth and perfect to fit in this world.  Its legs are smooth faceted figures, with no visible joints, and hold its gem-like body aloft with an eery, sculpted grace.  At the peak of the gem-body is a deep, goblet-shaped crown that slowly swivels about, pointing at nothing in specific.  Though nothing about its appearance is familiar to you, it nevertheless strikes you with a mixture of awe and dread."
+msgstr "Uma estrutura de quatro pernas em ouro reluzente e polido, do tamanho de um veículo pequeno, mas muito mais alta; tem um aspecto vagamente robótico, porém liso e perfeito demais para pertencer a este mundo.  Suas pernas são figuras facetadas e lisas, sem juntas visíveis, e sustentam o corpo semelhante a uma joia com uma graça esculpida e perturbadora.  No topo do corpo-joia há uma coroa profunda em forma de cálice que gira lentamente, sem apontar para nada específico.  Embora nada em sua aparência seja familiar para você, ainda assim ela o atinge com uma mistura de assombro e pavor."
+
+#: data/json/monsters/yrax.data.lua
+msgid "reality seems to warp around the quadraphract's crown as it fires."
+msgstr "a realidade parece distorcer ao redor da coroa do quadraphract quando ele dispara."
+
+#: data/json/monsters/yrax.data.lua
+msgid "a deep thrumming sound."
+msgstr "um som grave e vibrante."
+
+#: data/json/monsters/yrax.data.lua
+msgid "quadraphract leg"
+msgid_plural "quadraphract legs"
+msgstr[0] "perna de quadraphract"
+msgstr[1] "pernas de quadraphract"
+
+#: data/json/monsters/yrax.data.lua
+msgid "A morphing lune of burnished gold attached to the greater structure.  Seemingly jointless it moves with a fluid grace, allowing the quadraphract to glide aboveground with a speed and agility that belies its size."
+msgstr "Uma lúnula mutável de ouro polido presa à estrutura maior.  Aparentemente sem juntas, move-se com uma graça fluida, permitindo que o quadraphract deslize acima do solo com uma velocidade e agilidade que desmentem seu tamanho."
 
 #: data/json/monsters/zanimal_upgrade.data.lua
 msgid "skeletal dog"
@@ -25809,6 +26047,19 @@ msgstr[1] "renas zumbis"
 #: data/json/monsters/zed-animal.data.lua
 msgid "Once a majestic caribou, this undead creature barely resembles Santa's helpful reindeer and seems to only be interested in human flesh."
 msgstr "Outrora um majestoso caribou, esta criatura não morta-viva mal se parece com as renas do Papai Noel e parece estar apenas interessada em carne humana."
+
+#: data/json/monsters/zed-classic.data.lua
+#: data/json/monsters/zed_dormant.data.lua
+#: data/mods/classic_zombies/monsters/zombies.data.lua
+#: data/mods/dda/snippets_tarot_butchery_farewells.lua
+msgid "zombie"
+msgid_plural "zombies"
+msgstr[0] "zumbi"
+msgstr[1] "zumbis"
+
+#: data/json/monsters/zed-classic.data.lua
+msgid "A human body, swaying as it moves, an unstoppable rage visible in its oily black eyes."
+msgstr "Um corpo humano, balançando enquanto se move, com uma raiva incontrolável e visível em seus olhos negros oleosos."
 
 #: data/json/monsters/zed-classic.data.lua
 msgid "scarred zombie"
@@ -26594,14 +26845,6 @@ msgid "A twisted visage of the human body decked in bone from head to toe.  Its 
 msgstr "Uma imagem retorcida do corpo humano revestida de osso da cabeça aos pés. Sua forma vaga lembra algum monstro de jogo de tabuleiro, e ele caminha e observa suas ações com uma postura fria e calculista."
 
 #: data/json/monsters/zed_dormant.data.lua
-#: data/mods/classic_zombies/monsters/zombies.data.lua
-#: data/mods/dda/snippets_tarot_butchery_farewells.lua
-msgid "zombie"
-msgid_plural "zombies"
-msgstr[0] "zumbi"
-msgstr[1] "zumbis"
-
-#: data/json/monsters/zed_dormant.data.lua
 msgid "a zombie moaning!"
 msgstr "um zumbi gemendo!"
 
@@ -26785,6 +27028,16 @@ msgstr[1] "brutos punho de ferrugem"
 msgid "This brute of a zombie is covered in rusted metal detritus.  Chunks of metal smashed through its arms have deformed them into hammers."
 msgstr "Este bruto de zumbi está coberto de detrito metálico enferrujado. Pedaços de metal esmagados através de seus braços os deformaram em martelos."
 
+#: data/json/monsters/zed_ferrous.data.lua
+msgid "rust urchin"
+msgid_plural "rust urchins"
+msgstr[0] "ouriço de ferrugem"
+msgstr[1] "ouriços de ferrugem"
+
+#: data/json/monsters/zed_ferrous.data.lua
+msgid "A spiked horror of a zombie covered in long, rusty spikes.  A walking tetanus infection waiting to happen."
+msgstr "Um zumbi horripilante e espinhoso coberto de espinhos longos e enferrujados. Uma infecção de tétano ambulante esperando para acontecer."
+
 #: data/json/monsters/zed_fusion.data.lua
 msgid "crawler"
 msgid_plural "crawlers"
@@ -26822,6 +27075,21 @@ msgstr[1] "devoradores hecatônquiros"
 #: data/json/monsters/zed_fusion.data.lua
 msgid "Zombified human bodies fused together into a colossus, with a multitude of heads and limbs sticking out of its bloated body ready to break free.  Dozens of arms grab at anything nearby and pull it apart once within the grip of multiple hands."
 msgstr "Corpos humanos zumbificados fundidos em um colosso, com uma multidão de cabeças e membros saindo de seu corpo inchado, prontos para se libertar. Dezenas de braços agarram qualquer coisa por perto e a despedaçam assim que ela cai sob o domínio de várias mãos."
+
+#: data/json/monsters/zed_fusion.data.lua
+msgid "daitya devourer"
+msgid_plural "daitya devourers"
+msgstr[0] "devorador daitya"
+msgstr[1] "devoradores daitya"
+
+#: data/json/monsters/zed_fusion.data.lua
+msgid "This devourer type zombie is made from a mass of human and animal parts assembled by a katamari god or other thoughtless creator being.  When paused it seems as though small versions of this gigantic monstrous abomination strain to birth themselves from its bulk, while other limbs push the straining masses back inside.  Every so often you see one climb free and take a few steps away from the creature before getting snatched back inside."
+msgstr "Este zumbi do tipo devorador é feito de uma massa de partes humanas e animais montadas por um deus katamari ou outro ser criador irrefletido. Quando parado, parece que pequenas versões desta gigantesca e monstruosa abominação se esforçam para nascer de seu bojo, enquanto outros membros empurram as massas que se debatem de volta para dentro. De vez em quando você vê uma se libertar e dar alguns passos para longe da criatura antes de ser arrancada de volta para dentro."
+
+#: data/json/monsters/zed_fusion.data.lua
+#, lua-format
+msgid "An orifice on the side of %s swells and splits open, and a gore-smeared smaller version of this abomination hurls itself free!"
+msgstr "Um orifício na lateral de %s incha e se abre, e uma versão menor desta abominação, lambuzada de vísceras, se lança para fora!"
 
 #: data/json/monsters/zed_fusion.data.lua
 msgid "daitya clone"
@@ -26915,6 +27183,21 @@ msgstr "Uma grande pilha de corpos fundidos e carne mutada. Ela se contrai em es
 msgid "A great lump of mutated flesh.  It resembles the innards of some gigantic creature, and is covered in a grid of diminutive veins."
 msgstr "Um grande pedaço de carne mutante. Assemelha-se às entranhas de alguma criatura gigantesca, e é coberta por uma rede de veias diminutas."
 
+#: data/json/monsters/zed_fusion.data.lua
+msgid "dissoluted devourer"
+msgid_plural "dissoluted devourers"
+msgstr[0] "devorador dissoluto"
+msgstr[1] "devoradores dissolutos"
+
+#: data/json/monsters/zed_fusion.data.lua
+msgid "Human bodies fused together into a colossus, with heads and limbs sticking out of its bloated body.  The nature of the thing makes it difficult to estimate how close it is to dying, and its capabilities might change if it manages to assimilate more zombies into itself."
+msgstr "Corpos humanos fundidos em um colosso, com cabeças e membros saindo de seu corpo inchado. A natureza da coisa torna difícil estimar o quão perto ela está de morrer, e suas capacidades podem mudar se ela conseguir assimilar mais zumbis a si mesma."
+
+#: data/json/monsters/zed_fusion.data.lua
+#, lua-format
+msgid "A bubo on the side of %s swells and bursts, and gore-smeared winged beasts hurl themselves into the air!"
+msgstr "Um bubão na lateral de %s incha e estoura, e feras aladas lambuzadas de vísceras se lançam ao ar!"
+
 #: data/json/monsters/zed_lab.data.lua
 #: data/mods/MindOverMatter/monsters/zombies.data.lua
 msgid "zombie scientist"
@@ -26958,6 +27241,16 @@ msgstr "O que resta de um pesquisador perdido para as tempestades de portal, ret
 #: data/json/monsters/zed_lab.data.lua
 msgid "The shrike shifts and disappears amidst an electric surge!"
 msgstr "O picanço se transforma e desaparece em meio a uma descarga elétrica!"
+
+#: data/json/monsters/zed_lab.data.lua
+msgid "zombie security guard"
+msgid_plural "zombie security guards"
+msgstr[0] "segurança zumbi"
+msgstr[1] "seguranças zumbis"
+
+#: data/json/monsters/zed_lab.data.lua
+msgid "A shambling human corpse wearing a gray uniform and a bulletproof vest with \"SECURITY\" emblazoned across the front.  It looks like this guard was quite physically fit before its death; it moves quickly and powerfully, albeit clumsily."
+msgstr "Um cadáver humano cambaleante vestindo um uniforme cinza e um colete à prova de balas com \"SEGURANÇA\" estampado na frente. Parece que este guarda era bastante atlético antes de morrer; ele se move com rapidez e força, ainda que de forma desajeitada."
 
 #: data/json/monsters/zed_misc.data.lua
 msgid "slavering biter"
@@ -27025,6 +27318,16 @@ msgid "Somehow, this brute hides in the dark like some kind of boogeyman.  Very 
 msgstr "De algum modo, este brutamontes se esconde na escuridão como uma espécie de bicho-papão. Muito ágil para um zumbi tão grande."
 
 #: data/json/monsters/zed_misc.data.lua
+msgid "zombie brute"
+msgid_plural "zombie brutes"
+msgstr[0] "bruto zumbi"
+msgstr[1] "brutos zumbis"
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "This zombie's entire body bulges with distended muscles and swollen, festering wounds."
+msgstr "Todo o corpo deste zumbi se avoluma com músculos distendidos e feridas inchadas e apodrecidas."
+
+#: data/json/monsters/zed_misc.data.lua
 msgid "zombie prowler"
 msgid_plural "zombie prowlers"
 msgstr[0] "zumbi rondador"
@@ -27075,6 +27378,16 @@ msgid "This zombie's hollow black eyes survey its surroundings as it stretches a
 msgstr "Os olhos negros e ocos deste zumbi examinam os arredores enquanto ele se estica e se dobra de maneiras que o dono original do corpo jamais conseguiria. As únicas coisas que parecem sólidas neste corpo flexível e de veias negras são as fileiras de dentes afiados e pretos. Você tem a sensação de que a única coisa humana que resta é a pele, usada como alguém usaria roupas."
 
 #: data/json/monsters/zed_misc.data.lua
+msgid "relentless hulk"
+msgid_plural "relentless hulks"
+msgstr[0] "brutamonte implacável"
+msgstr[1] "brutamontes implacáveis"
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "A hulking zombie swollen to the size of six men.  Its inky black eyes are locked on you.  No matter how far you run, it always seems to find you."
+msgstr "Um zumbi enorme, inchado até atingir o tamanho de seis homens. Seus olhos escuros estão fixos em você. Não importa para quão longe você corra, ele sempre parece lhe encontrar."
+
+#: data/json/monsters/zed_misc.data.lua
 msgid "zombie hunter"
 msgid_plural "zombie hunters"
 msgstr[0] "zumbi caçador"
@@ -27093,6 +27406,16 @@ msgstr[1] "zumbis abocanhadores"
 #: data/json/monsters/zed_misc.data.lua
 msgid "With a crocodile-like snout and rows of protruding teeth, this swimwear-clad zombie lurks in the water."
 msgstr "Com um focinho de crocodilo e fileiras de dentes salientes, esse zumbi vestido de trajes de banho espreita na água."
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "zombie hulk"
+msgid_plural "zombie hulks"
+msgstr[0] "brutamonte zumbi"
+msgstr[1] "brutamontes zumbis"
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "A human corpse swollen to the size of six men, with arms as wide as trash cans."
+msgstr "Um cadáver humano inchado ao tamanho de seis homens, com braços tão largos quanto latas de lixo."
 
 #: data/json/monsters/zed_misc.data.lua
 msgid "zombie master"
@@ -27678,6 +28001,16 @@ msgstr[1] "sobreviventes veteranos zumbi"
 #: data/json/monsters/zed_survivor.data.lua
 msgid "This zombie once was a survivor like you, and a pretty good one at that.  Unfortunately they didn't make it, despite the custom-made, heavy armor pieces they wear and the gear that they are still lugging around."
 msgstr "Este zumbi já foi um sobrevivente como você, e muito bom nisso.  Infelizmente, ele não conseguiu, apesar das peças de armadura pesadas e personalizadas que ele usa e do equipamento que ainda está carregando."
+
+#: data/json/monsters/zed_survivor.data.lua
+msgid "survivor zombie"
+msgid_plural "survivor zombies"
+msgstr[0] "sobrevivente zumbi"
+msgstr[1] "sobreviventes zumbis"
+
+#: data/json/monsters/zed_survivor.data.lua
+msgid "Still wearing the tattered remnants of improvised armor and weaponry, it is plain to see that this zombie was once a survivor like you."
+msgstr "Ainda vestindo os restos esfarrapados de armadura e armas improvisadas, é fácil ver que este zumbi já foi um sobrevivente como você."
 
 #: data/json/monsters/zed_tentacle.data.lua
 msgid "lashing zombie"
@@ -28272,6 +28605,7 @@ msgstr "campo mastigado"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain.data.lua
 #: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "city building"
 msgstr "prédio urbano"
 
@@ -28327,6 +28661,7 @@ msgstr "pequeno farol"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "island"
 msgstr "ilha"
 
@@ -28400,6 +28735,7 @@ msgstr "porão da cabana de caça"
 #: data/json/overmap/overmap_terrain/overmap_terrain_special.data.lua
 #: data/mods/Magiclysm/worldgen/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "forest"
 msgstr "floresta"
 
@@ -28586,6 +28922,7 @@ msgstr "avião caído"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "wreckage"
 msgstr "destroços"
 
@@ -28791,6 +29128,7 @@ msgstr "cabana de oleiro"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_agricultural.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "farm field"
 msgstr "campo de fazenda"
 
@@ -30165,6 +30503,7 @@ msgstr "telhado de casa"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_hardcoded.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "swamp"
 msgstr "pântano"
 
@@ -30318,6 +30657,12 @@ msgstr "teto da entrada da mina"
 #: data/mods/alt_map_key/overmap_terrain.data.lua
 msgid "mine shaft"
 msgstr "eixo da mina"
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_industrial.data.lua
+#: data/json/overmap/overmap_terrain/overmap_terrain_microlab.data.lua
+#: data/mods/alt_map_key/overmap_terrain.data.lua
+msgid "subway station?"
+msgstr "estação de metrô?"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_industrial.data.lua
 #: data/mods/Magiclysm/worldgen/overmap_terrain.data.lua
@@ -30539,11 +30884,6 @@ msgstr "telhado de estrutura mi-go"
 #: data/mods/alt_map_key/overmap_terrain.data.lua
 msgid "science lab"
 msgstr "laboratório de ciência"
-
-#: data/json/overmap/overmap_terrain/overmap_terrain_microlab.data.lua
-#: data/mods/alt_map_key/overmap_terrain.data.lua
-msgid "subway station?"
-msgstr "estação de metrô?"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_microlab.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
@@ -31400,6 +31740,7 @@ msgstr "labirinto de jardim"
 #: data/json/overmap/overmap_terrain/overmap_terrain_retirement_community.data.lua
 #: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "basement"
 msgstr "armazém"
 
@@ -33524,10 +33865,6 @@ msgstr "jetski elétrico"
 #: data/json/vehicles/boats.data.lua
 msgid "raft"
 msgstr "jangada"
-
-#: data/json/vehicles/boats.data.lua
-msgid "inflatable boat"
-msgstr "barco inflável"
 
 #: data/json/vehicles/boats.data.lua
 msgid "motor boat"

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:38\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:24\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -35,11 +35,6 @@ msgstr "そうか。他のことについて話そう。"
 #: data/mods/aftershock_exoplanet/items/mutagen.data.lua
 msgid "An extremely rare mutagen cocktail, it seeks to cure what's deep inside."
 msgstr "非常に希少価値の高い混合した変異原物質です。精神の根源的な部分を矯正されそうな気がします。"
-
-#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
-#: data/mods/aftershock_exoplanet/npcs/Salvor_Market/salvor_fabricator_talk.data.lua
-msgid "Nevermind"
-msgstr "止めておく"
 
 #: data/mods/MindOverMatter/contemplation_recipes/clairsentient_practice.lua
 #: data/mods/MindOverMatter/contemplation_recipes/psychic_knacks.lua
@@ -142,6 +137,16 @@ msgstr "瞑想: ｾﾝｻﾘｰ･ﾃﾞﾌﾟﾘﾍﾞｰｼｮﾝ"
 
 #: data/mods/MindOverMatter/damage_types.lua
 #: data/mods/aftershock_exoplanet/damage_types.lua
+msgid "Your head prickles.  It feels like spiders crawling across the surface of your brain."
+msgstr "頭がチクチクと痛みます。脳の表面をクモが這っているような気分です。"
+
+#: data/mods/MindOverMatter/damage_types.lua
+#: data/mods/aftershock_exoplanet/damage_types.lua
+msgid "Your mind reels!"
+msgstr "思考が朦朧としています！"
+
+#: data/mods/MindOverMatter/damage_types.lua
+#: data/mods/aftershock_exoplanet/damage_types.lua
 msgctxt "damage_type"
 msgid "telekinetic"
 msgstr "念動"
@@ -165,6 +170,7 @@ msgstr "思念"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 #: data/mods/aftershock_exoplanet/psi_shared_effects.lua
 msgid "Telepathic Shield"
@@ -227,6 +233,7 @@ msgid "Your mind is reeling."
 msgstr "思考が朦朧としています。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 msgid "Premonition"
 msgstr "ﾌﾟﾘﾓﾆｼｮﾝ"
@@ -268,6 +275,7 @@ msgid "You just know what you need to do next.  It's harder for you to pay atten
 msgstr "未来を見ることで、次に何をすべきか完璧に理解できます。自らの作業の範囲外で何が起きるかは結果が刻々と変わり見通せないため、製作中は周囲をまったく視認できなくなります。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 msgid "Spark Sight"
 msgstr "ｽﾊﾟｰｸ･ｻｲﾄ"
@@ -293,6 +301,7 @@ msgid "The tingling on your skin fades."
 msgstr "肌の痺れが薄れてきました。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 msgid "Hacking Interface"
 msgstr "ﾊｯｷﾝｸﾞ･ｲﾝﾀｰﾌｪｰｽ"
@@ -303,6 +312,7 @@ msgid "You can no longer manipulate the circuitry of nearby devices."
 msgstr "周囲のデバイスを操作できなくなりました。"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua
 msgid "Electron Overflow"
 msgstr "ｴﾚｸﾄﾛﾝ･ｵｰﾊﾞｰﾌﾛｰ"
@@ -392,6 +402,101 @@ msgstr[0] "[Ψ]ハッキング能力"
 msgid "You can hack nearby devices."
 msgstr "周囲のデバイスをハッキングできます。"
 
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You can see how it all fits together, and how it *should* fit together."
+msgstr "様々なものをどう組み立てればいいのか、どう組み立てるのが*最良*なのか、全て理解できます。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You become preternaturally aware of possible dangers."
+msgstr "超常的な感覚によって潜在的な危険を感知します。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You can see a premonition of your enemies' attacks like a ghostly image."
+msgstr "敵の攻撃の予測が半透明の映像になって視界に浮かびました。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "Distances seem to narrow and your enemies' movements seem to slow as their vulnerabilities are laid bare."
+msgstr "敵の弱点が露呈したことで、動きがより遅く精彩に見えるようになりました。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "You close your eyes as the visions overtake you."
+msgstr "目を閉じると、未来の光景が視界いっぱいに広がりました。"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "You open your eyes as the visions fade."
+msgstr "目を開くと、未来の光景が薄れました。"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You open your senses to the flow of current."
+msgstr "電気の流れに意識を集中させました。"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "Your concentration breaks!"
+msgstr "精神統一が途切れました！"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "The air around you feels more yielding."
+msgstr "周囲の空気がしなやかになったようです。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "Pull"
+msgstr "引き寄せ"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "Pull a set of items to you."
+msgstr "複数のアイテムを引き寄せます。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "Push"
+msgstr "押し退け"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "Push a set of items away from you."
+msgstr "複数のアイテムを押し退けます。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "You shove your target off their feet."
+msgstr "標的が立っていられないほど強い力で吹き飛ばしました。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "You attempt to shove your target but they are too heavy!"
+msgstr "押し退けようとしましたが、標的が重すぎます！"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "You hurl your target."
+msgstr "標的を吹き飛ばしました。"
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "Grab a target and pull them towards you."
+msgstr "標的を掴んで引き寄せます。"
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You reach out with your powers, looking for nearby minds."
+msgstr "思考の手を伸ばし、周囲の心を探りました。"
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You begin shielding your thoughts."
+msgstr "自分自身の精神に盾を築きました。"
+
 #: data/mods/MindOverMatter/nested_recipes.lua
 #: data/mods/aftershock_exoplanet/nested_recipes.lua
 msgid "contemplation: electrokinesis"
@@ -421,6 +526,147 @@ msgstr "瞑想: テレパシー"
 #: data/mods/aftershock_exoplanet/nested_recipes.lua
 msgid "Recipes related to practicing telepathy."
 msgstr "テレパシーに関する訓練です。"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Intuitive Artisan (C)"
+msgstr "[Ψ]ｲﾝﾃｭｲﾃｨﾌﾞ･ｱｰﾃｨｻﾞﾝ(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid ""
+"Opening yourself up to the immediate future, you can see the best option to take when crafting or working on a task.  However, due to the intensity of the visions you will be <color_red>blind</color> to the outside world while crafting anything.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"少し先の未来を見通し、製作などの作業時に取るべき最善の行動を把握します。未来視のビジョンは非常に強烈なため、製作中は周囲を視認できない<color_red>盲目</color>状態になります。\n"
+"\n"
+"この超能力は<color_yellow>精神統一によって維持されており、<color_yellow>精神統一の中断</color>すると効果が停止</color>します。<color_red>戦闘行動によって無効化</color>されます。"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Marksman's Eye (C)"
+msgstr "[Ψ]ﾏｰｸｽﾏﾝｽﾞ･ｱｲ(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Premonition (C)"
+msgstr "[Ψ]ﾌﾟﾘﾓﾆｼｮﾝ(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid ""
+"You can sense nearby movement and sometimes gain an advance warning of dangerous events.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"周囲の動きを感知し、危険事態を事前に知ることができます。\n"
+"\n"
+"この超能力は<color_yellow>精神統一によって維持</color>され、<color_yellow>精神統一の中断</color>によって<color_red>効果が停止</color>します。"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "[Ψ]Hacking Interface (C)"
+msgstr "[Ψ]ﾊｯｷﾝｸﾞ･ｲﾝﾀｰﾌｪｰｽ(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid ""
+"Create an electrical interface with your powers, allowing you to hack nearby devices as if you were using a computer.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"超能力で仮想インターフェースを作り出し、コンピュータ操作と同じ感覚で周囲のデバイスをハッキングできます。\n"
+"\n"
+"この超能力は<color_yellow>精神統一によって維持</color>され、<color_yellow>精神統一の中断</color>によって<color_red>効果が停止</color>します。"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "[Ψ]Electron Overflow (C)"
+msgstr "[Ψ]ｴﾚｸﾄﾛﾝ･ｵｰﾊﾞｰﾌﾛｰ(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "[Ψ]Spark Sight (C)"
+msgstr "[Ψ]ｽﾊﾟｰｸ･ｻｲﾄ(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid ""
+"Open your senses to the flow of electricity, revealing nearby electrical creatures or robots.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"電気の流れを読み取り、周囲の電撃を放つ生物やロボットの存在を感知します。\n"
+"\n"
+"この超能力は<color_yellow>精神統一によって維持</color>され、<color_yellow>精神統一の中断</color>によって<color_red>効果が停止</color>します。"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "[Ψ]Momentum Alteration (C)"
+msgstr "[Ψ]ﾓﾒﾝﾀﾑ･ｵﾙﾀﾚｰｼｮﾝ(C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid ""
+"Edit the momentum of yourself and nearby objects to your benefit, slowing damaging force and slightly increasing your speed.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"自分自身の運動量を増加させて速度をわずかに上昇させ、周囲の物体の運動量を減少させて被ダメージをわずかに軽減します。\n"
+"\n"
+"この超能力は<color_yellow>精神統一によって維持</color>され、<color_yellow>精神統一の中断</color>によって<color_red>効果が停止</color>します。"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "[Ψ]Wave of Force"
+msgstr "[Ψ]ｳｪｰﾌﾞ･ｵﾌﾞ･ﾌｫｰｽ"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "Unleash a telekinetic wave around you that indiscriminately knocks everything back."
+msgstr "周囲に念力を放ち、範囲内の者を無差別に打ち倒します。"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "You knock everything nearby backwards!"
+msgstr "周囲の者を全て打ち倒しました！"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "[Ψ]Force Shove"
+msgstr "[Ψ]ﾌｫｰｽ･ｼｮｰｳﾞ"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "Shove a target away or pull it towards you with a burst of psionic force.  The distance the target can be moved depends on its weight versus your power level; heavier things will not go as far, and if your target is too heavy, you may not be able to move it at all."
+msgstr "超能力を爆発させて標的を押し退けるか、または引き寄せます。標的を移動させる距離は、超能力の強さと標的の重量によって変化します。標的が重ければそれほど長い距離を動かせず、あまりに重すぎるとまったく動かせない場合もあります。"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "[Ψ]Far Hand"
+msgstr "[Ψ]ﾌｧｰ･ﾊﾝﾄﾞ"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "[Ψ]Telepathic Shield (C)"
+msgstr "[Ψ]ﾃﾚﾊﾟｼｯｸ･ｼｰﾙﾄﾞ(C)"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "[Ψ]Sense Minds (C)"
+msgstr "[Ψ]ｾﾝｽ･ﾏｲﾝｽﾞ(C)"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid ""
+"You can use your powers to detect the tell-tale hum of a living, sapient mind, no matter how strange or alien it may be.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"どれほど奇妙で異質な対象であっても、知性ある生物であれば心の声を感知できるようになります。\n"
+"\n"
+"この超能力は<color_yellow>精神統一によって維持</color>され、<color_yellow>精神統一の中断</color>によって<color_red>効果が停止</color>します。"
 
 #: data/mods/MindOverMatter/psychic_contemplation_activity.lua
 #: data/mods/aftershock_exoplanet/esper_contemplation.lua
@@ -1375,6 +1621,70 @@ msgstr "毒刺突"
 #: data/mods/aftershock_exoplanet/damage_types.lua
 msgid "toxic ballistic"
 msgstr "毒銃弾"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You dream of warm, alien winds."
+msgstr "暖かな異世界の風を感じる夢を見ました。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You dream of landscapes lit by the light of alien moons."
+msgstr "夢の中で、異世界の月の光に照らされる景色を見ました。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You stand at the edge of a fissure into strange earth.  Mustard brown gasses caress and lift your fronds"
+msgstr "見知らぬ大地の崖の縁に立っている夢を見ました。茶色いガスが身体から伸びた葉を撫で、揺らしています。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You dream of being vivisected by humans.  One asks if the other thinks you can feel pain."
+msgstr "人間に解剖される夢を見ました。一人が、「こいつは痛みを感じるだろうか」ともう一人に尋ねています。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "Trapped in a cage, you mimic the sounds of your guard's spawn.  He threatens you and enters the cage.  He screams, you recall."
+msgstr "檻の中に閉じ込められ、看守の声を真似する夢を見ました。看守は怒鳴り、檻の中へ入ってきます。看守が叫ぶので、声真似を止めました。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "It's your birthday.  But everyone has given you these hideous metal and plastic objects."
+msgstr "誕生日の夢を見ました。しかし、皆から贈られてきたのは、金属やプラスチックで作られたひどく醜いオブジェです。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "The stars await you, your chariot of fire is ready.  The holds are full of slaves."
+msgstr "星々が待っています。火の戦車の準備もできています。貨物室は奴隷でいっぱいです。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You have transitioned from a dying race to a glorious future."
+msgstr "瀕死の種族を捨て、輝かしい未来への道を選びました。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You have a strange dream about thundering ponderously through ancient, brittle tundras that crackle under your thick round feet."
+msgstr "古代の冷たいツンドラ地帯で、重々しい威嚇の声をあげながら太く丸い足で地面を踏み鳴らす、奇妙な夢を見ました。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "Your dreams give you a strange, languorous, heavy feeling."
+msgstr "夢の中で不思議な、だるく重い感覚を味わいました。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You dream of swinging your heavy head to shake the clinging snow and ice from your large, limpid brown eyes.  The weight is off, as if you had something… extra on either side of your mouth, and though you are surrounded by snow and bitter pelting winds, you feel confident and toasty-warm beneath your shaggy coat."
+msgstr "重い頭を揺さぶり、大きく澄んだ褐色の瞳の周りに張り付いた雪や氷を振り払う夢を見ました。身体は軽く、口の両端には何か余分な部位が突き出しています。雪に覆われ、激しい風に晒されていますが、毛むくじゃらのコートの中は暖かく快適で、安心感があります。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "Your dream is a stream of shaggy loam-brown fur trailing into an ocean of punishing, icy white.  Together, you are all strong.  When you look around, you see elephantine faces looking back from all angles and you know they mirror your own.  You just… know."
+msgstr "萎れた土色の毛皮を着て、過酷な凍った白い海を渡る夢を見ました。辺りを見回すと、ゾウのような顔の動物たちが皆こちらを見ています。自分の顔に似ているような気がしますが、それ以外は...何も分かりません。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You dream of your usual patient languor being interrupted by a flash of white teeth against a carmine-soaked muzzle.  In an instant a thunderous fury overtakes you and you trumpet your rage… right before you bring that trumpeting snout, bring down those heavy spears of ivory on either side of it, down upon your attacker.  They lie, bones shattered, bleeding out their red into the icy white and causing it to steam  Just like that, your calm is restored."
+msgstr "気だるさに耐えているいつも通りの時間が、えんじ色の鼻面に映える白く眩しい歯によって遮られた夢を見ました。瞬く間に激しい怒りが全身を巡り、激しくいななく...よりも素早く、口の両端から生えた重い槍のような牙を攻撃者に突き立てました。攻撃者は横たわり、骨は砕け、氷の白が真っ赤に染まり、湯気を立てました。そして、再び平穏が訪れました。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "You dream of slowly, patiently, plodding through the world to go from goal to goal, unrushed and unworried, for you are far too large and tough to kill for anyone or anything to bother trying to attack.  And if they do… it'll be the last mistake of their life.  Waking up gives you a brief jolt of fear and dysphoria, for your body feels so weak and fragile and incorrect compared to the powerful thing you know you are."
+msgstr "ゆっくりと、忍耐強く、次の目標、そのまた次の目標へと、焦らずに世界中を駆け抜ける夢を見ました。殺すには手ごわすぎるその図体のため、わざわざ攻撃しようとする者は誰もいません。例え誰かが襲い掛かったとしても...それが人生最後の過ちになるでしょう。目が覚めると、一瞬の恐怖と不快感が衝撃となって精神を襲いました。何故なら、人間の身体は夢の中の強力な肉体に比べてとても弱く、壊れやすく、不適当だと感じるからです。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "Your thoughts within your dream may be slow, and it may take you some time to reach a conclusion, but what's the rush?  What's the hurry?  You are a huge and ancient thing with a pedigree that stretches back to a time before sapient life first had the gall to raise a sharpened stick and call itself superior.  You are huge and powerful and all that work against you shall fall.  You… you have all the time in the world, now."
+msgstr "夢の中の思考は鈍く、結論に達するまでしばらく時間がかかるかもしれません。でも、急いで何の得があるのでしょう？何を急いでいるのでしょうか？あなたの血は古のものです。その血統は、知恵を付けた生物が尖った棒を掲げ、我こそが上位種であると叫ぶ蛮勇を持つ以前の時代にまで遡ります。あなたは巨大で強力な存在です。あなたに逆らうものは全て倒れます。今、あなたは...世界のあらゆる時代を支配しました。"
+
+#: data/mods/aftershock_exoplanet/dreams.lua
+msgid "Life is lonely without a family of Tusked Ones beside you, thundering as one through this desolate world in search of the hidden places.  Perhaps… perhaps you should start your family."
+msgstr "荒涼とした世界に鳴き声を轟かせ、隠れ家を探しています。牙を持つ仲間がそばにいない暮らしはあまりに寂しすぎます。もしかすると...家族を作った方が良いのかもしれません。"
 
 #: data/mods/aftershock_exoplanet/effects.lua
 msgid "Strange proteins are ingesting radioactive particles and flushing themselves from the host."
@@ -4206,6 +4516,10 @@ msgid_plural "quantum solar backpacks (unfolded)"
 msgstr[0] "量子ソーラーバックパック(展開)"
 
 #: data/mods/aftershock_exoplanet/items/armor.data.lua
+msgid "Unfolded array of portable quantum solar panels ready to push some power into an active cable charger system."
+msgstr "量子ソーラーアレイは展開されており、稼働しているケーブル充電システムに電力を供給する準備ができています。"
+
+#: data/mods/aftershock_exoplanet/items/armor.data.lua
 msgid "combat wetsuit"
 msgid_plural "combat wetsuits"
 msgstr[0] "戦闘用シセイリアスーツ"
@@ -4309,6 +4623,30 @@ msgstr[0] "HERCリグ"
 #: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
 msgid "A lightweight steel-reinforced tool carrier.  Keeps your tools safe and about in zero-g, Mars, the bottom of the Pacific, or other generally inhospitable environments.  It has several deep pockets, and two mounting points for pressurized canisters or other large magazines."
 msgstr "鋼鉄で強化された軽い工具運搬装備です。無重力、火星、太平洋の海底、その他一般的に好ましくない部類に入る環境下で、工具を安全に収納します。複数の深いポケットと、加圧キャニスターなどの弾倉を装填する2つの取り付け口が付いています。"
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "A pair of XL blue work pants."
+msgstr "青色の大きな作業用パンツです。"
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "A pair of XL gray work pants."
+msgstr "灰色の大きな作業用パンツです。"
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "A pair of XL light-blue work pants."
+msgstr "水色の大きな作業用パンツです。"
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "An XL blue work t-shirt with a small front pocket."
+msgstr "小さな前ポケットが付いた青色の大きな作業用Tシャツです。"
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "An XL gray work t-shirt with a small front pocket."
+msgstr "小さな前ポケットが付いた灰色の大きな作業用Tシャツです。"
+
+#: data/mods/aftershock_exoplanet/items/armor/civilian_blue_collar.data.lua
+msgid "An XL light-blue work t-shirt with a small front pocket."
+msgstr "小さな前ポケットが付いた水色の大きな作業用Tシャツです。"
 
 #: data/mods/aftershock_exoplanet/items/armor/cyberpunk.data.lua
 msgid "transparent rain coat"
@@ -4440,9 +4778,43 @@ msgid "Spawn Riemann Shield"
 msgstr "リーマンシールド生成"
 
 #: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
+msgid "Riemann shell"
+msgid_plural "Riemann shells"
+msgstr[0] "リーマンシールド"
+
+#: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
+msgid "A thin shell of altered reality containing enormous electromagnetic potential, such that it might behave as a solid object under certain conditions.  A Riemann shell can defend against a wide variety of physical and energy attacks, but can be overwhelmed and forced to collapse into deadly radiation with prolonged assault."
+msgstr "巨大な電磁気ポテンシャルを保持している、現実世界に干渉する薄い層です。特定の条件下で固体のようにふるまう性質があります。リーマンシールドがあれば様々な物理攻撃、エネルギー攻撃から身を守ることができますが、長時間の攻撃には耐えられず、損傷して致命的な放射線が照射される可能性があります。"
+
+#: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
+msgid "SHD-1k Riemann Shield Generator"
+msgid_plural "SHD-1k Riemann Shield Generators"
+msgstr[0] "SHD-1kリーマンシールド発生装置"
+
+#: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
+msgid ""
+"A backpack mounted shield generator for infantry use, capable of fully protecting its user during prolonged bursts of kinetic and energy attacks.  Standard issue for UICA breaching teams.\n"
+"\n"
+"Its high energy consumption and weight make it unsuitable for long-term use.  Powered with energy cartridges."
+msgstr ""
+"UICA突入部隊の標準装備である、シールド発生装置を内蔵した歩兵用のバックパックです。長時間にわたる激しい物理攻撃やエネルギー攻撃から使用者を完全に保護することができます。\n"
+"\n"
+"エネルギー消費量が多く重量もあるため、長期間の使用には適していません。電力カートリッジで駆動します。"
+
+#: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
 msgid "SHD-1k Riemann Shield Generator (active)"
 msgid_plural "SHD-1k Riemann Shield Generators (active)"
 msgstr[0] "SHD-1kリーマンシールド発生装置(起動)"
+
+#: data/mods/aftershock_exoplanet/items/armor/energy_shield.data.lua
+msgid ""
+"This shield generator is active and maintaining a Riemann shield around its user.  It is capable of fully protecting its user during prolonged bursts of kinetic and energy attacks.  Standard issue for UICA breaching teams.\n"
+"\n"
+"Its high energy consumption and weight make it unsuitable for long-term use.  Powered with energy cartridges."
+msgstr ""
+"UICA突入部隊の標準装備であるシールド発生装置を内蔵した歩兵用のバックパックは起動しており、使用者の周囲にリーマンシールドを発生させています。長時間にわたる激しい物理攻撃やエネルギー攻撃から使用者を完全に保護することができます。\n"
+"\n"
+"エネルギー消費量が多く重量もあるため、長期間の使用には適していません。電力カートリッジで駆動します。"
 
 #: data/mods/aftershock_exoplanet/items/armor/exosuit/exosuit_ammo.data.lua
 msgid "mining rod"
@@ -5696,6 +6068,15 @@ msgstr[0] "召還装置"
 msgid "A complex antennae assembly worn around the upper torso that allows its user to home and teleport towards previously configured teleport pads.  Although relatively functional, it's much inferior to the translocation systems of old, and a successful teleport requires standing perfectly still for several minutes."
 msgstr "事前に設定された転移プレートへ転移する機能をもつ、胴体上部に装着するアンテナ付きの複雑な装置です。転移という優れた機能を備えてはいますが、その性能は初期のトランスロケーターに比べてもはるかに劣っており、転移を成功させるには数分間その場で完全に静止している必要があります。"
 
+#: data/mods/aftershock_exoplanet/items/cast_spell_items.data.lua
+msgid "translocator"
+msgid_plural "translocators"
+msgstr[0] "トランスロケーター"
+
+#: data/mods/aftershock_exoplanet/items/cast_spell_items.data.lua
+msgid "An arcane device from the late Hyperspace Era, vaguely resembling a wrist computer made from malleable glass.  It can be activated to quickly deploy a translocator buoy or to teleport to previously activated buoys."
+msgstr "強化ガラス製の腕時計コンピュータのような外見をした、超光速時代末期に開発された複雑な装置です。起動することで座標ブイを素早く展開し、再度起動することでブイを展開した座標に瞬間移動します。"
+
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
 msgid "Microfusion Generator CBM"
 msgid_plural "Microfusion Generator CBMs"
@@ -5730,20 +6111,24 @@ msgid_plural "Salvaged Power Storage CBMs"
 msgstr[0] "CBM: 中古蓄電装置"
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid "Bioweapon Thermal Conduits"
 msgid_plural "Bioweapon Thermal Conduits"
 msgstr[0] "生体武器加熱管"
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid "An improved ulnar sheath equipped with thermal inductors allows for the super heating of all types of implanted bladed weaponry.  While this bionic is active, any deployed bionic blades will deal additional fire damage to targets."
 msgstr "熱インダクタを搭載した管で前腕部の骨を包み、移植したあらゆる種類のブレードを超高温で熱します。この機能が有効化しているとき、展開された斬撃武器CBMでの攻撃に炎ダメージが追加されます。"
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid "Bioweapon Superconductive Channels"
 msgid_plural "Bioweapon Superconductive Channels"
 msgstr[0] "生体武器超電導チャネル"
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid "Paired capacitor banks maintain implanted bladed weaponry under constant electrical charge.  While this bionic is active, any deployed bionic blades will deal additional electric damage with a chance of the damage arcing to other nearby targets."
 msgstr "一対のコンデンサバンクによって、移植したブレードに常に電荷を纏わせます。この機能が有効化しているとき、展開された斬撃武器CBMでの攻撃に電撃ダメージが追加され、更に一定確率で電撃が付近の標的に連鎖します。"
 
@@ -5762,6 +6147,7 @@ msgid_plural "Chemical Enhancement Rig and computer CBMs"
 msgstr[0] "CBM: 化学強化投薬コンピュータ"
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid "An implanted AI module and medication dispenser calculates the optimal chemical mix to keep you on your toes and ready for combat.  This bionic must be active to function and while it functions your body is at a heightened performance but if it turns off it will take you several days to get back to normal.  There are a significant number of baseline bonuses granted by this setup but people around will notice your junkie behavior.  This bionic must be active to function."
 msgstr "AIモジュールと投薬装置を体内に移植することで、移植者の肉体に適した化学物質の構成を自動計算し、戦闘力を向上させます。このCBMは起動することで機能し、起動中は肉体の運動能力が向上しますが、停止すると元の状態に回復するまで数日かかります。起動さえしておけば仕事で大抵の特別手当を獲得できますが、周囲には間違いなく薬物中毒だと思われるでしょう。このCBMは起動しなければ効果がありません。"
 
@@ -5794,6 +6180,7 @@ msgid_plural "HawkingCorps Mark I Shield CBMs"
 msgstr[0] "CBM: HawkingCorps Mk.Iシールド"
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid ""
 "Imagine a computer inside your body playing pong against the universe.  The paddles are made of -color glass condensate- and any and all of their specific functions are the intellectual property of the Hawking Corporation and/or its local subsidiaries.\n"
 "-From the owners manual of HawkingCorps Mark I Shield.\n"
@@ -5810,6 +6197,7 @@ msgid_plural "HawkingCorps Mark V Shield CBMs"
 msgstr[0] "CBM: HawkingCorps Mk.Vシールド"
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid ""
 "Powerful and covert, the Mark V Shield is a military-grade shielding system developed for use within UICA's special service branches.  Although much more effective than anything that could be conceived with current technology, it remains a pale imitation of the Hyperspace Age systems it was reverse-engineered from.\n"
 "\n"
@@ -5825,6 +6213,7 @@ msgid_plural "Kinetic Annulment System CBMs"
 msgstr[0] "CBM: 運動エネルギー無効化システム"
 
 #: data/mods/aftershock_exoplanet/items/cbms.data.lua
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
 msgid "A powerful shielding system salvaged from a pre-Discontinuity robotic warframe, crudely adapted for compatibility with biological hosts.  Powerful enough to withstand prolonged assault from anti-vehicle weaponry."
 msgstr "『断絶』以前のロボットの強化外骨格から無傷で回収した強力なシールドシステムを、生物にも適合するよう簡単に改造したものです。対車両兵器による長時間の攻撃にすら耐えられます。"
 
@@ -6460,6 +6849,15 @@ msgstr[0] "極寒地用保温クリーム"
 msgid "The last word in cold snap protection designed to give short term protection in the event of a suit breach in vacuum."
 msgstr "真空中でスーツが破れた場合でも肉体を短時間保護できる、身体を急激な寒さから守る最高の手段です。"
 
+#: data/mods/aftershock_exoplanet/items/frankenstein_items.data.lua
+msgid "inactive Frankenstein"
+msgid_plural "inactive Frankensteins"
+msgstr[0] "フランケンシュタインの怪物(停止)"
+
+#: data/mods/aftershock_exoplanet/items/frankenstein_items.data.lua
+msgid "This stitched together abomination in human form lies still and waiting for you to give it the spark of life.  In all likelihood you are the monster."
+msgstr "皮膚を縫い合わされた人間のような外見の、忌まわしい怪物です。命の輝きを与えてもらう時をじっと待っています。"
+
 #: data/mods/aftershock_exoplanet/items/furniture.data.lua
 msgid "atomic butter churn on a stand"
 msgstr "アトミックバター撹拌機(設置)"
@@ -6475,6 +6873,19 @@ msgstr "移動式ダイヤモンド高圧合成装置"
 #: data/mods/aftershock_exoplanet/items/furniture.data.lua
 msgid "Matrioshka Fabritechnics Diamond Press deployed and ready to crush some things on a molecular level.  DO NOT INSERT ANY PART OF YOUR ANATOMY."
 msgstr "物体を分子レベルで粉砕できるマトリョーシカ・ファブリテクニクス社のダイヤモンド高圧合成装置が設置されています。*絶対に身体部位を挿入しないでください。*"
+
+#: data/mods/aftershock_exoplanet/items/genetech.data.lua
+msgid "Mercurial Genetech"
+msgid_plural "Mercurial Genetechs"
+msgstr[0] "ジーンテックテンプレート"
+
+#: data/mods/aftershock_exoplanet/items/genetech.data.lua
+msgid "A single-use genetic treatment that can grant or remove the contained trait.  Can be used in gene editing machinery, which Mercurial normally offers free of charge in a bid to popularize augmentation in the general public."
+msgstr "内蔵された特質を付与または除去できる、使い切りタイプの遺伝子改変テンプレートです。遺伝子改変装置で使用します。マーキュリアル社は一般大衆に遺伝子改変を普及させるため、遺伝子改変装置の使用を無料サービスとして提供しています。"
+
+#: data/mods/aftershock_exoplanet/items/genetech.data.lua
+msgid "A reusable genetic treatment that can grant or remove the contained trait as many times as needed."
+msgstr "内蔵された特質を何度でも付与または除去できる、繰り返し使える遺伝子改変テンプレートです。"
 
 #: data/mods/aftershock_exoplanet/items/grenades.data.lua
 msgid "armed Kabura-ya antipersonnel device"
@@ -6952,6 +7363,16 @@ msgstr "大抵の装甲であれば簡単に融かしてしまう、粗雑な作
 msgid "377-UASTA (weaponized)"
 msgid_plural "377-UASTA (weaponized)"
 msgstr[0] "戦闘用プラズマ溶接トーチ"
+
+#: data/mods/aftershock_exoplanet/items/gun/plasma.data.lua
+msgid ""
+"A common modification for directed plasma torches that involves the installation of oversize capacitor banks and judiciously bypassed safety mechanisms, allowing them to function as a deadly if decidedly short-ranged weapons.  In most cases, the resulting \"gun\" can still perform its original metalworking functions, albeit at a much lower efficiency.\n"
+"\n"
+"Unlike purposefully made plasma weapons, the propelled plasma bottle won't cause a considerable explosion upon contact, allowing for relatively safe operation within enclosed spaces."
+msgstr ""
+"指向性プラズマ溶接トーチに大型コンデンサバンクを取り付けて安全装置を無効化する有名な改造を施し、短距離武器として機能するようにしました。どのような状況でも「銃」として使うにはコストパフォーマンスが低すぎるように思えますが、改造前の金属加工機能が残っているのは利点と言えます。\n"
+"\n"
+"最初からプラズマ兵器として作られた銃とは異なり、推進力を得たプラズマ容器は接触しても大爆発を引き起こしません。そのため、閉鎖空間でも比較的安全に使用できます。"
 
 #: data/mods/aftershock_exoplanet/items/gun/projectile.data.lua
 msgid "bionic skullgun"
@@ -7452,6 +7873,28 @@ msgid "mastodon mutagen"
 msgid_plural "mastodon mutagen"
 msgstr[0] "変異原物質(マストドン)"
 
+#: data/mods/aftershock_exoplanet/items/nanofab_templates.data.lua
+msgid "Wraitheon production chip"
+msgid_plural "Wraitheon production chips"
+msgstr[0] "ナノ製造テンプレート(レイセオン社製品)"
+
+#: data/mods/aftershock_exoplanet/items/nanofab_templates.data.lua
+msgid "An encrypted Wraitheon industrial production chip.  The executive logo embossed on its lower right imply its contents are extremely valuable."
+msgstr "暗号化されたレイセオン社の生産チップです。端に刻印された役員ロゴは、このテンプレートの中身が非常に貴重であることを物語っています。"
+
+#: data/mods/aftershock_exoplanet/items/nanofab_templates.data.lua
+msgid "bioprinter chip"
+msgid_plural "bioprinter chips"
+msgstr[0] "バイオプリントチップ"
+
+#: data/mods/aftershock_exoplanet/items/nanofab_templates.data.lua
+msgid "A small slate of glass storing bioprinting instructions.  This specific chip allows for unlimited production, and is exceedingly valuable."
+msgstr "バイオプリントの手順が記録された小さなガラス板です。無制限の生産を可能にする特殊なチップであり、非常に高値で取り引きされます。"
+
+#: data/mods/aftershock_exoplanet/items/nanofab_templates.data.lua
+msgid "A small slate of glass storing bioprinting instructions."
+msgstr "バイオプリントの手順が記録された小さなガラス板です。"
+
 #: data/mods/aftershock_exoplanet/items/seed.data.lua
 msgid "pineapple roots"
 msgid_plural "pineapple roots"
@@ -7574,6 +8017,15 @@ msgid "You power down the virtual overlay."
 msgstr "携帯型VR装置の電源を切りました。"
 
 #: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "drone shuttle beacon"
+msgid_plural "drone shuttle beacons"
+msgstr[0] "無人シャトルビーコン"
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "A portable high-power radiobeacon.  Signals a drone shuttle from Port Augustmoon, which will make landfall in about 30 minutes and leave 4 hours later, whether you board it or not.  Single use, all expenses paid in advance, and non refundable."
+msgstr "オーガストムーン宇宙港の無人シャトルに信号を送信できる、携帯型高出力通信ビーコンです。信号の送信から約30分後に無人シャトルが着陸し、乗客が搭乗するかどうかに関係なく、4時間経つと出発します。ビーコン1個につき一度しか使えず、利用料金は前払い方式で返金はできません。"
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
 msgid "jet injector"
 msgid_plural "jet injectors"
 msgstr[0] "ジェット式注射器"
@@ -7592,6 +8044,24 @@ msgid "A battery slot installed in your upper torso, designed to power bionic im
 msgstr "CBMに電力を供給する、上半身に埋め込まれたバッテリースロットです。レーザー兵器などに使われる電力カートリッジと互換性があります。"
 
 #: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "folded nanotech forge"
+msgid_plural "folded nanotech forges"
+msgstr[0] "ナノ加工装置(折畳)"
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "Matrioshka Fabritechnics created this portable nanotech forge for when expeditions are setting up a basecamp far from population centers.  Once deployed it can be used to craft ultratech marvels that otherwise are too minute for human crafting."
+msgstr "遠征隊が人里離れた場所にベースキャンプを設営する際に使う、マトリョーシカ・ファブリテクニクス社の携帯型ナノ加工装置です。使用するとその場に展開し、最先端技術によって細かすぎて人の手では不可能な加工を行います。"
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "U-344 RTG"
+msgid_plural "U-344 RTGs"
+msgstr[0] "U-344放射性同位体熱電気転換器"
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "A compact power source that employs the decay of transuranic elements to generate a small but constant amount of electricity and is commonly used in remote locations to power up equipment.  Must be integrated into a power grid before use."
+msgstr "超ウラン元素の崩壊を利用して少量ながら安定して電力を生成する小型電源です。僻地で設備に電力を供給するために頻繁に使われています。使用する前に電気配線に接続する必要があります。"
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
 msgid "micro-cooker"
 msgid_plural "micro-cookers"
 msgstr[0] "小型多機能調理機"
@@ -7604,6 +8074,14 @@ msgstr "狭い船内や辺境の荒野で使うための、調理ツールを一
 msgid "micro-cooker - cooking"
 msgid_plural "micro-cookers - cooking"
 msgstr[0] "小型多機能調理機(稼働)"
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "This micro-cooker is currently cooking a dish."
+msgstr "小型多機能調理機は現在調理中です。"
+
+#: data/mods/aftershock_exoplanet/items/tools.data.lua
+msgid "A storage battery fit for improvised shelters."
+msgstr "簡易シェルターで使うのに適した蓄電池です。"
 
 #: data/mods/aftershock_exoplanet/items/tools.data.lua
 msgid "A custom-made headlamp, salvaged from an atomic lamp.  While the weight on your head is light, you had to awkwardly find a way to carry the base of the lamp, which provided the actual power.  The base now proudly sits strapped to your back."
@@ -7639,9 +8117,51 @@ msgid "These gloves are designed for handling organisms that live in extremely c
 msgstr "極低温環境に生息する生物を取り扱う際に使うグローブです。敵を凍らせて殺すことも可能です。"
 
 #: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "Aztlani bow"
+msgid_plural "Aztlani bows"
+msgstr[0] "アストランの弓"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid ""
+"An ornate bow used by Aztlani nobility during hunting rituals.  Designed to fell the plated creatures of Aztlan, its articulated and power assisted limbs allow it to fire projectiles with a strength comparable to modern assault rifles.\n"
+"\n"
+"With its drawing aid system currently disabled, firing it will require truly superhuman strength.  It can be activated to toggle it drawing assist functionality."
+msgstr ""
+"アストラン人の貴族が狩猟の儀式で使う華やかな弓です。装甲を身に着けた標的も倒せるように設計されており、手足と弓を接続することで筋力を補助することで、現代のアサルトライフルに匹敵する威力で矢を発射できるようになっています。\n"
+"\n"
+"現在この補助システムが無効化されているため、発射には超人的な筋力が必要です。使用すると補助システムを有効化できます。"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "You connect the bow to your UPS."
+msgstr "弓をUPSに接続しました。"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
 msgid "Aztlani bow (active)"
 msgid_plural "Aztlani bows (active)"
 msgstr[0] "アストランの弓(起動)"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid ""
+"An ornate bow used by Aztlani nobility during hunting rituals.  Designed to fell the plated creatures of Aztlan, its articulated and power assisted limbs allow it to fire projectiles with a strength comparable to modern assault rifles.\n"
+"\n"
+"With its drawing aid system enabled, it can be much more easily drawn, at the cost of a modest amount of UPS power consumption per arrow.  It can be activated to toggle it drawing assist functionality."
+msgstr ""
+"アストラン人の貴族が狩猟の儀式で使う華やかな弓です。装甲を身に着けた標的も倒せるように設計されており、手足と弓を接続することで筋力を補助することで、現代のアサルトライフルに匹敵する威力で矢を発射できるようになっています。\n"
+"\n"
+"現在この補助システムが有効化されており、一射毎にUPS電力を消費することによって、とても軽い力で矢を発射できます。使用すると補助システムを無効化できます。"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "You disconnect the UPS."
+msgstr "UPSの接続を切りました。"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "salvage bow"
+msgid_plural "salvage bows"
+msgstr[0] "ハイテク廃材弓"
+
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+msgid "A bow made from readily-available materials, and quickly and cheaply put together.  It is not made to be pretty, but to get a job done.  Its nocks and string are made of shape-memory alloy that help increase string tension in the string.  The memory alloy requires a UPS source to be activated."
+msgstr "入手しやすい素材で作られた、低コストで簡単に組み立てられる弓です。不格好ですが、性能はきちんとしています。弓の両端と弦は形状記憶合金でできており、弦の張力を高めるのに一役買っています。形状記憶合金を機能させるにはUPS電力が必要です。"
 
 #: data/mods/aftershock_exoplanet/items/weapons.data.lua
 msgid "salvage crossbow"
@@ -7650,6 +8170,222 @@ msgstr "ハイテク廃材クロスボウ"
 #: data/mods/aftershock_exoplanet/items/weapons.data.lua
 msgid "A crossbow constructed of readily available materials, and quickly and cheaply put together.  While it isn't very pretty, it gets the job done, and its drawing mechanism is motorized allowing quick reloading."
 msgstr "入手しやすい素材で作られた、低コストで簡単に組み立てられるクロスボウです。不格好ですが、性能はきちんとしています。発射までの動作が自動化されているため、ボルトを素早く装填できます。"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Chemical Enhancement Rig and computer"
+msgstr "化学強化投薬コンピュータ"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Speed Injection System"
+msgstr "速度強化投薬装置"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "The chemical injection system and microcomputer that when activated greatly enhances your reaction times and overall speed.  Upon deactivation, the user may experience dizziness, heart palpitations and ravenous appetites."
+msgstr "マイクロコンピュータを搭載した化学物質注入システムです。起動すると速度や反射神経が大幅に向上しますが、停止後にめまいや動悸、食欲不振などの症状が出る可能性があります。"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Pain Suppression Injection System"
+msgstr "痛覚抑制投薬装置"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "The chemical injection system and microcomputer that when activated gives a burst of chemicals that allows your blood to work a little harder at stabilizing the body and then flushes your system with a powerful anesthetic that allows you to continue operating at high capacity.  Upon deactivation, the user may experience extreme lethargy, sudden loss of consciousness, among other symptoms that may prove potentially fatal if not in a safe location."
+msgstr "マイクロコンピュータを搭載した化学物質注入システムです。起動すると化学物質が体内に行き渡って血流を安定させ、同時に強力な麻酔で痛覚を鈍らせて高い身体能力を発揮し続けられる状態にします。停止後に極度の無気力、突然の意識喪失などの症状が出る可能性があるため、しばらくは安静に過ごさなければ命にかかわります。"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Strength Injection System"
+msgstr "筋力強化投薬装置"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "The chemical injection system and microcomputer that, when activated, provides a steroid burst, significantly enhancing strength and stamina while accelerating metabolism.  Upon deactivation, the user may experience sleepiness and feel worn down."
+msgstr "起動すると、ステロイドを急激に増量する化学注射システムとマイクロコンピュータの力で筋力と持久力が大幅に向上し、代謝が促進されます。停止すると眠気や倦怠感を催す場合があります。"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "HawkingCorps Mark I Shield"
+msgstr "HawkingCorps Mk.Iシールド"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "HawkingCorps Mark V Shield"
+msgstr "HawkingCorps Mk.Vシールド"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics.lua
+msgid "Kinetic Annulment System"
+msgstr "運動エネルギー無効化システム"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "You set off the devices alarm!"
+msgstr "アラームが鳴り響きました！"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "Alarm Bleeping"
+msgstr "[電子アラーム]"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "The device shocks you!"
+msgstr "感電しました！"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "You fail to override the device."
+msgstr "デバイスのオーバーライドに失敗しました。"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "You connect to the lock controller."
+msgstr "ロックの制御機構に接続しました。"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "Select a Hacking tool"
+msgstr "ハッキングツールを選択"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "The motion detector emits a single warning beep."
+msgstr "モーショントラッカーが一度だけ警告音を発しました。"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "The motion detector emits a short series of warning beeps."
+msgstr "モーショントラッカーが何度か続けて電子音を発しました。"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_hacking.lua
+msgid "The motion detector whines distressingly!"
+msgstr "モーショントラッカーが狂ったように電子音を発しています！"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_shields.lua
+msgid "You start using the rocket pack to boost your running speed."
+msgstr "ジェットパックを使って駆足の速度を上げました。"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_shields.lua
+msgid "The shield blasts you with radiation as it dissipates."
+msgstr "シールドが薄れ、放射線が漏れ出しています。"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_shields.lua
+msgid "Your cryosuit sounds a critical power warning!"
+msgstr "耐冷スーツが電力に関する重大な警告を発しています！"
+
+#: data/mods/aftershock_exoplanet/logic/cybernetics_shields.lua
+msgid "Your cryosuit sounds a low power warning!"
+msgstr "耐冷スーツから電力不足の警告音が聞こえました！"
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "As you stop concentrating, your mind clears a bit.  It's easier to think now."
+msgstr "精神統一を止めると、頭の中が少しすっきりしました。思考力が元に戻った気がします。"
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "As you unleash your powers, your head begins to throb."
+msgstr "力を解放すると、頭がずきずきと痛みました。"
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "As you unleash your powers, you feel enervated."
+msgstr "力を解放すると、気力の衰えを感じました。"
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "As you unleash your powers, blood drips from your nose."
+msgstr "力を解放すると、鼻から血が滴り落ちました。"
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_maintenance.lua
+msgid "Your head is swimming.  You can no longer maintain your powers!"
+msgstr "酷い眩暈を感じます。力を維持できません！"
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "Shove a target away from you."
+msgstr "標的を遠ざけます。"
+
+#: data/mods/aftershock_exoplanet/logic/esper_psionics_powers.lua
+msgid "You pull your target towards you."
+msgstr "標的を引き寄せました。"
+
+#: data/mods/aftershock_exoplanet/logic/items.lua
+msgid "Call a shuttle."
+msgstr "シャトルを要請します。"
+
+#: data/mods/aftershock_exoplanet/logic/missions_encounters.lua
+msgid "The computer shuts down for a final time."
+msgstr "コンピュータがシャットダウンしてしまいました。"
+
+#: data/mods/aftershock_exoplanet/logic/missions_encounters.lua
+msgid "Data salvaged from the drive has been copied to your inventory."
+msgstr "ドライブから復元されたデータが所持アイテムに追加されました。"
+
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You now have the ability to hack into nearby electronics."
+msgstr "周囲の電子機器をハッキングできるようになりました。"
+
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "The hair on your body stands up on end."
+msgstr "全身の毛が逆立っています。"
+
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "Your enemies seem highlighted against the terrain as you tighten your grip on your weapon."
+msgstr "武器をしっかり握り締めると、標的がくっきりと浮かび上がって見えました。"
+
+#: data/mods/aftershock_exoplanet/logic/shared/esper_maintenance.lua
+msgid "You prepare to subtly influence others' thoughts."
+msgstr "他人の思考にわずかに影響を与える準備を整えました。"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+#: data/mods/aftershock_exoplanet/tile_interactions.lua
+msgid "You cant deploy the ramp while in space."
+msgstr "宇宙空間ではカーゴランプを展開できません。"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+#: data/mods/aftershock_exoplanet/tile_interactions.lua
+msgid "The bay ramp hydraulics whine as the ramp extends downwards."
+msgstr "油圧システムを軋ませながら、貨物室のカーゴランプが開いて下方に展開しました。"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+#: data/mods/aftershock_exoplanet/tile_interactions.lua
+msgid "You must clear all vehicles near the ramp before raising it"
+msgstr "カーゴランプを閉じる前に、カーゴランプ付近の全ての車両を移動させてください。"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+#: data/mods/aftershock_exoplanet/tile_interactions.lua
+msgid "The ramp rises into position, sealing the bay."
+msgstr "カーゴランプが所定の位置まで上昇し、貨物室を密閉しました。"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "Select Destination:"
+msgstr "移動先を選択:"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "MANUALLY FINDING THE LANDING PAD AS A FALLBACK.  (PRESS SPACE)."
+msgstr "代替措置として発着パッドを手動で検索しています。(スペースキーを押してください)"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+#: data/mods/aftershock_exoplanet/tile_interactions.lua
+msgid "MANUALLY FINDING PORT AUGUSTMOON AS A FALLBACK.  (PRESS SPACE)."
+msgstr "代替措置としてオーガストムーン宇宙港を手動で検索しています。(スペースキーを押してください)"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "You notice the rocket plumes of three ascending ships in the distance.  There must be a large space port in that direction."
+msgstr "遠くで三隻の宇宙船が煙を上げて飛び立っていきます。あの方向に大きな発着場がある筈です。"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "You see the engine plume of your landing drone shuttle in the distance.  You'll have about four hours to reach it before it leaves."
+msgstr "遠くでもうもうと煙を立て、無人シャトルが着陸しました。シャトルは約4時間後に出発します。"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid ""
+"An orbital drop in a rackety cargo shuttle preceded by an almost interminable wait within Port Augustmoon customs level leads you to the planetary wastes below.\n"
+"\n"
+" What passes by the spaceport is nothing but a small radio outpost surrounded by chainlink fencing.  Beyond it, any guarantees of civilization are left behind."
+msgstr ""
+"オーガストムーン宇宙港税関エリアでの永遠とも思われる待機時間の後、カーゴシャトルは騒々しい音を立てながら軌道降下を開始し、やがて荒れ果てた星に着陸しました。\n"
+"\n"
+"宇宙港を出てしまえば、そこにあるのは金網フェンスに囲まれた小さな通信基地だけです。その先に、文明を保証するものは何一つ残されていません。"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+#: data/mods/aftershock_exoplanet/tile_interactions.lua
+msgid "The shuttle's ascent is a little rough, but you're soon on your way to Port Augustmoon."
+msgstr "シャトルは多少荒々しく揺れ、すぐにオーガストムーン宇宙港へ向けて出発しました。"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "Order Received: Shuttle inbound to your location."
+msgstr "要請受理: 付近にシャトルを着陸させます。"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "WARNING: Cannot schedule landing, shuttle already inbound."
+msgstr "警告: 着陸要請を受理できません。シャトルが既に着陸しています。"
+
+#: data/mods/aftershock_exoplanet/logic/spaceship_navigation.lua
+msgid "You can only plot a course to an empty field at least 5 map tiles away."
+msgstr "運航ルートを指定するには、少なくとも全体マップで5タイル離れた位置を選択する必要があります。"
 
 #: data/mods/aftershock_exoplanet/maps/furniture.data.lua
 msgid "escape pod seat"
@@ -8080,16 +8816,16 @@ msgid "A sealed metal crate used to ferry cargo to and from orbit.  This one app
 msgstr "軌道上で貨物を輸送するための、密封可能な金属製の箱です。電子錠がロックされた状態で機能を停止しています。"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
-msgid "powered down reinforced display case"
-msgstr "シャットダウンした強化陳列ケース"
+msgid "reinforced display case"
+msgstr "強化陳列ケース"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "A secure metal case at about waist-height, with reinforced glass paneling on top.  Useful for storing valuable things while still showing them off.  Secured with an electronic lock."
 msgstr "強化ガラスの蓋に覆われた、腰までの高さがある頑丈そうな金属製のケースです。貴重品を保管展示するのに便利です。ケースの蓋は電子ロックによって施錠されています。"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
-msgid "reinforced display case"
-msgstr "強化陳列ケース"
+msgid "powered down reinforced display case"
+msgstr "シャットダウンした強化陳列ケース"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "A secure metal case at about waist-height, with reinforced glass paneling on top.  Useful for storing valuable things while still showing them off.  This one had its lock hacked and is open."
@@ -8116,24 +8852,28 @@ msgid "A reclined metal chair adorned with soft fabric padding.  A number of cab
 msgstr "リクライニング式の金属製の椅子の表面は、柔らかい布地で覆われています。ヘッドレストからは数本のケーブルが垂れ下がり、生体部品に接続されるのを待っています。かつて最先端だったこの機器は、サイバーセキュリティの専門家がクラウドにアクセスするために活用していました。"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
-msgid "burnt out security override panel"
-msgstr "焼け焦げたセキュリティ操作パネル"
+msgid "security override panel"
+msgstr "セキュリティ操作パネル"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "A slim wall mounted metal panel covering an electronic interface to manually override nearby security systems."
 msgstr "壁に掛かった薄い金属製のパネルには、付近のセキュリティシステムを手動で無効化するための電子インターフェースが取り付けられています。"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
+msgid "burnt out security override panel"
+msgstr "焼け焦げたセキュリティ操作パネル"
+
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "A small, heavy, and near-unbreachable metal box with an electronic lock.  This one isn't actually locked, just closed."
 msgstr "電子ロックを備えた、重く小さな、非常に防犯性の高い金属製の箱です。ただ扉が閉まっているだけで、施錠されていません。"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
-msgid "powered down safe"
-msgstr "シャットダウンした金庫"
-
-#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "A small, heavy, and near-unbreachable metal box with an electronic lock.  With a hacking tool and the right skills you might be able to crack it."
 msgstr "電子ロックを備えた、重く小さな、非常に防犯性の高い金属製の箱です。ハッキングツールと適切なスキルがあれば、解錠できるかもしれません。"
+
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
+msgid "powered down safe"
+msgstr "シャットダウンした金庫"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "A small, heavy, and near-unbreachable metal box with an electronic lock, albeit significantly less secure with the door open."
@@ -8162,6 +8902,14 @@ msgstr "古びた制御盤"
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
 msgid "Some of its components remain viable, but most has decayed into useless scrap."
 msgstr "まだ機能している部分もありますが、ほとんどは既に壊れて役に立たないスクラップになっています。"
+
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
+msgid "sealed intermodal crate"
+msgstr "電子ロック一貫輸送クレート"
+
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat.data.lua
+msgid "A sealed metal crate used to ferry cargo to and from orbit.  This one appears to be secured with an electric lock."
+msgstr "軌道上で貨物を輸送するための、密封可能な金属製の箱です。電子錠でロックされているようです。"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat_machinery.data.lua
 msgid "ECU"
@@ -8210,6 +8958,14 @@ msgstr "壊れた自動充電ステーション"
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat_machinery.data.lua
 msgid "An automated charging console for electric vehicles.  It's broken.  This is not a good thing."
 msgstr "電気自動車用の自動充電コンソールです。残念ながら壊れています。"
+
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat_machinery.data.lua
+msgid "cryogenic storage unit"
+msgstr "極低温貯蔵庫"
+
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_habitat_machinery.data.lua
+msgid "A small cabinet used to store objects for indefinite periods of time.  Maintaining cryogenic storage is expensive, so whatever is stowed inside is likely to be valuable."
+msgstr "物体を不特定期間保管し続けるために使う、小型の保管庫です。極低温の維持にはコストが掛かるため、大抵は貴重品が保管されています。"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/furniture_spaceship.data.lua
 msgid "A tiny cooking surface only big enough to fit an induction top, placed above and below many integrated storage units.  The minimal space in which you could technically cook."
@@ -8681,6 +9437,10 @@ msgstr "閉じたセキュリティゲート"
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/terrain_habitat_doors.data.lua
 msgid "An extremely resilient gate made of assorted steel, carved and pounded into shape."
 msgstr "削り出しと鍛造によって成形された合金鋼製の非常に強靭なゲートです。"
+
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/terrain_habitat_doors.data.lua
+msgid "A galvanized steel door, forged to withstand punishment and impede anyone or anything.  This one is secured with an electronic lock."
+msgstr "過酷な環境にも耐え、誰の侵入も許さないように鍛造された、亜鉛メッキ鋼製の扉です。電子ロックによって施錠されています。"
 
 #: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/terrain_habitat_floor.data.lua
 msgid "Prefab steel flooring for habitats in hazardous environments.  Its covered with a heavy layer of highly toxic industrial precipitate."
@@ -9315,11 +10075,6 @@ msgstr "古びた発着パッド"
 #: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
 msgid "drone shuttle landing site"
 msgstr "無人シャトル着陸地点"
-
-#: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
-#: data/mods/alt_map_key/overmap_terrain.data.lua
-msgid "warehouse"
-msgstr "倉庫"
 
 #: data/mods/aftershock_exoplanet/maps/overmap_terrain.data.lua
 msgid "waste storage"
@@ -10556,12 +11311,32 @@ msgid "Strange memories of another world overwhelm you…  they fade, but not be
 msgstr "異界の奇妙な記憶が脳内を圧倒し...やがて消え去りました。しかし、遺伝子構造は確実に変化しています。"
 
 #: data/mods/aftershock_exoplanet/mutation_categories.lua
+msgctxt "memorial_female"
+msgid "Prepared the way into the galaxy."
+msgstr "銀河系へ至る道が準備できました。"
+
+#: data/mods/aftershock_exoplanet/mutation_categories.lua
+msgctxt "memorial_male"
+msgid "Prepared the way into the galaxy."
+msgstr "銀河系へ至る道が準備できました。"
+
+#: data/mods/aftershock_exoplanet/mutation_categories.lua
 msgid "Mastodon"
 msgstr "マストドン"
 
 #: data/mods/aftershock_exoplanet/mutation_categories.lua
 msgid "You feel a desire to trumpet and toot."
 msgstr "鳴き声を轟かせたい衝動に駆られました。"
+
+#: data/mods/aftershock_exoplanet/mutation_categories.lua
+msgctxt "memorial_female"
+msgid "Went extinct."
+msgstr "絶滅したはずのものに到達しました。"
+
+#: data/mods/aftershock_exoplanet/mutation_categories.lua
+msgctxt "memorial_male"
+msgid "Went extinct."
+msgstr "絶滅したはずのものに到達しました。"
 
 #: data/mods/aftershock_exoplanet/mutations.lua
 msgid "You are too exhausted to focus your immune system."
@@ -15261,6 +16036,106 @@ msgstr "ジェットパック跳躍"
 msgid "Take to the skies with a rocket assisted jump or dash.  You might target a hostile creature to perform a powerful rocket kick at the end of the dash.  The rocket pack allows for a brief moment of air control or hovering after a jump."
 msgstr "ジェット噴射の力でジャンプや高速移動に勢いをつけ、空中を飛行します。高速移動の到達地点に狙いを定め、標的に強力な飛翔攻撃を繰り出すこともできます。ジェットパックを使えば、ジャンプ後の一瞬の空中制御やホバリングができるようになります。"
 
+#: data/mods/aftershock_exoplanet/spells/psionics/classless.data.lua
+msgid "You stop concentrating."
+msgstr "精神統一を止めました。"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "[Ψ]Electrical Discharge"
+msgstr "[Ψ]ｴﾚｸﾄﾘｶﾙ･ﾃﾞｨｽﾁｬｰｼﾞ"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid "Build up a charge in your body, zapping anyone who attempts to attack you in melee.  It will also protect you from EMP attacks."
+msgstr "体内に電気を蓄積しておき、近接攻撃してきた相手に反撃します。EMP攻撃を防ぐ効果もあります。"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/electrokinesis.data.lua
+msgid ""
+"Generate power for UPS compatible devices on your person.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"UPS給電が可能なアイテムに電力を送り込みます。\n"
+"\n"
+"この超能力は<color_yellow>精神統一によって維持</color>され、<color_yellow>精神統一の中断</color>によって<color_red>効果が停止</color>します。"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Forewarned (C)"
+msgstr "[Ψ]ﾌｫｱﾜｰﾝﾄﾞ(C)"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "By taking a moment to peer through possible futures, you can determine if any harm may come to you in the near future and therefore avoid it.  This requires a moment in trance to sift through the visions."
+msgstr "少し時間を掛けて起こりうる未来をじっくりと検討することで、近い将来に降りかかるかもしれない危険を予測し、回避します。精神統一によって浮かんだ幻視を精査する必要があります。"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid ""
+"By predicting your opponent's position and the conditions affecting your weapon, you can increase the effective range and accuracy of your ranged attacks.  The shifting futures and focus required will slow your movem and reduce your chance to avoid any close-combat attacks, however.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  You may only have <color_red>one</color> of Marksman's Eye, Prescient Evasion, and Martial Trance active at once."
+msgstr ""
+"装備した遠距離武器と敵の位置に影響を与える可能性のある状況を予測することで、有効射程と命中精度を高めます。精神を統一して状況の変化を捉える必要があるため、動作が遅くなり、近接攻撃の回避力が低下します。\n"
+"\n"
+"この超能力は<color_yellow>精神統一によって維持</color>され、<color_yellow>精神統一の中断</color>によって<color_red>効果が停止</color>します。マークスマンズ・アイ、プレシエント・エバージョン、マーシャル・トランスは一度にいずれか<color_red>一つのみ</color>発動できます。"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Prescient Evasion (C)"
+msgstr "[Ψ]ﾌﾟﾚｼｴﾝﾄ･ｴﾊﾞｰｼﾞｮﾝ(C)"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid ""
+"By gazing into the near future, you can be wherever your enemies are not attacking.  You can even \"dodge\" bullets or lasers by simply not being in the line of fire.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  You may only have <color_red>one</color> of Marksman's Eye, Prescient Evasion, and Martial Trance active at once."
+msgstr ""
+"近い未来を見通すことで、敵の攻撃を受けないように動きます。射線から離れることで弾丸やレーザーを「避ける」ことすら可能です。\n"
+"\n"
+"この超能力は<color_yellow>精神統一によって維持</color>され、<color_yellow>精神統一の中断</color>によって<color_red>効果が停止</color>します。マークスマンズ・アイ、プレシエント・エバージョン、マーシャル・トランスは一度にいずれか<color_red>一つのみ</color>発動できます。"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid "[Ψ]Martial Trance (C)"
+msgstr "[Ψ]ﾏｰｼｬﾙ･ﾄﾗﾝｽ(C)"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/precognition.data.lua
+msgid ""
+"By opening yourself up to possible futures, you can predict your opponent's movements, striking at the place where they will be and avoiding their attacks before they happen.  Focusing on the shifting futures will narrow your vision to only the nearby melee, however.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  You may only have <color_red>one</color> of Marksman's Eye, Prescient Evasion, and Martial Trance active at once."
+msgstr ""
+"起こりうる未来に意識を向けることで、敵の動きを予測して攻撃を必ず命中させ、反撃を必ず回避します。変化する未来に常に意識を集中するため、予測できるのは近接戦闘範囲に限定されます。\n"
+"\n"
+"この超能力は<color_yellow>精神統一によって維持</color>され、<color_yellow>精神統一の中断</color>によって<color_red>効果が停止</color>します。マークスマンズ・アイ、プレシエント・エバージョン、マーシャル・トランスは一度にいずれか<color_red>一つのみ</color>発動できます。"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/telekinesis.data.lua
+msgid "Move a set of items towards or away from you."
+msgstr "複数のアイテムを引き寄せたり、押し退けたりします。"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "Short-circuit and overwhelm a target's brain, causing extreme damage or death.  Does not work on targets without living minds, such as robots."
+msgstr "標的の脳をショートさせて打ちのめし、大ダメージを与えるか死亡させます。ロボットなどの生命体ではない標的には効果がありません。"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid ""
+"You can protect your mind from the dangers of Salus IV.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"サルスIVの危険な存在から精神を守ります。\n"
+"\n"
+"この超能力は<color_yellow>精神統一によって維持</color>され、<color_yellow>精神統一の中断</color>によって<color_red>効果が停止</color>します。"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid "[Ψ]Telepathic Suggestion (C)"
+msgstr "[Ψ]ﾃﾚﾊﾟｼｯｸ･ｻｼﾞｪｽﾁｮﾝ(C)"
+
+#: data/mods/aftershock_exoplanet/spells/psionics/telepathy.data.lua
+msgid ""
+"You can subtly influence the thoughts of others, making them more amenable to your point of view.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"他人の思考にわずかな影響を与え、自分に有利な行動を取らせやすくします。\n"
+"\n"
+"この超能力は<color_yellow>精神統一によって維持</color>され、<color_yellow>精神統一の中断</color>によって<color_red>効果が停止</color>します。"
+
 #: data/mods/aftershock_exoplanet/spells/teleport_spells.data.lua
 msgid "Translocation"
 msgstr "転移"
@@ -15280,6 +16155,36 @@ msgstr "ロボット派遣センター"
 #: data/mods/aftershock_exoplanet/start_locations.data.lua
 msgid "Exploring a tunnel"
 msgstr "トンネル探索"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "crashed ship visited"
+msgid_plural "crashed ships visited"
+msgstr[0] " 墜落した宇宙船を訪れた"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "ruin visited"
+msgid_plural "ruins visited"
+msgstr[0] " 遺跡を訪れた"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "maximum damage taken in a single instant."
+msgid_plural "maximum damage taken in a single instant."
+msgstr[0] " 一回の攻撃で受けた最大ダメージ"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "moxie killed"
+msgid_plural "moxies killed"
+msgstr[0] " モックスフォアを殺した"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "uplift killed"
+msgid_plural "uplifts killed"
+msgstr[0] " 知性化動物を殺した"
+
+#: data/mods/aftershock_exoplanet/statistics.lua
+msgid "biomachine killed"
+msgid_plural "biomachines killed"
+msgstr[0] " バイオマシンを殺した"
 
 #: data/mods/aftershock_exoplanet/terrain_transforms.lua
 msgid "The doors unlock."
@@ -15374,32 +16279,8 @@ msgid "The boarding stairs retract upward."
 msgstr "搭乗タラップは格納されています。"
 
 #: data/mods/aftershock_exoplanet/tile_interactions.lua
-msgid "You cant deploy the ramp while in space."
-msgstr "宇宙空間ではカーゴランプを展開できません。"
-
-#: data/mods/aftershock_exoplanet/tile_interactions.lua
-msgid "The bay ramp hydraulics whine as the ramp extends downwards."
-msgstr "油圧システムを軋ませながら、貨物室のカーゴランプが開いて下方に展開しました。"
-
-#: data/mods/aftershock_exoplanet/tile_interactions.lua
-msgid "You must clear all vehicles near the ramp before raising it"
-msgstr "カーゴランプを閉じる前に、カーゴランプ付近の全ての車両を移動させてください。"
-
-#: data/mods/aftershock_exoplanet/tile_interactions.lua
-msgid "The ramp rises into position, sealing the bay."
-msgstr "カーゴランプが所定の位置まで上昇し、貨物室を密閉しました。"
-
-#: data/mods/aftershock_exoplanet/tile_interactions.lua
 msgid "You make sure that all equipment is strapped down and loose items are put away to avoid projectiles during launch before you strap yourself into the escape pod seat and press the launch button.  With an incredibly loud roar and a massive acceleration that presses you into the seat, the escape pod fires from the ship, plummeting towards the planet below."
 msgstr "アイテムが飛び回らないようしっかりと荷造りしてから、脱出ポッドのシートに身体を固定し、発射ボタンを押しました。ポッドが船から発射されると、耳をつんざく轟音が響き渡り、急加速によって全身をシートに強く押し付けられました。ポッドは眼下の惑星に向かって勢いよく落ちていきます。"
-
-#: data/mods/aftershock_exoplanet/tile_interactions.lua
-msgid "MANUALLY FINDING PORT AUGUSTMOON AS A FALLBACK.  (PRESS SPACE)."
-msgstr "代替措置としてオーガストムーン宇宙港を手動で検索しています。(スペースキーを押してください)"
-
-#: data/mods/aftershock_exoplanet/tile_interactions.lua
-msgid "The shuttle's ascent is a little rough, but you're soon on your way to Port Augustmoon."
-msgstr "シャトルは多少荒々しく揺れ、すぐにオーガストムーン宇宙港へ向けて出発しました。"
 
 #: data/mods/aftershock_exoplanet/tool_qualities.lua
 msgid "diamond press"

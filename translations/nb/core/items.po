@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:37\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:23\n"
 "Last-Translator: None\n"
 "Language-Team: Norwegian Bokmal\n"
 "Language: nb_NO\n"
@@ -30,6 +30,7 @@ msgstr "Tenn fyr på"
 
 #: data/json/item_actions.data.lua data/json/items/gunmod/stock.data.lua
 #: data/json/items/gunmod/underbarrel.data.lua
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
 msgid "Unfold"
 msgstr "Brett ut"
 
@@ -177,6 +178,40 @@ msgid_plural "oxidizer powder"
 msgstr[0] "oksidasjonspulver"
 msgstr[1] "oksidasjonspulver"
 
+#: data/json/items/ammo.data.lua
+msgid "Volatile powdered chemical oxidizer."
+msgstr "Volatil pulverisert kjemisk oksidasjonsmiddel."
+
+#: data/json/items/ammo.data.lua
+msgid "shotgun primer"
+msgid_plural "shotgun primers"
+msgstr[0] "hagletennhette"
+msgstr[1] "hagletennhetter "
+
+#: data/json/items/ammo.data.lua
+msgid "small pistol primer"
+msgid_plural "small pistol primers"
+msgstr[0] "liten pistoltennhette"
+msgstr[1] "små pistoltennhetter "
+
+#: data/json/items/ammo.data.lua
+msgid "large pistol primer"
+msgid_plural "large pistol primers"
+msgstr[0] "tennhette for større pistoler"
+msgstr[1] "tennhetter for større pistoler"
+
+#: data/json/items/ammo.data.lua
+msgid "small rifle primer"
+msgid_plural "small rifle primers"
+msgstr[0] "liten rifletennhette"
+msgstr[1] "små rifletennhetter"
+
+#: data/json/items/ammo.data.lua
+msgid "large rifle primer"
+msgid_plural "large rifle primers"
+msgstr[0] "tennhette for større gevær"
+msgstr[1] "tennhetter for større gevær"
+
 #: data/json/items/ammo.data.lua data/mods/dda/ammunition_types.lua
 msgid "charcoal"
 msgid_plural "charcoal"
@@ -206,6 +241,7 @@ msgid "A pressurized multi-chamber glass vial filled with powerful chemical stim
 msgstr "Et trykksatt flerkammer glassflaske fylt med kraftige kjemiske stimuleringsmidler som kun kan aktiveres av et Rivtech-stimuleringssystem."
 
 #: data/json/items/ammo.data.lua data/json/items/magazine/filter.data.lua
+#: data/mods/Migrated_Core/core_json_flags.lua
 #: data/mods/dda/ammunition_types.lua data/mods/dda/flags/world_and_ui.lua
 msgid "filter mask cartridge"
 msgstr "filtermaskepatron"
@@ -317,6 +353,10 @@ msgid "match"
 msgid_plural "matches"
 msgstr[0] "fyrstikke"
 msgstr[1] "fyrstikker"
+
+#: data/json/items/ammo.data.lua
+msgid "A small stick with a red part at the end.  Strike it against a matchbook to light it."
+msgstr "En liten pinne med en rød del på slutten. Slå den mot en fyrstikkeske for å tenne den."
 
 #: data/json/items/ammo/10mm.data.lua
 msgid "10mm Auto FMJ, black powder"
@@ -456,6 +496,10 @@ msgstr[1] "rokuronium"
 msgid "Rocuronium bromide, a fast-acting muscle relaxant.  Used primarily in emergency medicine because of its relative stability, it can serve as a component of a balanced anesthesia in a pinch."
 msgstr "rokuroniumbromid, et hurtigvirkende muskelavslappende middel. Brukes primært i akuttmedisin på grunn av sin relative stabilitet, og kan tjene som en komponent i en balansert anestesi i en klype. "
 
+#: data/json/items/classes/magazine.data.lua
+msgid "An ammo belt consisting of metal linkages which disintegrate upon firing."
+msgstr "Et ammunisjonsbelte som består av metallforbindelser som går i oppløsning ved avfyring. "
+
 #: data/json/items/comestibles/alcohol.data.lua
 msgid "beer"
 msgid_plural "beer"
@@ -517,7 +561,8 @@ msgstr "Morgenritualet til den pre-apokalyptiske verdenen, skapt av kaffekirseb�
 
 #: data/json/items/comestibles/drink.data.lua
 #: data/mods/Xedra_Evolved/items/resources.data.lua
-#: data/mods/dda/ammunition_types.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/ammunition_types.lua
+#: data/mods/dda/overmap_visions.lua
 msgid "water"
 msgid_plural "water"
 msgstr[0] "vann"
@@ -565,6 +610,18 @@ msgstr[1] "soppfrø"
 #: data/json/items/comestibles/seed.data.lua
 msgid "Some fungal seeds."
 msgstr "Noen soppfrø."
+
+#: data/json/items/corpses/corpses.data.lua
+#: data/mods/dda/generic_items/items/corpses/corpses.lua
+#: data/mods/dda/inherited_items/items/corpses/corpses.lua
+msgid "corpse"
+msgid_plural "corpses"
+msgstr[0] "lik"
+msgstr[1] "lik"
+
+#: data/json/items/corpses/corpses.data.lua
+msgid "A dead body."
+msgstr "En død kropp."
 
 #: data/json/items/fuel.data.lua
 msgid "ethanol"
@@ -1144,13 +1201,6 @@ msgid "wooden bead"
 msgid_plural "wooden beads"
 msgstr[0] "treperle"
 msgstr[1] "treperler "
-
-#: data/mods/dda/generic_items/items/corpses/corpses.lua
-#: data/mods/dda/inherited_items/items/corpses/corpses.lua
-msgid "corpse"
-msgid_plural "corpses"
-msgstr[0] "lik"
-msgstr[1] "lik"
 
 #: data/mods/dda/generic_items/items/generic.lua
 msgid "withered plant"

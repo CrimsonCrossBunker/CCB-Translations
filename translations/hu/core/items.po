@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:37\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:23\n"
 "Last-Translator: None\n"
 "Language-Team: Hungarian\n"
 "Language: hu\n"
@@ -15,6 +15,22 @@ msgstr ""
 "X-Crowdin-Language: hu\n"
 "X-Crowdin-File: /sources/core/items.pot\n"
 "X-Crowdin-File-ID: 14\n"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/med.data.lua
+msgid "cocaine"
+msgid_plural "cocaine"
+msgstr[0] "kokain"
+msgstr[1] "kokain"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/seed.data.lua
+msgid "cannabis"
+msgstr "kannabisz"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/med.data.lua
+msgid "diazepam"
+msgid_plural "diazepam"
+msgstr[0] "diazepám"
+msgstr[1] "diazepám"
 
 #: data/json/furniture_and_terrain/appliances.data.lua
 #: data/mods/dda/inherited_items/items/tool/metalworking.lua
@@ -604,6 +620,7 @@ msgstr "Felgyújt"
 
 #: data/json/item_actions.data.lua data/json/items/gunmod/stock.data.lua
 #: data/json/items/gunmod/underbarrel.data.lua
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
 msgid "Unfold"
 msgstr "Kihajtogatás"
 
@@ -901,6 +918,40 @@ msgid_plural "oxidizer powder"
 msgstr[0] "oxidálópor"
 msgstr[1] "oxidálópor"
 
+#: data/json/items/ammo.data.lua
+msgid "Volatile powdered chemical oxidizer."
+msgstr "Lobbanékony oxidáló vegyi anyag."
+
+#: data/json/items/ammo.data.lua
+msgid "shotgun primer"
+msgid_plural "shotgun primers"
+msgstr[0] "csappantyú söréthüvelyhez"
+msgstr[1] "csappantyú söréthüvelyhez"
+
+#: data/json/items/ammo.data.lua
+msgid "small pistol primer"
+msgid_plural "small pistol primers"
+msgstr[0] "csappantyú kis pisztolyhoz"
+msgstr[1] "csappantyú kis pisztolyhoz"
+
+#: data/json/items/ammo.data.lua
+msgid "large pistol primer"
+msgid_plural "large pistol primers"
+msgstr[0] "csappantyú nagy pisztolyhoz"
+msgstr[1] "csappantyú nagy pisztolyhoz"
+
+#: data/json/items/ammo.data.lua
+msgid "small rifle primer"
+msgid_plural "small rifle primers"
+msgstr[0] "csappantyú kis karabélyhoz"
+msgstr[1] "csappantyú kis karabélyhoz"
+
+#: data/json/items/ammo.data.lua
+msgid "large rifle primer"
+msgid_plural "large rifle primers"
+msgstr[0] "csappantyú nagy karabélyhoz"
+msgstr[1] "csappantyú nagy karabélyhoz"
+
 #: data/json/items/ammo.data.lua data/mods/dda/ammunition_types.lua
 msgid "charcoal"
 msgid_plural "charcoal"
@@ -958,6 +1009,7 @@ msgid "A polymer dissolved in solvent, with antiseptic added, for topical treatm
 msgstr "Oldószerben oldott polimer, antiszeptikummal kiegészítve, kisebb vágások és horzsolások helyi kezelésére."
 
 #: data/json/items/ammo.data.lua data/json/items/magazine/filter.data.lua
+#: data/mods/Migrated_Core/core_json_flags.lua
 #: data/mods/dda/ammunition_types.lua data/mods/dda/flags/world_and_ui.lua
 msgid "filter mask cartridge"
 msgstr "szűrőbetét"
@@ -1073,10 +1125,18 @@ msgstr[0] "szerepjáték dobókocka"
 msgstr[1] "szerepjáték dobókocka"
 
 #: data/json/items/ammo.data.lua
+msgid "A plastic die used to play various role-playing games."
+msgstr "Különböző szerepjátékokhoz használt műanyag kocka."
+
+#: data/json/items/ammo.data.lua
 msgid "metal RPG die"
 msgid_plural "metal RPG dice"
 msgstr[0] "fém szerepjáték dobókocka"
 msgstr[1] "fém szerepjáték dobókocka"
+
+#: data/json/items/ammo.data.lua
+msgid "A metal die used to play various role-playing games."
+msgstr "Különböző szerepjátékokhoz használt fém kocka."
 
 #: data/json/items/ammo.data.lua data/mods/dda/ammunition_types.lua
 msgid "glowstick juice"
@@ -1123,6 +1183,10 @@ msgid "match"
 msgid_plural "matches"
 msgstr[0] "gyufa"
 msgstr[1] "gyufa"
+
+#: data/json/items/ammo.data.lua
+msgid "A small stick with a red part at the end.  Strike it against a matchbook to light it."
+msgstr "Apró farúd, végén egy piros résszel. Gyufásdoboz oldalán gyújtható."
 
 #: data/json/items/ammo/10mm.data.lua
 msgid "10mm Auto FMJ"
@@ -3132,6 +3196,25 @@ msgstr "jelzőrakéta"
 msgid "A heavy plastic cartridge made for use in flare guns.  It appears to be a modified 12 gauge shotgun shell."
 msgstr "Jelzőpisztolyhoz készített nehéz műanyag patron. Úgy néz ki, hogy ez egy 12 ga méretre átalakított sörétes puska töltény."
 
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the Molotov cocktail!"
+msgstr "Meggyújtod a Molotov-koktélt."
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "Light rag"
+msgstr "Rongy meggyújtása"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "You snap the retaining fuse on the grenade."
+msgstr "Kihúzod a gránát biztosítószegét."
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "Light fuse"
+msgstr "Kanóc meggyújtása"
+
 #: data/json/items/ammo/weldgas.data.lua
 msgid "oxyacetylene"
 msgid_plural "oxyacetylene"
@@ -3690,6 +3773,12 @@ msgstr "guberáló csuklya"
 msgid "Secured under compression straps or with a tool loop."
 msgstr "Szorítópánttal vagy hurokkal rögzíthető."
 
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+#: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
+msgid "Attached with a carabiner or strap."
+msgstr "Karabinerrel vagy hevederrel rögzíthető."
+
 #: data/json/items/armor/bespoke_armor/cuttingroom.data.lua
 msgid "survivor firehood"
 msgstr "túlélő tűzálló kapucni"
@@ -4063,6 +4152,7 @@ msgstr[1] "vörös harisnya (pár)"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored red."
 msgstr "Ez vörös színű."
 
@@ -4095,6 +4185,7 @@ msgstr[1] "sárga harisnya (pár)"
 #: data/json/items/armor/boots.data.lua
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored yellow."
 msgstr "Ez sárga színű."
 
@@ -4108,6 +4199,7 @@ msgstr[1] "zöld harisnya (pár)"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored green."
 msgstr "Ez zöld színű."
 
@@ -4131,6 +4223,7 @@ msgstr[1] "kék harisnya (pár)"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored blue."
 msgstr "Ez kék színű."
 
@@ -4217,6 +4310,7 @@ msgstr[1] "rózsaszín harisnya (pár)"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored pink."
 msgstr "Ez rózsaszínű."
 
@@ -5788,11 +5882,65 @@ msgstr "Egy elegáns mellény. Ideális azokban az alkalmakban, amikor egy ing m
 msgid "army winter jacket"
 msgstr "téli military dzseki"
 
+#: data/json/items/armor/coats.data.lua
+msgid "jean jacket"
+msgid_plural "jean jackets"
+msgstr[0] "farmerdzseki"
+msgstr[1] "farmerdzseki"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim."
+msgstr "Egy farmerből készült dzseki."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim.  This one is haphazardly covered with patches featuring metal band logos."
+msgstr "Egy farmerből készült dzseki.  Ezt véletlenszerűen metálzenekarok logóit ábrázoló felvarrók borítják."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim, dyed black."
+msgstr "Fekete színűre festett farmerből készült dzseki."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A denim jacket ornamented with yellow filament patterns."
+msgstr "Sárga fonalas mintákkal díszített farmerdzseki."
+
+#: data/json/items/armor/coats.data.lua
+msgid "An old denim jacket.  It has wears in several places and has lost its blue color, but its overall integrity is preserved."
+msgstr "Egy régi farmerdzseki.  Több helyen kopott, kék színét elvesztette, de összességében használható."
+
+#: data/json/items/armor/coats.data.lua
+msgid "jean vest"
+msgid_plural "jean vests"
+msgstr[0] "farmer mellény"
+msgstr[1] "farmer mellény"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim."
+msgstr "Farmerből készült mellény."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim.  This one is haphazardly covered with patches featuring metal band logos."
+msgstr "Farmerből készült mellény.  Ezt véletlenszerűen metálzenekarok logóit ábrázoló felvarrók borítják."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim, dyed black."
+msgstr "Fekete színűre festett farmerből készült mellény."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A stone washed blue vest made from denim."
+msgstr "Kőmosott kék mellény farmerből."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim.  Its armholes have filament and torn fabric sticking out, as if someone just ripped the sleeves off."
+msgstr "Farmerből készült mellény.  A karján szálak és szakadt anyagok lógnak ki, mintha valaki épp most tépte volna le az ujját."
+
 #: data/json/items/armor/exotic.data.lua
 #: data/mods/aftershock_exoplanet/inherited_items/items/tools.lua
 #: data/mods/aftershock_exoplanet/inherited_items/items/weapons.lua
 #: data/mods/aftershock_exoplanet/items/armor/exosuit/exosuit_modules.data.lua
 #: data/mods/aftershock_exoplanet/items/armor/jetpacks.data.lua
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+#: data/mods/aftershock_exoplanet/logic/items.lua
 msgid "Deactivate"
 msgstr "Deaktiválás"
 
@@ -9517,6 +9665,7 @@ msgstr[0] "Tűeső"
 msgstr[1] "Tűeső"
 
 #: data/json/items/armor/jewelry.data.lua
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
 msgid "Rising Sun"
 msgid_plural "Rising Sun"
 msgstr[0] "Felkelő Nap"
@@ -9883,6 +10032,10 @@ msgstr[0] "military nadrág"
 msgstr[1] "military nadrág"
 
 #: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of pants lined with pockets.  Favored by the military."
+msgstr "Strapabíró kialakítású, sokzsebes nadrág, nagyon sok minden fér el benne. A katonák kedvelik."
+
+#: data/json/items/armor/legs_clothes.data.lua
 #: data/mods/hunvre/json/items/clothing/pants.data.lua
 msgid "cargo pants"
 msgid_plural "cargo pants"
@@ -9975,6 +10128,10 @@ msgstr[1] "oldalzsebes rövidnadrág"
 #: data/json/items/armor/legs_clothes.data.lua
 msgid "A pair of shorts lined with pockets, offering decent storage."
 msgstr "Klasszikus szabású, sokzsebes rövidnadrág, sok minden fér el benne."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of denim shorts."
+msgstr "Farmer rövidnadrág."
 
 #: data/json/items/armor/legs_clothes.data.lua
 msgid "skirt"
@@ -10082,6 +10239,26 @@ msgid "jeans"
 msgid_plural "jeans"
 msgstr[0] "farmernadrág"
 msgstr[1] "farmernadrág"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of jeans with two deep pockets."
+msgstr "Egy farmernadrág két mély zsebbel."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of blue jeans with two deep pockets."
+msgstr "Egy kék színű farmernadrág két mély zsebbel."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of black jeans with two deep pockets."
+msgstr "Egy fekete színű farmernadrág két mély zsebbel."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A stylish pair of bleached denim jeans."
+msgstr "Egy stílusos, fehérített farmernadrág."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of old baggy jeans.  The heels are all ripped up."
+msgstr "Egy pár régi, tágas farmer.  A sarkai teljesen el vannak kopva."
 
 #: data/json/items/armor/masks.data.lua
 msgid "balaclava"
@@ -10355,6 +10532,12 @@ msgid_plural "RM13 combat armors (on)"
 msgstr[0] "RM13 harci páncél (be)"
 msgstr[1] "RM13 harci páncél (be)"
 
+#: data/json/items/armor/rm13_combat_armor.data.lua
+msgid "RM13 combat armor"
+msgid_plural "RM13 combat armors"
+msgstr[0] "RM13 harci páncél"
+msgstr[1] "RM13 harci páncél"
+
 #: data/json/items/armor/robofac_armor.data.lua
 #: data/json/items/armor/suits_protection.data.lua
 #: data/json/items/tool_armor.data.lua
@@ -10586,7 +10769,7 @@ msgstr "Nagyméretű bőrtok kardok és egyéb nagyméretű pengés fegyverek sz
 msgid "Sheath sword"
 msgstr "Kard hüvelybe rakása"
 
-#: data/json/items/armor/sheath.data.lua
+#: data/json/items/armor/sheath.data.lua data/json/items/armor/storage.data.lua
 #: data/json/items/melee/swords_and_blades.data.lua
 #: data/mods/Magiclysm/items/enchanted_belts.data.lua
 #, lua-format
@@ -10642,6 +10825,16 @@ msgid "A small leather backpack.  Good storage for a little encumbrance."
 msgstr "Egy kis bőr hátitáska, jó tárolási lehetőség kis ormótlanságért cserébe."
 
 #: data/json/items/armor/storage.data.lua
+msgid "large tactical backpack"
+msgid_plural "large tactical backpacks"
+msgstr[0] "nagy taktikai hátizsák"
+msgstr[1] "nagy taktikai hátizsák"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large tactical multi-compartment backpack that has great lower back support."
+msgstr "Egy nagyméretű, több rekeszből álló hátizsák, amely kényelmesen támaszkodik a hát alsó részére."
+
+#: data/json/items/armor/storage.data.lua
 msgid "high-volume rucksack"
 msgstr "nagyra tömhető hátizsák"
 
@@ -10658,6 +10851,16 @@ msgid "You're ready for a trip down some train tracks.  Also known as a hobo sti
 msgstr "Hamuba sült pogácsa nem jár hozzá."
 
 #: data/json/items/armor/storage.data.lua
+msgid "box backpack"
+msgid_plural "box backpacks"
+msgstr[0] "doboz hátizsák"
+msgstr[1] "doboz hátizsák"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A makeshift backpack comprised of a wooden box and a pair of ropes."
+msgstr "Egy fadobozból és néhány kötélből hevenyészett hátizsák."
+
+#: data/json/items/armor/storage.data.lua
 msgid "briefcase"
 msgstr "aktatáska"
 
@@ -10672,6 +10875,16 @@ msgstr "hegedűtok"
 #: data/json/items/armor/storage.data.lua
 msgid "Useful to carry your precious musical instrument around protected from any harm."
 msgstr "A sérülékeny hangszeredet ezzel szállíthatod anélkül, hogy baja esne."
+
+#: data/json/items/armor/storage.data.lua
+msgid "daypack"
+msgid_plural "daypacks"
+msgstr[0] "napi hátizsák"
+msgstr[1] "napi hátizsák"
+
+#: data/json/items/armor/storage.data.lua
+msgid "An ultralight nylon backpack intended for one-day hiking trips.  Waterproof, slim, and spacious."
+msgstr "Ultrakönnyű nejlon hátizsák egynapos kiránduláshoz. Vízálló, keskeny és sok minden fér el benne."
 
 #: data/json/items/armor/storage.data.lua
 msgid "dive bag"
@@ -10753,6 +10966,26 @@ msgstr[0] "lógó tölténytáska"
 msgstr[1] "lógó tölténytáska"
 
 #: data/json/items/armor/storage.data.lua
+msgid "hide bag"
+msgid_plural "hide bags"
+msgstr[0] "bőrzsák"
+msgstr[1] "bőrzsák"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The raw skin of an animal, quickly turned into a makeshift bag for storage.  It will still rot, and needs to be cured and tanned."
+msgstr "Nyers állati bőrből készített hevenyészett tároló. Pácolás és cserzés nélkül meg fog rohadni."
+
+#: data/json/items/armor/storage.data.lua
+msgid "tainted hide bag"
+msgid_plural "tainted hide bags"
+msgstr[0] "fertőzött bőrzsák"
+msgstr[1] "fertőzött bőrzsák"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The raw skin of a monster, quickly turned into a makeshift bag for storage.  It will still rot, and needs to be cured and tanned."
+msgstr "Nyers szörnyetegbőrből készített hevenyészett tároló. Pácolás és cserzés nélkül meg fog rohadni."
+
+#: data/json/items/armor/storage.data.lua
 msgid "makeshift knapsack"
 msgstr "hevenyészett hátizsák"
 
@@ -10787,6 +11020,51 @@ msgid "A bag woven together from strings, with straps to wear it on back.  Light
 msgstr "Húrokból szőtt hátizsák, hevederekkel a háton viselhető.  Könnyebb, mint egy szokásos hátizsák, de kényelmetlenebb cipelni, ha meg van töltve, és kis vagy nehéz tárgyak tárolására nem képes."
 
 #: data/json/items/armor/storage.data.lua
+msgid "MOLLE assault pack"
+msgid_plural "MOLLE assault packs"
+msgstr[0] "MOLLE támadó hátizsák"
+msgstr[1] "MOLLE támadó hátizsák"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military backpack.  Covered with pockets and straps, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "A MOLLE (Modular Lightweight Load-carrying Equipment - Moduláris Könnyű Teherhordó Felszerelés) egy fejlett katonai hátizsák. Zsebekkel és pántokkal borított, tökéletes egyensúlyt talál a tárolóhely és az ormótlanság között. Kiegészítő zsebek rögzíthetők a külső kötözéshez."
+
+#: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
+msgid "Pouch sized for a hydration pack."
+msgstr "Hidratáló mellényhez méretezett zseb."
+
+#: data/json/items/armor/storage.data.lua
+msgid "MOLLE medium rucksack"
+msgid_plural "MOLLE medium rucksacks"
+msgstr[0] "MOLLE közepes hátizsák"
+msgstr[1] "MOLLE közepes hátizsák"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military medium rucksack.  Covered with straps for modularity, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "A MOLLE (Modular Lightweight Load-carrying Equipment - Moduláris Könnyű Teherhordó Felszerelés) egy fejlett katonai közepes hátizsák. Pántokkal borított a moduláris kialakítás érdekében, tökéletes egyensúlyt talál a tárolóhely és az ormótlanság között. Kiegészítő zsebek rögzíthetők a külső kötözéshez."
+
+#: data/json/items/armor/storage.data.lua
+msgid "MOLLE large rucksack"
+msgid_plural "MOLLE large rucksacks"
+msgstr[0] "MOLLE nagy hátizsák"
+msgstr[1] "MOLLE nagy hátizsák"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military large rucksack.  Covered with straps for modularity, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "A MOLLE (Modular Lightweight Load-carrying Equipment - Moduláris Könnyű Teherhordó Felszerelés) egy fejlett katonai nagy hátizsák. Pántokkal borított a moduláris kialakítás érdekében, tökéletes egyensúlyt talál a tárolóhely és az ormótlanság között. Kiegészítő zsebek rögzíthetők a külső kötözéshez."
+
+#: data/json/items/armor/storage.data.lua
+msgid "petpack"
+msgid_plural "petpacks"
+msgstr[0] "állatos hátizsák"
+msgstr[1] "állatos hátizsák"
+
+#: data/json/items/armor/storage.data.lua
+msgid "Before the Cataclysm this would allow your four-legged friend to see the world, now it's used to shield them from the world."
+msgstr "A Kataklizma előtt a kis négylábú barátaid ezzel láttak volna világot. Most inkább a világtól véded meg őket."
+
+#: data/json/items/armor/storage.data.lua
 msgid "plastic shopping bag"
 msgstr "műanyag bevásárló zacskó"
 
@@ -10811,6 +11089,16 @@ msgstr[1] "rongytáska"
 #: data/json/items/armor/storage.data.lua
 msgid "A makeshift bag, cobbled together from rags.  Really gets in the way, but provides a decent amount of storage."
 msgstr "Egy rongyokból hevenyészett táska. Mindig útban van, de legalább sok minden fér el benne."
+
+#: data/json/items/armor/storage.data.lua
+msgid "military rucksack"
+msgid_plural "military rucksacks"
+msgstr[0] "katonai hátizsák"
+msgstr[1] "katonai hátizsák"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A huge military rucksack, provides a lot of storage."
+msgstr "Hatalmas katonai hátizsák, rengeteg tárolóhellyel."
 
 #: data/json/items/armor/storage.data.lua
 msgid "runner pack"
@@ -10931,6 +11219,32 @@ msgstr "fényképezőgép táska"
 #: data/json/items/armor/storage.data.lua
 msgid "A simple bag used to hold a camera, with a small pocket on the side for accessories.  Comes with a carry strap."
 msgstr "Egy egyszerű táska, amelyben egy fényképezőgépet lehet tárolni, oldalán egy kis zsebbel a kiegészítők számára.  Szállításhoz egy válpánttal rendelkezik."
+
+#: data/json/items/armor/storage.data.lua
+msgid "backpack"
+msgid_plural "backpacks"
+msgstr[0] "hátizsák"
+msgstr[1] "hátizsák"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A small backpack.  Good storage for a little encumbrance."
+msgstr "Egy kis hátitáska, jó tárolási lehetőség kis ormótlanságért cserébe."
+
+#: data/json/items/armor/storage.data.lua
+msgid "hiking backpack"
+msgid_plural "hiking backpacks"
+msgstr[0] "kiránduló hátizsák"
+msgstr[1] "kiránduló hátizsák"
+
+#: data/json/items/armor/storage.data.lua
+msgid "hunting backpack"
+msgid_plural "hunting backpacks"
+msgstr[0] "vadász hátizsák"
+msgstr[1] "vadász hátizsák"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large hunting backpack with plenty of storage space and additional external space possible for large camping items or game bags."
+msgstr "Egy nagy vadász hátizsák, rengeteg tárolóhellyel."
 
 #: data/json/items/armor/storage_duffel.data.lua
 msgid "big duffel bag"
@@ -12056,6 +12370,24 @@ msgid "sweatshirt"
 msgstr "melegítőfelső"
 
 #: data/json/items/armor/torso_clothes.data.lua
+msgid "work t-shirt"
+msgid_plural "work t-shirts"
+msgstr[0] "munkáspóló"
+msgstr[1] "munkáspóló"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A gray work t-shirt with a small front pocket."
+msgstr "Szürke színű munkahelyi póló apró első zsebbel."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A blue work t-shirt with a small front pocket."
+msgstr "Kék színű munkahelyi póló apró első zsebbel."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A light-blue work t-shirt with a small front pocket."
+msgstr "Világoskék színű munkahelyi póló apró első zsebbel."
+
+#: data/json/items/armor/torso_clothes.data.lua
 #: data/mods/hunvre/json/items/clothing/shirts.data.lua
 msgid "t-shirt"
 msgstr "trikó"
@@ -12145,6 +12477,12 @@ msgstr "Vastag bőrből készült mellény."
 #: data/json/items/armor/torso_clothes.data.lua
 msgid "wool hoodie"
 msgstr "gyapjú kapucnis melegítő"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "denim shirt"
+msgid_plural "denim shirts"
+msgstr[0] "farmering"
+msgstr[1] "farmering"
 
 #: data/json/items/armor/undergarment.data.lua
 msgid "Snug, soft cloth sleeves to keep your arms warm."
@@ -12662,7 +13000,8 @@ msgstr "Egyszerű fehér alsó póló. A ruhád alatt hordva egy kis melegséget
 msgid "unitard"
 msgstr "sport overál"
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "ultra-light battery"
 msgid_plural "ultra-light batteries"
 msgstr[0] "gombelem"
@@ -12676,13 +13015,15 @@ msgstr "Ez egy miniatűr, gombszerű akkumulátorcella, amelyet elsősorban a ki
 msgid "A light, coin-like battery cell designed for small size over everything else.  Used for watches, calculators, toys or similar low-power electronics.  This one can't be recharged."
 msgstr "Ez egy miniatűr, gombszerű akkumulátorcella, amelyet elsősorban a kis méretre terveztek.  Olyan alacsony fogyasztású eszközökben használják, mint az órák, számológépek, játékok vagy hasonló elektronikák.  Ez a típus nem újratölthető."
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "light battery"
 msgid_plural "light batteries"
 msgstr[0] "ceruzaelem"
 msgstr[1] "ceruzaelem"
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "medium battery"
 msgid_plural "medium batteries"
 msgstr[0] "közepes elem"
@@ -13409,6 +13750,16 @@ msgid "Large black pellets of rotting material."
 msgstr "Rothadó anyag nagy fekete pelletei."
 
 #: data/json/items/biosignatures.data.lua
+msgid "fetid goop"
+msgid_plural "fetid goops"
+msgstr[0] "bűzös trutyi"
+msgstr[1] "bűzös trutyi"
+
+#: data/json/items/biosignatures.data.lua
+msgid "A foul-smelling goop.  It has a disgusting texture and a powerful smell that overwhelms every other smell around it."
+msgstr "Rossz szagú trutyi.  Undorító textúrájú és olyan erőteljesen bűzös, hogy minden más szagot elnyom."
+
+#: data/json/items/biosignatures.data.lua
 msgid "chitin dust"
 msgid_plural "chitin dust"
 msgstr[0] "kitinpor"
@@ -13419,6 +13770,10 @@ msgid "bird litter"
 msgid_plural "bird litter"
 msgstr[0] "madárszemét"
 msgstr[1] "madárszemét"
+
+#: data/json/items/biosignatures.data.lua
+msgid "Bird droppings, feathers, and soiled bits of rubbish."
+msgstr "Madarak ürüléke, tollai és egyéb koszos szemétdarabok."
 
 #: data/json/items/chemicals_and_resources.data.lua
 #: data/mods/dda/ammunition_types.lua
@@ -13709,6 +14064,16 @@ msgid "Also called glycerin, this clear, odorless liquid is both a handy skin mo
 msgstr "Ez a tiszta, szagtalan folyadék egyszerre praktikus bőrhidratáló és a dinamit előállításához szükséges összetevő."
 
 #: data/json/items/chemicals_and_resources.data.lua
+msgid "water purification tablet"
+msgid_plural "water purification tablets"
+msgstr[0] "víztisztító tabletta"
+msgstr[1] "víztisztító tabletta"
+
+#: data/json/items/chemicals_and_resources.data.lua
+msgid "Intended for the clarification and disinfection of unsafe drinking water while camping or traveling, this sodium dichloroisocyanurate-based purification tablet removes dangerous contaminants using powerful chemicals.  The label says to use one tablet per liter (4 units of water)."
+msgstr "Kempingezés vagy utazás során a nem biztonságos ivóvíz tisztítására és fertőtlenítésére szánt, nátrium-diklór-izocianurát alapú tisztító tabletta, amely erős vegyszerekkel távolítja el a veszélyes szennyeződéseket.  A címkén az áll, hogy literenként (4 egység víz) egy tablettát kell használni."
+
+#: data/json/items/chemicals_and_resources.data.lua
 msgid "latex"
 msgid_plural "latex"
 msgstr[0] "latex"
@@ -13725,10 +14090,18 @@ msgstr[0] "acetilén"
 msgstr[1] "acetilén"
 
 #: data/json/items/chemicals_and_resources.data.lua
+msgid "A flammable gas that explodes under pressure.  Combined with oxygen, acetylene makes a great welding gas."
+msgstr "Nyomás alatt robbanó, gyúlékony gáz. Oxigénnel vegyítve az acetilén hegesztésre kiváló."
+
+#: data/json/items/chemicals_and_resources.data.lua
 msgid "formic acid"
 msgid_plural "formic acid"
 msgstr[0] "hangyasav"
 msgstr[1] "hangyasav"
+
+#: data/json/items/chemicals_and_resources.data.lua
+msgid "Common in nature as an insect venom, this substance has a number of industrial uses such as preservation and manufacturing."
+msgstr "A természetben rovarmérgként elterjedt anyagnak számos ipari felhasználása van, például a tartósítás és a gyártás."
 
 #: data/json/items/chemicals_and_resources.data.lua
 msgid "wasp venom gland"
@@ -13820,6 +14193,10 @@ msgstr "Sűrű, szürke paszta, amelyet számos építési projektben tömítőa
 #: data/mods/aftershock_exoplanet/items/gun/shot.data.lua
 msgid "single"
 msgstr "egylövetű"
+
+#: data/json/items/classes/magazine.data.lua
+msgid "An ammo belt consisting of metal linkages which disintegrate upon firing."
+msgstr "Fémkapcsokból álló lőszerheveder, amely lövés után szétesik."
 
 #: data/json/items/comestibles/alcohol.data.lua
 msgid "Riesling"
@@ -14009,6 +14386,10 @@ msgid "Irish coffee"
 msgid_plural "Irish coffee"
 msgstr[0] "ír kávé"
 msgstr[1] "ír kávé"
+
+#: data/json/items/comestibles/alcohol.data.lua
+msgid "Sweetened coffee and whiskey topped with milk.  Start your day the closeted alcoholic way!"
+msgstr "Whiskey-vel és cukorral megerősített, tejszínnel felöntött kávé. Igazi alkesz módjára kezdd a napot!"
 
 #: data/json/items/comestibles/alcohol.data.lua
 msgid "Long Island iced tea"
@@ -15006,6 +15387,10 @@ msgid_plural "raw milk"
 msgstr[0] "nyers tej"
 msgstr[1] "nyers tej"
 
+#: data/json/items/comestibles/dairy.data.lua
+msgid "This is raw, unhomogenized and unpasteurized milk from a cow.  It couldn't be any fresher unless you drank it straight from the cow, which might upset it.  Depending on your dietary sensibilities, you might want to pasteurize or even boil this before drinking."
+msgstr "Ez egy tehén nyers, nem homogenizált, és nem pasztörizált teje. Nem lehet frissebb, hacsak nem egyenesen a tehénből meg nem iszod, ami viszont felháboríthatja. Táplálkozási érzékenységedtől függően ivás előtt érdemes pasztőrözni, vagy akár felforralni."
+
 #: data/json/items/comestibles/drink.data.lua
 msgid "apple cider"
 msgid_plural "apple cider"
@@ -15276,7 +15661,8 @@ msgstr "Akár nyolcféle zöldségből! Tápláló és finom."
 
 #: data/json/items/comestibles/drink.data.lua
 #: data/mods/Xedra_Evolved/items/resources.data.lua
-#: data/mods/dda/ammunition_types.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/ammunition_types.lua
+#: data/mods/dda/overmap_visions.lua
 msgid "water"
 msgid_plural "water"
 msgstr[0] "víz"
@@ -15287,6 +15673,10 @@ msgid "clean water"
 msgid_plural "clean water"
 msgstr[0] "tiszta víz"
 msgstr[1] "tiszta víz"
+
+#: data/json/items/comestibles/drink.data.lua
+msgid "Fresh, clean water.  Truly the best thing to quench your thirst."
+msgstr "Friss, tiszta víz. Ennél jobban semmi sem oltja szomjadat."
 
 #: data/json/items/comestibles/drink.data.lua
 msgid "mineral water"
@@ -17024,12 +17414,6 @@ msgid "A mild opiate used in the suppression of pain, cough, and other ailments.
 msgstr "Enyhe opiátum fájdalomcsillapításra, köhögés és egyéb nyavalyák tüneti kezelésére. Bár narkotikumnak elég gyenge, kialakulhat függőség és potenciálisan túladagolható is."
 
 #: data/json/items/comestibles/med.data.lua
-msgid "cocaine"
-msgid_plural "cocaine"
-msgstr[0] "kokain"
-msgstr[1] "kokain"
-
-#: data/json/items/comestibles/med.data.lua
 msgid "Crystalline extract of the coca leaf, or at least, a white powder with some of that in it.  A topical analgesic, it is more commonly used for its stimulatory properties.  Highly addictive."
 msgstr "A kokalevél kristályos kivonata, vagy legalább is valamiféle fehér por, amiben ez is van. Helyi fájdalomcsillapító, ám főleg a stimuláló tulajdonságai miatt szedik. Nagyon könnyen vezet függőséghez."
 
@@ -17073,12 +17457,6 @@ msgstr[1] "vényköteles nyugtató"
 #: data/json/items/comestibles/med.data.lua
 msgid "A strong benzodiazepine drug used to treat muscle spasms, anxiety, seizures, and panic attacks."
 msgstr "Erős benzodiazepin alapú szer izomgörcsök, szorongás, rohamok és pánikrohamok kezelésére."
-
-#: data/json/items/comestibles/med.data.lua
-msgid "diazepam"
-msgid_plural "diazepam"
-msgstr[0] "diazepám"
-msgstr[1] "diazepám"
 
 #: data/json/items/comestibles/med.data.lua
 msgid "electronic cigarette"
@@ -17229,6 +17607,10 @@ msgid "poppy cough syrup"
 msgid_plural "poppy cough syrup"
 msgstr[0] "mákos köhögés elleni szirup"
 msgstr[1] "mákos köhögés elleni szirup"
+
+#: data/json/items/comestibles/med.data.lua
+msgid "Cough syrup made from mutated poppy.  Will make you sleepy."
+msgstr "Mutáns mákból készült köhögés elleni szirup. Álmos leszel tőle."
 
 #: data/json/items/comestibles/med.data.lua
 msgid "hemostatic powder"
@@ -17394,6 +17776,10 @@ msgid "broad-spectrum antibiotics"
 msgid_plural "broad-spectrum antibiotics"
 msgstr[0] "Széles spektrumú antibiotikumok"
 msgstr[1] "Széles spektrumú antibiotikumok"
+
+#: data/json/items/comestibles/med.data.lua
+msgid "A broad-spectrum antibacterial medication designed to prevent or stop the spread of infection.  It contains nearly toxic levels of antibiotics, but can treat any bacterial infections you may encounter.  One dose lasts twelve hours."
+msgstr "Széles spektrumú antibakteriális gyógyszrt a fertőzés megállítására vagy továbbterjedésének megakadályozására.  Szinte mérgező mennyiségű antibiotikumot tartalmaz, de képes kezelni az esetlegesen fellépő bakteriális fertőzéseket.  Egy adag tizenkét órán át tart."
 
 #: data/json/items/comestibles/mre.data.lua
 msgid "chili & beans entree"
@@ -19280,10 +19666,6 @@ msgid "Seeds of the cannabis plant.  Filled with vitamins, they can be roasted o
 msgstr "A kannabisz növényének magvai. Tele van vitaminokkal, lehet pörkölt vagy nyersen fogyasztani."
 
 #: data/json/items/comestibles/seed.data.lua
-msgid "cannabis"
-msgstr "kannabisz"
-
-#: data/json/items/comestibles/seed.data.lua
 msgid "fungal seeds"
 msgid_plural "fungal seeds"
 msgstr[0] "gombamag"
@@ -20584,6 +20966,132 @@ msgstr "nagy tömlő"
 msgid "A large watertight leather bag with a carrying strap, can hold 5 liters of water."
 msgstr "Nagyméretű, vízálló, állatbőrből készült tárolóedény. Hevederrel testre rögzíthető, 5 liter vizet tárol."
 
+#: data/json/items/containers/containers.data.lua
+msgid "condom"
+msgid_plural "condoms"
+msgstr[0] "óvszer"
+msgstr[1] "óvszer"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A gentleman's balloon.  A single-use life preventer.  A thumbless latex mitten.  This could be used as a makeshift water container, but otherwise it's anyone's guess what it's for."
+msgstr "Egy úri léggömb.    Egy jüvelykujjas latex kesztyű.  Ezt fel lehetne használni rögtönzött víztartályként, de egyébként bárki kitalálja, mire való."
+
+#: data/json/items/containers/containers.data.lua
+msgid "This one is plain, no coloring or flavoring."
+msgstr "Ez egyszerű, nincs színezve és ízesítve."
+
+#: data/json/items/containers/containers.data.lua
+msgid "blue condom"
+msgid_plural "blue condoms"
+msgstr[0] "kék óvszer"
+msgstr[1] "kék óvszer"
+
+#: data/json/items/containers/containers.data.lua
+msgid "red condom"
+msgid_plural "red condoms"
+msgstr[0] "vörös óvszer"
+msgstr[1] "vörös óvszer"
+
+#: data/json/items/containers/containers.data.lua
+msgid "green condom"
+msgid_plural "green condoms"
+msgstr[0] "zöld óvszer"
+msgstr[1] "zöld óvszer"
+
+#: data/json/items/containers/containers.data.lua
+msgid "yellow condom"
+msgid_plural "yellow condoms"
+msgstr[0] "sárga óvszer"
+msgstr[1] "sárga óvszer"
+
+#: data/json/items/containers/containers.data.lua
+msgid "pink condom"
+msgid_plural "pink condoms"
+msgstr[0] "rózsaszín óvszer"
+msgstr[1] "rózsaszín óvszer"
+
+#: data/json/items/containers/containers.data.lua
+msgid "ribbed condom"
+msgid_plural "ribbed condoms"
+msgstr[0] "bordázott óvszer"
+msgstr[1] "bordázott óvszer"
+
+#: data/json/items/containers/containers.data.lua
+msgid "This one is ribbed for pleasure!"
+msgstr "Ez a modell bordázott, az élvezet érdekében!"
+
+#: data/json/items/containers/containers.data.lua
+msgid "cherry flavored condom"
+msgid_plural "cherry flavored condoms"
+msgstr[0] "cseresznye ízű óvszer"
+msgstr[1] "cseresznye ízű óvszer"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with cherry flavored lube, in red packaging to match."
+msgstr "Cseresznye ízű síkosítóval ellátott óvszer, hozzá illő piros csomagolásban."
+
+#: data/json/items/containers/containers.data.lua
+msgid "banana flavored condom"
+msgid_plural "banana flavored condoms"
+msgstr[0] "banán ízű óvszer"
+msgstr[1] "banán ízű óvszer"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with banana flavored lube, in yellow packaging to match."
+msgstr "Banán ízű síkosítóval ellátott óvszer, hozzá illő sárga csomagolásban."
+
+#: data/json/items/containers/containers.data.lua
+msgid "strawberry flavored condom"
+msgid_plural "strawberry flavored condoms"
+msgstr[0] "eper ízű óvszer"
+msgstr[1] "eper ízű óvszer"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with strawberry flavored lube, in red packaging to match."
+msgstr "Eper ízű síkosítóval ellátott óvszer, hozzá illő piros csomagolásban."
+
+#: data/json/items/containers/containers.data.lua
+msgid "orange flavored condom"
+msgid_plural "orange flavored condoms"
+msgstr[0] "narancs ízű óvszer"
+msgstr[1] "narancs ízű óvszer"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with orange flavored lube, in orange packaging to match."
+msgstr "Narancs ízű síkosítóval ellátott óvszer, hozzá illő narancssárga csomagolásban."
+
+#: data/json/items/containers/containers.data.lua
+msgid "small tin can"
+msgid_plural "small tin cans"
+msgstr[0] "kicsi konzervdoboz"
+msgstr[1] "kicsi konzervdoboz"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A small tin can, like what tuna comes in."
+msgstr "Egy cinkből készült konzervdoboz, amiben például a tonhal volt."
+
+#: data/json/items/containers/containers.data.lua
+msgid "medium tin can"
+msgid_plural "medium tin cans"
+msgstr[0] "közepes konzervdoboz"
+msgstr[1] "közepes konzervdoboz"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A medium tin can, like what soup comes in."
+msgstr "Egy cinkből készült, közepes méretű konzervdoboz, amiben például a leves volt."
+
+#: data/json/items/corpses/corpses.data.lua
+#: data/mods/dda/generic_items/items/corpses/corpses.lua
+#: data/mods/dda/inherited_items/items/corpses/corpses.lua
+msgid "corpse"
+msgid_plural "corpses"
+msgstr[0] "hulla"
+msgstr[1] "hulla"
+
+#: data/json/items/corpses/corpses.data.lua
+msgid "A dead body."
+msgstr "Egy holttest."
+
 #: data/json/items/corpses/corpses.data.lua
 msgid "carcass"
 msgid_plural "carcasses"
@@ -20596,6 +21104,12 @@ msgid "skinned %s"
 msgid_plural "skinned %s"
 msgstr[0] "megnyúzott %s"
 msgstr[1] "megnyúzott %s"
+
+#: data/json/items/corpses/corpses.data.lua
+msgid "carcass quarter"
+msgid_plural "carcass quarters"
+msgstr[0] "negyed tetem"
+msgstr[1] "negyed tetem"
 
 #: data/json/items/corpses/dead_exodii.data.lua
 msgid "A broken Exodii worker.  It's possible it could be gutted for parts."
@@ -20629,6 +21143,16 @@ msgid "inactive M202A1 TALON UGV"
 msgid_plural "inactive M202A1 TALON UGVs"
 msgstr[0] "inaktív M202A1 TALON UGV"
 msgstr[1] "inaktív M202A1 TALON UGV"
+
+#: data/json/items/electronics.data.lua
+msgid "explosively pumped flux compression generator"
+msgid_plural "explosively pumped flux compression generators"
+msgstr[0] "robbanással pumpált fluxus kompressziós generátor"
+msgstr[1] "robbanással pumpált fluxus kompressziós generátor"
+
+#: data/json/items/electronics.data.lua
+msgid "A large device consisting mainly of a tube of copper wire surrounding a large copper tube filled with high explosives.  When detonated properly, the explosives allow the device to produce large amounts of electrical energy in a very short time."
+msgstr "Egy nagy eszköz, amely főként egy rézvezetékből készült csőből áll, amely egy nagy, robbanóanyaggal töltött rézcsövet vesz körül.  Megfelelő felrobbantás esetén a robbanóanyagok lehetővé teszik, hogy a készülék nagy mennyiségű elektromos energiát termeljen nagyon rövid idő alatt."
 
 #: data/json/items/fluff.data.lua
 msgid "portable seismograph"
@@ -20833,6 +21357,20 @@ msgid "A pile of dry grass.  Can be used to craft a straw bed if there is nothin
 msgstr "Egy rakás száraz fű. Ha nincs máson aludni, akkor ebből lehet szalmaágyat készíteni."
 
 #: data/json/items/generic.data.lua
+msgid "nanofabricator template"
+msgid_plural "nanofabricator templates"
+msgstr[0] "nanofabrikátor minta"
+msgstr[1] "nanofabrikátor minta"
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system.  This small slate of transparent glass holds, inscribed as a miniature pattern, the instructions required to create an item through a nanofabricator."
+msgstr "Ultramodern optikai adattároló. Ez az apró üveglap miniatűr mintákban tárolja a nanofabrikátorban elkészíthető tárgy jellemzőit."
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system, containing the instruction set to replicate itself."
+msgstr "Korszerű optikai tárolórendszer, amely tartalmazza az önmaga replikálásához szükséges utasításkészletet."
+
+#: data/json/items/generic.data.lua
 msgid "The smoke billowing from this cigar has a sweet, musty odor."
 msgstr "A szivarból gomolygó füstnek édes, dohos szaga van."
 
@@ -20984,6 +21522,7 @@ msgid "A ceramic dinner plate, unremarkable in every way."
 msgstr "Kerámiából készült asztali tányér, most már csak frizbizni lehetne vele."
 
 #: data/json/items/generic/dining_kitchen.data.lua
+#: data/mods/MMA/bludgeons.data.lua
 msgid "ladle"
 msgid_plural "ladles"
 msgstr[0] "merőkanál"
@@ -21341,6 +21880,12 @@ msgstr "A Heckler & Koch MP5 a világ egyik legszélesebb körben használt gép
 msgid "The Uzi 9x19mm has enjoyed immense popularity, selling more units than any other submachine gun.  It is widely used as a personal defense weapon, or as a primary weapon by elite frontline forces."
 msgstr "A 9x19mm-es Uzi elképesztően népszerű fegyver, nem csak a filmekben, de a valóságban is. Eladási statisztikái minden más géppisztolyét felülmúlták, egyaránt használják személyes védelmi fegyverként és elit alakulatok elsődleges fegyvereként."
 
+#: data/json/items/gun/9mm.data.lua
+msgid "H&K operational briefcase"
+msgid_plural "H&K operational briefcases"
+msgstr[0] "H&K operatív aktatáska"
+msgstr[1] "H&K operatív aktatáska"
+
 #: data/json/items/gun/atgm.data.lua
 msgid "A launcher for anti-tank guided missiles, capable of being deployed as a crew-served weapon or mounted on vehicles.  While fairly accurate, it isn't fire-and-forget."
 msgstr "Tankelhárító rakéták indítására alkalmas állvány, amelyeket akár személyzet általi kezelésre, akár járműre szerelhető automata lövegtoronyként is lehet használni. Bár meglehetősen pontos, nem rendelkezik automata célkövetéssel."
@@ -21390,6 +21935,10 @@ msgstr "puska drilling"
 #: data/json/items/gun/combination.data.lua
 msgid "A break action firearm comprised of a .30-06 barrel over two 12 gauge smooth bore barrels.  Historically used by egomaniac hunters in Africa, now used by their egomaniac descendants in New England."
 msgstr ".30-06-os puskacső alatt két 12 ga-s síma csövű sörétes fegyver. Eredetileg egomán afrikavadászok használták, most pedig az ő egomán New England-i leszármozattaik fogják."
+
+#: data/json/items/gun/exodii.data.lua
+msgid "Switch Firing Mode"
+msgstr "Tüzelési mód váltása"
 
 #: data/json/items/gun/flintlock.data.lua
 msgid "flintlock carbine"
@@ -23578,6 +24127,16 @@ msgstr "M26-MASS 3 lövedékes tár"
 msgid "M26-MASS 5-round magazine"
 msgstr "M26-MASS 5 lövedékes tár"
 
+#: data/json/items/magazine/shot.data.lua
+msgid "20-round shotshell belt"
+msgid_plural "20-round shotshell belts"
+msgstr[0] "20 lövedékes sörétes lőszerheveder"
+msgstr[1] "20 lövedékes sörétes lőszerheveder"
+
+#: data/json/items/magazine/shot.data.lua
+msgid "A non-disintegrating cloth ammo belt which can hold up to 20 shotgun shells.  Notably less reliable than metal ammo belts."
+msgstr "A textilből készült lőszerhevederbe 20 darab sörétes lőszert lehet behelyezni. Lényegesen kevésbé megbízható, mint a fémcsatos lőszerheveder."
+
 #: data/json/items/magazine/weldgas.data.lua
 msgid "small welding tank"
 msgstr "kis hegesztő tartály"
@@ -23586,7 +24145,7 @@ msgstr "kis hegesztő tartály"
 msgid "welding tank"
 msgstr "hegesztő tartály"
 
-#: data/json/items/melee/bludgeons.data.lua
+#: data/json/items/melee/bludgeons.data.lua data/mods/MMA/bludgeons.data.lua
 #: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
 msgid "cudgel"
 msgid_plural "cudgels"
@@ -23712,6 +24271,7 @@ msgid "This huge steel knife makes an excellent tool for cutting down large vege
 msgstr "Ez a hatalmas acélkés kiválóan használható nagyméretű növényzet, illetve egyéb jellegű \"akadályok\" szétvágására."
 
 #: data/json/items/melee/swords_and_blades.data.lua
+#: data/mods/MMA/swords_and_blades.data.lua
 #: data/mods/Magiclysm/inherited_items/items/melee.lua
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "longsword"
@@ -23738,6 +24298,7 @@ msgstr[0] "vakizasi"
 msgstr[1] "vakizasi"
 
 #: data/json/items/melee/swords_and_blades.data.lua
+#: data/mods/MMA/exemplar_weapons.data.lua
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "zweihänder"
 msgid_plural "zweihänders"
@@ -23933,6 +24494,44 @@ msgid "compound greatbow"
 msgstr "összetett nagyíj"
 
 #: data/json/items/ranged/archery.data.lua
+msgid "flammable arrow"
+msgid_plural "flammable arrows"
+msgstr[0] "gyúlékony nyíl"
+msgstr[1] "gyúlékony nyíl"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "This arrow has a rag soaked in a flammable liquid wrapped around the shaft near the head.  You need to light it before shooting."
+msgstr "Ennek a nyílvesszőnek a hegyét gyúlékony folyadékba áztatott ronggyal tekerték be. Kilövés előtt meg kell gyújtani."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "flaming arrow"
+msgid_plural "flaming arrows"
+msgstr[0] "lángoló nyíl"
+msgstr[1] "lángoló nyíl"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "This arrow has a flaming rag wrapped around the shaft near the head.  You should shoot it soon before it burns through the rag and fuel."
+msgstr "Ez a nyíl egy lángoló ronggyal van betekerve a hegye közelében. Hamarosan el kell lőnöd, mielőtt a tűz átégeti a rongyot és az üzemanyagot."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A weak bow crudely crafted from a single uncured wood stave.  Weak and wildly inaccurate, but easy to make."
+msgstr "Gyenge íj, durván faragott, kezeletlen fadarabból. Gyenge és rendkívül pontatlan, de könnyen elkészíthető."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Emphasizing portability and agility over power, this all-wood bow is suitable for small game and harassing enemies."
+msgstr "A hordozhatóságot és a fürgeséget helyezi előtérbe az erővel szemben; ez a teljesen fából készült íj kisebb vadak elejtésére és ellenségek zaklatására alkalmas."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "compound hunting bow"
+msgid_plural "compound hunting bows"
+msgstr[0] "csigás vadászíj"
+msgstr[1] "csigás vadászíj"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A high-powered bow with shaped cams and extra cables for high-velocity shots that can be used effectively by fairly strong archers.  Currently set to a medium weight."
+msgstr "Nagy erejű íj formázott bütykökkel és plusz húrokkal a nagy sebességű lövésekhez, amelyet erősebb íjászok hatékonyan használhatnak.  Jelenleg közepes erősségre van állítva."
+
+#: data/json/items/ranged/archery.data.lua
 msgid "compound hunting bow (high)"
 msgid_plural "compound hunting bows (high)"
 msgstr[0] "csigás vadászíj (erős)"
@@ -23943,6 +24542,11 @@ msgid "compound hunting bow (low)"
 msgid_plural "compound hunting bows (low)"
 msgstr[0] "csigás vadászíj (gyenge)"
 msgstr[1] "csigás vadászíj (gyenge)"
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/dda/inherited_items/items/tool/fishing.lua
+msgid "Disassemble"
+msgstr "Szétszerelés"
 
 #: data/json/items/ranged/atlatl.data.lua
 msgid "steel tipped atlatl spear"
@@ -24357,6 +24961,10 @@ msgid "The skull of a beaver."
 msgstr "Egy hód koponyája."
 
 #: data/json/items/resources/bone.data.lua
+msgid "The stained skull of what was once a human being.  It is rotted and noticeably warped from its lively form.  Carrying this around probably isn't going to win you any friends."
+msgstr "A valaha embernek számító lény elszíneződött koponyája.  Elrothadt és láthatóan eltorzult az eredeti formájához képest.  Ha ezt magaddal hordod, valószínűleg nem fogsz barátokat szerezni."
+
+#: data/json/items/resources/bone.data.lua
 msgid "pig skull"
 msgid_plural "pig skulls"
 msgstr[0] "disznó koponya"
@@ -24497,6 +25105,28 @@ msgstr "kovakő"
 #: data/json/items/resources/stone.data.lua
 msgid "A chunk of flint, the kind of rock that can make sparks if stuck against high-carbon steel.  It also chips in a semi-predictable way if struck, leaving a sharp edge."
 msgstr "Egy darab kovakő, olyan kőzet, amely szikrát képez, ha magas szén-dioxid-tartalmú acélhoz ütjük.  Ütés hatására is meglehetősen kiszámítható módon törik, éles szélekkel."
+
+#: data/json/items/software.data.lua
+msgid "recipe catalog"
+msgid_plural "recipe catalogs"
+msgstr[0] "receptgyűjtemény"
+msgstr[1] "receptgyűjtemény"
+
+#: data/json/items/software.data.lua
+msgid "This is a filtered collection of PDFs, images, and texts that contains instructions for making useful items.  Any electronic recipe catalogs will be added to this one."
+msgstr "Ez egy szűrt gyűjteménye PDF-eknek, képeknek és szövegeknek, amelyek hasznos tárgyak elkészítésének útmutatóit tartalmazzák. Minden elektronikus receptgyűjtemény ehhez lesz hozzáadva."
+
+#: data/json/items/software.data.lua
+msgid "scientific recipe catalog"
+msgid_plural "scientific recipe catalogs"
+msgstr[0] "tudományos receptgyűjtemény"
+msgstr[1] "tudományos receptgyűjtemény"
+
+#: data/json/items/software.data.lua
+msgid "medical recipe catalog"
+msgid_plural "medical recipe catalogs"
+msgstr[0] "orvosi receptgyűjtemény"
+msgstr[1] "orvosi receptgyűjtemény"
 
 #: data/json/items/tool/cooking.data.lua
 msgid "electric carver (off)"
@@ -24657,6 +25287,18 @@ msgid_plural "smartphones (locked)"
 msgstr[0] "okostelefon (lezárva)"
 msgstr[1] "okostelefon (lezárva)"
 
+#: data/json/items/tool/electronics.data.lua
+msgid "A popular, fancy smartphone.  Sadly for you, its previous user used its security features, rendering you unable to use most of its qualities.  You are still able to check the time and use a flashlight.  Runs on a small, rechargeable power cell compatible with a Unified Power Supply."
+msgstr "Egy népszerű, elegáns okostelefon.  Sajnálatos módon a korábbi tulajdonosa bekapcsolta a biztonsági funkcióit, így nem tudod használni az összes funkcióját.  Még mindig megnézheted az időt és használhatod a zseblámpát.  Egy kis, újratölthető akkumulátorral működik, amely kompatibilis az Unified Power Supply rendszerrel."
+
+#: data/json/items/tool/electronics.data.lua
+#: data/mods/dda/generic_items/items/tool/electronics.lua
+#: data/mods/dda/inherited_items/items/tool/electronics.lua
+msgid "memory card"
+msgid_plural "memory cards"
+msgstr[0] "memóriakártya"
+msgstr[1] "memóriakártya"
+
 #: data/json/items/tool/explosives.data.lua
 msgid "C-4 explosive"
 msgid_plural "C-4 explosives"
@@ -24668,8 +25310,22 @@ msgid "The fuse on this dynamite is lit and hissing.  It'll explode any moment n
 msgstr "A dinamit kanóca sisteregve ég, most már bármikor felrobbanhat."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "dynamite"
+msgid_plural "dynamites"
+msgstr[0] "dinamit"
+msgstr[1] "dinamit"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the dynamite."
+msgstr "Meggyújtod a dinamitot."
+
+#: data/json/items/tool/explosives.data.lua
 msgid "The fuse on this dynamite bomb is lit and hissing.  It'll explode any moment now."
 msgstr "A dinamitos bomba kanóca sisteregve ég, most már bármikor felrobbanhat."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You activate the EMP bomb."
+msgstr "Aktiválod az EMP bombát."
 
 #: data/json/items/tool/explosives.data.lua
 msgid "firecracker"
@@ -24745,14 +25401,6 @@ msgid "A bottle of flammable liquid with a rag inserted.  Use this item to light
 msgstr "Éghető folyadék egy üvegben, amelyből egy rongy lóg ki. A rongy meggyújtásához aktiválni kell. Ehhez a leltáradban kell gyufának vagy öngyújtónak lennie. Meggyújtása után dobd el, és ahol földet ér, ott tűz gyullad."
 
 #: data/json/items/tool/explosives.data.lua
-msgid "You light the Molotov cocktail!"
-msgstr "Meggyújtod a Molotov-koktélt."
-
-#: data/json/items/tool/explosives.data.lua
-msgid "Light rag"
-msgstr "Rongy meggyújtása"
-
-#: data/json/items/tool/explosives.data.lua
 msgid "A bottle of flammable liquid with a flaming rag stoppered in its neck.  Throwing it will shatter the bottle on impact and ignite a fireball.  Dropping it will set you on fire, so don't do that unless you want to burn to death."
 msgstr "Éghető folyadék egy üvegben, amelyből egy égő rongy lóg ki. Ha meggyújtása után eldobod, akkor ahol földet ér, ott tűz gyullad. Ha elejted, akkor téged gyújt meg, ezért nem javasolt elejteni."
 
@@ -24762,6 +25410,22 @@ msgid "scrambler grenade"
 msgid_plural "scrambler grenades"
 msgstr[0] "zavarógránát"
 msgstr[1] "zavarógránát"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the fuse on the pipe bomb."
+msgstr "Meggyújtod a csőbomba kanócát."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "50 L barrel bomb"
+msgid_plural "50 L barrel bombs"
+msgstr[0] "50 L hordóbomba"
+msgstr[1] "50 L hordóbomba"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "100 L barrel bomb"
+msgid_plural "100 L barrel bombs"
+msgstr[0] "100 literes hordóbomba"
+msgstr[1] "100 literes hordóbomba"
 
 #: data/json/items/tool/fire.data.lua
 msgid "electric lighter"
@@ -24774,6 +25438,7 @@ msgid "A rechargeable electric lighter."
 msgstr "Újratölthető elektromos öngyújtó."
 
 #: data/json/items/tool/landscaping.data.lua
+#: data/mods/MMA/swords_and_blades.data.lua
 msgid "sickle"
 msgid_plural "sickles"
 msgstr[0] "sarló"
@@ -24891,6 +25556,12 @@ msgid "A sharpened piece of charcoal used as an improvised pencil.  Almost guara
 msgstr "Egy élesített széndarab, amely improvizált ceruzaként használható. Szinte biztos, hogy összekenheted vele a kezedet. Aktiváld, hogy felírj valamit."
 
 #: data/json/items/tool/misc.data.lua
+msgid "spray can"
+msgid_plural "spray cans"
+msgstr[0] "festékszóró spray"
+msgstr[1] "festékszóró spray"
+
+#: data/json/items/tool/misc.data.lua
 msgid "telescoping umbrella (collapsed)"
 msgid_plural "telescoping umbrellas (collapsed)"
 msgstr[0] "összecsukható, teleszkópos ernyő (összecsukva)"
@@ -25000,6 +25671,25 @@ msgstr "oxigén tartály"
 msgid "A large steel cylinder used for storing pressurized gas.  It is marked with a faded, but legible O2 symbol."
 msgstr "Nyomás alatti gázok tárolására készített nagy acélhenger. A kifakult jelzés szerint O2 van benne."
 
+#: data/json/items/tool/shelters.data.lua
+msgid "large tent"
+msgid_plural "large tents"
+msgstr[0] "nagy sátor"
+msgstr[1] "nagy sátor"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "shelter kit"
+msgid_plural "shelter kits"
+msgstr[0] "óvóhely készlet"
+msgstr[1] "óvóhely készlet"
+
+#: data/json/items/tool/shelters.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
+msgid "tent"
+msgid_plural "tents"
+msgstr[0] "sátor"
+msgstr[1] "sátor"
+
 #: data/json/items/tool/stationery.data.lua
 msgid "pen"
 msgid_plural "pens"
@@ -25107,10 +25797,23 @@ msgstr[1] "varrókészlet"
 #: data/mods/Magiclysm/items/tools.data.lua
 #: data/mods/Xedra_Evolved/items/tools.data.lua
 #: data/mods/Xedra_Evolved/mod_interactions/magiclysm/tools.data.lua
+#: data/mods/innawood/items/tool_tailoring.data.lua
 msgid "tailor's kit"
 msgid_plural "tailor's kits"
 msgstr[0] "szabókészlet"
 msgstr[1] "szabókészlet"
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "bathroom scale"
+msgid_plural "bathroom scales"
+msgstr[0] "fürdőszobai mérleg"
+msgstr[1] "fürdőszobai mérleg"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "folded wheelchair"
+msgid_plural "folded wheelchairs"
+msgstr[0] "összecsukott tolószék"
+msgstr[1] "összecsukott tolószék"
 
 #: data/json/items/tool/woodworking.data.lua
 msgid "circular saw (off)"
@@ -25169,6 +25872,29 @@ msgid "firearm repair kit"
 msgid_plural "firearm repair kits"
 msgstr[0] "lőfegyver javítókészlet"
 msgstr[1] "lőfegyver javítókészlet"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "arc welder"
+msgid_plural "arc welders"
+msgstr[0] "ívhegesztő"
+msgstr[1] "ívhegesztő"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "makeshift arc welder"
+msgid_plural "makeshift arc welders"
+msgstr[0] "hevenyészett ívhegesztő"
+msgstr[1] "hevenyészett ívhegesztő"
+
+#: data/json/items/tool/workshop.data.lua
+#: data/mods/dda/inherited_items/items/fake.lua
+msgid "concrete mixer"
+msgid_plural "concrete mixers"
+msgstr[0] "betonkeverő"
+msgstr[1] "betonkeverő"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A portable concrete mixer.  It is large and heavy, but it can be operated solo.  Unfold to use."
+msgstr "Hordozható betonkeverő.  Nagy és nehéz, de egyedül is kezelhető.  Használat előtt ki kell hajtani."
 
 #: data/json/items/tool_armor.data.lua
 msgid "arm splint"
@@ -26913,6 +27639,16 @@ msgstr "Szilárd fűtőanyag tárolására használt rekesz.  "
 msgid "An electronic device that can convert solar radiation into electric power.  Useful for a vehicle or a static power grid."
 msgstr "Elektronikus eszköz, amely a napenergiát elektromos árammá alakítja.  Hasznos járművekben vagy villamos hálózatokban."
 
+#: data/json/items/vehicle/solar.data.lua
+msgid "solar suitcase"
+msgid_plural "solar suitcases"
+msgstr[0] "napelemes bőrönd"
+msgstr[1] "napelemes bőrönd"
+
+#: data/json/items/vehicle/solar.data.lua
+msgid "A large, ready-to-deploy set of solar panels, designed for portable off-the-grid use."
+msgstr "Nagy, azonnal használatra kész napelemkészlet, hordozható, elektromos hálózaton kívüli használatra tervezve."
+
 #: data/json/items/vehicle/wheel.data.lua
 msgid "wheel"
 msgid_plural "wheels"
@@ -27069,6 +27805,13 @@ msgid "wind turbine"
 msgid_plural "wind turbines"
 msgstr[0] "szélturbina"
 msgstr[1] "szélturbina"
+
+#: data/json/pet_slots/pet_slots.data.lua
+#: data/mods/dda/generic_items/items/vehicle/seating.lua
+msgid "saddle"
+msgid_plural "saddles"
+msgstr[0] "nyereg"
+msgstr[1] "nyereg"
 
 #: data/json/traps.data.lua data/mods/dda/inherited_items/items/tool/traps.lua
 msgid "bubble wrap"
@@ -27372,7 +28115,15 @@ msgstr "Egy darab papír. Ronda kézírással valamit ráírtak."
 msgid "A broken TALON UGV, with its casing broken and fluid drained.  Could be gutted for parts."
 msgstr "Egy elromlott TALON UGV, a gépháza megrepedt, a folyadékai elfolytak. Ki lehetne belezni alkatrészekért."
 
+#: data/mods/MMA/exemplar_weapons.data.lua
+#: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
+msgid "rapier"
+msgid_plural "rapiers"
+msgstr[0] "rapir"
+msgstr[1] "rapir"
+
 #: data/mods/Magiclysm/active_items/items/enchanted_belts.lua
+#: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 #: data/mods/aftershock_exoplanet/active_items/items/armor/exosuit/exosuit_melee.lua
 #: data/mods/dda/active_items/items/fluff.lua
 #: data/mods/dda/active_items/items/melee/bludgeons.lua
@@ -33190,13 +33941,6 @@ msgstr[0] "kiszáradt holttest"
 msgstr[1] "kiszáradt holttest"
 
 #: data/mods/dda/generic_items/items/corpses/corpses.lua
-#: data/mods/dda/inherited_items/items/corpses/corpses.lua
-msgid "corpse"
-msgid_plural "corpses"
-msgstr[0] "hulla"
-msgstr[1] "hulla"
-
-#: data/mods/dda/generic_items/items/corpses/corpses.lua
 msgid "A dead body of a middle-aged man."
 msgstr "Egy középkorú férfi holtteste."
 
@@ -37709,13 +38453,6 @@ msgstr[0] "gofrisütő vas"
 msgstr[1] "gofrisütő vas"
 
 #: data/mods/dda/generic_items/items/tool/electronics.lua
-#: data/mods/dda/inherited_items/items/tool/electronics.lua
-msgid "memory card"
-msgid_plural "memory cards"
-msgstr[0] "memóriakártya"
-msgstr[1] "memóriakártya"
-
-#: data/mods/dda/generic_items/items/tool/electronics.lua
 msgid "memory card (XEDRA)"
 msgid_plural "memory cards (XEDRA)"
 msgstr[0] "memóriakártya (XEDRA)"
@@ -38878,12 +39615,6 @@ msgid_plural "leather bench seats"
 msgstr[0] "bőr hátsó ülés"
 msgstr[1] "bőr hátsó ülés"
 
-#: data/mods/dda/generic_items/items/vehicle/seating.lua
-msgid "saddle"
-msgid_plural "saddles"
-msgstr[0] "nyereg"
-msgstr[1] "nyereg"
-
 #: data/mods/dda/generic_items/items/vehicle/solar.lua
 msgid "solar cell"
 msgid_plural "solar cells"
@@ -39371,12 +40102,6 @@ msgid "bionic radio"
 msgid_plural "bionic radios"
 msgstr[0] "bionikus rádió"
 msgstr[1] "bionikus rádió"
-
-#: data/mods/dda/inherited_items/items/fake.lua
-msgid "concrete mixer"
-msgid_plural "concrete mixers"
-msgstr[0] "betonkeverő"
-msgstr[1] "betonkeverő"
 
 #: data/mods/dda/inherited_items/items/fluff.lua
 msgid "key"
@@ -40905,12 +41630,6 @@ msgid ""
 msgstr "  Úgy néz ki, mint az úriemberek és a kalózok kedvenc fegyvere.      "
 
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
-msgid "rapier"
-msgid_plural "rapiers"
-msgstr[0] "rapir"
-msgstr[1] "rapir"
-
-#: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "A blunted, cheap replica of a thin sword with an ornate handguard.  It looks like the preferred weapon of gentlemen and swashbucklers.  Light and quick, it makes any battle a stylish battle."
 msgstr "  Úgy néz ki, mint az úriemberek és a kalózok kedvenc fegyvere.  Könnyű és gyors, vele bármilyen harc elegánssá válik."
 
@@ -41575,10 +42294,6 @@ msgid "pro fishing rod"
 msgid_plural "pro fishing rods"
 msgstr[0] "profi pecabot"
 msgstr[1] "profi pecabot"
-
-#: data/mods/dda/inherited_items/items/tool/fishing.lua
-msgid "Disassemble"
-msgstr "Szétszerelés"
 
 #: data/mods/dda/inherited_items/items/tool/fishing.lua
 msgid "plastic fish trap"

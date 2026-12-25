@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:39\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:26\n"
 "Last-Translator: None\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
@@ -476,10 +476,6 @@ msgstr "미세한 양의 매트릭스 크리스털이 시신경과 상호작용�
 #: data/mods/MindOverMatter/bionics.lua
 msgid "Tlacuallichicahualiztli Transformer"
 msgstr "틀라쿠알리치카후알리즈틀리 변압기"
-
-#: data/mods/MindOverMatter/bionics.lua
-msgid "Your digestive system and power supply are interconnected; bionic energy is replenished by burning calories.  Can be toggled on and off at will."
-msgstr "당신의 소화기와 전력 공급이 상호연결되었습니다. 칼로리를 소모해 바이오닉 전력을 충전합니다. 자유롭게 켜고 끌 수 있습니다."
 
 #: data/mods/MindOverMatter/bionics.lua
 msgid "Teōchicāhualiztli Booster"
@@ -3972,6 +3968,16 @@ msgid "Use a laptop to access the data."
 msgstr "노트북을 사용하여 데이터에 접근하세요."
 
 #: data/mods/MindOverMatter/damage_types.lua
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "For a moment, you feel exhausted."
+msgstr "몸이 기진맥진합니다."
+
+#: data/mods/MindOverMatter/damage_types.lua
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "You feel your life draining away!"
+msgstr "몸의 기력이 빠져나가는 것이 느껴집니다!"
+
+#: data/mods/MindOverMatter/damage_types.lua
 msgctxt "damage_type"
 msgid "focused light"
 msgstr "집중된 빛"
@@ -3994,10 +4000,32 @@ msgstr "재보정"
 msgid "enervating"
 msgstr "기력약화"
 
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "Your telepathy attempt failed!"
+msgstr "텔레파시 시도가 실패했습니다!"
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid "You touch <npc_name> and reach out with your powers, looking for the illness within them.  You soon find it, a shadow over their lungs, and draw it into yourself.  It tries to find purchase in your lungs, but it can't; plastic and steel are immune to the weaknesses of the flesh.  Denied purchase there, it settles into the surrounding tissue."
+msgstr "<npc_name>을 만지고 당신의 힘을 빌려 그들 내면의 질병을 찾습니다. 곧 그들의 폐에 드리운 그림자를 발견하고, 그것을 당신 안으로 끌어들입니다. 그것은 당신의 폐에 침투하려 하지만, 그럴 수 없습니다. 플라스틱과 강철은 살의 약점에 면역이기 때문입니다. 그곳에서 침투하지 못하자, 그것은 주변 조직에 자리 잡습니다."
+
+#: data/mods/MindOverMatter/dialogue/handlers.lua
+msgid ""
+"<npc_name> seems ready to attack you but suddenly freezes in place.  For a moment, caught between worlds, they stare straight ahead.  As the cold and the darkness of a teleport begin to overtake them and the air around them wavers like summer heat, they open their mouth to scream.\n"
+"\n"
+"And then, they are gone."
+msgstr ""
+"<npc_name>은 공격할 준비가 된 듯 보였지만 갑자기 그 자리에 굳어버렸습니다. 두 세계 사이에 갇힌 그들은 잠시 앞만 응시했습니다. 순간이동의 추위와 어둠이 그들을 덮치고 주변 공기가 여름의 열기처럼 흔들리자, 그들은 입을 벌리고 비명을 질렀습니다.\n"
+"\n"
+"그리고 그들은 사라졌습니다."
+
 #: data/mods/MindOverMatter/dimensions/mycus_world/comestibles.data.lua
 msgid "fungal water"
 msgid_plural "fungal water"
 msgstr[0] "진균액"
+
+#: data/mods/MindOverMatter/dimensions/mycus_world/comestibles.data.lua
+msgid "Water, the stuff of life.  Specifically, fungal life.  This water is cloudy, transformed into a fungal sea.  You probably should not drink this."
+msgstr "물은 생명의 근원입니다. 특히 진균의 생명과도 밀접한 관련이 있죠. 이 물은 탁하고 잔균으로 뒤덮여 마치 진균 바다처럼 보입니다. 마시지 않는 게 좋겠습니다."
 
 #: data/mods/MindOverMatter/dimensions/mycus_world/furniture_and_terrain.data.lua
 msgid "fungal tree trunk"
@@ -4070,6 +4098,7 @@ msgstr "움직임이 조금 더 수월해집니다."
 #: data/mods/MindOverMatter/effects/effects_artifact.lua
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Hardened Skin"
 msgstr "딱딱해진 피부"
 
@@ -4134,6 +4163,7 @@ msgstr "주변 공기가 열을 잃습니다."
 
 #: data/mods/MindOverMatter/effects/effects_artifact.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Levitation"
 msgstr "부양"
 
@@ -4229,6 +4259,7 @@ msgid "The torrent of Nether power finally ceases."
 msgstr "네더의 힘의 급류가 마침내 멈췄습니다."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Physical Enhancement"
 msgstr "신체 강화"
 
@@ -4238,6 +4269,7 @@ msgstr "당신은 보통 사람보다 회복력이 더 강합니다."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/XedraWood/effects/psi_effects.lua
 msgid "Heightened Reflexes"
 msgstr "반사신경이 강화됨"
@@ -4250,6 +4282,7 @@ msgstr "당신은 속도와 감각을 향상시키고 있습니다."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Heightened Senses"
 msgstr "예민해진 감각"
 
@@ -4258,6 +4291,7 @@ msgid "Your base senses are heightened."
 msgstr "육감이 예민해집니다."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Combat Sense"
 msgstr "전투 감각"
 
@@ -4290,6 +4324,7 @@ msgid "You are immune to fire."
 msgstr "당신은 불에 면역입니다."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Momentum Alteration"
 msgstr "모멘텀 변화"
 
@@ -4299,6 +4334,7 @@ msgstr "당신은 주변 물체의 움직임을 당신에게 유리하게 바꾸
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Inertial Barrier"
 msgstr "관성 장벽"
 
@@ -4322,6 +4358,7 @@ msgstr "당신은 텔레파시 감지와 공격을 막기 위한 방패를 가�
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Reactive Displacement"
 msgstr "반응성 변위"
 
@@ -4332,6 +4369,7 @@ msgstr "당신을 공격하는 적은 자동으로 순간이동됩니다."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Warped Strikes"
 msgstr "뒤틀린 공격"
 
@@ -4419,11 +4457,6 @@ msgstr "섬뜩한 빛"
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/XedraWood/effects/psi_effects.lua
-msgid "Your skin tingles."
-msgstr "피부가 따끔거립니다."
-
-#: data/mods/MindOverMatter/effects/effects_monster.lua
-#: data/mods/XedraWood/effects/psi_effects.lua
 msgid "A faint glow springs up around you!"
 msgstr "당신 주위에서 희미한 빛이 솟아오릅니다!"
 
@@ -4442,6 +4475,11 @@ msgstr "이해의 한계 바로 아래에서 속삭임의 합창이 당신의 �
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 msgid "The whispers finally fall silent"
 msgstr "속삭임은 마침내 잠잠해졌다"
+
+#: data/mods/MindOverMatter/effects/effects_monster.lua
+#: data/mods/MindOverMatter/effects/effects_psionic.lua
+msgid "You are in constant communication with your allies, looking out for each other in combat."
+msgstr "당신은 동맹군과 끊임없이 소통하며 전투에서 서로를 돕습니다."
 
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 msgid "Revivified"
@@ -4598,6 +4636,7 @@ msgid "Feverish"
 msgstr "열이 나는"
 
 #: data/mods/MindOverMatter/effects/effects_nether_attunement.lua
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
 msgid "You feel feverish and weak."
 msgstr "열이 나고 몸이 약해지는 느낌이 듭니다."
 
@@ -5024,6 +5063,7 @@ msgid "Your powers are enormously lessening the pain you feel."
 msgstr "당신의 능력은 당신이 느끼는 고통을 엄청나게 줄여줍니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Oxygen Absorption"
 msgstr "산소 흡수"
 
@@ -5072,6 +5112,7 @@ msgid "Your gear suddenly seems to weigh you down."
 msgstr "갑자기 당신의 장비가 무거워지는 것 같습니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Hammerhand"
 msgstr "해머핸드"
 
@@ -5116,6 +5157,7 @@ msgid "Your stomach rumbles."
 msgstr "배가 울린다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Combat Dance"
 msgstr "컴뱃 댄스"
 
@@ -5140,6 +5182,7 @@ msgid "Netherium energy surges through your cells, changing them in an unknowabl
 msgstr "네테리움 에너지가 당신의 세포 속으로 솟구치며 알 수 없는 방식으로 변화합니다. 무언가가 바뀌려 하고 있습니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Guided Evolution"
 msgstr "유도 진화"
 
@@ -5152,6 +5195,7 @@ msgid "You are no longer controlling your evolution."
 msgstr "당신은 더 이상 자신의 진화를 통제할 수 없습니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Perfected Motion"
 msgstr "완벽한 동작"
 
@@ -5200,6 +5244,7 @@ msgid "Your senses are overwhelmed!"
 msgstr "당신의 감각은 압도당했습니다!"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Night Eyes"
 msgstr "나이트 아이즈"
 
@@ -5212,6 +5257,7 @@ msgid "The darkness hides your surroundings again."
 msgstr "어둠이 다시 주변을 감춥니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Speed Reader"
 msgstr "스피드 리더"
 
@@ -5220,6 +5266,7 @@ msgid "You are absorbing knowledge from books like a sponge absorbs water."
 msgstr "당신은 스펀지가 물을 흡수하듯이 책에서 지식을 흡수하고 있습니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Aura Sight"
 msgstr "오라 사이트"
 
@@ -5276,6 +5323,7 @@ msgid "Your ability to sense radiation is fading."
 msgstr "방사선을 감지하는 능력이 약해지고 있습니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Sense Hostility"
 msgstr "적대감을 느끼다"
 
@@ -5336,6 +5384,7 @@ msgid "Your senses snap back to your physical body."
 msgstr "당신의 감각은 다시 신체로 돌아옵니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Voltaic Strikes"
 msgstr "볼타 파업"
 
@@ -5364,6 +5413,7 @@ msgid "Your spasms stop."
 msgstr "경련이 멈춥니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Pain Suppression"
 msgstr "통증 억제"
 
@@ -5400,6 +5450,7 @@ msgid "You are enhancing your nervous system."
 msgstr "당신은 신경계를 강화하고 있습니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Galvanic Aura"
 msgstr "갈바닉 오라"
 
@@ -5452,6 +5503,7 @@ msgid "You are outlined in light."
 msgstr "당신은 빛으로 윤곽이 그려져 있습니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Trick of the Light"
 msgstr "빛의 속임수"
 
@@ -5464,6 +5516,7 @@ msgid "The illusions around you suddenly vanish!"
 msgstr "주변의 환상이 갑자기 사라집니다!"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Chameleoflage"
 msgstr "카멜레오플라주"
 
@@ -5476,6 +5529,7 @@ msgid "You stop bending light around your location."
 msgstr "당신은 당신의 위치 주변으로 빛을 휘게 하는 것을 멈춥니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Lucent Barrier"
 msgstr "루센트 배리어"
 
@@ -5488,6 +5542,7 @@ msgid "The surrounding air shimmers once more as your light barrier fades."
 msgstr "빛의 장벽이 사라지면서 주변 공기가 다시 반짝인다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Mirror-Mask"
 msgstr "미러 마스크"
 
@@ -5500,6 +5555,7 @@ msgid "The illusions around you fall away."
 msgstr "당신 주변의 환상은 사라집니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Radio Transception"
 msgstr "라디오 전송"
 
@@ -5540,6 +5596,7 @@ msgid "You are blinded!"
 msgstr "당신은 눈이 멀었습니다!"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Blinding Radiance"
 msgstr "눈부신 광채"
 
@@ -5560,6 +5617,7 @@ msgid "You used your powers to cauterize a wound here.  Whether it worked or not
 msgstr "네 능력을 써서 여기 상처를 지져버렸잖아. 효과가 있었든 없었든, 아직도 엄청 따끔거려."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Banked Flames"
 msgstr "뱅크드 플레임"
 
@@ -5572,6 +5630,7 @@ msgid "The air around you has its temperature controlled."
 msgstr "주변 공기의 온도는 조절됩니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Incandescent Lance"
 msgstr "백열창"
 
@@ -5580,6 +5639,7 @@ msgid "A thin beam of searing plasma extends from one finger."
 msgstr "뜨거운 플라스마의 얇은 광선이 한 손가락에서 뻗어나온다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Blazing Aura"
 msgstr "타오르는 오라"
 
@@ -5616,6 +5676,7 @@ msgid "Your feet are firm on the ground."
 msgstr "당신의 발은 땅에 굳건히 딛고 있습니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Lifting Field"
 msgstr "리프팅 필드"
 
@@ -5696,10 +5757,6 @@ msgid "Telepathic Network"
 msgstr "텔레파시 네트워크"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
-msgid "You are in constant communication with your allies, looking out for each other in combat."
-msgstr "당신은 동맹군과 끊임없이 소통하며 전투에서 서로를 돕습니다."
-
-#: data/mods/MindOverMatter/effects/effects_psionic.lua
 msgid "Silence fills your mind."
 msgstr "고요함이 당신의 마음을 채웁니다."
 
@@ -5712,6 +5769,7 @@ msgid "The inner voices of your allies begin to fade."
 msgstr "동맹국의 내면의 목소리가 사라지기 시작합니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Ephemeral Walk"
 msgstr "덧없는 산책"
 
@@ -5724,6 +5782,7 @@ msgid "The surrounding matter feels real again."
 msgstr "주변의 물질이 다시 현실적으로 느껴집니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Loci Establishment"
 msgstr "로시 설립"
 
@@ -5736,6 +5795,7 @@ msgid "You've forgotten your locus!"
 msgstr "당신은 위치를 잊어버렸어요!"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Extended Stride"
 msgstr "확장된 보폭"
 
@@ -5752,6 +5812,7 @@ msgid "Your reach goes back to normal."
 msgstr "도달 범위가 정상으로 돌아왔습니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Flickerflash Stance"
 msgstr "플리커플래시 스탠스"
 
@@ -5764,11 +5825,13 @@ msgid "Your constant teleporting slows to a stop."
 msgstr "당신의 끊임없는 순간이동이 멈춥니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/MindOverMatter/obsolete/effects.lua
 msgid "Coagulation"
 msgstr "응고"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Healthy Glow"
 msgstr "건강한 빛"
 
@@ -5781,6 +5844,7 @@ msgid "The surge of vitality leaves you in a rush."
 msgstr "활력의 급증으로 당신은 서두르게 됩니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Leukocyte Accumulation"
 msgstr "백혈구 축적"
 
@@ -5826,6 +5890,7 @@ msgid "You are using your powers to cleanse yourself of radiation, but there are
 msgstr "당신은 자신의 능력을 이용해 방사선을 정화하고 있지만, 몇 가지 부작용이 있습니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Anabolic Rejuvenation"
 msgstr "동화작용 회춘"
 
@@ -5854,6 +5919,7 @@ msgid "The energy of your accelerated resuscitation is preventing you from feeli
 msgstr "당신이 지금 당장 느껴야 할 고통을, 가속 소생술의 에너지 때문에 느끼지 못하게 막고 있습니다."
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 msgid "Accelerated Resuscitation"
 msgstr "가속 소생술"
 
@@ -6507,6 +6573,7 @@ msgid "Concentrated matrix crystal dust.  It seems to completely absorb any ligh
 msgstr "농축된 매트릭스 결정 먼지입니다. 그 위로 떨어지는 모든 빛을 완전히 흡수하는 듯합니다."
 
 #: data/mods/MindOverMatter/generic_items/items/psions_summon_items.lua
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "[Ψ]Robotic Interface"
 msgid_plural "[Ψ]Robotic Interfaces"
 msgstr[0] "[Ψ]로보틱 인터페이스"
@@ -8472,6 +8539,10 @@ msgid "black liquid"
 msgid_plural "black liquid"
 msgstr[0] "검은 액체"
 
+#: data/mods/MindOverMatter/items/comestibles.data.lua
+msgid "You don't know what this is but now that you've gotten a closer look it's definitely not water.  It's completely opaque and freezing cold to the touch, but when you pull your fingertip out of it, your skin is dry as a bone."
+msgstr "이게 뭔지는 모르겠지만, 자세히 보니 확실히 물은 아니네요. 완전히 불투명하고 만지면 얼어붙을 듯 차가워요. 하지만 손가락 끝을 빼내면 피부가 뼈처럼 바싹 말라 있어요."
+
 #: data/mods/MindOverMatter/items/matrix_crystals.data.lua
 msgid "strange crystal, pink"
 msgid_plural "strange crystal, pink"
@@ -8534,6 +8605,10 @@ msgstr[0] "OS647-P라고 표시된 장치"
 msgid "A small plastic device about the size of two smartphones stacked on top of each other, with a toggle on one end and \"OS647-P\" written prominently on one side above the XEDRA logo.  Parts of the device seem melted and the toggle no longer moves."
 msgstr "스마트폰 두 대를 겹쳐 놓은 크기 정도의 작은 플라스틱 기기. 한쪽 끝에 토글이 있고, XEDRA 로고 위 한쪽 면에 \"OS647-P\"라고 뚜렷하게 적혀 있습니다. 기기의 일부가 녹아내린 듯 보이고 토글도 더 이상 움직이지 않습니다."
 
+#: data/mods/MindOverMatter/items/misc.data.lua
+msgid "A small plastic device about the size of two smartphones stacked on top of each other, with a toggle on one end and \"OS647-P\" written prominently on one side above the XEDRA logo.  There is an indentation on the other side the right size to contain a matrix crystal."
+msgstr "스마트폰 두 대를 겹쳐 놓은 크기 정도의 작은 플라스틱 장치. 한쪽 끝에 토글이 있고, XEDRA 로고 위 한쪽 면에 \"OS647-P\"라고 뚜렷하게 적혀 있습니다. 반대쪽에는 매트릭스 크리스털을 담기에 적당한 크기의 홈이 있습니다."
+
 #: data/mods/MindOverMatter/items/psions_summon_items.data.lua
 msgid "[Ψ]hammerhand"
 msgid_plural "[Ψ]hammerhand"
@@ -8590,6 +8665,19 @@ msgstr "조금만 집중하면 눈이 받아들이는 빛을 조절할 수 있�
 msgid "[Ψ]banked flames"
 msgid_plural "[Ψ]banked flames"
 msgstr[0] "[Ψ]저장된 불꽃"
+
+#: data/mods/MindOverMatter/items/psions_summon_items.data.lua
+msgid "Dancing flames hovering over your hand.  You can use this to provide heat and light when necessary."
+msgstr "손 위에 춤추는 불꽃이 있습니다. 필요할 때 열과 빛을 제공하는 데 사용할 수 있습니다."
+
+#: data/mods/MindOverMatter/items/psions_summon_items.data.lua
+msgid "[Ψ]incandescent lance"
+msgid_plural "[Ψ]incandescent lances"
+msgstr[0] "[Ψ]백열창"
+
+#: data/mods/MindOverMatter/items/psions_summon_items.data.lua
+msgid "A thin, searing beam, almost too bright to look at.  You can use this to weld or cut through things."
+msgstr "얇고 뜨거운 광선으로, 너무 밝아서 보기가 힘들 정도입니다. 이걸 사용하면 용접하거나 물건을 자를 수 있습니다."
 
 #: data/mods/MindOverMatter/items/psions_summon_items.data.lua
 msgid "[Ψ]lifting field"
@@ -8859,9 +8947,17 @@ msgid_plural "māchīuhpōhualhuaztimeh"
 msgstr[0] "마치우포우알후아츠틀리"
 
 #: data/mods/MindOverMatter/items/teleporter_start_items.data.lua
+msgid "Your trustworthy connection to the local mātlatzālantli, the māchīuhpōhualhuaztli allows you to store and read texts through tonaltēzcatl projection, look up info, keep track of your biometrics, play games, record visuals or sound, connect with far-distant friends and family, act as a calendar and event planner, and even identify you to agents of the government or, gods forbid, the Tlamachchiuhqueh, should that become necessary.  There's nothing to connect to on this blighted world, but the other functions should still work."
+msgstr "지역 마틀라찰란틀리(mātlatzālantli)와 당신을 연결하는 믿음직한 연결 고리인 마치우포우알와즈틀리(māchīuhpōhualhuaztli)를 통해 토날테즈카틀(tonaltēzcatl) 투사 방식을 통해 텍스트를 저장하고 읽고, 정보를 검색하고, 생체 정보를 추적하고, 게임을 하고, 영상이나 소리를 녹음하고, 멀리 떨어진 친구 및 가족과 연락하고, 일정 관리 및 이벤트 기획자 역할을 할 수 있으며, 필요한 경우 정부 기관이나 (신이 허락하지 않으시겠지만) 틀라마치우케흐(Tlamachchiuhqueh) 요원에게 당신을 식별할 수도 있습니다. 이 황폐한 세상에는 연결할 곳이 없지만, 다른 기능들은 여전히 작동할 것입니다."
+
+#: data/mods/MindOverMatter/items/teleporter_start_items.data.lua
 msgid "strange watch"
 msgid_plural "strange watches"
 msgstr[0] "이상한 시계"
+
+#: data/mods/MindOverMatter/items/teleporter_start_items.data.lua
+msgid "This looks like a smartwatch but it doesn't have a screen.  There are two buttons on each side, and when you press one of them, a series of glowing holograms spring up over your wrist.  They depict what looks like a menu, but everything is written in blobby symbols that look vaguely…Mayan?  You've never seen anything like this before."
+msgstr "스마트워치처럼 보이지만 화면이 없습니다. 양쪽에 버튼이 두 개씩 있는데, 그중 하나를 누르면 손목 위로 빛나는 홀로그램이 솟아오릅니다. 메뉴처럼 보이지만, 모든 것이 마치… 마야 문명처럼 보이는 뭉툭한 기호로 쓰여 있습니다. 이런 건 처음 봐요."
 
 #: data/mods/MindOverMatter/items/teleporter_start_items.data.lua
 msgid "Itzcuāuhtli Corps combat uniform pants"
@@ -8963,14 +9059,26 @@ msgid_plural "crystallized motion"
 msgstr[0] "결정화된 움직임"
 
 #: data/mods/MindOverMatter/items/tools/nether_items.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Its edges blur when you look at it, but it feels perfectly still when you hold it."
+msgstr "이건 말로 설명하기가 어렵습니다. 단단한 느낌인데 표면은 뻣뻣합니다. 보기에는 가장자리가 흐릿하지만, 손에 쥐었을 때는 완벽하게 고정된 느낌입니다."
+
+#: data/mods/MindOverMatter/items/tools/nether_items.data.lua
 msgid "inverted barrier"
 msgid_plural "inverted barrier"
 msgstr[0] "역장벽"
 
 #: data/mods/MindOverMatter/items/tools/nether_items.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Looking at it, static creeps in on the edges of your vision."
+msgstr "이건 말로 설명하기가 어렵습니다. 단단한 느낌이 들지만 표면은 움푹 꺼져 있습니다. 보다 보면 시야 가장자리에 정전기가 스며듭니다."
+
+#: data/mods/MindOverMatter/items/tools/nether_items.data.lua
 msgid "energy locus"
 msgid_plural "energy locus"
 msgstr[0] "에너지 지대"
+
+#: data/mods/MindOverMatter/items/tools/nether_items.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  The skin on your entire body tingles when you touch it."
+msgstr "말로 설명하기가 쉽지 않은데, 단단한 느낌이지만 표면은 부드럽습니다. 만지면 온몸의 피부가 따끔거립니다."
 
 #: data/mods/MindOverMatter/items/tools/pseudo.data.lua
 msgid "nether crystal outcropping"
@@ -9025,6 +9133,10 @@ msgstr "마치 라디오와 결합된 구형 피처폰처럼 뭉툭한 물건이
 msgid "transporter remote (searching)"
 msgid_plural "transporter remote (searching)"
 msgstr[0] "전송기 리모컨 (검색 중)"
+
+#: data/mods/MindOverMatter/items/tools/travel.data.lua
+msgid "A blocky item, like an old feature cellphone crossed with a radio.  A matrix channeling array is sticking out of the side like an antenna.  There is a small screen on the front, currently running what looks like a series of mathematical calculations."
+msgstr "마치 라디오가 달린 구형 피처폰처럼 생긴, 뭉툭한 물체. 매트릭스 채널링 어레이가 안테나처럼 측면에 튀어나와 있다. 전면에는 작은 화면이 있는데, 현재 일련의 수학적 계산처럼 보이는 작업을 실행하고 있다."
 
 #: data/mods/MindOverMatter/items/weapons.data.lua
 msgid "inferno grenade"
@@ -9146,17 +9258,1190 @@ msgstr[0] "LV429-P 펄스 라이플"
 msgid "The LV429 fires a series of extremely short high-energy laser pulses, more like bullets than a traditional laser beam, greatly reducing dwell time and increasing weapon effectiveness.  Matrix crystal technology has made the weapon compact enough to be man-portable and provided it with enough power for essentially unlimited operation.  This is a prototype, obvious from the bright red coloration of the barrel and grip, as well as the word \"prototype\" written in large letters on the stock and the flammable symbol next to it."
 msgstr "LV429는 기존 레이저 빔보다는 총알에 가까운 매우 짧은 고에너지 레이저 펄스를 연속으로 발사하여 지속 시간을 크게 줄이고 무기의 효율성을 높입니다. 매트릭스 크리스털 기술 덕분에 이 무기는 휴대가 가능할 만큼 소형화되었으며, 사실상 무한한 작동에 필요한 충분한 위력을 제공합니다. 이 무기는 시제품으로, 총열과 손잡이의 선명한 붉은색, 그리고 개머리판에 크게 쓰여진 \"시제품\"이라는 단어, 그리고 그 옆에 있는 가연성 기호에서 알 수 있습니다."
 
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "As you seal your lips, your chest still rises and falls."
+msgstr "당신이 입술을 다물고 있는 동안에도 당신의 가슴은 여전히 오르락내리락합니다."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You feel much more comfortable."
+msgstr "훨씬 더 편안함을 느낄 겁니다."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "A surge of power fills your body and you begin moving with terrible purpose!"
+msgstr "엄청난 힘이 당신의 몸을 채우고 당신은 끔찍한 목적을 가지고 움직이기 시작합니다!"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "Your gear doesn't seem to encumber you as much."
+msgstr "당신의 장비는 그다지 부담스럽지 않은 것 같습니다."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You begin targeting your future mutations."
+msgstr "당신은 미래의 돌연변이를 목표로 삼기 시작합니다."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You flex your fingers."
+msgstr "손가락을 구부립니다."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "Your skin itches slightly and takes on a waxy appearance."
+msgstr "피부가 약간 가려워지고 밀랍처럼 변합니다."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You supercharge your metabolism."
+msgstr "신진대사를 극대화하세요."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You breathe deeply and your pain lessens."
+msgstr "심호흡을 하면 통증이 줄어듭니다."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "The world around you slows down to a crawl"
+msgstr "당신 주변의 세상이 기어가는 것처럼 느려집니다."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You enhance your physical prowess."
+msgstr "당신은 신체적 능력을 향상시킵니다."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You enhance your speed and sensory prowess."
+msgstr "속도와 감각 능력이 향상됩니다."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "You already have a surge of adrenaline in your system!"
+msgstr "당신의 시스템에는 이미 아드레날린이 급증하고 있습니다!"
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+msgid "Your throat and stomach feel warm."
+msgstr "목과 배가 따뜻해집니다."
+
+#: data/mods/MindOverMatter/logic/biokinesis.lua
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+#: data/mods/MindOverMatter/logic/electrokinesis_battery.lua
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+#: data/mods/MindOverMatter/logic/telepathy.lua
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "Your powers rage out of control!"
+msgstr "당신의 힘이 통제 불능으로 폭발합니다!"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "All of your senses are enhanced."
+msgstr "모든 감각이 강화됩니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Your senses sharpen and all distractions vanish."
+msgstr "감각이 예민해지고 모든 방해 요소가 사라집니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "As the visions overtake you, you start involuntarily calling out warnings to your allies."
+msgstr "환상이 당신을 사로잡으면서, 당신은 무의식적으로 동맹국들에게 경고를 외치기 시작합니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You open your senses to the world."
+msgstr "당신은 세상에 대한 감각을 엽니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Swirling colors coalesce around others' bodies"
+msgstr "다른 사람의 몸 주위로 소용돌이치는 색깔들이 합쳐진다"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You open your senses to the dangers of the world."
+msgstr "당신은 세상의 위험에 감각을 엽니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You feel like sitting down with a good book."
+msgstr "좋은 책을 들고 앉아서 읽고 싶은 기분입니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You can't perform that activity while astrally projecting."
+msgstr "영적 투사 중에는 그 활동을 수행할 수 없습니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "The strange object has an otherworldly resonance about it (about <color_light_cyan><context_val:artifact_resonance></color> resonance )."
+msgstr "이 이상한 물체는 이 세상에서 찾아볼 수 없는 공명(<color_light_cyan><context_val:artifact_resonance></color> 정도의 공명)을 가지고 있습니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "You have a sense of vast distances from this object, as though it came from a place you would never find on any map.  For a moment, you see an eagle stooping over a snake, wings flashing in the sun, and a vast shape moving through the void between the stars."
+msgstr "마치 어떤 지도에서도 찾을 수 없는 곳에서 온 것처럼, 이 물체에서 멀리 떨어진 듯한 광활한 거리가 느껴집니다. 잠시, 독수리가 뱀 위로 몸을 숙이고 햇빛에 번쩍이는 날개와 별들 사이의 공허 속에서 움직이는 거대한 형체가 보입니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Cast your subtle senses over yourself, seeing if you are contaminated with radiation."
+msgstr "미묘한 감각을 통해 자신이 방사능에 오염되었는지 확인해보세요."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Check yourself"
+msgstr "자신을 확인하세요"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Check your surroundings"
+msgstr "주변을 확인하세요"
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Open your inner eye, searching your environment for dangerous radiation."
+msgstr "내면의 눈을 뜨고 주변 환경에서 위험한 방사선을 찾아보세요."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a steady glow all along your muscles and bones.  You are in real trouble if you don't deal with your radiation immediately."
+msgstr "감각을 돌려보면 근육과 뼈 전체에 꾸준한 빛이 비치는 것을 볼 수 있습니다. 방사선 치료를 즉시 받지 않으면 정말 큰일 납니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a glow along your bones.  You had best seek treatment, and soon."
+msgstr "감각을 자신에게로 돌리자 뼈를 따라 빛이 새어 나오는 것을 보았습니다. 빨리 치료를 받는 것이 최선입니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a faint glow spreading outward from your core to your limbs.  You're getting closer to dangerous levels--you should deal with it before it gets worse."
+msgstr "정신을 차려보니 희미한 빛이 몸 중심에서 팔다리로 퍼져 나가는 게 보입니다. 위험 수준에 가까워지고 있습니다. 더 악화되기 전에 대처해야 합니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a dull glow along your core.  Your radiation is climbing, though it's still not in the danger zone."
+msgstr "감각을 돌려 자신에게로 향하니, 몸 중심부를 따라 희미한 빛이 보입니다. 방사능 수치가 상승하고 있지만, 아직 위험 수준은 아닙니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see a few dull glimmers, hidden deep in your flesh.  The damage is minimal for now, but you had best not let it fester."
+msgstr "정신을 차려보니, 살갗 깊숙이 숨겨진 희미한 희미한 빛이 보입니다. 당장은 피해가 미미하지만, 더 악화시키지 않는 게 최선입니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "Turning your senses on yourself, you see none of the insidious glow typical of radiation.  You are in the clear, for now."
+msgstr "감각을 돌려 자신에게로 향했지만, 방사선에서 흔히 볼 수 있는 은밀한 빛은 전혀 보이지 않습니다. 일단은 안전합니다."
+
+#: data/mods/MindOverMatter/logic/clairsentience.lua
+msgid "As you unleash your powers, your vision blurs!"
+msgstr "당신이 힘을 발휘하면 시야가 흐려집니다!"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "Lightning crackles between your fingers!"
+msgstr "번개가 손가락 사이로 딱딱거립니다!"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "The aches and pains of post-Cataclysmic life fade, just a little."
+msgstr "대격변 이후의 삶의 고통과 아픔은 조금씩 사라져 갑니다."
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "You enhance the functioning of your neurons."
+msgstr "신경 세포의 기능이 향상됩니다."
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "Your control over your own nerve impulses prevent the attack from taking hold."
+msgstr "자신의 신경 자극을 통제하면 공격이 시작되는 것을 막을 수 있습니다."
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "You are already under the effects of Analgesic Block!"
+msgstr "당신은 이미 진통 차단 효과를 받고 있습니다!"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "You overload the target's neurons!"
+msgstr "타겟의 신경세포에 과부하를 주었어요!"
+
+#: data/mods/MindOverMatter/logic/electrokinesis.lua
+msgid "You attempt to overload the target's neurons but nothing happens!"
+msgstr "타겟의 뉴런에 과부하를 주려고 시도했지만 아무 일도 일어나지 않았습니다!"
+
+#: data/mods/MindOverMatter/logic/electrokinesis_battery.lua
+msgid "The power you channel vanishes into nothingness."
+msgstr "당신이 쏟은 힘은 허무하게 사라집니다."
+
+#: data/mods/MindOverMatter/logic/electrokinesis_battery.lua
+#: data/mods/MindOverMatter/matrix_awakening.lua
+msgid "Your muscles suddenly seize up!"
+msgstr "갑자기 근육이 굳어진다!"
+
+#: data/mods/MindOverMatter/logic/electrokinesis_battery.lua
+msgid "Your skin breaks out in goosebumps."
+msgstr "피부에 소름이 돋는다."
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Insert a black matrix crystal and flip the toggle."
+msgstr "검은색 매트릭스 크리스털을 삽입하고 토글을 뒤집습니다."
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Seems like movement in solid form."
+msgstr "움직임이 고체화된 것 같다."
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Seems like a localized disruption."
+msgstr "국지적 교란인 듯 합니다."
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Seems like compressed power."
+msgstr "압축된 힘 같다."
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Activate the remote"
+msgstr "리모컨을 활성화하세요"
+
+#: data/mods/MindOverMatter/logic/items.lua
+msgid "Begin the transportation process.  It will take several minutes for the remote to zero in on the beacon location."
+msgstr "전송 과정을 시작하세요. 리모컨이 비콘 위치를 정확히 파악하는 데 몇 분 정도 걸립니다."
+
+#: data/mods/MindOverMatter/logic/matrix_awakening.lua
+msgid "The matrix crystal cracks into pieces as the device activates!"
+msgstr "장치가 작동하면서 매트릭스 크리스탈이 산산조각이 납니다!"
+
+#: data/mods/MindOverMatter/logic/matrix_awakening.lua
+msgid "The device makes a whining sound and there is a sharp smell of burnt plastic!"
+msgstr "이 기기는 윙윙거리는 소리를 내며 타는 플라스틱의 날카로운 냄새가 납니다!"
+
+#: data/mods/MindOverMatter/logic/matrix_awakening.lua
+msgid "Without a matrix crystal to power it, flipping the toggle does nothing."
+msgstr "전원을 공급하는 매트릭스 크리스털이 없으면 토글을 뒤집어도 아무 소용이 없습니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_core.lua
+msgid "As you unleash your powers, you feel a burning sensation in your veins!"
+msgstr "당신이 자신의 힘을 발휘하자 혈관 속에서 타는 듯한 느낌이 듭니다!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_core.lua
+msgid "As you concentrate on your powers, you feel a burning sensation in your veins!"
+msgstr "당신이 자신의 능력에 집중하자 혈관에 타는 듯한 느낌이 들었습니다!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Your concentration wavers for just a moment."
+msgstr "당신의 집중력이 잠깐 흔들립니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Your adjusted chance is <context_val:reality_tear_adjustment>."
+msgstr "조정된 확률은 <context_val:reality_tear_adjustment>입니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The hairs rise on the back of your neck as you feel a sudden sense of menace."
+msgstr "당신은 갑자기 위협을 느끼면서 목덜미에 소름이 돋습니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "A chill aura emanates from the silent one."
+msgstr "조용한 사람에게서 차가운 기운이 느껴진다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a sudden wave of fatigue!"
+msgstr "갑자기 피로감이 밀려오네요!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a strange tingling sensation."
+msgstr "당신은 이상한 따끔거림을 느낀다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Your head begins to throb."
+msgstr "머리가 욱신거리기 시작합니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel filled with vigor."
+msgstr "당신은 활력으로 충만함을 느낍니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel drained of vitality."
+msgstr "당신은 활력이 소진된 것을 느낀다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Blood drips from your nose."
+msgstr "코에서 피가 떨어진다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a surge of strength!"
+msgstr "당신은 힘의 급증을 느낍니다!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a sudden wave of exhaustion and stifle a yawn."
+msgstr "갑자기 지쳐버리는 듯한 느낌이 들고 하품을 참는다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a sudden wave of fatigue."
+msgstr "갑자기 피로감이 밀려옵니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Your muscles tremble and weaken."
+msgstr "근육이 떨리고 약해집니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The flow of Netherum energy resists your control."
+msgstr "네더럼 에너지의 흐름은 당신의 통제에 저항합니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a strange tingling sensation that does not go away."
+msgstr "당신은 사라지지 않는 이상한 따끔거림을 느낀다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You gasp and your breath gives out."
+msgstr "당신은 헐떡이며 숨이 막힙니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The temperature suddenly drops!"
+msgstr "기온이 갑자기 떨어지네요!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "As you unleash your powers, your stomach rumbles!"
+msgstr "당신이 힘을 발휘하자 배가 울립니다!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel a stabbing pain!"
+msgstr "찌르는 듯한 통증을 느껴보세요!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "A soundless explosion hurls you off your feet."
+msgstr "소리 없는 폭발음이 당신을 발에서 떨어뜨립니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You begin to feel a sudden sense of dread and paranoia!"
+msgstr "갑자기 공포감과 편집증이 느껴지기 시작합니다!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Power floods into your mind, washing away all other thought!"
+msgstr "힘이 당신의 마음에 넘쳐 흐르면서 다른 모든 생각을 씻어내 버립니다!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel an internal wrenching sensation."
+msgstr "당신은 내면적으로 괴로움을 느낀다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "Crackling energy erupts all around you!"
+msgstr "당신 주변에서 딱딱거리는 에너지가 폭발합니다!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The flow of Nether energy is suddenly cut off!"
+msgstr "네더 에너지의 흐름이 갑자기 끊어졌습니다!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "You feel like you're being watched."
+msgstr "누군가가 자신을 지켜보고 있다는 느낌이 듭니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The air around you twists and warps in on itself."
+msgstr "당신 주변의 공기가 휘어지고 뒤틀립니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+#: data/mods/MindOverMatter/portal_active_effects.lua
+msgid "The nearby air cracks."
+msgstr "근처의 공기가 갈라진다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "As you unleash your powers, your stomach churns!"
+msgstr "당신이 자신의 힘을 발휘하면 배가 뒤집힐 겁니다!"
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "As you unleash your powers, you feel a strange tingling sensation."
+msgstr "당신이 자신의 능력을 발휘할 때, 당신은 이상한 따끔거림을 느낍니다."
+
+#: data/mods/MindOverMatter/logic/nether_attunement_effects.lua
+msgid "The hairs stand up on the back of your neck.  You have a strong feeling that you're being watched."
+msgstr "목덜미에 소름이 돋는다. 누군가가 당신을 지켜보고 있다는 강한 느낌이 든다."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You begin glowing as brightly as the sun!"
+msgstr "당신은 태양처럼 밝게 빛나기 시작합니다!"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You twist nearby light to help conceal you from distant observers."
+msgstr "가까운 빛을 돌려서 멀리 있는 관찰자의 눈을 피할 수 있습니다."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You shroud your true form behind unassuming illusions."
+msgstr "당신은 당신의 진정한 모습을 겸손한 환상 뒤에 가립니다."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "Suddenly, the world around you seems like it's on the other side of the surface of water."
+msgstr "갑자기, 주변 세계가 물 표면의 반대편에 있는 것처럼 느껴집니다."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You are surrounded by shifting illusions."
+msgstr "당신은 변화하는 환상에 둘러싸여 있습니다."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "A soft glow springs up around you."
+msgstr "부드러운 빛이 당신 주위로 솟아오릅니다."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "You attune your senses to passing radio waves."
+msgstr "당신은 지나가는 전파에 감각을 맞춘다."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "The air around you shimmers as an invisible barrier of light forms around you."
+msgstr "당신 주변의 공기가 반짝거리고, 당신 주변에는 눈에 보이지 않는 빛의 장벽이 형성됩니다."
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "There's a sudden burst of light and your hair stands on end!"
+msgstr "갑자기 빛이 터지고 머리카락이 곤두서네요!"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "What food or drink do you want to sterilize?"
+msgstr "어떤 음식이나 음료를 살균하고 싶으신가요?"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "As you run, a shower of light outlines your path, revealing your position!"
+msgstr "달리면 빛의 소나기가 길을 비추고, 당신의 위치를 알려줍니다!"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "As you move, light scatters around you in coruscating shards, revealing your position!"
+msgstr "당신이 움직일 때마다, 당신 주위로 반짝이는 파편이 흩어져 당신의 위치를 드러냅니다!"
+
+#: data/mods/MindOverMatter/logic/photokinesis.lua
+msgid "The remaining light duplicates disappear."
+msgstr "남아 있는 밝은 복제본은 사라집니다."
+
+#: data/mods/MindOverMatter/logic/psionic_learning.lua
+msgid "Welcome to wave <global_val:wave_number>!"
+msgstr "<global_val:wave_number> 웨이브에 오신 것을 환영합니다!"
+
+#: data/mods/MindOverMatter/logic/psionic_learning.lua
+msgid "You feel a multitude of foes coming for you, bleary-eyed and full of bloodlust.  Steel yourself, for the horde is coming."
+msgstr "수많은 적들이 당신을 노리고 다가오는 것을 느낍니다. 눈이 침침하고 피에 굶주린 적들이 당신을 노리고 있습니다. 마음을 단단히 먹으세요. 무리가 오고 있습니다."
+
+#: data/mods/MindOverMatter/logic/psionic_learning.lua
+msgid "Some <npc_name> tries to intrude into your thoughts, but your telepathic shield reflects it!"
+msgstr "어떤 <npc_name>이 당신의 생각에 침투하려고 하지만, 당신의 텔레파시 방패가 그것을 반사합니다!"
+
+#: data/mods/MindOverMatter/logic/psionic_learning_triggers.lua
+msgid "A shiver runs down your spine as the golden shape suddenly looms out of the impenetrable abyss.  This is beyond anything possible on this primitive world.  It is beyond even anything in the huecachane civilizations known to the Ēxcan Tlahtōlōyan.  This is a thing of the First Sun, and before it you are as an ant at the feet of the gods."
+msgstr "황금빛 형체가 뚫고 나올 수 없는 심연에서 갑자기 모습을 드러내자 등골이 오싹해집니다. 이 원시 세계에서는 상상도 할 수 없는 일입니다. 심지어 엑스칸 틀라톨로얀에게 알려진 우에카카네 문명의 어떤 것도 뛰어넘습니다. 이것은 첫 번째 태양의 존재이며, 그 앞에 당신은 신들의 발치에 있는 개미와 같습니다."
+
+#: data/mods/MindOverMatter/logic/psionic_learning_triggers.lua
+msgid "Your head begins to pound."
+msgstr "머리가 욱신거리기 시작한다."
+
+#: data/mods/MindOverMatter/logic/psionic_learning_triggers.lua
+msgid "You feel feverish."
+msgstr "열이 나는 것 같아요."
+
+#: data/mods/MindOverMatter/logic/psionic_learning_triggers.lua
+msgid "You involuntarily let out a psychic shriek."
+msgstr "당신은 자신도 모르게 정신적인 비명을 질렀습니다."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+#: data/mods/MindOverMatter/psychic_concentration.lua
+msgid "The pressure on your mind lightens.  It's easier to concentrate now."
+msgstr "마음의 부담이 가벼워지고 집중하기가 더 쉬워집니다."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+#: data/mods/MindOverMatter/mental_engineering.lua
+msgid "cancel"
+msgstr "취소"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "Stop concentrating on which power?"
+msgstr "어느 힘에 집중하는 것을 멈추세요?"
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "You feel a sudden emptiness."
+msgstr "갑자기 공허함을 느낀다."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "An icy dagger seems to stab into your brain."
+msgstr "얼음 단검이 당신의 뇌를 찌르는 듯합니다."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "Icy fingers crawl across your brain for a moment."
+msgstr "차가운 손가락이 잠시 당신의 뇌를 스쳐 지나간다."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "Icy fingers crawl across the surface of your mind, but your powers repel them."
+msgstr "차가운 손가락이 당신의 마음 표면을 기어다니지만, 당신의 힘은 그것을 막아냅니다."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "You feel a wave of bone-deep weariness."
+msgstr "당신은 뼈 속까지 스며드는 피로감을 느낀다."
+
+#: data/mods/MindOverMatter/logic/psionic_maintenance.lua
+msgid "As you concentrate on your powers, you feel a strange tingling sensation."
+msgstr "당신이 자신의 능력에 집중하자 이상한 따끔거림을 느꼈습니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "You set the air around yourself ablaze."
+msgstr "당신은 주변의 공기를 불태웠습니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Flames begin dancing in the air above your hand."
+msgstr "불꽃이 당신 손 위 공중에서 춤을 추기 시작합니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The nearby air loses any heat."
+msgstr "근처의 공기는 열을 잃습니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "A searing line of flame springs forth from your finger."
+msgstr "당신의 손가락에서 뜨거운 불꽃이 솟아오릅니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "You heat the nearby air to a comfortable temperature."
+msgstr "주변 공기를 편안한 온도로 가열합니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "There is a moment of searing pain, and when you look at the wound, The bleeding has stopped."
+msgstr "타는 듯한 고통이 잠시 느껴지고, 상처를 보면 피가 멈춘 것을 알 수 있습니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "There is a moment of searing pain, but when you look at the wound, you're still bleeding.  You'll have to try again."
+msgstr "순간적으로 타는 듯한 통증이 느껴지지만, 상처를 보면 아직도 피가 나고 있습니다. 다시 시도해야 할 겁니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The bleeding is too much for you to stop with your powers."
+msgstr "출혈이 너무 심해서 당신의 힘으로는 멈출 수 없습니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the left arm."
+msgstr "왼쪽 팔의 상처를 소작합니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Left Arm"
+msgstr "왼팔"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the right arm."
+msgstr "오른팔의 상처를 소작합니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Right Arm"
+msgstr "오른팔"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the head."
+msgstr "머리의 상처를 소작합니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the left leg."
+msgstr "왼쪽 다리의 상처를 소작합니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Left Leg"
+msgstr "왼다리"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the right leg."
+msgstr "오른쪽 다리의 상처를 소작합니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Right Leg"
+msgstr "오른다리"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Cauterize wounds on the torso."
+msgstr "몸통의 상처를 소작합니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The heated air you have been maintaining returns to normal."
+msgstr "유지해 온 따뜻한 공기가 정상으로 돌아옵니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The air nearby grows slightly warmer."
+msgstr "근처의 공기가 약간 더 따뜻해집니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Warm air swirls from the spot."
+msgstr "그 자리에서 따뜻한 공기가 소용돌이친다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Hot air swirls from the spot."
+msgstr "그 자리에서 뜨거운 공기가 소용돌이친다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "The air grows as hot as a summer day."
+msgstr "공기는 여름날처럼 더워진다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Minor thermogenesis"
+msgstr "경미한 열발생"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Raise the temperature a few degrees."
+msgstr "온도를 몇도 높이세요."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Lesser thermogenesis"
+msgstr "낮은 열발생"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Raise the temperature from a summer night to a summer day."
+msgstr "여름밤의 기온을 여름낮으로 높여보세요."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Greater thermogenesis"
+msgstr "더 큰 열발생"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Raise the temperature from winter to early fall."
+msgstr "겨울부터 초가을까지 기온을 높여줍니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Major thermogenesis"
+msgstr "주요 열생성"
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Raise the temperature from winter to summer."
+msgstr "겨울에서 여름으로 기온을 높이세요."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Banish all thermogenesis nodes"
+msgstr "모든 열생성 노드를 추방합니다."
+
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Stop all current thermogenesis."
+msgstr "현재 진행 중인 모든 열발생을 중단합니다."
+
 #: data/mods/MindOverMatter/logic/pyrokinesis.lua
 msgid "Choose target."
 msgstr "타깃 지정."
 
+#: data/mods/MindOverMatter/logic/pyrokinesis.lua
+msgid "Your skin feels a cycle of hot and cold flashes as the temperature drops and humidity rises."
+msgstr "기온이 떨어지고 습도가 올라가면 피부는 뜨거움과 차가움이 반복되는 느낌을 받습니다."
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Overcome Pain"
+msgstr "고통을 극복하다"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Temperature Adaptability"
+msgstr "온도 적응성"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Enhance Mobility"
+msgstr "이동성 향상"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Metabolic Hyperefficiency"
+msgstr "대사 과효율"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Marksman's Eye"
+msgstr "저격수의 눈"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Intuitive Artisan"
+msgstr "직관적인 장인"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Clarity"
+msgstr "명쾌함"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Prescient Tactician"
+msgstr "예지력 있는 전술가"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Neuro-acceleration"
+msgstr "신경 가속"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Candle's Glow"
+msgstr "캔들의 빛"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Veil of Light"
+msgstr "빛의 베일"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Flameshield"
+msgstr "플레임쉴드"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Water Walking"
+msgstr "워터워킹"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Enhance Strength"
+msgstr "힘 강화"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Lift Vehicle"
+msgstr "리프트 차량"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Concentration Trance"
+msgstr "집중 트랜스"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Mood Stabilization"
+msgstr "기분 안정화"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Sense Minds"
+msgstr "센스 마인드"
+
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
+msgid "Immunostimulus"
+msgstr "면역 자극"
+
 #: data/mods/MindOverMatter/logic/telekinesis.lua
-msgid "Select direction."
-msgstr "방향을 선택하세요."
+msgid "You begin floating a hand's breadth above the ground."
+msgstr "당신은 땅에서 손 너비만큼 떠 있기 시작합니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "You prepare to hover an item close to hand."
+msgstr "당신은 물건을 손 가까이에 가져다 놓을 준비를 합니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "The air around you shimmers slightly."
+msgstr "당신 주변의 공기가 살짝 반짝인다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "You concentrate and prepare to lift something heavy."
+msgstr "당신은 집중해서 무거운 것을 들어올릴 준비를 합니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "You ready yourself to lift a car just enough to work on it."
+msgstr "당신은 자동차를 수리하기에 딱 맞는 만큼만 들어올릴 준비를 합니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "Your steps feel very light on the ground."
+msgstr "당신의 발걸음은 땅을 밟는 데 매우 가볍습니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "The weight ratio is <u_val:weight_ratio>."
+msgstr "무게 비율은 <u_val:weight_ratio>입니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "The effective spell level is <u_val:telekinesis_shove_spell_level>."
+msgstr "효과적인 주문 레벨은 <u_val:telekinesis_shove_spell_level>입니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "The effective spell level for pulling is <u_val:telekinesis_shove_spell_level>."
+msgstr "끌어당기기에 효과적인 주문 레벨은 <u_val:telekinesis_shove_spell_level>입니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "Shove a target in a particular direction."
+msgstr "특정 방향으로 표적을 밀어냅니다."
+
+#: data/mods/MindOverMatter/logic/telekinesis.lua
+msgid "Pull something toward you."
+msgstr "무언가를 당신 쪽으로 당겨보세요."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "Your vision narrows to what is directly in front of you as you concentrate."
+msgstr "집중하면 시야가 좁아져 바로 앞에 있는 것만 보이게 됩니다."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "Your target resists the mesmerism!"
+msgstr "당신의 타겟은 최면에 저항합니다!"
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "You reach in and, with a deft touch, sooth your target's negative emotions."
+msgstr "당신은 손을 뻗어 능숙한 터치로 대상의 부정적인 감정을 달래줍니다."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "You attempt to edit the target's mood, but your powers slam into a smooth, unyielding barrier and slide off."
+msgstr "당신은 타겟의 기분을 바꾸려고 시도하지만, 당신의 힘은 매끄럽고 견고한 장벽에 부딪혀 미끄러져 나갑니다."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "You don't want to risk affecting the target's mind too quickly, and withdraw."
+msgstr "당신은 너무 빨리 타겟의 마음에 영향을 끼칠 위험을 감수하고 싶지 않을 것이고, 물러서야 할 것입니다."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "You now have an instinctive awareness of your allies, and they of you."
+msgstr "이제 당신은 동맹국을 본능적으로 인식하게 되었고, 동맹국도 당신을 인식하게 되었습니다."
+
+#: data/mods/MindOverMatter/logic/telepathy.lua
+msgid "With no nearby allies, there is no one to network with."
+msgstr "근처에 동맹이 없으면 네트워크를 이룰 사람도 없습니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Destination coordinates are <u_val:gateway_destination_2>."
+msgstr "목적지 좌표는 <u_val:gateway_destination_2>입니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Attune to Area"
+msgstr "지역에 맞춰 조정"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Attune to a new destination."
+msgstr "새로운 목적지에 맞춰보세요."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "The items in your hands vanish with a faint pop sound."
+msgstr "손에 든 물건들이 희미한 탁 하는 소리와 함께 사라진다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "The items in your hands flicker and appear to shrink before returning to normal.  Nothing else happens."
+msgstr "손에 든 물건들이 깜빡거리며 줄어들다가 원래 상태로 돌아옵니다. 그 외에는 아무 일도 일어나지 않습니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Teleport/Attune to a destination."
+msgstr "목적지로 순간이동/조율합니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Try as you might, you cannot teleport nothing."
+msgstr "아무리 노력해도 아무것도 순간이동시킬 수는 없습니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Teleport items to a destination."
+msgstr "목적지로 물품을 순간이동시킵니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_anchors.lua
+msgid "Teleport target to a destination."
+msgstr "대상을 목적지로 순간이동시킵니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "…but it's because the hunters have found you."
+msgstr "…하지만 사냥꾼들이 당신을 발견했기 때문이지요."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "The world around you abruptly vanishes, and you careen wildly through a darkness so cold you feel like your bones will freeze before abruptly emerging somewhere unfamiliar."
+msgstr "주변 세상이 갑자기 사라지고, 당신은 뼈가 얼어붙을 정도로 차가운 어둠 속을 맹렬히 헤쳐나가다가 갑자기 낯선 어딘가로 나타납니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "You feel a horrible sensation of watching eyes."
+msgstr "당신은 눈을 바라보는 끔찍한 감각을 느낀다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "The transporter remote emits a small beep."
+msgstr "운반용 리모컨에서 작은 경고음이 울립니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Instead of confirming the destination, you press the button and turn the transporter remote off."
+msgstr "목적지를 확인하는 대신 버튼을 누르고 운송 장치 리모컨을 끕니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "And as you look around, you notice you're not the only one who stepped out of the Nether."
+msgstr "그리고 주변을 둘러보면, 당신만이 네더에서 나온 것이 아니라는 걸 깨닫게 됩니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "There is a long moment of darkness and terrible cold that seems like it will freeze your heart, all the while filled with the sensation of watchful eyes, and then you are somewhere else.  When you arrive, you can't help but glance over your shoulder."
+msgstr "심장이 얼어붙을 듯한 긴 어둠과 끔찍한 추위가 찾아오지만, 그 와중에도 누군가의 감시를 받는 듯한 느낌이 가득합니다. 그러다가 문득 다른 곳에 도착합니다. 도착하자마자 어깨 너머로 시선을 돌리지 않을 수 없습니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "There is a long moment of darkness and terrible cold that seems like it will freeze your heart, and then you are somewhere else."
+msgstr "심장이 얼어붙을 듯한 긴 어둠과 끔찍한 추위가 찾아오고, 그러고 나서는 다른 어딘가에 도착하게 됩니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Confirm the Coordinates"
+msgstr "좌표 확인"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Activate the remote and transport yourself to your destination."
+msgstr "리모컨을 작동시켜 목적지까지 이동하세요."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Turn the remove off"
+msgstr "제거를 끄세요"
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Turn the remote off for now."
+msgstr "지금은 리모컨을 끄세요."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "You attempt to teleport to your destination, but your skin merely tingles and nothing happens.  You're carrying too much."
+msgstr "목적지로 순간이동을 시도하지만, 피부가 따끔거릴 뿐 아무 일도 일어나지 않습니다. 짐이 너무 많습니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "With a tremendous mental exertion, you hurl your target…elsewhere."
+msgstr "엄청난 정신적 노력을 기울여, 당신은 목표물을 다른 곳으로 던집니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "Your target wavers for a moment, but nothing happens."
+msgstr "당신의 목표는 잠시 흔들리지만 아무 일도 일어나지 않습니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_gateways_core.lua
+msgid "As you come out of the darkness and the cold of the teleport, you feel the prickling sensation of watching eyes and see wisps of swirling fog in the corners of your vision.  They're still on your trail."
+msgstr "순간이동의 어둠과 추위에서 벗어나자, 누군가 당신을 지켜보는 듯한 따끔거림이 느껴지고, 시야 구석구석에 소용돌이치는 안개가 보입니다. 그들은 여전히 당신을 쫓고 있습니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You feel a strange coolness as matter around you feels somehow less solid."
+msgstr "당신은 주변 물질이 덜 견고하다는 느낌과 함께 이상한 차가움을 느낍니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You are prepared to displace your attackers."
+msgstr "당신은 공격자들을 물리칠 준비가 되어 있습니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "Your steps are taking you further than your eyes tell you they should."
+msgstr "당신의 발걸음은 눈이 말하는 것보다 더 멀리 가고 있습니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You are ready to momentarily warp space to coincide with your attacks."
+msgstr "이제 공격에 맞춰 잠시 공간을 뒤틀 준비가 되었습니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "The world jerks as you start continually blinking from place to place."
+msgstr "당신이 계속해서 눈을 깜빡거리며 이곳저곳을 돌아다니기 시작하면 세상이 흔들립니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "Your skin feels tight!"
+msgstr "피부가 팽팽하네요!"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "Your body has as much substance as smoke!"
+msgstr "당신의 몸은 연기만큼이나 많은 물질을 가지고 있어요!"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You have successfully memorized the local area, and may now return to it with your powers."
+msgstr "당신은 성공적으로 해당 지역을 기억해냈고, 이제 당신의 힘을 빌려 그곳으로 돌아갈 수 있습니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You concentrate and begin memorizing every detail of the current area you are in."
+msgstr "당신은 집중해서 현재 있는 지역의 모든 세부 사항을 기억하기 시작합니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "You touch <u_name> but nothing happens.  They are too big to teleport."
+msgstr "<u_name>(을)를 만졌지만 아무 일도 일어나지 않습니다. 순간이동하기에는 너무 큽니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers.lua
+msgid "<u_name> vanishes!"
+msgstr "<u_name>이 사라집니다!"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "You must be holding something to apport it."
+msgstr "당신은 그것을 전달하기 위해 뭔가를 쥐고 있어야 합니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "The air around the item wavers, but nothing happens.  The item is too large."
+msgstr "물건 주변의 공기가 흔들리지만 아무 일도 일어나지 않습니다. 물건이 너무 큽니다."
 
 #: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
 msgid "Select apport location."
 msgstr "가까운 위치를 선택하세요."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "You cannot apport an item inside a solid object."
+msgstr "단단한 물체 내부에 물품을 배치할 수 없습니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "The item in your hands grows freezing cold for a moment before vanishing."
+msgstr "손에 든 물건은 잠시 얼어붙은 듯 차가워진 후 사라진다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "Your carried volume is <u_val:teleport_total_carried_volume>."
+msgstr "당신이 휴대하는 용량은 <u_val:teleport_total_carried_volume>입니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "You vanish and reappear nearby."
+msgstr "당신은 사라졌다가 근처에 다시 나타납니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "There is a moment of darkness and terrible cold, and you are somewhere else."
+msgstr "잠시 어둠과 끔찍한 추위가 찾아오고, 당신은 다른 어딘가에 있게 됩니다."
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "You are currently not concentrating on [Ψ]Loci Establishment!"
+msgstr "현재 [Ψ]Loci Establishment에 집중하고 있지 않습니다!"
+
+#: data/mods/MindOverMatter/logic/teleportation_powers_utility.lua
+msgid "There is a brief moment of darkness and terrible cold, and you are somewhere else."
+msgstr "잠시 어둠과 끔찍한 추위가 찾아오고, 당신은 다른 어딘가에 도착합니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "You feel a warmth throughout your entire body."
+msgstr "몸 전체에 따뜻함이 느껴집니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "Your skin prickles and you feel like you're bursting with energy."
+msgstr "피부가 따끔거리고 에너지가 넘치는 듯한 느낌이 듭니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "No disease is going to keep you down."
+msgstr "어떤 질병도 당신을 쇠퇴하게 만들 수 없습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "Your injuries itch."
+msgstr "부상이 가렵습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "You feel a sudden sensation of fatigue and your wounds itch."
+msgstr "갑자기 피로감이 느껴지고 상처가 가렵습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "You prepare yourself to return from near-death."
+msgstr "당신은 죽음의 문턱에서 돌아올 준비를 합니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "As the wounds overtake you, you feel your powers go into overdrive."
+msgstr "상처가 당신을 압도하면서, 당신은 자신의 힘이 과열되는 것을 느낀다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_core.lua
+msgid "You're feeling refreshed and have no need to meditate."
+msgstr "당신은 상쾌함을 느끼고 명상할 필요가 없습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_feral.lua
+msgid "Your flesh begins decaying before your eyes!"
+msgstr "당신의 살이 눈앞에서 썩기 시작합니다!"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_feral.lua
+msgid "Your target's flesh begins decaying before your eyes!"
+msgstr "당신의 눈앞에서 목표물의 살점이 썩기 시작합니다!"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_feral.lua
+msgid "Your target has no biology to affect!"
+msgstr "당신의 목표에는 영향을 줄 만한 생물학적 요소가 없습니다!"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Minor Ailments"
+msgstr "사소한 질병 제거"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your minor illnesses."
+msgstr "사소한 질병 치료 시도."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You're not sick.  There is nothing to cure."
+msgstr "당신은 아프지 않아요. 고칠 수 있는 게 없어요."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Asthma"
+msgstr "천식 제거"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your asthma."
+msgstr "천식 제거 시도."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have asthma.  There is no need to attempt to cure it."
+msgstr "당신은 천식이 없습니다. 천식을 치료하려고 할 필요가 없습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Chemical Imbalance"
+msgstr "화학적 불균형 제거"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your chemical imbalance."
+msgstr "화학적 불균형 치료 시도."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have a chemical imbalance.  There is no need to attempt to cure it."
+msgstr "화학적 불균형이 있는 게 아니니, 굳이 치료하려고 할 필요도 없습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Kaluptic Psychosis"
+msgstr "칼럽틱 정신병 제거"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your kaluptic psychosis."
+msgstr "칼럽틱 정신병 치료 시도."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have kaluptic psychosis.  There is no need to attempt to cure it."
+msgstr "당신은 칼럽틱 정신병이 없습니다. 치료하려고 노력할 필요도 없습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Jitters"
+msgstr "신경과민 제거"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your jitters."
+msgstr "신경과민 치료 시도."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have muscle jitters.  There is no need to attempt to cure it."
+msgstr "근육 경련이 없으니, 굳이 치료할 필요도 없습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Mood Swings"
+msgstr "급격한 기분 변화 제거"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your mood swings."
+msgstr "기분 변화 치료 시도."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have mood swings.  There is no need to attempt to cure it."
+msgstr "기분 변화가 없으니, 굳이 고치려고 할 필요도 없습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Wasting Sickness"
+msgstr "소모성 질병 제거"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your weakening sickness."
+msgstr "약해지는 병 치료 시도."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have a weakening sickness.  There is no need to attempt to cure it."
+msgstr "당신은 약해지는 병을 앓고 있지 않습니다. 치료하려고 노력할 필요도 없습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Narcolepsy"
+msgstr "기면증 제거"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your narcolepsy.  This meditation is extremely intensive, and is correspondingly more draining."
+msgstr "기면증 치료 시도. 이 명상은 매우 집중적이어서 그만큼 더 지치게 됩니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have narcolepsy.  There is no need to attempt to cure it."
+msgstr "당신은 기면증이 아닙니다. 치료를 시도할 필요도 없습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Seasonal Allergies"
+msgstr "계절성 알레르기 제거"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your seasonal allergies."
+msgstr "계절성 알레르기 치료 시도."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have seasonal allergies.  There is no need to attempt to cure it."
+msgstr "계절성 알레르기가 없으니 굳이 치료할 필요 없습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Seasonal Affective Disorder"
+msgstr "계절성 정동 장애 제거"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your seasonal affective disorder."
+msgstr "계절성 정동 장애 치료 시도."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You don't have seasonal affective disorder.  There is no need to attempt to cure it."
+msgstr "당신은 계절성 정서 장애가 아닙니다. 치료를 시도할 필요도 없습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Purge Strange Blood Disorder"
+msgstr "이상한 혈액 질환 제거"
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Attempt to cure your strange blood disorder."
+msgstr "이상한 혈액 질환 치료 시도."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the left arm."
+msgstr "왼쪽 팔의 상처 치유에 집중."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the right arm."
+msgstr "오른팔의 상처 치유에 집중."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the head."
+msgstr "머리의 상처 치유에 집중."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the left leg."
+msgstr "왼쪽 다리의 상처 치유에 집중."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the right leg."
+msgstr "오른쪽 다리의 상처 치유에 집중."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Concentrate healing wounds on the torso."
+msgstr "몸통의 상처 치유에 집중."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Choose body part."
+msgstr "신체 부위를 선택하세요."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You feel a severe itching sensation."
+msgstr "심한 가려움증을 느낀다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Your eyes burn and your nose is clogged with mucus."
+msgstr "눈이 따갑고 코는 점액으로 막혔습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You begin to sweat."
+msgstr "땀이 나기 시작합니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "Your skin tingles as the poison begins to work its way out of your body."
+msgstr "독이 몸 밖으로 빠져나가면서 피부가 따끔거립니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You're not suffering from poisoning and have nothing to detoxify."
+msgstr "당신은 중독에 걸린 것이 아니며 해독할 것도 없습니다."
+
+#: data/mods/MindOverMatter/logic/vitakinesis_healing.lua
+msgid "You have no radiation in your body, and so no need to do anything."
+msgstr "당신의 몸 속에는 방사선이 없으므로 아무것도 할 필요가 없습니다."
 
 #: data/mods/MindOverMatter/mapgen/hospital_lab/hospital_lab_basement_normal.data.lua
 msgid "Centrifuge"
@@ -9223,10 +10508,6 @@ msgstr "기묘한 수정을 들여다보자 빛이 점점 더 밝아진다. 빛�
 #: data/mods/MindOverMatter/matrix_awakening.lua
 msgid "You gaze into the strange crystal and the light slowly grows brighter.  You become aware of your skin, of every cut and bruise and scrape, of the food sitting in your stomach and the air moving in and out of your lungs.  The sensation grows rapidly until your stomach feels like it will burst and every brush of clothing on your skin is like rasping sandpaper.  As the light fades from the crystal, a searing pains fills your head."
 msgstr "기묘한 수정을 들여다보자 빛이 점점 더 밝아진다. 피부, 모든 베인 상처와 멍, 긁힌 자국, 뱃속에 고인 음식, 폐로 드나드는 공기까지 감각이 깊어진다. 감각이 빠르게 커져 배가 터질 듯하고, 옷이 피부에 닿는 모든 스치는 느낌이 마치 사포처럼 거칠어진다. 수정에서 빛이 사라지자, 타는 듯한 고통이 머릿속을 가득 채운다."
-
-#: data/mods/MindOverMatter/matrix_awakening.lua
-msgid "Your muscles suddenly seize up!"
-msgstr "갑자기 근육이 굳어진다!"
 
 #: data/mods/MindOverMatter/matrix_awakening_data.lua
 msgid "You gaze into the strange crystal and the light slowly grows brighter.  As it fills your vision, you become aware of the sound of your heartbeat, of the blood rushing through your veins, of the oxygen fueling your muscles.  You see the connections between them all and, only partially aware of how you're doing it, you reach out and adjust the flow.  Strength and power suddenly fill your body, and as you watch the connections with your inner eye, you see what exactly you did and you know how to do it again.  As the light from the crystal fades, leaving it dull and colorless, your vision clears."
@@ -10150,10 +11431,6 @@ msgid "You feel that you need to be an incredibly powerful telepath to make this
 msgstr "이 작업을 수행하려면 엄청나게 강력한 텔레패스가 필요하다고 느낍니다."
 
 #: data/mods/MindOverMatter/mental_engineering.lua
-msgid "cancel"
-msgstr "취소"
-
-#: data/mods/MindOverMatter/mental_engineering.lua
 msgid "You begin rewiring your brain to change your way of looking at the world."
 msgstr "당신은 세상을 바라보는 방식을 바꾸기 위해 뇌를 재구성하기 시작합니다."
 
@@ -10633,6 +11910,25 @@ msgstr[0] "속삭이는 융합체"
 msgid "A smooth, round body skittering around on seven jointed legs, this abomination does not seem to have any sensory organs at all.  When you look at it, you hear faint whispers in the back of your mind."
 msgstr "매끈하고 둥근 몸통에 일곱 개의 관절이 있는 다리로 휙휙 움직이는 이 흉측한 괴물은 감각 기관이 전혀 없는 듯합니다. 이 괴물을 보면 마음속 깊은 곳에서 희미한 속삭임이 들려옵니다."
 
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+msgid "enervating amalgamation"
+msgid_plural "enervating amalgamations"
+msgstr[0] "쇠약하게 하는 융합체"
+
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+msgid "An elongated body moving irregularly on five legs, with two flexible tentacles waving in the air as it moves.  It seems to have no head, with a ring of black spots on top that might be sensory organs.  Its skin is perfectly smooth and greyish-white, without a single spot or blemish."
+msgstr "길쭉한 몸통에 다섯 개의 다리가 달려 불규칙하게 움직이며, 두 개의 유연한 촉수가 움직일 때마다 공중에서 흔들린다. 머리는 없는 듯하고, 머리 위에는 감각 기관으로 추정되는 검은 반점들이 고리 모양으로 나 있다. 피부는 완벽하게 매끈하고 회백색이며, 점이나 잡티 하나 없다."
+
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+msgid "%1$s touches you and you feel weaker!"
+msgstr "%1$s가 당신을 만지면 당신은 약해지는 걸 느껴요!"
+
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
+#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
+msgid "%1$s touches <npcname> and they flinch!"
+msgstr "%1$s가 <npcname>을 만지자 그들은 움찔합니다!"
+
 #: data/mods/MindOverMatter/monsters/animal_psychics.data.lua
 msgid "hidebehind"
 msgid_plural "hidebehinds"
@@ -10864,6 +12160,15 @@ msgstr "%1$s 주변의 공간이 왜곡됩니다."
 msgid "The air around %3$s wavers and shapes appear!"
 msgstr "%3$s 주변의 공기가 흔들리고 모양이 나타납니다!"
 
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "mathematician A57"
+msgid_plural "mathematician A57s"
+msgstr[0] "수학자 A57"
+
+#: data/mods/MindOverMatter/monsters/bosses.data.lua
+msgid "No one could mistake this person for a human; they move with astonishing speed and grace, but every motion is precisely controlled.  As they catch sight of you, a momentary grimace mars the perfection of their unnaturally beautiful face, and as they move quickly toward you, they make a quick gesture and some debris on the floor moves out of their way."
+msgstr "아무도 이 사람을 사람으로 착각할 수 없었다. 놀라운 속도와 우아함으로 움직이지만, 모든 동작은 정밀하게 제어되어 있었다. 당신을 보자마자, 순간적인 찡그린 표정이 부자연스러울 정도로 아름다운 얼굴의 완벽함을 망쳐놓았다. 그리고 당신을 향해 빠르게 다가오면서 재빠른 손짓을 하자 바닥에 있던 잔해들이 치워졌다."
+
 #: data/mods/MindOverMatter/monsters/civilian_psychics.data.lua
 msgid "bellicose brawler"
 msgid_plural "bellicose brawlers"
@@ -10963,6 +12268,7 @@ msgid "This person mutters to themselves, glancing to and fro with bloodshot eye
 msgstr "이 사람은 충혈된 눈으로 이리저리 훑어보며 중얼거린다. 종말의 한가운데 있는 사람치고는 놀라울 정도로 멀쩡해 보인다."
 
 #: data/mods/MindOverMatter/monsters/death_effects.data.lua
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "The air nearby fractures and something comes through!"
 msgstr "근처의 공기가 깨지고 무언가가 들어옵니다!"
 
@@ -11362,6 +12668,51 @@ msgid "%1$s looks at %3$s and the world lurches."
 msgstr "%1$s가 %3$s를 바라보자 세상이 흔들린다."
 
 #: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "unstoppable force"
+msgid_plural "unstoppable forces"
+msgstr[0] "멈출 수 없는 힘"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "Hovering half a meter off the ground, this feral human is surrounded by a whirling cloud of rock, dust, splintered wood, and various household objects.  As they move, the ground occasionally shakes."
+msgstr "지면에서 50cm 정도 높이에 떠 있는 이 페럴 인간은 돌, 먼지, 쪼개진 나무 조각, 그리고 온갖 집안 물건들이 소용돌이치는 구름에 둘러싸여 있습니다. 그들이 움직일 때마다 땅이 가끔씩 흔들립니다."
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "feral slider"
+msgid_plural "feral sliders"
+msgstr[0] "페럴 슬라이더"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "Every time you blink, this debris-wielding feral is in a different place.  They are always in motion without actually crossing the intervening space."
+msgstr "눈을 깜빡일 때마다 이 잔해를 휘두르는 페럴은 다른 곳에 있습니다. 항상 움직이고 있을 뿐, 실제로는 중간 공간을 넘지 않습니다."
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "ephemeral riftwalker"
+msgid_plural "ephemeral riftwalkers"
+msgstr[0] "덧없는 균열 보행자"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "This feral barely seems to exist in the real world.  They constantly vanish and reappear, weird light and strange mist following in their wake."
+msgstr "이 야성은 현실 세계에 거의 존재하지 않는 듯합니다. 끊임없이 사라졌다가 다시 나타나며, 그 뒤를 기묘한 빛과 안개가 따라다닙니다."
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "feral mender"
+msgid_plural "feral menders"
+msgstr[0] "페럴 수리공"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "Other than the intense expression, this feral human looks to be the picture of health.  They could have starred in a healthcare advertisement before the Cataclysm.  Only the jagged bit of wood clutched like a club indicates something is wrong."
+msgstr "강렬한 표정을 제외하면, 이 페럴 인간은 건강해 보인다. 대격변 이전에 건강 광고에 나왔을 법한 모습이었다. 곤봉처럼 움켜쥐고 있는 뾰족한 나무 조각만이 뭔가 잘못되었다는 것을 보여준다."
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "feral regenerator"
+msgid_plural "feral regenerators"
+msgstr[0] "페럴 재생자"
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
+msgid "This feral human doesn't even have bloodshot eyes.  Their skin shines, their eyes are clear, and they move with a relaxed confidence among the apocalypse.  Only the indifference of the nearby zombies indicates something is deeply wrong."
+msgstr "이 흉포한 인간은 눈조차 충혈되지 않았다. 윤기 나는 피부에, 맑은 눈망울에, 마치 종말의 공포 속에서 느긋하고 자신감 넘치는 모습으로 움직였다. 주변 좀비들의 무관심만이 무언가 심각하게 잘못되었다는 것을 보여준다."
+
+#: data/mods/MindOverMatter/monsters/feral_psychics.data.lua
 msgid "font of vitality"
 msgid_plural "fonts of vitality"
 msgstr[0] "활력의 샘"
@@ -11437,14 +12788,6 @@ msgstr "%s가 당신을 응시하고, 당신은 잠시 동안 엄청난 압박�
 #, lua-format
 msgid "%s stares at <npcname> but nothing happens!"
 msgstr "%s가 <npcname>을 응시하지만 아무 일도 일어나지 않습니다!"
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-msgid "%1$s touches you and you feel weaker!"
-msgstr "%1$s가 당신을 만지면 당신은 약해지는 걸 느껴요!"
-
-#: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
-msgid "%1$s touches <npcname> and they flinch!"
-msgstr "%1$s가 <npcname>을 만지자 그들은 움찔합니다!"
 
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s touches you but only hits your armor."
@@ -12983,10 +14326,6 @@ msgstr "연구소 지하"
 msgid "Your head tingles and the world suddenly lurches!"
 msgstr "머리가 저리고 세상이 갑자기 흔들립니다!"
 
-#: data/mods/MindOverMatter/portal_active_effects.lua
-msgid "The nearby air cracks."
-msgstr "근처의 공기가 갈라진다."
-
 #: data/mods/MindOverMatter/portal_awakening_data.lua
 msgid "A roar fills your mind, louder even than the screaming madness of the portal storm.  New strength and vigor suddenly fill you.  You stand up straight and tall, heedless of the wind and the kaleidoscoping sky, and clench your fists.  You feel like you could take on the world, like you could sprint for an hour without stopping, like you could wrestle one of those giant insects to the ground and pin it, like you could dodge bullets.  You unclench your fists and shake your head, but the sense of strength remains."
 msgstr "포효가 머릿속을 가득 채운다. 차원문 폭풍의 광기 어린 비명보다 더 큰 소리. 새로운 힘과 활력이 갑자기 온몸을 채운다. 바람과 변화무쌍한 하늘도 아랑곳하지 않고 똑바로 서서 주먹을 꽉 쥐었다. 마치 세상을 정복할 수 있을 것 같은, 한 시간 동안 쉬지 않고 전력 질주할 수 있을 것 같은, 거대한 곤충 하나를 바닥에 쓰러뜨려 꼼짝 못하게 할 수 있을 것 같은, 총알을 피할 수 있을 것 같은 기분이 든다. 주먹을 움켜쥐고 고개를 저었지만, 여전히 강인한 기운이 느껴진다."
@@ -13063,6 +14402,10 @@ msgstr "포효가 머릿속을 가득 채운다. 차원문 폭풍의 광기 어�
 msgid "The air hums like a wire stretched taut and on the verge of breaking.  Any moment, something is going to snap."
 msgstr "공기는 마치 팽팽하게 당겨져 끊어질 듯한 철사처럼 웅웅거린다. 곧 무언가가 끊어질 것이다."
 
+#: data/mods/MindOverMatter/powers/artifacts.data.lua
+msgid "The crystal pulses heat for moment."
+msgstr "수정에서 순간적으로 열이 발생합니다."
+
 #: data/mods/MindOverMatter/powers/biokinesis.data.lua
 msgid "[Ψ]Sealed System"
 msgstr "[Ψ]이물질 차단"
@@ -13080,6 +14423,251 @@ msgstr ""
 #: data/mods/MindOverMatter/powers/biokinesis.data.lua
 msgid "You take a deep breath and seal your lips."
 msgstr "당신은 심호흡을 하고 입술을 다물었습니다."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Hurricane Blows"
+msgstr "[Ψ]허리케인 강타"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can now strike so quickly that you don't even seem to move at all.  Before an opponent can even finish blinking, you can strike them multiple times, executing your final blow before they feel the pain of the first.  Moving while using Hurricane Blows will disrupt your concentration, ending the effect.\n"
+"\n"
+"Hurricane Blows <color_red>cannot be active</color> with Perfected Motion."
+msgstr ""
+"이제 전혀 움직이지 않는 것처럼 보일 정도로 빠르게 공격할 수 있습니다. 상대가 눈 깜짝할 새에 여러 번 공격하여 첫 번째 공격의 고통을 느끼기 전에 마지막 일격을 가할 수 있습니다. 허리케인 타격을 사용하는 동안 움직이면 집중력이 흐트러져 효과가 종료됩니다.\n"
+"\n"
+"완벽한 동작 중에는 허리케인 타격을 <color_red>활성화할 수 없습니다</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "The world around you slows down to a stop."
+msgstr "당신 주변의 세상이 느려지고 멈춥니다."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Flexibility"
+msgstr "[Ψ]유연성"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You can make your limbs move far beyond the normal human range of motion, allowing you to twist out of others' grasp and reduce fall damage."
+msgstr "당신은 팔다리를 일반적인 인간의 움직임 범위를 훨씬 넘어서 움직일 수 있어서, 다른 사람의 손아귀에서 벗어나 넘어질 때의 피해를 줄일 수 있습니다."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You body begins twisting in unbelievable ways."
+msgstr "당신의 몸은 믿을 수 없을 정도로 뒤틀리기 시작합니다."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Burst of Speed"
+msgstr "[Ψ]폭발하는 속도"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "Like a cheetah, you can run with incredible speed for a short distance."
+msgstr "치타처럼, 당신은 짧은 거리를 믿을 수 없을 만큼 빠른 속도로 달릴 수 있습니다."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You move almost faster than the eye can see."
+msgstr "당신은 눈으로 볼 수 있는 것보다 훨씬 빠르게 움직입니다."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Metabolic Hyperefficiency (C)"
+msgstr "[Ψ]초고효율 신진대사 (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can supercharge your metabolism, allowing you to eat, drink, and sleep much less than normal.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"신진대사를 극대화하여 평소보다 훨씬 적게 먹고, 마시고, 잠을 잘 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>. <color_red>전투에 참여하면 효과가 취소됩니다</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Vitaminosis"
+msgstr "[Ψ]비타민 오버도스"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "Enter a trance and hyper focus on a narrow segment of your metabolism, supercharging your body's ability to create vitamins and expanding it beyond its normal range.  These vitamins will be created directly from your stored calories."
+msgstr "트랜스 상태에 빠져 신진대사의 좁은 영역에 집중하면 신체의 비타민 생성 능력이 극대화되어 정상 범위를 넘어 확장됩니다. 이러한 비타민은 저장된 칼로리에서 직접 생성됩니다."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You enter a trance and submerge your awareness into your body."
+msgstr "당신은 황홀경에 빠져 자신의 의식을 몸 속으로 잠기게 됩니다."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Guided Evolution (C)"
+msgstr "[Ψ]통제된 진화 (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"With a large amount of focus, you can maintain a targeted control over any alterations to your body.  Whenever you mutate, you will have additional options to select from.  This power does not cause you to mutate on its own.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"집중력이 높으면 신체의 모든 변화에 대한 통제력을 유지할 수 있습니다. 돌연변이를 일으킬 때마다 선택할 수 있는 추가 옵션이 제공됩니다. 이 능력은 스스로 돌연변이를 일으키지 않습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지</color>되며, <color_yellow>집중이 방해</color>받으면 <color_red>실패할 수 있습니다</color>. <color_red>전투에 참여하면 취소</color>됩니다. 평소보다 <color_yellow>더 많은 집중</color>이 필요합니다."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Combat Dance (C)"
+msgstr "[Ψ]컴뱃 댄스 (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You can flood your body with psionic power to enhance your combat prowess."
+msgstr "당신은 전투 능력을 강화하기 위해 신체에 사이오닉 능력을 주입할 수 있습니다."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Perfected Motion (C)"
+msgstr "[Ψ]완전한 운동(C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"Your control over your body allows you to move incredibly quickly.  While this does not allow you to attack more quickly, you can cross distances in the blink of an eye and outrun a cheetah.  You could even run on water, though not walk on it.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual.\n"
+"\n"
+"Perfected Motion <color_red>cannot be active</color> with Hurricane Blows."
+msgstr ""
+"신체를 자유자재로 조종할 수 있어 놀라울 정도로 빠르게 움직일 수 있습니다. 공격 속도가 빨라지는 것은 아니지만, 눈 깜짝할 새에 먼 거리를 가로질러 치타보다 빠르게 달릴 수 있습니다. 심지어 물 위를 달릴 수도 있지만, 걷지는 못합니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>. 평소보다 <color_yellow>더 많은 집중</color>이 필요합니다.\n"
+"\n"
+"완벽한 동작은 허리케인 강타와 함께 <color_red>활성화될 수 없습니다</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Physical Enhancement (C)"
+msgstr "[Ψ]육체 강화 (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can improve your strength and agility with your powers.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"당신은 당신의 능력을 통해 힘과 민첩성을 향상시킬 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Overcome Pain (C)"
+msgstr "[Ψ]고통 이겨내기 (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can lessen the impact of pain on your performance, though this has no effect on the underlying injuries.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"통증이 운동 능력에 미치는 영향을 줄일 수는 있지만, 이는 근본적인 부상에는 아무런 영향을 미치지 않습니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중력</color>을 통해 유지되며, <color_yellow>집중력이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Oxygen Absorption (C)"
+msgstr "[Ψ]산소 흡수 (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can make the entire surface of your skin selectively permeable, allowing you to 'breathe' through it.  You can breathe in low-oxygen environments or underwater, but are more vulnerable to toxic gas.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  Oxygen Absorption <color_red>cannot be active</color> with Sealed System."
+msgstr ""
+"피부 표면 전체를 선택적으로 투과성으로 만들어 '호흡'할 수 있습니다. 산소가 부족한 환경이나 수중에서도 호흡할 수 있지만, 유독 가스에 더 취약합니다.\n"
+"\n"
+"이 능력은 <color_yellow>농도에 의해 유지</color>되며, <color_yellow>농도가 방해</color>받으면 <color_red>산소 흡수가 <color_red>실패할 수 있습니다</color>. Sealed System에서는 산소 흡수가 <color_red>활성화</color>될 수 없습니다."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Flesh of Clay"
+msgstr "[Ψ]찰흙살점"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You can reshape your physical appearance, changing hair, skin, or eye color.  Your own mother wouldn't recognize you when you're done."
+msgstr "머리카락, 피부, 눈 색깔을 바꾸는 등 외모를 바꿀 수 있어요. 다 바꾸면 어머니도 못 알아보실 거예요."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "You physical appearance shifts!"
+msgstr "당신의 외모가 바뀌어요!"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Hardened Skin (C)"
+msgstr "[Ψ]피부 경화 (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can increase the strength of your skin, making it almost like armor while still allowing you to move freely.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"피부의 강도를 높여 갑옷처럼 만들면서도 자유롭게 움직일 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다.</color>"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Adrenaline Trigger"
+msgstr "[Ψ]아드레날린 트리거"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "With a moment of concentration, you can trigger a surge of adrenaline.  This provides a speed boost, albeit at a draining cost when the boost expires."
+msgstr "잠깐 집중하면 아드레날린이 솟구쳐 오를 수 있습니다. 이는 속도 향상 효과를 제공하지만, 효과가 사라지면 엄청난 에너지 소모가 발생합니다."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "Your heartbeat surges as your body floods with adrenaline."
+msgstr "당신의 몸은 아드레날린으로 가득 차면서 심장 박동이 빨라집니다."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Temperature Adaptability (C)"
+msgstr "[Ψ]온도 적응 (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can increase the heat dissipation and retention of your body, allowing you to function in a much wider range of temperatures.  Temperature Adaptability and Sealed System <color_red>will cancel each other</color>.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"신체의 열 발산 및 보존력을 높여 훨씬 더 넓은 온도 범위에서 활동할 수 있습니다. 온도 적응력과 밀폐 시스템은 <color_red>서로 상쇄됩니다</color>.\n"
+"\n"
+"이 힘은 <color_yellow>집중력에 의해 유지되며</color>, <color_yellow>집중력이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Enhance Mobility (C)"
+msgstr "[Ψ]기동성 강화 (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"Increase your range of motion and flexibility such that you can move more easily even in encumbering gear.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"무거운 장비를 착용하더라도 더 쉽게 움직일 수 있도록 동작 범위와 유연성을 높이세요.\n"
+"\n"
+"이 힘은 <color_yellow>집중력</color>을 통해 유지되며, <color_yellow>집중력이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Hammerhand (C)"
+msgstr "[Ψ]망치손 (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"Who needs tools?  You can apply enough raw force or torque with your bare hands to substitute for many simple tools.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"도구가 필요할까요? 맨손으로도 충분한 힘이나 토크를 가하면 여러 간단한 도구를 대체할 수 있습니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중을 통해 유지</color>되며, <color_yellow>집중이 방해</color>받으면 <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid "[Ψ]Heightened Reflexes (C)"
+msgstr "[Ψ]강화된 반사신경 (C)"
+
+#: data/mods/MindOverMatter/powers/biokinesis.data.lua
+msgid ""
+"You can improve your sensory acuity and the speed at which your brain processes sensory inputs.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"감각 예민함과 뇌가 감각 입력을 처리하는 속도를 향상시킬 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중력</color>을 통해 유지되며, <color_yellow>집중력이 방해받으면</color> <color_red>저하될 수 있습니다</color>."
 
 #: data/mods/MindOverMatter/powers/clairsentience.data.lua
 msgid "[Ψ]Clairvoyance"
@@ -13118,6 +14706,60 @@ msgid "You close your eyes and concentrate, and you can see the landscape spread
 msgstr "눈을 감고 집중하면 마치 날아다니는 새처럼 풍경이 펼쳐지는 것을 볼 수 있습니다."
 
 #: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Combat Sense (C)"
+msgstr "[Ψ]전투 감각 (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"By gazing just a few moments into the future, you can be wherever your enemies are not attacking.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"단 몇 분만 미래를 응시해도 적이 공격하지 않는 곳 어디든 갈 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Clarity (C)"
+msgstr "[Ψ]명확성(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"Thanks to your powers, nothing can stop you from seeing the world as it is.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"당신의 능력 덕분에 세상을 있는 그대로 보는 것을 막을 수 있는 것은 아무것도 없습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중력</color>을 통해 유지되며, <color_yellow>집중력이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Astral Projection"
+msgstr "[Ψ]아스트랄 투영"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "After a short period of concentration and meditation, cast your spirit forth from your body, wandering the world disembodied.  You will move at the speed of thought but cannot use further powers or interact with the world while your spirit is wandering.  Follow your silver cord to return back to your body."
+msgstr "잠시 집중과 명상을 한 후, 영혼을 몸에서 꺼내어 육체를 벗어난 채 세상을 떠돌아다니세요. 생각의 속도로 움직이지만, 영혼이 떠도는 동안에는 더 이상의 능력을 사용하거나 세상과 소통할 수 없습니다. 은빛 끈을 따라 몸으로 돌아오세요."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Follow the Silver Cord"
+msgstr "[Ψ]은줄을 따라가세요"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Prescient Tactician (C)"
+msgstr "[Ψ]예지력 있는 전술가 (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"Gazing into the near future, you can call out warnings to your followers so they can avoid attacks before they occur.  This will greatly increase their defensive capability, though it will be harder for you to defend yourself.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"가까운 미래를 내다보며 추종자들에게 경고를 보내 공격이 발생하기 전에 피할 수 있도록 할 수 있습니다. 이렇게 하면 추종자들의 방어력이 크게 향상되지만, 당신은 스스로를 방어하기 더 어려워집니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중력</color>을 통해 유지되며, <color_yellow>집중력이 방해받으면</color> <color_red>실패할 수 있습니다</color>. 평소보다 <color_yellow>더 많은 집중력</color>이 필요합니다."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
 msgid "[Ψ]Omniscence"
 msgstr "[Ψ]전지전능"
 
@@ -13125,21 +14767,131 @@ msgstr "[Ψ]전지전능"
 msgid "Extend your senses to a supernal degree, perceiving everything within the nearby area.  Every creature, every object, every blade of grass, everything.  <color_red>EVERYTHING</color>."
 msgstr "감각을 최고 수준으로 확장하여 주변 지역의 모든 것을 감지하세요. 모든 생물, 모든 사물, 모든 풀잎, 모든 것. <color_red>모든 것</color>."
 
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "[Ψ]Static Touch"
-msgstr "[Ψ]정적 터치"
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"With your enhanced senses, you can increase the effective range and accuracy of your ranged attacks.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"강화된 감각으로 원거리 공격의 유효 사거리와 정확도를 높일 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>."
 
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "Unleash a shock when touching a target, doing a small amount of damage and dazing them."
-msgstr "타겟에게 닿으면 전기 충격을 가해 소량의 피해를 입히고 기절시킵니다."
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Psychometry"
+msgstr "[Ψ]심리측정학"
 
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "Your hands crackle with sparks!"
-msgstr "당신의 손에서 불꽃이 튀어요!"
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "You can examine an item and use your enhanced senses to determine its properties that may not be obvious to the eye."
+msgstr "여러분은 물건을 살펴보고 향상된 감각을 사용하여 눈으로는 알 수 없는 속성을 파악할 수 있습니다."
 
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "zzzaaaaapp!"
-msgstr "짜자아아아앙!"
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Sense Hostility (C)"
+msgstr "[Ψ]적대감 감지 (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"You can sense the presence of the things that wish to do you harm.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"당신은 당신을 해치려는 존재의 존재를 감지할 수 있습니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Heightened Senses (C)"
+msgstr "[Ψ]감각이 강화됨(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"All of your senses are heightened, allowing you to see further and hear better, and at higher levels even see in murky water or use minor vibrations and small sounds to determine moving creatures nearby.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"모든 감각이 예민해져 더 멀리 보고 더 잘 들을 수 있으며, 더 높은 수준에서는 탁한 물 속을 보거나 미세한 진동과 작은 소리를 사용하여 근처의 움직이는 생물을 감지할 수도 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Speed Reader (C)"
+msgstr "[Ψ]스피드 리더(C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"Your powers make words fairly leap off the page directly into your mind, allowing you to read much faster and better absorb what you read.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"당신의 능력은 단어들을 페이지에서 바로 머릿속으로 쑥쑥 들어오게 하여 훨씬 더 빨리 읽고 읽은 내용을 더 잘 흡수할 수 있도록 합니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중력</color>을 통해 유지되며, <color_yellow>집중력이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>. <color_red>전투에 참여하면 효과가 사라집니다</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Night Eyes (C)"
+msgstr "[Ψ]나이트 아이즈 (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"You are able to sense your surroundings in areas of low light, and you can even \"see\" in pitch darkness.  Strictly speaking, this is not vision, and you cannot discern fine details or read.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"빛이 약한 곳에서도 주변을 감지할 수 있으며, 칠흑 같은 어둠 속에서도 \"볼\" 수 있습니다. 엄밀히 말하면 이는 시력이 아니며, 세부 사항을 분별하거나 읽을 수는 없습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중력</color>을 통해 유지되며, <color_yellow>집중력이 방해받으면</color> <color_red>능력이 저하될 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Discern Weakness"
+msgstr "[Ψ]약점을 분별하다"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "Your powers let you pinpoint exactly where your enemies are weak."
+msgstr "당신의 능력을 사용하면 적의 약점이 정확히 어디인지 알아낼 수 있습니다."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "The vulnerabilities of your enemy are revealed."
+msgstr "적의 취약점이 드러납니다."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Aura Sight (C)"
+msgstr "[Ψ]오라 사이트 (C)"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid ""
+"You can see people's emotions and physical state as a hazy swirl of color around their body.  This makes it much easier to get them to do what you want.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"사람들의 감정과 신체 상태는 몸 주위의 흐릿한 색깔 소용돌이로 볼 수 있습니다. 이를 통해 원하는 대로 행동하게 하는 것이 훨씬 쉬워집니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지</color>되며, <color_yellow>집중이 방해</color>받으면 <color_red>실패할 수 있습니다</color>. <color_red>전투에 참여하면 취소됩니다</color>."
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "[Ψ]Radiation Sense"
+msgstr "[Ψ]방사선 감지"
+
+#: data/mods/MindOverMatter/powers/clairsentience.data.lua
+msgid "You can open your tenses to the tell-tale glow of radiation."
+msgstr "당신은 방사선의 뚜렷한 빛에 긴장을 풀 수 있습니다."
+
+#: data/mods/MindOverMatter/powers/classless.data.lua
+msgid "[Ψ]Stop Concentrating (Individual)"
+msgstr "[Ψ]집중을 멈추세요(개인)"
+
+#: data/mods/MindOverMatter/powers/classless.data.lua
+msgid ""
+"End your concentration on a specific power.\n"
+"\n"
+"Channeling this power <color_green>always succeeds</color>."
+msgstr ""
+"특정 능력에 대한 집중을 끝내세요.\n"
+"\n"
+"이 능력을 사용하면 <color_green>항상 성공합니다</color>."
+
+#: data/mods/MindOverMatter/powers/classless.data.lua
+msgid "You stop concentrating on one of your powers."
+msgstr "당신은 자신의 능력 중 하나에 집중하는 것을 멈춥니다."
 
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "[Ψ]Electrocutioner"
@@ -13154,22 +14906,6 @@ msgid "You unleash a bolt of lightning."
 msgstr "당신은 번개를 발사합니다."
 
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "zzzzaaaaaapp!"
-msgstr "zzzzaaaaaaaapp!"
-
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "[Ψ]Re-energize"
-msgstr "[Ψ]재활용"
-
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "Turn your own energy into power for a vehicle or appliance.  You need merely touch the vehicle or any part of the power grid to recharge the batteries."
-msgstr "자신의 에너지를 차량이나 가전기기에 필요한 전력으로 전환하세요. 차량이나 전력망의 어느 부분이든 터치하기만 하면 배터리가 충전됩니다."
-
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
-msgid "Power flows into your target."
-msgstr "힘이 당신의 목표에 흐릅니다."
-
-#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "[Ψ]Short Circuit"
 msgstr "[Ψ]단락 회로"
 
@@ -13180,6 +14916,60 @@ msgstr "로봇이나 사이보그 내부에 엄청난 전력 급증을 일으켜
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "You channel a surge of power into your target!"
 msgstr "당신은 목표물에 엄청난 힘을 불어넣습니다!"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Analgesic Block"
+msgstr "[Ψ]진통 차단"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"By clamping down on all pain signals you can completely eliminate your ability to feel pain briefly.  This does not eliminate the source of pain, and when the power ends all of the original pain and more will return.\n"
+"\n"
+"Analgesic Block is <color_red>incompatible</color> with Neuro-Acceleration."
+msgstr ""
+"모든 통증 신호를 억제하면 일시적으로 통증을 느끼는 능력을 완전히 없앨 수 있습니다. 하지만 이는 통증의 근원을 제거하는 것이 아니며, 통증이 사라지면 원래의 통증과 그 이상의 통증이 다시 나타날 것입니다.\n"
+"\n"
+"진통 차단은 신경 가속과 <color_red>호환되지 않습니다</color>."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "The pain just… disappears."
+msgstr "고통은 그냥 사라져요."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Neuro-acceleration"
+msgstr "[Ψ]신경 가속"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"You can improve the efficiency of your or an ally's nervous system, allowing for much faster response times.  This also increases the target's ability to retain information.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  Neuro-acceleration is <color_red>incompatible</color> with Analgesic Block.  When used on <color_green>allies</color>, the power has <color_yellow>one-half the normal duration</color>."
+msgstr ""
+"자신이나 아군의 신경계 효율을 향상시켜 반응 속도를 크게 높일 수 있습니다. 또한 대상의 정보 기억 능력도 향상됩니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>. 신경 가속은 진통 차단과 <color_red>양립할 수 없습니다</color>. <color_green>아군</color>에게 사용할 경우, 이 능력은 <color_yellow>일반 지속 시간의 절반</color>으로 유지됩니다."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "Use your powers to remotely interface with a robot's internal circuitry, allowing you to hack it if you have the skill."
+msgstr "로봇의 내부 회로와 원격으로 접속할 수 있는 능력을 사용하면, 해당 기술이 있다면 해킹도 가능합니다."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Galvanic Aura (C)"
+msgstr "[Ψ]갈바닉 오라(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"Charge the air around you with power, unleashing blasts at anyone nearby.  This power does not discriminate between friend and foe.  It will also protect you from electricity while active.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>"
+msgstr ""
+"주변 공기를 힘으로 가득 채워 근처 모든 대상에게 폭발을 퍼붓습니다. 이 능력은 아군과 적군을 가리지 않습니다. 또한 활성화되어 있는 동안 전기로부터 보호해 줍니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "The air around you hums with power."
+msgstr "당신 주변의 공기가 강력한 힘으로 웅웅거립니다."
 
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "[Ψ]Ion Blast"
@@ -13204,6 +14994,66 @@ msgstr "시체의 신경계를 조종하여 시체가 깨어나 당신을 보호
 #: data/mods/MindOverMatter/powers/electrokinesis.data.lua
 msgid "You charge a nearby corpse with lightning."
 msgstr "근처의 시체에 번개를 던집니다."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Electrical Discharge (C)"
+msgstr "[Ψ]전기 방전(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"Build up a charge in your body, zapping anyone who attempts to attack you.  It will also protect you from EMP attacks.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"몸에 전하를 축적하여 공격하려는 모든 적을 감전시킵니다. 또한 EMP 공격으로부터 보호해 줍니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Voltaic Strikes (C)"
+msgstr "[Ψ]볼타 충돌(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"Unleash electrical blasts on those you strike in melee.  It also provides protection against electrical damage.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"근접 공격으로 적중한 적에게 전기 폭발을 일으킵니다. 또한 전기 피해로부터 보호합니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"Generate power for battery-powered devices on your person.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"배터리로 작동하는 기기에 전원을 공급하세요.\n"
+"\n"
+"이 전원은 <color_yellow>집중력에 의해 유지되며</color>, <color_yellow>집중력이 방해받으면</color> <color_red>고장날 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Neural Spasms"
+msgstr "[Ψ]신경 경련"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "Cause an electrical burst in the target's nervous system (or the remains of it), incapacitating them briefly.  It will only work on targets that have, or had, a nervous system."
+msgstr "대상의 신경계(또는 그 잔여물)에 전기적 파열을 일으켜 잠시 무력화시킵니다. 신경계가 있거나 있었던 대상에게만 효과가 있습니다."
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid "[Ψ]Pain Suppression (C)"
+msgstr "[Ψ]통증억제(C)"
+
+#: data/mods/MindOverMatter/powers/electrokinesis.data.lua
+msgid ""
+"With your control over electricity, reduce the strength of the pain signals in your own body.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"전기를 제어하여 자신의 몸에서 발생하는 통증 신호의 강도를 줄이세요.\n"
+"\n"
+"이 힘은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
 
 #: data/mods/MindOverMatter/powers/learning_eocs/biokinesis.lua
 msgid "Use of your powers has led to an insight.  You could use your powers to make your skin selectively permeable to oxygen, allowing you to breathe underwater, if you can figure out the proper technique."
@@ -13779,6 +15629,20 @@ msgid "You fire a searing beam of light!"
 msgstr "당신은 뜨거운 빛줄기를 발사합니다!"
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Trick of the Light (C)"
+msgstr "[Ψ]빛의 속임수 (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Manipulate the light around your body, creating shifting illusions, blurring your outline and position, and becoming harder to hit.  An enemy successfully hitting you will pinpoint your location and <color_red>disrupt the power</color>.\n"
+"\n"
+"his power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"몸 주변의 빛을 조작하여 움직이는 환영을 만들고, 윤곽과 위치를 흐릿하게 만들며, 공격하기 어렵게 만듭니다. 적이 당신을 공격하면 당신의 위치를 정확히 파악하고 <color_red>능력을 방해합니다</color>.\n"
+"\n"
+"그의 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Refracted Arms"
 msgstr "[Ψ]굴절된 팔"
 
@@ -13789,6 +15653,34 @@ msgstr "적을 속여 균형을 깨뜨리고 공격에 취약하게 만들기 �
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "Light around your arms shimmers and refracts, creating the illusion of multiple arms."
 msgstr "팔 주위의 빛이 반짝이고 굴절되어 팔이 여러 개인 것 같은 착각을 불러일으킵니다."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Chameleoflage (C)"
+msgstr "[Ψ]카멜레오플라주(C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"By blending the light reflecting from you with the light reflecting from nearby surfaces, you can make yourself much harder to spot from a distance.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"자신에게서 반사되는 빛과 주변 표면에서 반사되는 빛을 섞으면 멀리서 자신을 발견하기 훨씬 어려워집니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중력</color>을 통해 유지되며, <color_yellow>집중력이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Lucent Barrier (C)"
+msgstr "[Ψ]루센트 배리어(C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Create a barrier of light around yourself to protect against radiation and light damage.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"방사선과 빛으로부터 자신을 보호하기 위해 주변에 빛의 장벽을 생성하세요.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Flashbang"
@@ -13811,6 +15703,20 @@ msgid "Identical copies of you suddenly appear!"
 msgstr "당신과 똑같은 사람이 갑자기 나타났어요!"
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Mirror-Mask (C)"
+msgstr "[Ψ]미러 마스크(C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Hide your true form behind unassuming illusions, preventing baseline humans from reacting poorly to your presence if you are mutated or a cyborg.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"진정한 모습을 겸손한 환상 뒤에 숨겨, 돌연변이나 사이보그일 때 일반 인간이 당신의 존재에 부정적으로 반응하는 것을 방지하세요.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>. <color_red>전투에 참여하면 취소됩니다</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Sensor Jamming"
 msgstr "[Ψ]센서 재밍"
 
@@ -13821,6 +15727,28 @@ msgstr "전자기파를 국지적으로 폭발시켜 해당 지역의 모든 전
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "You unleash an electromagnetic wave!"
 msgstr "전자파를 방출하세요!"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Radio Transception (C)"
+msgstr "[Ψ]무선 전송(C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Attune your senses to radio waves, allowing you to listen to transmissions and send them yourself.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"감각을 전파에 맞춰 전파를 듣고 직접 전송할 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>. <color_red>전투에 참여하면 효과가 사라집니다</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Gamma Sterilization"
+msgstr "[Ψ]감마 살균"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "Use a focused emission of high-power radiation to eliminating microorganisms in food and allowing it to last much longer before rotting.  This power is <color_red>extremely taxing</color>."
+msgstr "고출력 방사선을 집중적으로 방출하여 식품 내 미생물을 제거하고 부패하기 전까지 식품의 수명을 연장합니다. 이 기술은 <color_red>매우 강력합니다</color>."
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Star Flash"
@@ -13835,6 +15763,20 @@ msgid "You fire a searing wave of light!"
 msgstr "당신은 뜨거운 빛의 파동을 발사합니다!"
 
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Veil of Light (C)"
+msgstr "[Ψ]빛의 베일 (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Refract light around yourself to become invisible.  Moving too quickly has a chance to disrupt the effect, and attacking in melee will invariably do so.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"주변 빛을 굴절시켜 투명해집니다. 너무 빨리 움직이면 효과가 흐트러질 수 있으며, 근접 공격 시 효과가 흐트러질 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "[Ψ]Luminous Disintegration"
 msgstr "[Ψ]빛나는 분해"
 
@@ -13845,6 +15787,56 @@ msgstr "엄청난 양의 빛을 하나의 표적에 집중시켜 분해시킵니
 #: data/mods/MindOverMatter/powers/photokinesis.data.lua
 msgid "You focus a pointpoint burst of light on your target!"
 msgstr "당신은 목표물에 빛의 집중을 시킵니다!"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Blinding Radiance (C)"
+msgstr "[Ψ]눈부신 광채 (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"You can emit so much light that anyone trying to attack you risks being blinded.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"당신은 공격하려는 사람이 실명할 위험이 있을 만큼 엄청난 빛을 방출할 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Phantom Legion (C)"
+msgstr "[Ψ]팬텀 리전 (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Create a myriad of illusions around yourself to mislead and confuse your enemies.  The illusions will explode into blinding flashes if damaged.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual.  Concentration will <color_green>automatically end</color> if all illusions are destroyed."
+msgstr ""
+"주변에 수많은 환영을 생성하여 적을 현혹하고 혼란에 빠뜨립니다. 환영이 손상되면 눈부신 섬광으로 폭발합니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>. 평소보다 <color_yellow>더 많은 집중</color>이 필요합니다. 모든 환영이 파괴되면 집중이 <color_green>자동으로 종료됩니다</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Illuminate"
+msgstr "[Ψ]조명하다"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "[Ψ]Candle's Glow (C)"
+msgstr "[Ψ]캔들의 빛 (C)"
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid ""
+"Create a simple patch of light nearby, sufficient to read or perform simple tasks with.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"근처에 책을 읽거나 간단한 작업을 수행하기에 충분한 간단한 빛줄기를 만드세요.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>. <color_red>전투에 참여하면 효과가 취소됩니다</color>."
+
+#: data/mods/MindOverMatter/powers/photokinesis.data.lua
+msgid "Sudden light bursts forth!"
+msgstr "갑자기 빛이 터져나왔다!"
 
 #: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
 msgid "[Ψ]Fountain of Flames"
@@ -13891,6 +15883,70 @@ msgid "You hurl a spray of flames."
 msgstr "당신은 불꽃을 뿜어냅니다."
 
 #: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Cloak of Warmth (C)"
+msgstr "[Ψ]따뜻함의 망토 (C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Control the temperature of the nearby air, warming you and protecting you against flames.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"주변 공기의 온도를 조절하여 몸을 따뜻하게 하고 화염으로부터 보호합니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중력에 의해 유지되며</color>, <color_yellow>집중력이 방해받으면</color> <color_red>작동하지 않을 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Incandescent Lance (C)"
+msgstr "[Ψ]백열창 (C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Concentrate heat into a thin, searing beam capable of cutting through solid metal or welding it together.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"열을 가늘고 뜨거운 광선으로 집중시켜 단단한 금속을 절단하거나 용접할 수 있습니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>. <color_red>전투에 참여하면 효과가 취소됩니다</color>."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Thermogenesis"
+msgstr "[Ψ]열발생"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "Heat the air nearby and maintain it, taking off the chill or turning winter to warm summer."
+msgstr "근처의 공기를 따뜻하게 유지하고 추위를 없애거나 겨울을 따뜻한 여름으로 바꿔줍니다."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Blazing Aura (C)"
+msgstr "[Ψ]불타는 오라 (C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Surround yourself with a cloud of flames, damaging anyone in melee combat with you.  The flames also produce light.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"자신을 불꽃 구름으로 감싸 근접 전투 중인 모든 적에게 피해를 입힙니다. 불꽃은 또한 빛을 생성합니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Flameshield (C)"
+msgstr "[Ψ]화염방패(C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Your power over fire is such that you can now step directly into raging flames and walk through them unharmed, feeling no more than a pleasant warmth.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"불을 다스리는 당신의 힘은 이제 맹렬한 불길 속으로 직접 들어가도 다치지 않고 그 속을 걸을 수 있을 정도입니다. 기분 좋은 온기 외에는 아무것도 느끼지 못합니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
 msgid "[Ψ]Conflagration"
 msgstr "[Ψ]화재"
 
@@ -13901,10 +15957,6 @@ msgstr "여러 대상을 덮치는 확장되는 불덩어리를 생성합니다.
 #: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
 msgid "You call forth a raging inferno!"
 msgstr "당신은 맹렬한 지옥불을 불러일으킵니다!"
-
-#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
-msgid "the roar of flames!"
-msgstr "불꽃의 포효!"
 
 #: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
 msgid "[Ψ]Hellfire"
@@ -13930,6 +15982,36 @@ msgstr "당신의 모든 힘을 단 하나의 뜨거운 지점에 집중시켜, 
 msgid "You focus all of your power onto a single point!"
 msgstr "당신은 모든 힘을 단 하나의 지점에 집중합니다!"
 
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Cauterize"
+msgstr "[Ψ]소작하다"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "Using an extremely focused application of pyrokinesis, sear a wound shut to stop the bleeding.  This is liable to be painful and is almost certainly likely to just cause more damage if you don't have any medical knowledge.  If the bleeding is too strong, cauterization will be ineffective, and there is a <color_red>chance of infection</color> whether you are successful or not."
+msgstr "극도로 집중적인 발열작용을 사용하여 상처를 태워 지혈합니다. 이 방법은 고통스러울 수 있으며, 의학적 지식이 없다면 오히려 더 큰 손상을 초래할 가능성이 높습니다. 출혈이 너무 심하면 소작술이 효과가 없으며, 성공 여부와 관계없이 <color_red>감염 가능성</color>이 있습니다."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Banked Flames (C)"
+msgstr "[Ψ]뱅크드 플레임스 (C)"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid ""
+"Call up flames over your outstretched hand.  You can use them to heat up food, boil water, start fires, or anything else fire can accomplish.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"뻗은 손 위로 불꽃을 불러일으킵니다. 음식을 데우거나, 물을 끓이거나, 불을 피우거나, 불이 할 수 있는 모든 것을 할 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>. <color_red>전투에 참여하면 효과가 취소됩니다</color>."
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "[Ψ]Intensify Flames"
+msgstr "[Ψ]불꽃 강화"
+
+#: data/mods/MindOverMatter/powers/pyrokinesis.data.lua
+msgid "Manipulate an existing fire, increasing its heat.  This can turn small flames into raging conflagrations or spread fire through the area.  If used on a target that is on fire, the increased flames will cause additional damage."
+msgstr "이미 존재하는 불을 조종하여 그 온도를 높입니다. 작은 불길을 맹렬한 화재로 만들거나, 해당 지역에 불길을 퍼뜨릴 수 있습니다. 불타고 있는 대상에게 사용하면, 불길이 커져 추가 피해를 입힙니다."
+
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "[Ψ]Noisemaker"
 msgstr "[Ψ]소음기"
@@ -13941,10 +16023,6 @@ msgstr "집중된 텔레키네시스 폭발을 이용해 두 개의 물체를 �
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "You lash out at the ground with your powers."
 msgstr "당신은 당신의 힘으로 땅을 내리칩니다."
-
-#: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "a loud thump"
-msgstr "큰 쿵 소리"
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "[Ψ]Knockdown"
@@ -13971,20 +16049,46 @@ msgid "You feel lighter."
 msgstr "당신은 더 가벼워진 것을 느낀다."
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "[Ψ]Mindhammer"
-msgstr "[Ψ]마인드해머"
+msgid "[Ψ]Water Walking (C)"
+msgstr "[Ψ]워터워킹(C)"
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "Smash a single target or small area with a fist of telekinetic force."
-msgstr "염력의 주먹으로 단일 타겟이나 작은 지역을 박살냅니다."
+msgid ""
+"Lift yourself enough to counteract your mass, allowing the surface tension of liquids to support you, enabling you to walk on water.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"자신의 체중을 상쇄할 만큼 몸을 들어 올리면 액체의 표면 장력이 당신을 지탱하여 물 위를 걸을 수 있습니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중</color>을 통해 유지되며, <color_yellow>집중이 방해받으면</color> <color_red>취소</color>될 수 있습니다. 평소보다 <color_yellow>더욱 강한 집중력</color>이 필요합니다."
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "You smash your target with a fist of force."
-msgstr "당신은 강력한 주먹으로 목표물을 박살냅니다."
+msgid "[Ψ]Lifting Field (C)"
+msgstr "[Ψ]리프팅 필드(C)"
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
-msgid "a heavy thud!"
-msgstr "쿵 하는 소리가 났다!"
+msgid ""
+"Hover a single object next to you, freeing your hands for other tasks and making it easy to access.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"옆에 있는 물체 하나에 마우스를 올려놓으면 다른 작업을 위해 손을 비우고 쉽게 사용할 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중력</color>을 통해 유지되며, <color_yellow>집중력이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Enhance Strength (C)"
+msgstr "[Ψ]강력 강화(C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid ""
+"Focus your powers to allow you to move much heavier objects and smash through walls.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"힘을 집중시켜 훨씬 무거운 물체를 옮기고 벽을 부술 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>. <color_red>전투에 참여하면 취소됩니다</color>."
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "[Ψ]Wrecking Ball"
@@ -13997,6 +16101,56 @@ msgstr "염력의 폭발로 목표 지점의 지형과 그 안에 갇힌 모든 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "You indiscriminately blast your targets!"
 msgstr "당신은 무차별적으로 표적을 공격합니다!"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Lift Vehicle (C)"
+msgstr "[Ψ]리프트 차량(C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid ""
+"Focus your powers to raise a vehicle just enough to change a tire or perform repairs.  As your powers increase, you will be able to lift heavier vehicles.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>."
+msgstr ""
+"타이어를 교체하거나 수리할 수 있을 만큼 차량을 들어 올리는 데 능력을 집중하세요. 능력이 향상될수록 더 무거운 차량을 들어 올릴 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지</color>되며, <color_yellow>집중이 방해</color>받으면 <color_red>실패할 수 있습니다</color>. <color_red>전투에 참여하면</color> 해제됩니다."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Inertial Barrier (C)"
+msgstr "[Ψ]관성 장벽(C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid ""
+"Create a telekinetic barrier around yourself to protect you from damage.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"자신을 피해로부터 보호하기 위해 주변에 염력 장벽을 생성합니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Levitation (C)"
+msgstr "[Ψ]부상(C)"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid ""
+"Use your telekinesis and lift yourself up, defying gravity.  While not true flight, you can cross open air and descend safely.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It is <color_red>canceled by engaging in combat</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"염력을 사용하여 중력을 거스르며 위로 올라가세요. 진정한 비행은 아니지만, 넓은 하늘을 가로질러 안전하게 하강할 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>. <color_red>전투에 참여하면 효과가 취소됩니다</color>. 평소보다 <color_yellow>더욱 강한 집중력</color>이 필요합니다."
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "[Ψ]Megakinesis"
+msgstr "[Ψ]메가키네시스"
+
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "Telekinesis on a grand scale, this power allows you to move truly enormous amounts of weight, hurling a human-sized target at lethal speeds or picking up and throwing something monstrously large.  The amount of weight you can move is dependent on the power level."
+msgstr "이 능력은 엄청난 규모의 염력을 지녔으며, 엄청난 무게를 옮길 수 있게 해 줍니다. 사람 크기의 표적을 치명적인 속도로 던지거나, 엄청나게 큰 물체를 집어 던질 수도 있습니다. 옮길 수 있는 무게의 양은 능력 수준에 따라 달라집니다."
 
 #: data/mods/MindOverMatter/powers/telekinesis.data.lua
 msgid "[Ψ]Aegis"
@@ -14022,30 +16176,13 @@ msgstr "당신의 힘으로 근처 지구를 장악하고 *파괴*하여 건물�
 msgid "The earth shakes!"
 msgstr "땅이 흔들린다!"
 
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-msgid "[Ψ]Synaptic Overload"
-msgstr "[Ψ]시냅스 과부하"
+#: data/mods/MindOverMatter/powers/telekinesis.data.lua
+msgid "Pickup items at a distance or push them away from you."
+msgstr "멀리 떨어진 곳에서 물건을 집어 올리거나 멀리 밀어내세요."
 
 #: data/mods/MindOverMatter/powers/telepathy.data.lua
 msgid "Short-circuit and overwhelm a target's brain, causing extreme damage or death."
 msgstr "표적의 뇌를 단락시키고 과부하시켜 극심한 손상이나 사망을 초래합니다."
-
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-msgid "You assault the mind of your target!"
-msgstr "당신은 타겟의 정신을 공격합니다!"
-
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-msgid "[Ψ]Sensory Deprivation"
-msgstr "[Ψ]감각 박탈"
-
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-#: data/mods/XedraWood/magic/monster_magic/mi-go.data.lua
-msgid "Disconnect a target's brain from its senses, leaving it blinded and confused."
-msgstr "대상의 뇌와 감각을 분리시켜 실명시키고 혼란스럽게 만듭니다."
-
-#: data/mods/MindOverMatter/powers/telepathy.data.lua
-msgid "You lock your target's mind away!"
-msgstr "당신은 타겟의 마음을 가두어 버립니다!"
 
 #: data/mods/MindOverMatter/powers/telepathy.data.lua
 msgid "[Ψ]Obscurity"
@@ -14097,6 +16234,70 @@ msgstr "타겟의 마음을 장악하여 당신의 명령에 따르도록 강요
 msgid "You take control of your target's mind!"
 msgstr "당신은 타겟의 마음을 조종합니다!"
 
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Primal Terror"
+msgstr "[Ψ]원시적 공포"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "Use a target's own inner fears against them, paralyzing them with overwhelming terror.  The effect will not last long, but is completely immobilizing while it does, and it leaves a lingering horror behind in the target."
+msgstr "대상의 내면에 잠재된 공포를 이용하여 압도적인 공포로 마비시킵니다. 효과는 오래가지 않지만, 지속되는 동안 완전히 마비시키고, 대상에게 잔혹한 공포를 남깁니다."
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "You unleash your target's fears."
+msgstr "당신은 타겟의 두려움을 풀어줍니다."
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Network Effect"
+msgstr "[Ψ]네트워크 효과"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "Forge an unconscious telepathic network between you and nearby allies, allowing you all to send and receive information about nearby dangers and react more quickly in combat.  The network requires at least one ally nearby to be effective."
+msgstr "자신과 근처 아군 사이에 무의식적인 텔레파시 네트워크를 구축하여, 모두가 근처 위험에 대한 정보를 주고받고 전투에서 더욱 신속하게 대응할 수 있도록 합니다. 이 네트워크가 효과를 발휘하려면 근처에 최소 한 명의 아군이 있어야 합니다."
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Beastmaster"
+msgstr "[Ψ]비스트마스터"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "Take control of an animal's mind, forcing it to obey you.  This power will not work on insects, spiders, or similar beings."
+msgstr "동물의 마음을 조종하여 복종하게 만드세요. 이 능력은 곤충, 거미 또는 그와 유사한 생물에게는 통하지 않습니다."
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Concentration Trance (C)"
+msgstr "[Ψ]집중 트랜스(C)"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid ""
+"You can protect your mind from the dangers of the post-Cataclysmic world.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"대격변 이후 세계의 위험으로부터 당신의 정신을 보호할 수 있습니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Mesmerize"
+msgstr "[Ψ] 최면을 걸다"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "Hypnotize a target, causing them to stand in a trance or wander around in a small area.  Any damage taken will snap the target out of their trance.  Some targets are more resistant to mesmerism than others."
+msgstr "대상을 최면에 걸리게 하여 최면 상태에 서 있게 하거나 좁은 공간을 돌아다니게 합니다. 피해를 입으면 대상은 최면 상태에서 깨어납니다. 대상에 따라 최면술에 대한 저항력이 다릅니다."
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid "[Ψ]Mood Stabilization (C)"
+msgstr "[Ψ]기분안정화(C)"
+
+#: data/mods/MindOverMatter/powers/telepathy.data.lua
+msgid ""
+"With the ability to edit others' thoughts comes the ability to edit your own, removing negative moods to a degree.  You have also learned to do this more subtly on others, calming their anger or assuaging their fears.\n"
+"\n"
+"When used on yourself, this power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"다른 사람의 생각을 편집하는 능력은 자신의 생각을 편집하여 부정적인 기분을 어느 정도 해소하는 능력과 함께합니다. 또한 다른 사람에게는 더욱 미묘하게 이 능력을 사용하여 분노를 가라앉히거나 두려움을 달래는 법을 배웠습니다.\n"
+"\n"
+"이 능력을 자신에게 사용할 경우, <color_yellow>집중력</color>을 통해 유지되며, <color_yellow>집중력이 방해받는 경우</color> <color_red>실패할 수 있습니다</color>."
+
 #: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "[Ψ]Stutterstep"
 msgstr "[Ψ]스터터스텝"
@@ -14108,6 +16309,14 @@ msgstr "공간을 조작하여 대상 주변의 상대적 거리를 늘리고, �
 #: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "You warp the space around your enemies!"
 msgstr "적 주변의 공간을 왜곡하세요!"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Phase"
+msgstr "[Ψ]상"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "By stepping for a moment into the void between dimensions, you can bypass a wall or walk from the ground to the roof of a house."
+msgstr "차원 사이의 공허 속으로 잠시 발을 들여놓으면 벽을 우회하거나 땅에서 집 지붕까지 걸어갈 수 있습니다."
 
 #: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "[Ψ]Transposition"
@@ -14122,6 +16331,72 @@ msgid "There is a moment of darkness and terrible cold, and you are somewhere el
 msgstr "어둠과 끔찍한 추위가 찾아오는 순간, 당신은 다른 곳에 있고, 당신의 목표물도 다른 곳에 있습니다."
 
 #: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Apportation"
+msgstr "[Ψ]기여"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Rather than teleporting yourself, you could teleport an item you're holding somewhere nearby without having to follow it to its destination.\n"
+"\n"
+"Items that are <color_yellow>too large</color> cannot be apported."
+msgstr ""
+"자신을 순간이동하는 대신, 목적지까지 따라갈 필요 없이 소지하고 있는 물품을 근처 어딘가로 순간이동시킬 수 있습니다.\n"
+"\n"
+"<color_yellow>너무 큰</color> 물품은 순간이동할 수 없습니다."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Extended Stride (C)"
+msgstr "[Ψ]확장된 보폭(C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"By warping space to shorten distances, you can make each of your movements carry you much further.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"공간을 왜곡하여 거리를 단축하면, 모든 움직임이 훨씬 더 멀리 나아갈 수 있습니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Your steps devour the distance."
+msgstr "당신의 발걸음은 거리를 삼켜버린다."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Displacement"
+msgstr "[Ψ]변위"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "With a touch, you can send your target through the void to re-emerge somewhere nearby, further away from you.  Targets that are <color_yellow>too large</color> cannot be displaced."
+msgstr "터치 한 번으로 대상을 공허 속으로 보내 더 멀리 떨어진 근처 어딘가로 다시 나타나게 할 수 있습니다. <color_yellow>너무 큰</color> 대상은 이동할 수 없습니다."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Reactive Displacement (C)"
+msgstr "[Ψ]반응성 변위(C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Maintain a field of unstable space around you, allowing you to effortlessly teleport enemies that strike you further away.  Unfortunately, their attacks will still hurt you as normal.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"주변에 불안정한 공간을 유지하여 적을 더 멀리 순간이동시킬 수 있습니다. 하지만 적의 공격은 여전히 평소처럼 피해를 입힙니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Spacial Vortex"
+msgstr "[Ψ]공간 소용돌이"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Affect the fabric of space, changing relative distance around a point so that everything moving within finds themselves moving towards it."
+msgstr "공간의 구조에 영향을 미쳐, 어떤 지점 주변의 상대적 거리를 변화시켜 그 안에서 움직이는 모든 것이 그 지점을 향해 움직이게 합니다."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "The air around your enemies shimmers as their forward motion carries them rapidly towards each other."
+msgstr "적들이 앞으로 움직이면서 서로를 향해 빠르게 다가가면서 주변의 공기가 반짝입니다."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
 msgid "[Ψ]Farstep"
 msgstr "[Ψ]파스텝"
 
@@ -14134,6 +16409,138 @@ msgstr ""
 "차원 사이의 공간을 따라 스케이트를 타며 근처의 특정 장소로 이동하세요.\n"
 "\n"
 "짐을 싣고 다니는 장비의 양이 너무 많으면 <color_red>능력이 저하됩니다</color>."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Relocation"
+msgstr "[Ψ]이주"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Transport items in your hands through the Nether to an attuned location."
+msgstr "손에 든 물품을 네더를 통해 조율된 장소로 운반하세요."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Warped Strikes (C)"
+msgstr "[Ψ]뒤틀린 타격 (C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"By warping space as you attack, you can allow your melee attacks to reach much further than normal.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"공격 시 공간을 왜곡하면 근접 공격이 평소보다 훨씬 더 멀리까지 도달할 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Ephemeral Walk (C)"
+msgstr "[Ψ]일시적인 산책 (C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "By moving slightly into the void between dimensions, you can exist in a state that allows effortless travel through obstacles."
+msgstr "차원 사이의 공허 속으로 살짝만 이동하면, 장애물을 쉽게 통과할 수 있는 상태로 존재할 수 있습니다."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Oubliette"
+msgstr "[Ψ]망각의 감옥"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Teleport the target through the nether to some other dimension.  They are technically not dead, but they are no longer your concern.  Oubliette will occasionally fail when used against very powerful enemies, or succeed but cause damage to the teleporter."
+msgstr "대상을 네더를 통해 다른 차원으로 순간이동시킵니다. 엄밀히 말하면 죽은 것은 아니지만, 더 이상 당신의 걱정거리는 아닙니다. 망각의 감옥은 매우 강력한 적에게 사용하면 가끔 실패하거나, 성공하더라도 사용자에게 피해를 입힙니다."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Loci Establishment (C)"
+msgstr "[Ψ]Loci 설립 (C)"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Start concentrating on your current location, allowing you to return here at will with the [Ψ]Loci Technique power.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"현재 위치에 집중하면 [Ψ]로시 테크닉 능력을 통해 원하는 대로 이곳으로 돌아올 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Loci Technique"
+msgstr "[Ψ]기술 위치"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Transport yourself through the nether to your established loci location.  You must currently be concentrating on your [Ψ]Loci Establishment (C) for this to function."
+msgstr "네더를 통해 설정된 장소로 이동합니다. 이 기능을 사용하려면 현재 [Ψ]Loci 설정(C)에 집중해야 합니다."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Gateway"
+msgstr "[Ψ]게이트웨이"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Transport yourself through the Nether to an attuned location.  You must attune yourself to the place you wish to travel to.\n"
+"\n"
+"The power <color_red>will fail</color> if the volume of your carried gear is too great."
+msgstr ""
+"네더를 통해 조율된 장소로 순간이동합니다. 이동하려는 장소에 맞춰 조율해야 합니다.\n"
+"\n"
+"짐을 너무 많이 싣고 다니면 <color_red>능력이 사라집니다</color>."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Dilated Gateway"
+msgstr "[Ψ]확장된 관문"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Transport yourself and every adjacent creature to a chosen location.  You must have already attuned an area with [Ψ]Gateway."
+msgstr "자신과 주변의 모든 생명체를 선택한 위치로 순간이동시킵니다. 해당 지역에는 이미 [Ψ]게이트웨이가 설정되어 있어야 합니다."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Breach"
+msgstr "[Ψ]침해"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Open a brief passage to the Nether using yourself or an enemy as an anchor and allow one (or more) of its inhabitants to come through.  You have no control over what finds the doorway and no ability to command it when it arrives.\n"
+"\n"
+"Remember that some denizens of the Nether die instantly in sunlight."
+msgstr ""
+"자신이나 적을 닻으로 삼아 네더로 통하는 짧은 통로를 열고, 네더 주민 한 명(또는 그 이상)이 통과할 수 있도록 하세요. 문으로 무엇이 들어오는지 통제할 수 없으며, 문이 도착했을 때 통제할 수 없습니다.\n"
+"\n"
+"네더의 일부 주민은 햇빛에 즉사한다는 점을 명심하세요."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Flickerflash Stance"
+msgstr "[Ψ]플리커플래시 스탠스"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Through constant contraction and expansion of nearby space, as well as near-constant micro-teleports less than decimeter in distance, you can increase the effective momentum behind your strikes, make your exact position nearly impossible to determine, and your blows nearly impossible to stop.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"주변 공간의 지속적인 수축과 팽창, 그리고 데시미터 미만의 거의 일정한 마이크로 순간이동을 통해, 당신은 타격의 유효 추진력을 증가시키고, 정확한 위치를 파악하는 것을 거의 불가능하게 만들며, 타격을 멈추는 것을 거의 불가능하게 만들 수 있습니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중을 통해</color> 유지되며, <color_yellow>집중이 방해받으면</color> <color_red>실패할 수 있습니다</color>. 평소보다 <color_yellow>더욱 강한 집중</color>이 필요합니다."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Reality Tear"
+msgstr "[Ψ]현실의 균열"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "Make your own contribution to the Cataclysm by opening a rift in reality, allowing all manners of netherium creatures access to Earth.  The rift is temporary…hopefully."
+msgstr "현실에 균열을 만들어 온갖 네테리움 생명체가 지구로 들어올 수 있도록 함으로써 대격변에 당신만의 기여를 하세요. 균열은 일시적일 뿐이지만… 바라건대 말입니다."
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid "[Ψ]Blink"
+msgstr "[Ψ]깜박임"
+
+#: data/mods/MindOverMatter/powers/teleportation.data.lua
+msgid ""
+"Step briefly into the void between dimensions and emerge at a random nearby location.\n"
+"\n"
+"The power <color_red>will fail</color> if the volume of your carried gear is too great."
+msgstr ""
+"차원 사이의 공허 속으로 잠깐 들어가 근처 무작위 위치에서 나타나세요.\n"
+"\n"
+"짐을 너무 많이 싣고 다니면 <color_red>능력이 사라집니다</color>."
 
 #: data/mods/MindOverMatter/powers/vitakinesis.data.lua
 msgid "[Ψ]Enervating Touch"
@@ -14160,6 +16567,52 @@ msgid "Your touch your target and they seem to perk up."
 msgstr "당신이 목표물을 만지면 그들은 활기를 띠는 듯합니다."
 
 #: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Detoxification"
+msgstr "[Ψ]해독"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "When poisoned, you can isolate the poison and move it to your sweat glands where you will harmlessly sweat it out.  While doing so, your flesh will be toxic to any creatures that take a bite."
+msgstr "독에 중독되면 독을 분리하여 땀샘으로 옮길 수 있으며, 땀샘에서 무해하게 배출됩니다. 이 과정에서 당신의 살은 물린 모든 생물에게 독성을 띠게 됩니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Wakeful Rest"
+msgstr "[Ψ]깨어있는 휴식"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "In lieu of sleep, you can meditate.  As long as you maintain your meditations, you will rarely need to spend a night sleeping."
+msgstr "잠 대신 명상을 할 수 있습니다. 명상을 꾸준히 하면 밤새 잠을 자야 할 일이 거의 없을 것입니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You begin meditating."
+msgstr "명상을 시작합니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Immunostimulus (C)"
+msgstr "[Ψ]면역자극제(C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"Kick your immune system into overdrive in order to overcome any illnesses you may be suffering from.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"혹시 앓고 있는 질병을 극복하기 위해 면역 체계를 최고조로 가동하세요.\n"
+"\n"
+"이 힘은 <color_yellow>집중력</color>을 통해 유지되며, <color_yellow>집중력이 흐트러지면</color> <color_red>저하될 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Allay Infection"
+msgstr "[Ψ]감염 완화"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "Before you could stop your bleeding with but a thought.  Now, you can treat infected wounds with your powers as well."
+msgstr "전에는 생각만으로도 지혈이 가능했잖아. 이제는 감염된 상처도 초능력으로 치료할 수 있어."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You concentrate on the injuries, and the itching eases."
+msgstr "부상에 집중하면 가려움증이 완화됩니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
 msgid "[Ψ]Lacerating Touch"
 msgstr "[Ψ]찢어지는 손길"
 
@@ -14172,6 +16625,14 @@ msgid "You touch your target and wounds open on their flesh."
 msgstr "당신이 목표물을 만지면 살에 상처가 생깁니다."
 
 #: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Revitalizing Meditation"
+msgstr "[Ψ] 활력을 되찾는 명상"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "Enter a trance state and heal your injuries many times faster than they would heal naturally."
+msgstr "트랜스 상태에 들어가면 자연스럽게 치유되는 것보다 몇 배나 빨리 부상이 치유됩니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
 msgid "[Ψ]Blood Purge"
 msgstr "[Ψ]혈액 정화"
 
@@ -14182,6 +16643,132 @@ msgstr "당신은 마음을 혈류에 담그고, 그 안에 있는 불순물을 
 #: data/mods/MindOverMatter/powers/vitakinesis.data.lua
 msgid "Your power flows through your veins, cleansing your blood."
 msgstr "당신의 힘은 혈관을 따라 흐르며 피를 정화합니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Radiation Decontamination"
+msgstr "[Ψ]방사선 제염"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "Use your powers to isolate and flush radiation from your body.  Depending on your level of contamination, this power may have serious side effects."
+msgstr "당신의 능력을 사용하여 몸에서 방사능을 분리하고 배출하세요. 오염 수준에 따라 이 능력은 심각한 부작용을 초래할 수 있습니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You focus your powers on the corruption infusing your flesh."
+msgstr "당신은 당신의 육체에 스며든 부패에 힘을 집중합니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Banish Illness"
+msgstr "[Ψ]질병 추방"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "Enter a deep meditative trance and purge your body of illness, even serious ones like cancer or multiple sclerosis.  It will not cure mutation.  Some illnesses are more difficult to successfully eradicate than others."
+msgstr "깊은 명상의 트랜스 상태에 빠져 암이나 다발성 경화증처럼 심각한 질병까지도 몸에서 깨끗이 씻어내세요. 돌연변이는 치료되지 않습니다. 어떤 질병은 다른 질병보다 성공적으로 근절하기 더 어렵습니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You attempt to cure your afflictions."
+msgstr "당신은 자신의 고통을 치료하려고 노력합니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Anabolic Rejuvenation (C)"
+msgstr "[Ψ]동화작용 회복(C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"You draw on your body's reserves to speed your healing a hundredfold.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  It requires <color_yellow>even more concentration</color> than usual."
+msgstr ""
+"당신은 신체의 비축량을 활용하여 치유 속도를 백 배로 높입니다.\n"
+"\n"
+"이 힘은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>. 평소보다 <color_yellow>더욱 강한 집중력</color>이 필요합니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Ameliorate Extremity"
+msgstr "[Ψ]사지 개선"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You sink your mind the deepest within yourself you can possibly get and enter a meditative trance to rejuvenate lost limbs, one at a time.  Be sure to remove any prosthetics before doing this, it's hard to work around them."
+msgstr "가능한 한 깊이 마음을 가라앉히고 명상의 트랜스 상태에 빠져 잃어버린 팔다리를 하나씩 되살려 보세요. 하지만 이 과정을 시작하기 전에 의족을 제거해야 합니다. 의족을 제거하면 회복이 어렵기 때문입니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You sink your mind deep within your body and enter a trance."
+msgstr "당신은 마음을 몸 깊숙이 가라앉히고 황홀경에 빠집니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Degenerating Touch"
+msgstr "[Ψ]분해의 손길"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "The ultimate expression of a vitakinetic's ability to reverse vital processes, this power induces massive cellular breakdown in the target, causing severe injury, weakness, and possible death."
+msgstr "생명 과정을 역전시키는 바이타키네틱 능력의 궁극적인 표현인 이 힘은 표적의 세포에 대량의 세포 파괴를 유발하여 심각한 부상, 약화, 심지어 사망까지 초래할 수 있습니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Accelerated Resuscitation (C)"
+msgstr "[Ψ]가속 소생술(C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"While this power is active, if you suffer potentially fatal damage, your vitakinesis will go into overdrive to keep you alive.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"이 능력이 활성화되어 있는 동안 치명적인 피해를 입으면 생명 유지를 위해 비타키네시스가 과열됩니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중을 통해 유지되며</color>, <color_yellow>집중이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Leukocyte Accumulation (C)"
+msgstr "[Ψ]백혈구 축적(C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"By rerouting blood and stem cells from more lightly damaged areas, you can speed the healing of your most grievous wounds at the cost of lessened healing elsewhere.  You may also use this to control an asthma attack.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  Leucocyte Acculumation <color_red>cannot be active</color> with Healthy Glow"
+msgstr ""
+"손상 부위가 가벼운 경우 혈액과 줄기세포를 다른 곳으로 이동시키면 다른 부위의 치유가 지연되는 대신 가장 심각한 상처의 치유 속도를 높일 수 있습니다. 또한 천식 발작을 조절하는 데에도 사용할 수 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중력에 의해 유지되며</color>, <color_yellow>집중력이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>. Healthy Glow에서는 백혈구 축적이 <color_red>활성화될 수 없습니다</color>."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Healthy Glow (C)"
+msgstr "[Ψ]건강한 빛 (C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"Your powers can keep you in the bloom of health.  This can also stop or prevent an asthma attack.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>.  Healthy Glow <color_red>cannot be active</color> with Leucocyte Acculumation"
+msgstr ""
+"당신의 능력은 당신을 건강하게 유지할 수 있습니다. 또한 천식 발작을 멈추거나 예방할 수도 있습니다.\n"
+"\n"
+"이 능력은 <color_yellow>집중력에 의해 유지되며</color>, <color_yellow>집중력이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>. 건강한 광채는 백혈구 축적과 함께 <color_red>활성화될 수 없습니다</color>."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Coagulation (C)"
+msgstr "[Ψ]응고(C)"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid ""
+"By increasing the efficiency of your platelets and speeding their movement, you can slow your rate of bleeding and even prevent it before it starts.\n"
+"\n"
+"This power <color_yellow>is maintained by concentration</color> and <color_red>may fail</color> if <color_yellow>concentration is interrupted</color>."
+msgstr ""
+"혈소판의 효율성을 높이고 이동 속도를 높이면 출혈 속도를 늦추고 출혈이 시작되기 전에 예방할 수 있습니다.\n"
+"\n"
+"이러한 능력은 <color_yellow>집중력</color>에 의해 유지되며, <color_yellow>집중력이 방해받으면</color> <color_red>효과가 사라질 수 있습니다</color>."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "[Ψ]Staunch Wound"
+msgstr "[Ψ]튼튼한 상처"
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You concentrate on your injuries, and they close and the blood flow stops."
+msgstr "부상에 집중하면 부상 부위가 닫히고 혈류가 멈춥니다."
+
+#: data/mods/MindOverMatter/powers/vitakinesis.data.lua
+msgid "You summon up the energy to close your wounds!"
+msgstr "당신은 상처를 치료하기 위해 에너지를 불러옵니다!"
 
 #: data/mods/MindOverMatter/practice_recipes.lua
 msgid "meditation (beginner)"
@@ -14482,14 +17069,6 @@ msgid "naturalist"
 msgstr "자연주의자"
 
 #: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "It's taking you a lot of concentration to maintain your powers.  You're not sure you'll be able to do it for very long."
-msgstr "힘을 유지하려면 엄청난 집중력이 필요해요. 오래 버틸 수 있을지 확신할 수 없어요."
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "The pressure on your mind lightens.  It's easier to concentrate now."
-msgstr "마음의 부담이 가벼워지고 집중하기가 더 쉬워집니다."
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
 msgid "The world now seems separated from you by a thin veil."
 msgstr "이제 세상은 얇은 베일로 당신과 분리된 것 같습니다."
 
@@ -14510,30 +17089,8 @@ msgid "You let the vehicle settle gently to the ground."
 msgstr "차량을 조심스럽게 땅에 내려놓으세요."
 
 #: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "[Ψ]Stop Concentrating"
-msgstr "[Ψ]집중을 멈추세요"
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
-msgid ""
-"End your concentration on all of your maintained powers.\n"
-"\n"
-"Channeling this power <color_green>always succeeds</color>."
-msgstr ""
-"유지 중인 모든 능력에 대한 집중을 멈추세요.\n"
-"\n"
-"이 능력을 사용하면 <color_green>항상 성공합니다</color>."
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
 msgid "You stop concentrating on your powers."
 msgstr "당신은 자신의 능력에 집중하는 것을 멈춥니다."
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "As your head rings and your mind reels, you lose control of your powers!"
-msgstr "머리가 울리고 정신이 어지러워지면서 당신은 자신의 힘을 제어할 수 없게 됩니다!"
-
-#: data/mods/MindOverMatter/psychic_concentration.lua
-msgid "You are almost too tired to think, and can't concentrate on maintaining your powers"
-msgstr "당신은 생각할 수 없을 정도로 피곤하고, 당신의 힘을 유지하는 데 집중할 수 없습니다."
 
 #: data/mods/MindOverMatter/psychic_contemplation.lua
 msgid "You are too exhausted to contemplate anything."
@@ -17175,6 +19732,21 @@ msgstr "\"권한이 있는 사람만 출입 가능!\""
 #: data/mods/MindOverMatter/speech.lua
 msgid "\"Leave!\""
 msgstr "\"떠나다!\""
+
+#: data/mods/MindOverMatter/statistics.lua
+msgid "Metaphysics skill level 4 gained"
+msgid_plural "Metaphysics skill level 4 gained"
+msgstr[0] "형이상학 기술 레벨 4 획득"
+
+#: data/mods/MindOverMatter/statistics.lua
+msgid "Metaphysics skill level 7 gained"
+msgid_plural "Metaphysics skill level 7 gained"
+msgstr[0] "형이상학 기술 레벨 7 획득"
+
+#: data/mods/MindOverMatter/statistics.lua
+msgid "Metaphysics skill level 10 gained"
+msgid_plural "Metaphysics skill level 10 gained"
+msgstr[0] "형이상학 기술 레벨 10 획득"
 
 #: data/mods/MindOverMatter/terrain_transforms.lua
 msgid "You spend some time memorizing your location."

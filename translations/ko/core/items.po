@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:39\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:26\n"
 "Last-Translator: None\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
@@ -15,6 +15,20 @@ msgstr ""
 "X-Crowdin-Language: ko\n"
 "X-Crowdin-File: /sources/core/items.pot\n"
 "X-Crowdin-File-ID: 14\n"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/med.data.lua
+msgid "cocaine"
+msgid_plural "cocaine"
+msgstr[0] "코카인"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/seed.data.lua
+msgid "cannabis"
+msgstr "대마초"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/med.data.lua
+msgid "diazepam"
+msgid_plural "diazepam"
+msgstr[0] "다이아제팜"
 
 #: data/json/furniture_and_terrain/appliances.data.lua
 #: data/json/furniture_and_terrain/furniture-tools.data.lua
@@ -931,6 +945,7 @@ msgstr "불 붙이기"
 
 #: data/json/item_actions.data.lua data/json/items/gunmod/stock.data.lua
 #: data/json/items/gunmod/underbarrel.data.lua
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
 msgid "Unfold"
 msgstr "펼쳐놓기"
 
@@ -1310,9 +1325,62 @@ msgid_plural "mixed smokeless gunpowder"
 msgstr[0] "혼합 무연화약"
 
 #: data/json/items/ammo.data.lua
+msgid "Firearm-quality gunpowder, mixed without concern for composition, burn rate, or shape, making it thoroughly useless for reloading ammunition.  It has been slightly ground to make its properties more uniform."
+msgstr "총기 품질의 화약, 구성, 화상 속도 또는 모양에 대한 걱정없이 혼합되어 탄약 재 장전에 철저히 쓸모가 없습니다.  특성을 더 균일하게 만드는 것은 약간 근거가되었습니다."
+
+#: data/json/items/ammo.data.lua
 msgid "oxidizer powder"
 msgid_plural "oxidizer powder"
 msgstr[0] "산화제 가루"
+
+#: data/json/items/ammo.data.lua
+msgid "Volatile powdered chemical oxidizer."
+msgstr "반응성이 강한 산화 촉매제 가루입니다."
+
+#: data/json/items/ammo.data.lua
+msgid "shotgun primer"
+msgid_plural "shotgun primers"
+msgstr[0] "산탄 뇌관"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a shotgun shell."
+msgstr "산탄총 탄환에 사용되는 뇌관입니다."
+
+#: data/json/items/ammo.data.lua
+msgid "small pistol primer"
+msgid_plural "small pistol primers"
+msgstr[0] "소구경 권총탄 뇌관"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a small-caliber pistol round."
+msgstr "소구경 권총의 탄환에 사용되는 뇌관입니다."
+
+#: data/json/items/ammo.data.lua
+msgid "large pistol primer"
+msgid_plural "large pistol primers"
+msgstr[0] "대구경 권총탄 뇌관"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a large-caliber pistol round."
+msgstr "대구경 권총의 탄환에 사용되는 뇌관입니다."
+
+#: data/json/items/ammo.data.lua
+msgid "small rifle primer"
+msgid_plural "small rifle primers"
+msgstr[0] "소구경 소총탄 뇌관"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a small-caliber rifle round."
+msgstr "소구경 소총탄의 탄환에 사용되는 뇌관입니다."
+
+#: data/json/items/ammo.data.lua
+msgid "large rifle primer"
+msgid_plural "large rifle primers"
+msgstr[0] "대구경 소총탄 뇌관"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a large-caliber rifle round."
+msgstr "대구경 소총탄의 탄환에 사용되는 뇌관입니다."
 
 #: data/json/items/ammo.data.lua data/mods/dda/ammunition_types.lua
 msgid "charcoal"
@@ -1393,6 +1461,7 @@ msgid "Potassium superoxide powder, used as oxygen regenerating agent in rebreat
 msgstr "재호흡기의 산소 재생제로 사용되는 과산화칼륨 분말입니다.  물에 닿지 않도록 보관하십시오."
 
 #: data/json/items/ammo.data.lua data/json/items/magazine/filter.data.lua
+#: data/mods/Migrated_Core/core_json_flags.lua
 #: data/mods/dda/ammunition_types.lua data/mods/dda/flags/world_and_ui.lua
 msgid "filter mask cartridge"
 msgstr "필터 마스크 카트리지"
@@ -1511,9 +1580,17 @@ msgid_plural "RPG dice"
 msgstr[0] "테이블탑 주사위"
 
 #: data/json/items/ammo.data.lua
+msgid "A plastic die used to play various role-playing games."
+msgstr "테이블탑 게임을 하는 데 쓰이는 플라스틱 주사위입니다."
+
+#: data/json/items/ammo.data.lua
 msgid "metal RPG die"
 msgid_plural "metal RPG dice"
 msgstr[0] "금속 테이블탑 주사위"
+
+#: data/json/items/ammo.data.lua
+msgid "A metal die used to play various role-playing games."
+msgstr "테이블탑 게임을 하는 데 쓰이는 금속 주사위입니다."
 
 #: data/json/items/ammo.data.lua data/mods/dda/ammunition_types.lua
 msgid "glowstick juice"
@@ -1593,6 +1670,10 @@ msgstr "공기총에 사용되는 작은 원뿔 모양의 탄두입니다.  작�
 msgid "match"
 msgid_plural "matches"
 msgstr[0] "성냥"
+
+#: data/json/items/ammo.data.lua
+msgid "A small stick with a red part at the end.  Strike it against a matchbook to light it."
+msgstr "끝에 빨간 부분이 있는 작은 막대기입니다.  성냥 상자에 부딪쳐서 불을 피우세요."
 
 #: data/json/items/ammo/10mm.data.lua
 msgid "10mm Auto FMJ"
@@ -4177,10 +4258,75 @@ msgstr "신호용 조명탄"
 msgid "A heavy plastic cartridge made for use in flare guns.  It appears to be a modified 12 gauge shotgun shell."
 msgstr "조명총에 사용되는 견고한 플라스틱 탄입니다.  12 게이지 산탄을 개조한 것으로 보입니다."
 
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready Molotov cocktail"
+msgid_plural "sling-ready Molotov cocktails"
+msgstr[0] "슬링용 화염병"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the Molotov cocktail!"
+msgstr "화염병에 불을 붙입니다!"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "Light rag"
+msgstr "불 붙이기"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready grenade"
+msgid_plural "sling-ready grenades"
+msgstr[0] "슬링용 수류탄"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "You snap the retaining fuse on the grenade."
+msgstr "수류탄의 신관을 뜯어 활성화합니다."
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready small homemade grenade"
+msgid_plural "sling-ready small homemade grenades"
+msgstr[0] "슬링용 소형 수제 수류탄"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "An improvised explosive device cobbled together from spare parts and modified with a retaining fuse for use in a staff sling.  To throw this item without a sling, use it to snap the fuse and activate the grenade.  You will then have 5 seconds before it explodes; throwing it would be a good idea."
+msgstr "예비 부품을 엮어 만든 즉석 폭발 장치로, 지팡이 슬링에 사용할 수 있도록 고정용 도화선을 추가했습니다. 슬링 없이 이 물건을 던지려면, 도화선을 끊어 수류탄을 작동시키세요. 폭발하기 전까지 5초의 시간이 주어지는데, 던지는 것이 좋습니다."
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "You light the retaining fuse on the improvised grenade.  Throw it before it blows in your face!"
+msgstr "수류탄의 도화선에 불을 붙입니다.  터지기 전에 던지세요!"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "Light fuse"
+msgstr "도화선 점화"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready homemade grenade"
+msgid_plural "sling-ready homemade grenades"
+msgstr[0] "슬링용 수제 수류탄"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready military explosive small homemade grenade"
+msgid_plural "sling-ready military explosive small homemade grenades"
+msgstr[0] "슬링용 군용 화약 소형 수제 수류탄"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "An improvised explosive device cobbled together from parts and modified with a retaining fuse for use in a staff sling.  To throw this item without a sling, use it to snap the fuse and activate the grenade.  You will then have some amount of time before it explodes; throwing it would be a good idea."
+msgstr "부품을 조립하고 고정용 도화선을 장착하여 지팡이 슬링에 사용할 수 있도록 개조한 즉석 폭발 장치입니다. 슬링 없이 이 물건을 던지려면, 도화선을 끊어 수류탄을 작동시키세요. 그러면 폭발하기 전까지 어느 정도 시간이 있으니, 던지는 것이 좋습니다."
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready military explosive homemade grenade"
+msgid_plural "sling-ready military explosive homemade grenades"
+msgstr[0] "슬링용 군용 화약 수제 수류탄"
+
 #: data/json/items/ammo/weldgas.data.lua
 msgid "oxyacetylene"
 msgid_plural "oxyacetylene"
 msgstr[0] "산화 아세틸린"
+
+#: data/json/items/ammo/weldgas.data.lua
+msgid "Pressurized, dangerous acetylene gas.  Can be used for welding or cutting with a torch."
+msgstr "가압된 위험한 아세틸렌 가스입니다. 용접이나 토치 절단에 사용할 수 있습니다."
 
 #: data/json/items/armor/ammo_pouch.data.lua
 #: data/mods/Generic_Guns/bandoliers/bandolier.data.lua
@@ -5992,6 +6138,7 @@ msgid "You turn the climate control on."
 msgstr "기후 조절 장치를 켭니다."
 
 #: data/json/items/armor/bespoke_armor/custom_bodysuits.data.lua
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
 #: data/json/items/armor/suits_protection.data.lua
 msgid "Your internal reservoir is empty."
 msgstr "내부 저장소가 비어 있습니다."
@@ -6295,6 +6442,46 @@ msgid "nomad harness"
 msgid_plural "nomad harnesses"
 msgstr[0] "방랑자 하네스"
 
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "A custom-built lightweight set of weight distributing pouches over your entire body.  Its cunningly placed and stabilized pockets can store a remarkable amount of useful stuff without getting in the way or sacrificing balance.  Has a flashlight mounted on the shoulder and an internal reservoir for water purification in the field, both exclusively powered by your internal bionic energy."
+msgstr "몸 전체에 무게를 분산하는 맞춤형 경량 파우치 세트입니다.  정교하게 배치된 주머니들이 균형을 유지하며 많은 양의 유용한 물건을 보관할 수 있습니다. 어깨에 장착된 손전등과 야외에서 물을 정화할 수 있는 내부 물통이 탑재되었습니다.  바이오닉 전력을 사용합니다."
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "Liquid storage compartment."
+msgstr "액체 보관통"
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "Archaic holster."
+msgstr "홀스터"
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "You turn the shoulder mounted flashlight on."
+msgstr "어깨에 장착하는 손전등을 켭니다."
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "armored backpack"
+msgid_plural "armored backpacks"
+msgstr[0] "보강된 배낭"
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "A medium backpack armored with leather and fabric to make it resistant to being torn up by zombies.  Bulkier, but sturdier."
+msgstr "좀비들이 쉽게 뜯을 수 없도록 가죽과 직물로 보강한 중형 배낭입니다.  불편하지만, 그만큼 튼튼합니다."
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+#: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
+msgid "Attached with a carabiner or strap."
+msgstr "고리나 끈으로 고정됨"
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "armored rucksack"
+msgid_plural "armored rucksacks"
+msgstr[0] "보강된 큰 배낭"
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "A large rucksack armored with leather and fabric to make it resistant to being torn up by zombies.  Bulkier, but sturdier."
+msgstr "좀비들이 쉽게 뜯을 수 없도록 가죽과 직물로 보강한 대형 배낭입니다.  불편하지만, 그만큼 튼튼합니다."
+
 #: data/json/items/armor/bespoke_armor/custom_underwear.data.lua
 msgid "nomad bodyglove"
 msgstr "방랑자 바디글러브"
@@ -6307,6 +6494,10 @@ msgstr "통기성이 좋은 원단으로 제작된 심플하고 얇고 피부에
 msgid "nomad bodymesh"
 msgid_plural "nomad bodymeshes"
 msgstr[0] "방랑자 바디메쉬"
+
+#: data/json/items/armor/bespoke_armor/custom_underwear.data.lua
+msgid "A simple, thin, skintight layer of breathable fabric that protects your skin.  It has integrated feet and precisely placed rubberized pads to protect critical points from impact and abrasion, and has been reinforced with a loose mesh of advanced polymer threads."
+msgstr "통기성이 좋은 원단으로 제작된 심플하고 얇고 피부에 딱 맞는 레이어가 피부를 보호합니다. 일체형 받침대와 정밀하게 배치된 고무 패드가 중요한 부분을 충격과 마모로부터 보호하며, 고급 폴리머 원사로 이루어진 느슨한 메시 소재로 보강되었습니다."
 
 #: data/json/items/armor/bespoke_armor/cuttingroom.data.lua
 msgid "survivor fireboots (pair)"
@@ -7202,6 +7393,7 @@ msgstr[0] "스타킹 - 빨간색"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored red."
 msgstr "이것은 붉은 색입니다."
 
@@ -7231,6 +7423,7 @@ msgstr[0] "스타킹 - 노란색"
 #: data/json/items/armor/boots.data.lua
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored yellow."
 msgstr "이것은 노란색입니다."
 
@@ -7243,6 +7436,7 @@ msgstr[0] "스타킹 - 녹색"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored green."
 msgstr "이것은 녹색입니다."
 
@@ -7264,6 +7458,7 @@ msgstr[0] "스타킹 - 파란색"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored blue."
 msgstr "이것은 푸른 색입니다."
 
@@ -7342,6 +7537,7 @@ msgstr[0] "스타킹 - 분홍색"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored pink."
 msgstr "이것은 핑크색입니다."
 
@@ -9691,6 +9887,19 @@ msgid "distorted air"
 msgid_plural "distorted air"
 msgstr[0] "왜곡된 공기"
 
+#: data/json/items/armor/cloaks.data.lua
+msgid "The empty air around you vibrates faintly."
+msgstr "당신 주위의 빈 공기는 희미하게 진동합니다."
+
+#: data/json/items/armor/cloaks.data.lua
+msgid "weak energy shield"
+msgid_plural "weak energy shields"
+msgstr[0] "약한 에너지 방패"
+
+#: data/json/items/armor/cloaks.data.lua
+msgid "A weak energy shield that protects against ballistic damage."
+msgstr "탄도 공격으로부터 보호하는 약한 에너지 방패입니다."
+
 #: data/json/items/armor/coats.data.lua
 msgid "turnout coat"
 msgstr "방열복"
@@ -10796,6 +11005,56 @@ msgstr "아바야"
 msgid "A loose-fitting, full-length outer garment generally worn over clothing by Muslim women."
 msgstr "무슬림 여성이 옷 위에 주로 입는 헐렁하고 긴 겉옷입니다."
 
+#: data/json/items/armor/coats.data.lua
+msgid "jean jacket"
+msgid_plural "jean jackets"
+msgstr[0] "청재킷"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim."
+msgstr "데님으로 만든 재킷."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim.  This one is haphazardly covered with patches featuring metal band logos."
+msgstr "데님 소재의 재킷입니다. 이 재킷에는 금속 밴드 로고가 새겨진 패치가 마구잡이로 붙어 있습니다."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim, dyed black."
+msgstr "검은색으로 염색한 데님 소재의 재킷."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A denim jacket ornamented with yellow filament patterns."
+msgstr "노란색 필라멘트 패턴으로 장식된 데님 재킷."
+
+#: data/json/items/armor/coats.data.lua
+msgid "An old denim jacket.  It has wears in several places and has lost its blue color, but its overall integrity is preserved."
+msgstr "오래된 데님 재킷입니다. 여러 군데 닳아서 푸른색이 사라졌지만, 전체적인 상태는 그대로입니다."
+
+#: data/json/items/armor/coats.data.lua
+msgid "jean vest"
+msgid_plural "jean vests"
+msgstr[0] "청조끼"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim."
+msgstr "데님으로 만든 조끼."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim.  This one is haphazardly covered with patches featuring metal band logos."
+msgstr "데님 소재의 조끼입니다. 금속 밴드 로고가 새겨진 패치가 마구잡이로 붙어 있습니다."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim, dyed black."
+msgstr "검은색으로 염색한 데님 소재의 조끼."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A stone washed blue vest made from denim."
+msgstr "데님으로 만든 스톤워시 블루 조끼."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim.  Its armholes have filament and torn fabric sticking out, as if someone just ripped the sleeves off."
+msgstr "데님으로 만든 조끼입니다. 암홀에 필라멘트와 찢어진 천이 튀어나와 있는데, 마치 누군가 소매를 뜯어낸 것 같습니다."
+
 #: data/json/items/armor/combat_exoskeleton.data.lua
 msgid "Compartment for a tool battery."
 msgstr "공구 배터리를 위한 칸입니다."
@@ -11149,6 +11408,10 @@ msgid_plural "plates of scarred flesh"
 msgstr[0] "뭉개진 살 방탄판"
 
 #: data/json/items/armor/exotic.data.lua
+msgid "A chunk of otherworldly flesh that seems to have been forced into the shape of a ballistic plate with a slightly concave profile.  There is no armor left on this plate, just a mass of writhing alien flesh oozing in pain.  However, it looks like it is slowly growing back."
+msgstr "외계 생명체의 갑각 조각을 억지로 오목한 모양의 방탄판으로 만든 듯한 물건입니다.  보호구 역할을 하는 부분이 전부 없어졌고, 고통에 몸부림치는 외계 생명체의 살덩어리만 남아 있습니다.  하지만 보호구가 서서히 다시 자라나는 듯 합니다."
+
+#: data/json/items/armor/exotic.data.lua
 msgid "second skin"
 msgid_plural "second skins"
 msgstr[0] "제 2의 피부"
@@ -11166,6 +11429,8 @@ msgstr "고젯이 윙윙거리며 액체가 다시 빨려 들어간다."
 #: data/mods/aftershock_exoplanet/inherited_items/items/weapons.lua
 #: data/mods/aftershock_exoplanet/items/armor/exosuit/exosuit_modules.data.lua
 #: data/mods/aftershock_exoplanet/items/armor/jetpacks.data.lua
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+#: data/mods/aftershock_exoplanet/logic/items.lua
 msgid "Deactivate"
 msgstr "비활성화"
 
@@ -18028,6 +18293,141 @@ msgid "An expensive silver toe ring."
 msgstr "값비싼 은 발가락 반지."
 
 #: data/json/items/armor/jewelry.data.lua
+msgid "handgun-cartridge necklace"
+msgid_plural "handgun-cartridge necklaces"
+msgstr[0] "권총 탄피 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant."
+msgstr "대격변 이후의 단순하지만 다소 투박한 보석입니다. 권총 카트리지나 그와 유사한 탄약의 단일 탄피를 끈, 코드 또는 꼬기에 꿰어 임시 펜던트를 만든 것입니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant.  The shell's neck has been daintily drilled through with two tiny holes on opposite sides, through which the cord has been fed and tied off to form a poor man's excuse for a chain, and from where the cartridge hangs, dimpled primer-down."
+msgstr "대격변 이후의 단순하지만 다소 투박한 장신구입니다. 권총 탄약통이나 그 외 유사한 탄약통에서 나온 탄피를 끈이나 끈, 또는 노끈에 꿰어 임시 펜던트를 만든 것입니다. 포탄의 목에는 양쪽에 두 개의 작은 구멍이 정교하게 뚫려 있고, 그 구멍으로 끈을 넣고 묶어 마치 사슬을 달아놓은 듯한 모습을 하고 있습니다. 그리고 탄약통은 뇌관이 아래로 향하도록 움푹 들어간 곳에 매달려 있습니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant.  The dimpled section of the shell's primer has been punched out, and a second hole has been drilled through the casing's side just shy of the base, with the ballistic accoutrement hanging from a section of tied-off cord that has been threaded through both entry points."
+msgstr "대격변 이후의 단순하지만 다소 투박한 장신구입니다. 권총 카트리지나 다른 탄약에서 나온 탄피를 끈, 끈, 또는 실에 꿰어 임시 펜던트를 만든 것입니다. 탄피 뇌관의 움푹 들어간 부분은 펀칭 처리되었고, 탄피 측면 바닥 바로 아래까지 두 번째 구멍이 뚫려 있습니다. 탄피는 양쪽 입구를 통과하는 끈에 묶여 매달려 있습니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant.  The shell's throat has been twisted closed by a set of pliers, creating a spiraled taper where the neck would be, while a hole has been drilled on opposite hemispheres of the pendant's sides, through which a length of string has been threaded.  The cord's loose ends have been wrapped several times around the casing before being tied off, forming a sort of little bullet cocoon."
+msgstr "대격변 이후의 단순하지만 다소 투박한 장신구입니다. 권총 탄약통이나 그 외 유사한 탄약에서 나온 탄피를 끈, 끈, 또는 노끈에 꿰어 임시 펜던트를 만들었습니다. 탄피의 목 부분은 펜치로 돌려 닫았고, 목 부분이 있어야 할 곳에 나선형 테이퍼가 생겼습니다. 펜던트 양쪽 반구에는 구멍을 뚫고 그 안에 끈을 꿰었습니다. 끈의 느슨한 끝부분은 탄피에 여러 번 감긴 후 묶어 작은 총알 고치처럼 만들었습니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "light rifle-cartridge necklace"
+msgid_plural "light rifle-cartridge necklaces"
+msgstr[0] "경량 소총 탄약 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "revolver-cartridge necklace"
+msgid_plural "revolver-cartridge necklaces"
+msgstr[0] "리볼버 탄약 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "automatic-cartridge necklace"
+msgid_plural "automatic-cartridge necklaces"
+msgstr[0] "자동권총 탄약 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "magnum-cartridge necklace"
+msgid_plural "magnum-cartridge necklaces"
+msgstr[0] "매그넘 탄약 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "rifle-cartridge necklace"
+msgid_plural "rifle-cartridge necklaces"
+msgstr[0] "소총 탄피 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace."
+msgstr "다소 투박하고 예산에 맞춰 만든 이 작품은 대격변 이후의 소위 보석과 같습니다. 닦지 않은 단독 소총 케이스를 끈이나 끈에 꿰어 펜던트 목걸이를 만든 것에 불과합니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace.  The cartridge's neck has been carefully drilled through, leaving behind a tiny hole on either side of the shell's throat through which the cord has been fed and tied off, forming a pedestrian facsimile of a chain from where the round hangs, primer-down."
+msgstr "다소 투박하고 예산에 맞춰 만든 듯한 이 작품은 대격변 이후의 소위 보석처럼 보입니다. 윤이 나지 않고 홀로 남은 소총 케이스에 끈이나 실, 또는 노끈을 엮어 펜던트 목걸이를 만든 것과 별반 다르지 않습니다. 탄약통의 목은 조심스럽게 뚫려 있고, 포탄의 목 양쪽에는 작은 구멍이 나 있습니다. 그 구멍으로 끈을 넣고 묶어서, 마치 뇌관이 아래로 향한 탄환이 매달린 곳에 사슬처럼 평범한 복제품처럼 보입니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace.  The primer's indented portion has been drilled away, with a second hole situated in the casing's side just shy of the base and a length of tied-off cordage looping through both entry points to form a makeshift chain for the apparel."
+msgstr "다소 투박하고 예산에 맞춰 만든 듯한 이 작품은 대격변 이후의 소위 보석처럼 보입니다. 윤이 나지 않고 홀로 남은 소총 케이스를 끈이나 실, 또는 노끈에 꿰어 펜던트 목걸이를 만든 것에 불과합니다. 뇌관의 움푹 들어간 부분은 뚫려 있고, 케이스 측면 바닥 바로 아래에 두 번째 구멍이 있으며, 묶은 밧줄이 양쪽 입구를 통과하여 임시 체인을 형성합니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace.  The jaws of a set of pliers have twisted closed the cartridge's throat with a spiral flourish, while a hole has been drilled through opposite sides of the pendant's shoulder, through which a loop of cord has been threaded.  The string's loose ends have been wrapped several times around the casing in a vague X-pattern before being tied off, creating a form of mini-bullet cocoon."
+msgstr "다소 투박하고 예산에 맞춰 만든 것이 분명한 이 작품은 대격변 이후의 소위 보석처럼 보입니다. 윤이 나지 않은 소총 탄피를 끈, 실, 또는 노끈에 꿰어 펜던트 목걸이를 만든 것에 불과합니다. 펜치로 탄피의 입구를 나선형으로 비틀어 닫았고, 펜던트 어깨 양쪽에 구멍을 뚫어 끈 고리를 꿰었습니다. 끈의 느슨한 끝은 탄피에 희미한 X자 모양으로 여러 번 감긴 후 매듭을 지어 작은 총알 고치를 만들었습니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "brush gun-cartridge necklace"
+msgid_plural "brush gun-cartridge necklaces"
+msgstr[0] "브러시 건 탄약 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "carbine-cartridge necklace"
+msgid_plural "carbine-cartridge necklaces"
+msgstr[0] "카빈 탄약 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "alien-cartridge necklace"
+msgid_plural "alien-cartridge necklaces"
+msgstr[0] "외계 탄약 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Thumper-cartridge necklace"
+msgid_plural "Thumper-cartridge necklaces"
+msgstr[0] "덤퍼 탄약 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "ordnance-cartridge necklace"
+msgid_plural "ordnance-cartridge necklaces"
+msgstr[0] "대포 탄피 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent."
+msgstr "자신의 포술 실력을 과시하는 편리한 수단이기도 하고, 설명하기 어려운 문제에 대한 과잉 보상의 조잡한 시도이기도 한 이 수공예 장신구는 기본적으로 밧줄 1부분과 거대한 총알 껍질 3부분으로 구성되어 있습니다. 수류탄이나 다른 무거운 탄약에서 나온 거대한 탄약통을 가슴에 매달아 펜던트처럼 사용합니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent.  The shell's neck has been carefully tapped, leaving a hole on either side of the casing's throat through which the makeshift neck chain has been fed and tied off."
+msgstr "자신의 포술 실력을 과시하는 편리한 수단이기도 하고, 굳이 설명하지 않아도 될 문제에 대한 과도한 보상이기도 한 이 수공예 장신구는, 본질적으로 밧줄 1부와 거대한 탄피 3부로 이루어져 있습니다. 수류탄이나 다른 무거운 탄약에서 나온 거대한 탄피를 가슴에 펜던트처럼 매달도록 줄로 꿰어 고정했습니다. 탄피의 목 부분은 조심스럽게 두드려져, 탄피 목 양쪽에 구멍이 나 있고, 그 구멍으로 임시 목걸이 체인을 달아 고정했습니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent.  The center of the shell's struck primer has been punched out, and a second hole has been drilled shy of the rim, with a section of tied-off cordage stringing through both entry points to form a makeshift neck chain."
+msgstr "자신의 포술 실력을 과시하는 편리한 수단이기도 하고, 굳이 설명하지 않아도 될 문제에 대한 과도한 보상이기도 한 이 수공예 장신구는 본질적으로 밧줄 1부와 거대한 탄피 3부로 구성되어 있습니다. 수류탄이나 다른 중화기에서 나온 거대한 탄피를 가슴에 매달아 펜던트처럼 고정합니다. 탄피의 뇌관 중앙은 펀칭 처리되었고, 테두리 바로 아래에 두 번째 구멍이 뚫려 있으며, 묶은 밧줄을 양쪽 입구에 꿰어 임시 목걸이 체인을 형성합니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent.  The jaws of a set of pliers have been laid to work, with the shell's neck twisted closed in a tapered spiral, while a hole has been bored through opposite sides of the cartridge's base, through which a loop of cord has been tugged.  The string's loose ends have been wrapped around the casing in a serpentine pattern before being tied off, creating a manner of bullet cocoon."
+msgstr "자신의 포술 실력을 과시하는 편리한 수단이기도 하고, 굳이 설명하지 않아도 될 문제에 대한 과도한 보상이기도 한 이 수공예 장신구는 본질적으로 밧줄 1부와 거대한 탄피 3부로 구성되어 있습니다. 수류탄이나 다른 무거운 탄약에서 나온 거대한 탄약통을 끈으로 묶어 가슴에 펜던트처럼 매달아 두었습니다. 펜치의 턱을 사용하여 포탄의 목을 가늘고 나선형으로 꼬아 닫았고, 탄약통 바닥의 양쪽에 구멍을 뚫어 끈 고리를 당겼습니다. 끈의 느슨한 끝은 탄피를 뱀처럼 감싼 후 묶어 마치 총알 고치처럼 만들었습니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "grenade-cartridge necklace"
+msgid_plural "grenade-cartridge necklaces"
+msgstr[0] "수류탄 탄약 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "shotgun-cartridge necklace"
+msgid_plural "shotgun-cartridge necklaces"
+msgstr[0] "산탄총 탄피 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "alien-ordnance necklace"
+msgid_plural "alien-ordnance necklaces"
+msgstr[0] "외계 병기 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "refined pistol-cartridge necklace"
+msgid_plural "refined pistol-cartridge necklaces"
+msgstr[0] "세련된 권총 탄피 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "The product of a gun nut and a fashionista proverbially shaking one another's hand, this plain, though elegant, necklace has been strung with a solitary, sparklingly polished casing from a handgun cartridge or other such form of ammunition."
+msgstr "총에 미친 사람과 패셔니스타가 악수하는 모습에서 유래한 이 단순하지만 우아한 목걸이는 권총 카트리지나 그와 유사한 탄약의 반짝이는 케이스 하나로 연결되어 있습니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "The product of a gun nut and a fashionista proverbially shaking one another's hand, this plain, though elegant, necklace has been strung with a solitary, sparklingly polished casing from a handgun cartridge or other such form of ammunition.  The shell's primer and rim have been neatly sawed away, and in place of the projectile, a little gemstone has been wrapped with a length of fine-gauge wire and bedded into the casing's throat.  The rest of the wire's length trails back through the cartridge's body, feeding out the base and entwining with a link in the chain."
+msgstr "총광과 패셔니스타가 악수하듯 손을 잡은 이 작품은, 평범하지만 우아한 매력을 지닌 목걸이입니다. 권총 카트리지나 그와 비슷한 탄약의 반짝이는 광택이 나는 케이스 하나만이 꿰어져 있습니다. 탄피의 뇌관과 테두리는 깔끔하게 톱질하여 제거했고, 발사체 대신 가는 철사로 감싼 작은 보석을 케이스 입구에 박아 넣었습니다. 나머지 철사는 카트리지 몸체를 따라 뒤로 뻗어 바닥으로 빠져나와 체인의 고리와 얽힙니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "The product of a gun nut and a fashionista proverbially shaking one another's hand, this plain, though elegant, necklace has been strung with a solitary, sparklingly polished casing from a handgun cartridge or other such form of ammunition.  The teeth of a saw have been put to work upon this shell, whose base and primer have been neatly cut away, and in the throat of which has been seated a small, shining gem.  A length of fine wire has been tightly wrapped around both the cartridge and gemstone in a top-down pattern, with the cord's loose ends eventually tugged through a small drill hole at the cartridge's base and finally wrapped among the neck chain's links."
+msgstr "총광과 패셔니스타가 악수하듯 손을 잡은 이 목걸이는, 단순하지만 우아한 매력을 지녔습니다. 권총 카트리지나 그와 비슷한 탄약의 반짝이는 외피가 1개만 연결되어 있습니다. 톱니를 사용하여 탄피의 바닥과 뇌관을 깔끔하게 잘라내고, 그 목 부분에는 작고 빛나는 보석을 박아 넣었습니다. 가는 철사를 위에서 아래로 향하게 하여 카트리지와 보석을 단단히 감싼 후, 끈의 느슨한 끝을 카트리지 바닥에 있는 작은 드릴 구멍으로 당겨 목걸이 체인의 고리 사이에 감았습니다."
+
+#: data/json/items/armor/jewelry.data.lua
 msgid "Varmints' Bane"
 msgid_plural "Varmints' Bane"
 msgstr[0] "해충의 재앙"
@@ -18128,6 +18528,120 @@ msgid_plural "Fatman"
 msgstr[0] "팻맨"
 
 #: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s diamond necklace"
+msgid_plural "%s diamond necklaces"
+msgstr[0] "%s 다이아몬드 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s garnet necklace"
+msgid_plural "%s garnet necklaces"
+msgstr[0] "%s 가넷 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s amethyst necklace"
+msgid_plural "%s amethyst necklaces"
+msgstr[0] "%s 자수정 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s aquamarine"
+msgid_plural "%s aquamarines"
+msgstr[0] "%s 아쿠아마린"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s emerald necklace"
+msgid_plural "%s emerald necklaces"
+msgstr[0] "%s 에메랄드 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s alexandrite necklace"
+msgid_plural "%s alexandrite necklaces"
+msgstr[0] "%s 알렉산드라이트 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s malachite necklace"
+msgid_plural "%s malachite necklaces"
+msgstr[0] "%s 공작석 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s pearl necklace"
+msgid_plural "%s pearl necklaces"
+msgstr[0] "%s 진주 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s ruby necklace"
+msgid_plural "%s ruby necklaces"
+msgstr[0] "%s 루비 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s peridot necklace"
+msgid_plural "%s peridot necklaces"
+msgstr[0] "%s 페리도트 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s sapphire necklace"
+msgid_plural "%s sapphire necklaces"
+msgstr[0] "%s 사파이어 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s opal necklace"
+msgid_plural "%s opal necklaces"
+msgstr[0] "%s 오팔 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s tourmaline necklace"
+msgid_plural "%s tourmaline necklaces"
+msgstr[0] "%s 투르말린 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s citrine necklace"
+msgid_plural "%s citrine necklaces"
+msgstr[0] "%s 황수정 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s topaz necklace"
+msgid_plural "%s topaz necklaces"
+msgstr[0] "%s 토파즈 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s onyx necklace"
+msgid_plural "%s onyx necklaces"
+msgstr[0] "%s 오닉스 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "refined rifle-cartridge necklace"
+msgid_plural "refined rifle-cartridge necklaces"
+msgstr[0] "세련된 소총 탄피 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A gentlemanly article of craft-produced jewelry for the most spiffy ladies and gentlemen of the post-apocalypse, this plain chain of precious metal has been retrofitted with a fired rifle cartridge that hangs from it as a pendant."
+msgstr "묵시 이후의 가장 멋진 여성과 신사를 위해 제작된 신사적인 수공예 보석인 이 단순한 귀금속 체인은 펜던트로 매달린 소총 탄약통이 추가로 장착되었습니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A gentlemanly article of craft-produced jewelry for the most spiffy ladies and gentlemen of the post-apocalypse, this plain chain of precious metal has been retrofitted with a fired rifle cartridge that hangs from it as a pendant.  With its brass polished to a mirror-like sheen, the shell's primer and rim have been neatly extricated at the edge of a saw, with a little gemstone peeking out the casing's throat.  The gem's wrapped within the embrace of a length of fine-gauge wire, whose remaining length has been tugged back through the cartridge's body, fed out the base, and entwined with a link in the chain."
+msgstr "포스트 아포칼립스 시대의 가장 멋진 신사 숙녀분들을 위해 제작된, 장인 정신이 깃든 이 귀금속 체인은 심플한 디자인의 소총탄을 펜던트로 달아 장식했습니다. 거울처럼 윤이 나는 황동 소재에, 탄피의 뇌관와 테두리는 톱날 끝에서 깔끔하게 제거되었으며, 탄피의 목 부분에서 작은 보석이 살짝 보입니다. 이 보석은 가는 게이지 와이어에 감싸여 있으며, 남은 와이어는 탄피 몸체를 통과하여 바닥으로 빼낸 후 체인의 고리에 감겨 있습니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A gentlemanly article of craft-produced jewelry for the most spiffy ladies and gentlemen of the post-apocalypse, this plain chain of precious metal has been retrofitted with a fired rifle cartridge that hangs from it as a pendant.  With its brass polished to a mirror-like sheen, the shell has grown shorter by virtue of its base having been sawed away, and a glittering jewel has been seated comfortably within the throat.  A length of wire is tightly wrapped around both cartridge and gemstone in a top-down pattern, forming an X-grid as it wines, with the cord's loose ends trailing through a small drill hole at the cartridge's base and tied to the chain's links."
+msgstr "포스트 아포칼립스 시대의 가장 세련된 신사 숙녀분들을 위해 제작된, 장인 정신이 깃든 이 귀금속 체인은 소총탄을 펜던트로 장착하여 더욱 세련된 분위기를 연출합니다. 거울처럼 윤이 나는 황동 소재의 셸은 톱질로 인해 짧아졌고, 반짝이는 보석이 목에 편안하게 자리 잡았습니다. 와이어는 카트리지와 보석을 위에서 아래로 감싸 X자 격자 모양을 이루며, swarovski의 느슨한 끝은 카트리지 바닥에 뚫린 작은 구멍을 통해 흘러내려 체인의 고리에 연결됩니다."
+
+#: data/json/items/armor/jewelry.data.lua
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
 msgid "Rising Sun"
 msgid_plural "Rising Sun"
 msgstr[0] "욱일승천"
@@ -18211,6 +18725,23 @@ msgstr[0] "명사수의"
 msgid "Illegal Alien"
 msgid_plural "Illegal Alien"
 msgstr[0] "불법 체류자"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "refined ordnance-cartridge necklace"
+msgid_plural "refined ordnance-cartridge necklaces"
+msgstr[0] "세련된 대포 탄피 목걸이"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An article of hand-produced apparel that George Washington himself could look down upon with an approving smile, the daintiness of this necklace's precious metal chain looks rather comical when compared against the gargantuan pendant that hangs from it: an expended casing from a grenade round, shotgun cartridge, or some other form of sizable munition."
+msgstr "조지 워싱턴이 미소를 지으며 내려다볼 만큼 손으로 만든 이 옷은, 목걸이의 귀중한 금속 사슬의 섬세함이 거대한 펜던트와 비교했을 때 다소 우스꽝스러워 보인다. 펜던트는 수류탄 탄약의 소모된 껍질, 산탄총 탄약통 또는 다른 상당한 규모의 탄약이다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An article of hand-produced apparel that George Washington himself could look down upon with an approving smile, the daintiness of this necklace's precious metal chain looks rather comical when compared against the gargantuan pendant that hangs from it: an expended casing from a grenade round, shotgun cartridge, or some other form of sizable munition.  With its brass polished to a mirror-like sheen and its rim cleanly extricated by the saw, a well-sized gemstone peers at the world from out of this shell's throat.  The jewel's wrapped within a length of fine-gauge wire, whose remaining length has been tugged through the cartridge's body, fed out the base, and entwined with a link in the chain."
+msgstr "조지 워싱턴조차 만족한 미소를 지으며 내려다볼 만큼 수작업으로 제작된 이 목걸이의 귀금속 체인은 섬세하지만, 거기에 매달린 거대한 펜던트와 비교하면 오히려 우스꽝스러워 보입니다. 펜던트는 수류탄, 산탄총 탄약통, 또는 다른 상당한 크기의 탄약통의 탄피입니다. 거울처럼 윤이 나도록 닦인 황동과 톱으로 깔끔하게 다듬어진 테두리를 가진, 상당한 크기의 보석이 이 포탄의 목구멍에서 세상을 응시하고 있습니다. 이 보석은 가는 굵기의 철사로 감싸져 있으며, 남은 철사는 포탄 몸체를 통과하여 바닥으로 빠져나와 체인의 고리에 감겨 있습니다."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An article of hand-produced apparel that George Washington himself could look down upon with an approving smile, the daintiness of this necklace's precious metal chain looks rather comical when compared against the gargantuan pendant that hangs from it: an expended casing from a grenade round, shotgun cartridge, or some other form of sizable munition.  The shell has, essentially, been rendered into a tiny brass pipe: its base and primer are neatly sawed off, and its head is capped by a large, glittering gemstone that regards the Cataclysm from its seat within the throat.  A length of wire is tightly wrapped around both the cartridge and jewel, with the cord's loose ends trailing through a small drill hole at the shell's base and linked to the neck chain."
+msgstr "조지 워싱턴조차 감탄하며 내려다볼 만큼 수작업으로 제작된 이 목걸이의 귀금속 체인은 섬세하지만, 거기에 매달린 거대한 펜던트와 비교하면 오히려 우스꽝스러워 보입니다. 펜던트는 수류탄, 산탄총 탄약통, 또는 다른 상당한 크기의 탄약통의 탄피입니다. 포탄은 기본적으로 작은 황동 파이프 형태로 제작되었습니다. 바닥과 뇌관은 깔끔하게 톱질되었고, 머리에는 크고 반짝이는 보석이 목 안쪽에서 대격변을 바라보도록 장식되어 있습니다. 탄약통과 보석을 철사로 단단히 감싼 후, 끈의 느슨한 끝은 포탄 바닥의 작은 구멍을 통해 목 체인에 연결됩니다."
 
 #: data/json/items/armor/jewelry.data.lua
 msgid "Grenadier's"
@@ -19138,9 +19669,45 @@ msgid_plural "vintage jeans"
 msgstr[0] "빈타지 청바지"
 
 #: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of vintage jeans that has started to lose its color.  It appears to be slightly heavier and thicker; but hey, don't let that stop you from wearing the fashion of the olden days!"
+msgstr "색이 바랜 빈티지 청바지 한 벌. 조금 더 두껍고 무거워진 것 같지만, 그렇다고 해서 옛날 패션을 포기할 순 없죠!"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of vintage jeans that has been around for so long that very little remains of its once vibrant blue color.  Otherwise it's surprisingly well preserved though."
+msgstr "너무 오래되어서 한때 선명했던 푸른색이 거의 남아 있지 않은 빈티지 청바지입니다. 하지만 그 외에는 놀라울 정도로 잘 보존되어 있습니다."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A very old pair of black vintage jeans.  From paint marks here and there you assume this belonged to a painter."
+msgstr "아주 오래된 검은색 빈티지 청바지입니다. 여기저기 페인트 자국이 있는 걸 보니 화가의 작품인 듯합니다."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A groovy pair of stone washed denim jeans from the 80s.  It gets baggy around the ankles.  Perfect for pretending as if Cataclysm never happened and you are on your way to dance floor."
+msgstr "80년대 특유의 그루비한 스톤워싱 데님 청바지입니다. 발목 부분이 헐렁하게 나와요. 마치 대격변이 일어나지 않은 것처럼, 마치 댄스 플로어로 향하는 듯한 착각을 불러일으키기에 완벽합니다."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of vintage blue jeans that has been preserved perfectly.  You can see the leather brand on its behind of company that hasn't been around for a long while, even before the Cataclysm.  This would have made a fortune if; well, you know, it wasn't apocalypse."
+msgstr "완벽하게 보존된 빈티지 청바지 한 벌입니다. 뒷면에 가죽 브랜드가 새겨져 있는데, 대격변 이전부터 오랫동안 존재하지 않았던 회사입니다. 만약 종말이 아니었다면 엄청난 돈을 벌었을 겁니다."
+
+#: data/json/items/armor/legs_clothes.data.lua
 msgid "skinny jeans"
 msgid_plural "skinny jeans"
 msgstr[0] "스키니 청바지"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of skinny jeans with four pockets."
+msgstr "주머니가 네 개 달린 스키니 진."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of blue skinny jeans with four pockets."
+msgstr "주머니가 네 개 달린 파란색 스키니 청바지."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of black skinny jeans with four pockets."
+msgstr "주머니가 네 개 달린 검은색 스키니 청바지."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of red skinny jeans with four pockets."
+msgstr "주머니가 네 개 달린 빨간색 스키니 청바지."
 
 #: data/json/items/armor/legs_clothes.data.lua
 msgid "kilt"
@@ -19378,6 +19945,34 @@ msgid_plural "army pants"
 msgstr[0] "전투복 하의"
 
 #: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of pants lined with pockets.  Favored by the military."
+msgstr "튼튼하고 주머니가 많은 바지. 군대에서 주로 사용됩니다."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of pants.  Favored by the military.  This pair sports the US Army's gray, green and tan Universal Camouflage Pattern.  The pattern is notable for its lack of black."
+msgstr "튼튼한 바지입니다. 군인들이 애용하는 바지입니다. 이 바지는 미 육군의 회색, 녹색, 황갈색 유니버설 위장 무늬를 특징으로 합니다. 이 무늬는 검은색이 없는 것이 특징입니다."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants patterned in desert camouflage.  They are lined with deep pockets."
+msgstr "사막 위장 무늬가 들어간 튼튼한 군용 바지입니다. 안감에는 깊은 주머니가 있습니다."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants with a black, green and tan pixel camouflage pattern.  Commonly seen worn by US Marines."
+msgstr "검정, 녹색, 황갈색 픽셀 위장 무늬가 들어간 튼튼한 군용 바지입니다. 미 해병대원들이 흔히 입는 바지입니다."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants with the black, brown, green and tan Battle Dress camouflage pattern.  They look old."
+msgstr "검정, 갈색, 녹색, 황갈색 배틀드레스 위장 무늬가 들어간 튼튼한 군용 바지입니다. 낡아 보이네요."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough and breathable pair of military pants in Operational Camouflage Pattern."
+msgstr "작전용 위장 패턴으로 제작된 튼튼하고 통기성이 좋은 군용 바지입니다."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants with a predominantly dark blue camouflage.  Favored by the US Navy."
+msgstr "짙은 파란색 위장 무늬가 주를 이루는 튼튼한 군용 바지입니다. 미 해군에서 애용합니다."
+
+#: data/json/items/armor/legs_clothes.data.lua
 #: data/mods/hunvre/json/items/clothing/pants.data.lua
 msgid "cargo pants"
 msgid_plural "cargo pants"
@@ -19504,6 +20099,22 @@ msgid_plural "jorts"
 msgstr[0] "청반바지"
 
 #: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of denim shorts."
+msgstr "데님 반바지 한 벌."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of stone wash denim shorts."
+msgstr "스톤워시 데님 반바지."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "An old pair of denim jeans that have been cut down into shorts."
+msgstr "오래된 데님 청바지를 잘라서 반바지로 만든 것입니다."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of brand-name black denim shorts."
+msgstr "브랜드 네임의 검은색 데님 반바지."
+
+#: data/json/items/armor/legs_clothes.data.lua
 msgid "jean skirt"
 msgstr "청치마"
 
@@ -19596,6 +20207,18 @@ msgstr[0] "줄무늬 바지"
 #: data/json/items/armor/legs_clothes.data.lua
 msgid "A pair of pants with horizontal black and white stripes."
 msgstr "수평으로 검은색과 흰색 줄무늬가 그려진 바지 한 벌."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of gray canvas work pants."
+msgstr "회색 캔버스 작업바지."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of blue canvas work pants."
+msgstr "파란색 캔버스 작업바지."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of light-blue canvas work pants."
+msgstr "하늘색 캔버스 작업 바지."
 
 #: data/json/items/armor/legs_clothes.data.lua
 msgid "army winter pants"
@@ -19741,6 +20364,26 @@ msgstr "면 소재에 접착 테이프를 감아 만든 임시 각반. 신발에
 msgid "jeans"
 msgid_plural "jeans"
 msgstr[0] "청바지"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of jeans with two deep pockets."
+msgstr "깊은 주머니가 두 개 달린 청바지."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of blue jeans with two deep pockets."
+msgstr "두 개의 깊은 주머니가 있는 청바지."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of black jeans with two deep pockets."
+msgstr "두 개의 깊은 주머니가 있는 검은 청바지."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A stylish pair of bleached denim jeans."
+msgstr "세련된 탈색 데님 청바지입니다."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of old baggy jeans.  The heels are all ripped up."
+msgstr "헐렁한 청바지 한 벌. 굽이 다 찢어져 있어."
 
 #: data/json/items/armor/masks.data.lua
 msgid "balaclava"
@@ -20589,6 +21232,38 @@ msgid_plural "boiled leather horse bardings with caparison"
 msgstr[0] "카파리슨을 씌운 삶은 가죽 말 갑옷"
 
 #: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a battle between a monstrous dragon and regal griffin.  You could put this on a friendly horse."
+msgstr "삶은 가죽과 천 안감으로 이뤄진 마갑입니다. 장식에는 두려운 용과 장엄한 그리폰 간의 결투가 묘사되어 있습니다. 우호적인 말에게 입힐 수 있습니다."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a red dragon breathing fire on cities.  You could put this on a friendly horse."
+msgstr "삶은 가죽과 천 안감으로 이뤄진 마갑입니다. 장식에는 불을 뿜어 도시를 불사르는 붉은 용이 묘사되어 있습니다. 우호적인 말에게 입힐 수 있습니다."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a bear standing on its hind legs, forelegs outstretched in a menacing manner.  You could put this on a friendly horse."
+msgstr "삶은 가죽과 천 안감으로 이뤄진 마갑입니다. 장식에는 뒷다리로 서서 앞발을 위협적으로 뻗은 곰이 묘사되어 있습니다. 우호적인 말에게 입힐 수 있습니다."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts an assortment of fruits and vegetables with a very large orange featured in the foreground.  You could put this on a friendly horse."
+msgstr "삶은 가죽과 천 안감으로 이뤄진 마갑입니다. 장식에는 전경에 놓은 매우 커다란 오렌지, 그리고 다른 과일과 채소가 함꼐 모여있는 것이 묘사되어 있습니다. 우호적인 말에게 입힐 수 있습니다."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a massive vulture perched on a mountain.  You could put this on a friendly horse."
+msgstr "삶은 가죽과 천 안감으로 이뤄진 마갑입니다. 장식에는 산에 앉아있는 거대한 독수리가 묘사되어 있습니다. 우호적인 말에게 입힐 수 있습니다."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts the mythical Erymanthian boar in various artistic forms.  You could put this on a friendly horse."
+msgstr "삶은 가죽과 천 안감으로 이뤄진 마갑입니다. 장식에는 다양한 작가의 그림체로 신화 속 에류만토스의 멧돼지가 묘사되어 있습니다. 우호적인 말에게 입힐 수 있습니다."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison seems to be sponsored by Rycon Construction, with a tag line of \"From down under to your home, we play all the roles from start to finish!\".  You could put this on a friendly horse."
+msgstr "삶은 가죽과 천 안감으로 이뤄진 마갑입니다. 이 장식의 후원자는 라이콘 건설회사인듯하며, \"저 아래 지하에서 당신의 집까지, 우리는 시작부터 끝까지 모든 일을 다 하겠습니다!\" 라는 슬로건이 적혀있습니다. 우호적인 말에게 입힐 수 있습니다."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison seems to be sponsored by Core Generator Tech, with a tag line of \"Providing power solutions from culinary to graphic design, we have the magic touch for your problems!\".  You could put this on a friendly horse."
+msgstr "삶은 가죽과 천 안감으로 이뤄진 마갑입니다. 이 장식의 후원자는 중앙기술전력인듯하며, \"요리에서 그래픽 디자인까지, 전기면 안되는게 없습니다. 당신의 문제를 우리가 마법처럼 해결해드립니다!\" 라는 슬로건이 적혀있습니다. 우호적인 말에게 입힐 수 있습니다."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
 msgid "saddle bags (pair)"
 msgid_plural "saddle bags (pair)"
 msgstr[0] "새들백"
@@ -20637,6 +21312,11 @@ msgstr "슈트 작동 중지."
 msgid "RM13 combat armor (on)"
 msgid_plural "RM13 combat armors (on)"
 msgstr[0] "RM13 컴뱃 아머 (작동)"
+
+#: data/json/items/armor/rm13_combat_armor.data.lua
+msgid "RM13 combat armor"
+msgid_plural "RM13 combat armors"
+msgstr[0] "RM13 컴뱃 아머"
 
 #: data/json/items/armor/robofac_armor.data.lua
 msgid "Hub 01 modular defense system"
@@ -21503,7 +22183,7 @@ msgstr "검처럼 큰 날붙이를 넣어둘 수 있는 큰 조정식 검집. �
 msgid "Sheath sword"
 msgstr "검 집어넣기"
 
-#: data/json/items/armor/sheath.data.lua
+#: data/json/items/armor/sheath.data.lua data/json/items/armor/storage.data.lua
 #: data/json/items/melee/swords_and_blades.data.lua
 #: data/mods/Magiclysm/items/enchanted_belts.data.lua
 #, lua-format
@@ -21575,6 +22255,7 @@ msgid "A small leather backpack.  Good storage for a little encumbrance."
 msgstr "작은 가죽 배낭입니다.  적은 방해도에 적당한 수납공간을 가졌습니다."
 
 #: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
 msgid "Tucked between your back and the backpack."
 msgstr "가방과 등 사이의 공간"
 
@@ -21585,6 +22266,15 @@ msgstr "데님 가방"
 #: data/json/items/armor/storage.data.lua
 msgid "A denim backpack.  Solid storage for few encumbrance.  The texture feels nice."
 msgstr "데님 배낭입니다.  적은 방해도에 좋은 수납공간을 가졌습니다.  질감이 좋습니다."
+
+#: data/json/items/armor/storage.data.lua
+msgid "large tactical backpack"
+msgid_plural "large tactical backpacks"
+msgstr[0] "대형 택티컬 배낭"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large tactical multi-compartment backpack that has great lower back support."
+msgstr "허리 지지대와 고정끈이 있는 커다란 배낭. 수납 공간이 넓고 사용하기 편하게 칸막이가 있습니다."
 
 #: data/json/items/armor/storage.data.lua
 msgid "high-volume rucksack"
@@ -21601,6 +22291,15 @@ msgstr "봇짐"
 #: data/json/items/armor/storage.data.lua
 msgid "You're ready for a trip down some train tracks.  Also known as a hobo stick."
 msgstr "이것과 함께면 기찻길을 따라 여행할 준비가 다 된것입니다."
+
+#: data/json/items/armor/storage.data.lua
+msgid "box backpack"
+msgid_plural "box backpacks"
+msgstr[0] "나무상자 배낭"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A makeshift backpack comprised of a wooden box and a pair of ropes."
+msgstr "나무상자에 로프를 묶어서 만든 조잡한 배낭입니다."
 
 #: data/json/items/armor/storage.data.lua
 msgid "briefcase"
@@ -21658,6 +22357,15 @@ msgstr "바이올린 가방"
 #: data/json/items/armor/storage.data.lua
 msgid "Useful to carry your precious musical instrument around protected from any harm."
 msgstr "귀중한 악기를 운반하고 손상을 입을 위험으로부터 보호하는데 유용하다."
+
+#: data/json/items/armor/storage.data.lua
+msgid "daypack"
+msgid_plural "daypacks"
+msgstr[0] "데이 팩"
+
+#: data/json/items/armor/storage.data.lua
+msgid "An ultralight nylon backpack intended for one-day hiking trips.  Waterproof, slim, and spacious."
+msgstr "당일치기 하이킹을 위한 초경량 나일론 배낭입니다. 방수에, 늘씬하고, 저장공간도 충분합니다."
 
 #: data/json/items/armor/storage.data.lua
 msgid "deployment bag"
@@ -21839,6 +22547,24 @@ msgid "A garishly colored red, white, and blue bag that can be worn on the thigh
 msgstr "화려한 빨강, 흰색, 파란색으로 이루어진 가방으로, 조절 가능한 버클 스트랩을 사용하여 허벅지와 엉덩이에 착용할 수 있으며, 측면에서 엄숙하게 응시하는 조지 워싱턴의 얼굴이 양식적으로 표현되어 있습니다. 건국의 아버지들의 꿈을 어디든 담아가기에 완벽한 가방입니다."
 
 #: data/json/items/armor/storage.data.lua
+msgid "hide bag"
+msgid_plural "hide bags"
+msgstr[0] "생가죽 가방"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The raw skin of an animal, quickly turned into a makeshift bag for storage.  It will still rot, and needs to be cured and tanned."
+msgstr "동물의 생가죽, 빠른 보관을 위한 수제가방으로 변신했습니다. 여전히 썩을 것이고, 고치고 무두질 해야합니다."
+
+#: data/json/items/armor/storage.data.lua
+msgid "tainted hide bag"
+msgid_plural "tainted hide bags"
+msgstr[0] "오염된 가죽 가방"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The raw skin of a monster, quickly turned into a makeshift bag for storage.  It will still rot, and needs to be cured and tanned."
+msgstr "괴물의 생가죽을 급히 임시 수납용 가방으로 만든 것, 썩을 것이기 때문에, 가죽을 정리하고 무두질 해야 합니다."
+
+#: data/json/items/armor/storage.data.lua
 msgid "Adjust on the arm"
 msgstr "팔에 매기"
 
@@ -21897,6 +22623,47 @@ msgid "A bag woven together from strings, with straps to wear it on back.  Light
 msgstr "끈으로 엮어 만든 가방으로, 등에 메는 끈이 달려 있습니다. 일반 백팩보다 가볍지만, 짐을 많이 싣고 다니기 불편하고 작거나 무거운 물건을 넣을 수 없습니다."
 
 #: data/json/items/armor/storage.data.lua
+msgid "MOLLE assault pack"
+msgid_plural "MOLLE assault packs"
+msgstr[0] "MOLLE 어썰트 팩"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military backpack.  Covered with pockets and straps, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "모듈형 경량 적재 장비(Modular Lightweight Load-carrying Equipment, 줄여서 MOLLE) 신형 군용 배낭입니다.  주머니와 스트랩으로 구성되어 있으며, 수납공간과 방해도 사이의 균형을 갖추었습니다.  외부에 액세서리를 부착할 수 있습니다."
+
+#: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
+msgid "Pouch sized for a hydration pack."
+msgstr "가방형 수통을 위한 주머니"
+
+#: data/json/items/armor/storage.data.lua
+msgid "MOLLE medium rucksack"
+msgid_plural "MOLLE medium rucksacks"
+msgstr[0] "MOLLE 중형 배낭"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military medium rucksack.  Covered with straps for modularity, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "모듈형 경량 적재 장비(Modular Lightweight Load-carrying Equipment, 줄여서 MOLLE) 신형 군용 중형 배낭입니다.  모듈형 설계를 위한 스트랩이 부착되어 있으며, 수납공간과 방해도 사이의 균형을 갖추었습니다.  외부에 액세서리를 부착할 수 있습니다."
+
+#: data/json/items/armor/storage.data.lua
+msgid "MOLLE large rucksack"
+msgid_plural "MOLLE large rucksacks"
+msgstr[0] "MOLLE 대형 배낭"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military large rucksack.  Covered with straps for modularity, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "모듈형 경량 적재 장비(Modular Lightweight Load-carrying Equipment, 줄여서 MOLLE) 신형 군용 대형 배낭입니다.  모듈형 설계를 위한 스트랩이 부착되어 있으며, 수납공간과 방해도 사이의 균형을 갖추었습니다.  외부에 액세서리를 부착할 수 있습니다."
+
+#: data/json/items/armor/storage.data.lua
+msgid "petpack"
+msgid_plural "petpacks"
+msgstr[0] "반려동물 가방"
+
+#: data/json/items/armor/storage.data.lua
+msgid "Before the Cataclysm this would allow your four-legged friend to see the world, now it's used to shield them from the world."
+msgstr "소형 크기의 반려동물이 딱 맞을 정도의 사이즈를 가진 가방입니다. 대격변이 일어나기 전에는 이 가방으로 당신이 사랑하는 반려동물에게 세상을 구경시켜 줄 수 있었지만, 지금은 세상으로부터 보호하기 위해 사용될 겁니다."
+
+#: data/json/items/armor/storage.data.lua
 msgid "plastic shopping bag"
 msgstr "비닐봉투"
 
@@ -21920,6 +22687,15 @@ msgstr[0] "주머니"
 #: data/json/items/armor/storage.data.lua
 msgid "A makeshift bag, cobbled together from rags.  Really gets in the way, but provides a decent amount of storage."
 msgstr "천 조각을 이어붙여 만든 수제 가방. 조금 불편하지만, 생각보다 많은 물품을 넣어둘 수 있습니다."
+
+#: data/json/items/armor/storage.data.lua
+msgid "military rucksack"
+msgid_plural "military rucksacks"
+msgstr[0] "군용 큰 배낭"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A huge military rucksack, provides a lot of storage."
+msgstr "럭색이라고 불리기도 하는 커다란 군용 배낭으로, 대용량의 저장공간을 제공합니다."
 
 #: data/json/items/armor/storage.data.lua
 msgid "runner pack"
@@ -22059,6 +22835,10 @@ msgid_plural "loops of rope"
 msgstr[0] "밧줄 고리"
 
 #: data/json/items/armor/storage.data.lua
+msgid "A length of rope tied with a sliding knot into a loop.  You can slip all sorts of large objects in and carry them as a bundle; if you want to tie a single item more securely you'd have to disassemble this loop.  It takes a while to untie it and get things out, and attackers might pull the whole thing undone if you're not careful."
+msgstr "슬라이딩 매듭으로 묶은 밧줄입니다. 온갖 큰 물건을 넣어서 한데 묶어 운반할 수 있습니다. 물건 하나를 더 단단히 묶으려면 이 고리를 분해해야 합니다. 풀어서 물건을 꺼내는 데 시간이 걸리고, 조심하지 않으면 공격자가 고리 전체를 풀어버릴 수도 있습니다."
+
+#: data/json/items/armor/storage.data.lua
 msgid "big trapper pack"
 msgstr "대형 덫 사냥꾼 팩"
 
@@ -22101,6 +22881,37 @@ msgstr "크고 방수가 되는 올리브색의 더플백으로, 재배치 시 �
 #: data/json/items/armor/storage.data.lua
 msgid "Tucked between your back and the seabag."
 msgstr "등과 가방 사이에 끼워 넣어요."
+
+#: data/json/items/armor/storage.data.lua
+msgid "backpack"
+msgid_plural "backpacks"
+msgstr[0] "배낭"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A small backpack.  Good storage for a little encumbrance."
+msgstr "작은 배낭입니다.  적은 방해도에 적당한 수납공간을 가졌습니다."
+
+#: data/json/items/armor/storage.data.lua
+msgid "hiking backpack"
+msgid_plural "hiking backpacks"
+msgstr[0] "산악용 백팩"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large hiking backpack with plenty of storage space."
+msgstr "산악이나 아웃도어 활동을 위한 커다란 백팩. 수납 공간이 넓습니다."
+
+#: data/json/items/armor/storage.data.lua
+msgid "hunting backpack"
+msgid_plural "hunting backpacks"
+msgstr[0] "사냥용 백팩"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large hunting backpack with plenty of storage space and additional external space possible for large camping items or game bags."
+msgstr "넉넉한 수납공간과 대형 캠핑용품이나 사냥가방을 위한 추가 외부 공간을 갖춘 대형 사냥용 백팩입니다."
+
+#: data/json/items/armor/storage.data.lua
+msgid "The pack has been slid away from the frame leaving room to store large items."
+msgstr "확장된 공간"
 
 #: data/json/items/armor/storage_duffel.data.lua
 msgid "small gym bag"
@@ -22626,6 +23437,10 @@ msgstr "\\\"전신용 타이즈\\\"의 줄임말인 이 옷은 말 그대로 전
 msgid "denim overalls"
 msgid_plural "denim overalls"
 msgstr[0] "데님 작업복"
+
+#: data/json/items/armor/suits_clothes.data.lua
+msgid "The basic denim overalls that is the symbol of the Proletariat (and some hipsters).  It covers the legs and a large portion of the torso, secured around the shoulders with straps.  It has many pockets and is relatively protective."
+msgstr "프롤레타리아(그리고 일부 힙스터)의 상징인 기본 데님 오버올입니다. 다리와 몸통의 상당 부분을 덮는 오버올이며, 어깨 부분은 끈으로 고정됩니다. 주머니가 많고 비교적 보호력이 뛰어납니다."
 
 #: data/json/items/armor/suits_protection.data.lua
 msgid "boiled leather armor"
@@ -25446,6 +26261,23 @@ msgid "A thick cotton shirt."
 msgstr "두꺼운 면 셔츠."
 
 #: data/json/items/armor/torso_clothes.data.lua
+msgid "work t-shirt"
+msgid_plural "work t-shirts"
+msgstr[0] "작업용 티셔츠"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A gray work t-shirt with a small front pocket."
+msgstr "작은 앞주머니가 달린 회색 작업용 티셔츠입니다."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A blue work t-shirt with a small front pocket."
+msgstr "작은 앞주머니가 달린 파란색 작업용 티셔츠."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A light-blue work t-shirt with a small front pocket."
+msgstr "작은 앞주머니가 달린 연한 파란색 작업용 티셔츠."
+
+#: data/json/items/armor/torso_clothes.data.lua
 #: data/mods/hunvre/json/items/clothing/shirts.data.lua
 msgid "t-shirt"
 msgstr "티셔츠"
@@ -25682,6 +26514,27 @@ msgstr "치파오"
 #: data/json/items/armor/torso_clothes.data.lua
 msgid "Also called qipao, it's a long, figure-fitting traditional chinese dress that covers the shoulders and features a standing collar, an asymmetric, left-over-right opening and two side slits."
 msgstr "치파오라고도 불리는 이 옷은 어깨를 덮는 긴 몸에 꼭 맞는 전통 중국식 드레스로, 스탠딩 칼라, 좌우 비대칭의 개구부, 양쪽에 슬릿이 있는 것이 특징입니다."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "denim shirt"
+msgid_plural "denim shirts"
+msgstr[0] "데님 셔츠"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down shirt made from denim."
+msgstr "데님 소재로 만든 긴팔 버튼다운 셔츠."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down blue shirt made from denim."
+msgstr "데님 소재로 만든 긴팔 버튼다운 블루 셔츠입니다."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down shirt made from denim, dyed black."
+msgstr "검은색으로 염색한 데님 소재의 긴팔 버튼다운 셔츠입니다."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down cowboy wash shirt made from denim."
+msgstr "데님 소재로 만든 긴팔 버튼다운 카우보이 워시 셔츠입니다."
 
 #: data/json/items/armor/undergarment.data.lua
 msgid "arm warmers (pair)"
@@ -26318,7 +27171,8 @@ msgstr "유니타드"
 msgid "A skin-tight spandex garment resembling a crew-necked leotard combined with leggings.  Commonly used by gymnasts, dancers and equestrian vaulters, the unitard provides overall coverage with great flexibility."
 msgstr "피부에 딱 맞는 스판덱스 의복으로, 레깅스가 달린 크루넥 레오타드처럼 생겼습니다. 체조선수, 무용수, 승마 장대높이뛰기 전수들이 흔히 입습니다. 유니타드는 온몸을 충실히 덮으면서도 굉장히 유연합니다."
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "ultra-light battery"
 msgid_plural "ultra-light batteries"
 msgstr[0] "초경량 배터리"
@@ -26341,12 +27195,14 @@ msgid "light battery (disposable)"
 msgid_plural "light batteries (disposable)"
 msgstr[0] "경량 배터리(일회용)"
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "light battery"
 msgid_plural "light batteries"
 msgstr[0] "경량 배터리"
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "medium battery"
 msgid_plural "medium batteries"
 msgstr[0] "중형 배터리"
@@ -27610,6 +28466,15 @@ msgid "Large black pellets of rotting material."
 msgstr "부패물로 이루어진 크고 검은 알갱이."
 
 #: data/json/items/biosignatures.data.lua
+msgid "fetid goop"
+msgid_plural "fetid goops"
+msgstr[0] "악취나는 끈적이"
+
+#: data/json/items/biosignatures.data.lua
+msgid "A foul-smelling goop.  It has a disgusting texture and a powerful smell that overwhelms every other smell around it."
+msgstr "냄새나는 똥. 모습도 역겹지만 냄새도 주변의 냄새를 다 지워버릴 만큼 강력합니다."
+
+#: data/json/items/biosignatures.data.lua
 msgid "chitin dust"
 msgid_plural "chitin dust"
 msgstr[0] "키틴 유기물"
@@ -27659,6 +28524,10 @@ msgstr "뱀에게서 나온 엄청나게 큰 비늘 몇 개. 몇 가지 이유 �
 msgid "bird litter"
 msgid_plural "bird litter"
 msgstr[0] "새똥"
+
+#: data/json/items/biosignatures.data.lua
+msgid "Bird droppings, feathers, and soiled bits of rubbish."
+msgstr "새똥, 깃털 같은 지저분한 것들이 쌓인 것."
 
 #: data/json/items/chemicals_and_resources.data.lua
 #: data/mods/dda/ammunition_types.lua
@@ -27935,6 +28804,15 @@ msgid "Also called glycerin, this clear, odorless liquid is both a handy skin mo
 msgstr "글리세린이라고도 불리는이 맑은 무취 액체는 편리한 피부 모이스처 라이저이며 다이너마이트를 만드는 데 필요한 성분입니다."
 
 #: data/json/items/chemicals_and_resources.data.lua
+msgid "water purification tablet"
+msgid_plural "water purification tablets"
+msgstr[0] "정수 알약"
+
+#: data/json/items/chemicals_and_resources.data.lua
+msgid "Intended for the clarification and disinfection of unsafe drinking water while camping or traveling, this sodium dichloroisocyanurate-based purification tablet removes dangerous contaminants using powerful chemicals.  The label says to use one tablet per liter (4 units of water)."
+msgstr "캠핑이나 여행 중 안전하지 않은 식수를 정화하고 소독하는 데 사용되는 이 디클로로이소시아누르산나트륨 기반 정수 정제는 강력한 화학 물질을 사용하여 위험한 오염 물질을 제거합니다. 라벨에는 리터(물 4단위)당 정제 1개를 사용하라고 적혀 있습니다."
+
+#: data/json/items/chemicals_and_resources.data.lua
 msgid "latex"
 msgid_plural "latex"
 msgstr[0] "라텍스"
@@ -27949,9 +28827,17 @@ msgid_plural "acetylene"
 msgstr[0] "아세틸렌"
 
 #: data/json/items/chemicals_and_resources.data.lua
+msgid "A flammable gas that explodes under pressure.  Combined with oxygen, acetylene makes a great welding gas."
+msgstr "압력을 가하면 폭발하는 인화성 가스입니다. 산소와 섞으면 훌륭한 용접용 가스가 됩니다."
+
+#: data/json/items/chemicals_and_resources.data.lua
 msgid "formic acid"
 msgid_plural "formic acid"
 msgstr[0] "포름산"
+
+#: data/json/items/chemicals_and_resources.data.lua
+msgid "Common in nature as an insect venom, this substance has a number of industrial uses such as preservation and manufacturing."
+msgstr "자연에서 곤충 독으로 흔히 발견되는 이 물질은 보존 및 제조 등 다양한 산업적 용도로 사용됩니다."
 
 #: data/json/items/chemicals_and_resources.data.lua
 msgid "wasp venom gland"
@@ -28110,6 +28996,10 @@ msgstr "구조물 수리 또는 기타 고응력 작업에 사용할 수 있는 
 #: data/mods/aftershock_exoplanet/items/gun/shot.data.lua
 msgid "single"
 msgstr "단발"
+
+#: data/json/items/classes/magazine.data.lua
+msgid "An ammo belt consisting of metal linkages which disintegrate upon firing."
+msgstr "금속 링크들이 연결된 탄약 벨트, 사격 시 분리됩니다."
 
 #: data/json/items/comestibles/alcohol.data.lua
 msgid "Mycus wine"
@@ -28325,9 +29215,17 @@ msgid_plural "Irish coffee"
 msgstr[0] "아이리시 커피"
 
 #: data/json/items/comestibles/alcohol.data.lua
+msgid "Sweetened coffee and whiskey topped with milk.  Start your day the closeted alcoholic way!"
+msgstr "위스키를 섞은 커피 위에 우유를 조금 띄운 것입니다. 아침부터 남 몰래 술을 드세요!"
+
+#: data/json/items/comestibles/alcohol.data.lua
 msgid "karsk"
 msgid_plural "karsk"
 msgstr[0] "카르스크"
+
+#: data/json/items/comestibles/alcohol.data.lua
+msgid "A cocktail made by mixing coffee and pure alcohol, typically moonshine, originating from Scandinavia.  Sometimes sugar is also added."
+msgstr "커피와 순수 알코올(주로 문샤인)을 섞어 만든 칵테일로, 스칸디나비아에서 유래했습니다. 때로는 설탕을 첨가하기도 합니다."
 
 #: data/json/items/comestibles/alcohol.data.lua
 msgid "gunfire cocktail"
@@ -29667,6 +30565,10 @@ msgid_plural "butchery refuse"
 msgstr[0] "도축 폐기물"
 
 #: data/json/items/comestibles/carnivore.data.lua
+msgid "Eugh.  This is a mess of dirt, excreta, connective tissue, and bits of matter like hair and claws, leftover from the butchering process.  Eating it isn't even worth thinking about."
+msgstr "으악. 이건 흙, 배설물, 결합 조직, 그리고 도축 과정에서 남은 머리카락이나 발톱 같은 것들이 뒤섞인 엉망진창이야. 먹을 생각도 못 할 정도야."
+
+#: data/json/items/comestibles/carnivore.data.lua
 msgid "cooked meat"
 msgid_plural "cooked meat"
 msgstr[0] "고기 (조리됨)"
@@ -30850,6 +31752,10 @@ msgid "raw milk"
 msgid_plural "raw milk"
 msgstr[0] "미가공 우유"
 
+#: data/json/items/comestibles/dairy.data.lua
+msgid "This is raw, unhomogenized and unpasteurized milk from a cow.  It couldn't be any fresher unless you drank it straight from the cow, which might upset it.  Depending on your dietary sensibilities, you might want to pasteurize or even boil this before drinking."
+msgstr "살균도 균질화도 거치지 않은 생 우유입니다. 소의 분노를 감수하고 소에게서 직접 마시는 것이 아닌 이상 이것보다 신선한 우유는 없을겁니다. 당신의 유당 민감성 여부에 따라, 저온살균하거나 혹은 아예 끓여마시는게 좋을 수도 있습니다."
+
 #: data/json/items/comestibles/drink.data.lua
 msgid "apple cider"
 msgid_plural "apple cider"
@@ -31800,10 +32706,15 @@ msgstr "여덟 가지 야채가 들어있습니다! 맛있고 영양가도 풍�
 
 #: data/json/items/comestibles/drink.data.lua
 #: data/mods/Xedra_Evolved/items/resources.data.lua
-#: data/mods/dda/ammunition_types.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/ammunition_types.lua
+#: data/mods/dda/overmap_visions.lua
 msgid "water"
 msgid_plural "water"
 msgstr[0] "물"
+
+#: data/json/items/comestibles/drink.data.lua
+msgid "Water, the stuff of life, necessary for all kinds of crafting, cleaning, and avoiding an agonizing death by dehydration.  You should boil or purify it before using it as drinking water."
+msgstr "물은 생명의 근원이며, 온갖 공예, 청소, 그리고 고통스러운 탈수 사망을 막는 데 필수적입니다. 식수로 사용하기 전에 끓이거나 정수해야 합니다."
 
 #: data/json/items/comestibles/drink.data.lua
 #: data/mods/Xedra_Evolved/items/resources.data.lua
@@ -31812,9 +32723,17 @@ msgid_plural "murky water"
 msgstr[0] "흐린 물"
 
 #: data/json/items/comestibles/drink.data.lua
+msgid "Water, the stuff of life.  This water looks like it has quite a bit of life in it in fact, and not the good kind.  You should filter and sterilize it if you want to drink it."
+msgstr "물, 생명의 근원. 사실 이 물은 꽤 많은 생명이 들어 있는 것처럼 보이지만, 좋은 물은 아닙니다. 마시고 싶다면 정수하고 살균해야 합니다."
+
+#: data/json/items/comestibles/drink.data.lua
 msgid "clean water"
 msgid_plural "clean water"
 msgstr[0] "깨끗한 물"
+
+#: data/json/items/comestibles/drink.data.lua
+msgid "Fresh, clean water.  Truly the best thing to quench your thirst."
+msgstr "정수라고 불리는 깨끗한 담수입니다. 갈증을 없애는 최고의 수단이죠."
 
 #: data/json/items/comestibles/drink.data.lua
 msgid "spring water"
@@ -36331,11 +37250,6 @@ msgid "A mild opiate used in the suppression of pain, cough, and other ailments.
 msgstr "통증, 기침, 여타 증상의 억제에 사용되는 약한 아편제입니다. 비교적 마약성이 낮지만, 그럼에도 불구하고 과용시에는 중독될 가능성이 있습니다."
 
 #: data/json/items/comestibles/med.data.lua
-msgid "cocaine"
-msgid_plural "cocaine"
-msgstr[0] "코카인"
-
-#: data/json/items/comestibles/med.data.lua
 msgid "Crystalline extract of the coca leaf, or at least, a white powder with some of that in it.  A topical analgesic, it is more commonly used for its stimulatory properties.  Highly addictive."
 msgstr "코카인의 잎 추출물을 결정화시키거나, 혹은 일부분이 포함된 하얀색 가루입니다. 열대 식물에서 나오는 진통제이며, 주로 각성 효과를 일으킬 때 사용됩니다. 중독성이 높습니다."
 
@@ -36397,11 +37311,6 @@ msgstr[0] "처방 진정제"
 #: data/json/items/comestibles/med.data.lua
 msgid "A strong benzodiazepine drug used to treat muscle spasms, anxiety, seizures, and panic attacks."
 msgstr "강력한 벤조디아제펨계 약물. 근육 경련, 불안감, 발작, 공포 발작의 치료에 쓰입니다."
-
-#: data/json/items/comestibles/med.data.lua
-msgid "diazepam"
-msgid_plural "diazepam"
-msgstr[0] "다이아제팜"
 
 #: data/json/items/comestibles/med.data.lua
 msgid "cannabis shatter"
@@ -36675,9 +37584,17 @@ msgid_plural "poppy sleep"
 msgstr[0] "양귀비 수면제"
 
 #: data/json/items/comestibles/med.data.lua
+msgid "A potent sleep aid extracted from mutated poppy seeds.  Effective, but as an opiate it can be addictive."
+msgstr "수면을 돕는 성분이 든 양귀비 씨앗 추출물입니다. 효과적이지만 마약 성분이 있어 중독성이 있습니다."
+
+#: data/json/items/comestibles/med.data.lua
 msgid "poppy cough syrup"
 msgid_plural "poppy cough syrup"
 msgstr[0] "양귀비 기침약"
+
+#: data/json/items/comestibles/med.data.lua
+msgid "Cough syrup made from mutated poppy.  Will make you sleepy."
+msgstr "변이된 양귀비로 만든 기침약. 수면을 유도합니다."
 
 #: data/json/items/comestibles/med.data.lua
 msgid "hemostatic powder"
@@ -36958,6 +37875,10 @@ msgstr "혈액을 응고시켜 출혈을 막는 동시에 통증도 마취시키
 msgid "broad-spectrum antibiotics"
 msgid_plural "broad-spectrum antibiotics"
 msgstr[0] "광범위 항생제"
+
+#: data/json/items/comestibles/med.data.lua
+msgid "A broad-spectrum antibacterial medication designed to prevent or stop the spread of infection.  It contains nearly toxic levels of antibiotics, but can treat any bacterial infections you may encounter.  One dose lasts twelve hours."
+msgstr "감염의 확산을 멈추거나 예방하기 위해 사용하는 강력한 항균제입니다. 위험할 정도로 강력하지만, 가장 확실하게 감염을 치료할 수 있습니다. 약효는 12시간 지속됩니다."
 
 #: data/json/items/comestibles/med.data.lua
 msgid "nicotine pouch"
@@ -41295,10 +42216,6 @@ msgid "Seeds of the cannabis plant.  Filled with vitamins, they can be roasted o
 msgstr "대마의 씨앗입니다. 비타민이 들어있으며, 굽거나 생으로 먹을 수도 있습니다."
 
 #: data/json/items/comestibles/seed.data.lua
-msgid "cannabis"
-msgstr "대마초"
-
-#: data/json/items/comestibles/seed.data.lua
 msgid "fungal seeds"
 msgid_plural "fungal seeds"
 msgstr[0] "진균 씨앗"
@@ -41754,10 +42671,6 @@ msgstr[0] "조롱박 씨앗"
 #: data/json/items/comestibles/seed.data.lua
 msgid "Some bottle gourd seeds."
 msgstr "병박씨앗 몇 개."
-
-#: data/json/items/comestibles/seed.data.lua
-msgid "bottle gourd"
-msgstr "조롱박"
 
 #: data/json/items/comestibles/seed.data.lua
 msgid "eggplant seeds"
@@ -43489,6 +44402,122 @@ msgstr "큰 가죽 부대"
 msgid "A large watertight leather bag with a carrying strap, can hold 5 liters of water."
 msgstr "물이 새지 않는 끈 달린 큰 가죽 부대. 5L의 물을 담을 수 있습니다."
 
+#: data/json/items/containers/containers.data.lua
+msgid "condom"
+msgid_plural "condoms"
+msgstr[0] "콘돔"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A gentleman's balloon.  A single-use life preventer.  A thumbless latex mitten.  This could be used as a makeshift water container, but otherwise it's anyone's guess what it's for."
+msgstr "신사의 풍선. 일회용 구명조끼. 엄지 없는 라텍스 장갑. 이건 임시 물통으로 쓸 수도 있지만, 그 외에는 무슨 용도로 쓸지 아무도 모릅니다."
+
+#: data/json/items/containers/containers.data.lua
+msgid "This one is plain, no coloring or flavoring."
+msgstr "이건 그냥 평범하고, 색소나 향료가 첨가되지 않았어요."
+
+#: data/json/items/containers/containers.data.lua
+msgid "blue condom"
+msgid_plural "blue condoms"
+msgstr[0] "파란색 콘돔"
+
+#: data/json/items/containers/containers.data.lua
+msgid "red condom"
+msgid_plural "red condoms"
+msgstr[0] "빨간색 콘돔"
+
+#: data/json/items/containers/containers.data.lua
+msgid "green condom"
+msgid_plural "green condoms"
+msgstr[0] "초록색 콘돔"
+
+#: data/json/items/containers/containers.data.lua
+msgid "yellow condom"
+msgid_plural "yellow condoms"
+msgstr[0] "노란색 콘돔"
+
+#: data/json/items/containers/containers.data.lua
+msgid "pink condom"
+msgid_plural "pink condoms"
+msgstr[0] "분홍색 콘돔"
+
+#: data/json/items/containers/containers.data.lua
+msgid "ribbed condom"
+msgid_plural "ribbed condoms"
+msgstr[0] "돌기형 콘돔"
+
+#: data/json/items/containers/containers.data.lua
+msgid "This one is ribbed for pleasure!"
+msgstr "이건 즐거움을 위해 갈비뼈가 생겼어요!"
+
+#: data/json/items/containers/containers.data.lua
+msgid "cherry flavored condom"
+msgid_plural "cherry flavored condoms"
+msgstr[0] "체리 맛 콘돔"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with cherry flavored lube, in red packaging to match."
+msgstr "체리향 윤활제가 들어간 콘돔으로, 포장도 빨간색입니다."
+
+#: data/json/items/containers/containers.data.lua
+msgid "banana flavored condom"
+msgid_plural "banana flavored condoms"
+msgstr[0] "바나나 맛 콘돔"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with banana flavored lube, in yellow packaging to match."
+msgstr "바나나향 윤활제가 들어간 콘돔으로, 노란색 포장이 특징입니다."
+
+#: data/json/items/containers/containers.data.lua
+msgid "strawberry flavored condom"
+msgid_plural "strawberry flavored condoms"
+msgstr[0] "딸기 맛 콘돔"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with strawberry flavored lube, in red packaging to match."
+msgstr "딸기향 윤활제가 함유된 콘돔으로, 포장도 빨간색입니다."
+
+#: data/json/items/containers/containers.data.lua
+msgid "orange flavored condom"
+msgid_plural "orange flavored condoms"
+msgstr[0] "오렌지 맛 콘돔"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with orange flavored lube, in orange packaging to match."
+msgstr "오렌지 향 윤활제가 함유된 콘돔으로, 포장도 오렌지색입니다."
+
+#: data/json/items/containers/containers.data.lua
+msgid "A hard, watertight container made from a dried bottle gourd.  Can be used similar to a canteen or just for storing liquids."
+msgstr "말린 박과로 만든 단단하고 물이 새지 않는 용기입니다. 수통처럼 사용하거나 액체류를 보관하는 용도로 사용할 수 있습니다."
+
+#: data/json/items/containers/containers.data.lua
+msgid "small tin can"
+msgid_plural "small tin cans"
+msgstr[0] "소형 주석 캔"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A small tin can, like what tuna comes in."
+msgstr "참치를 담는데 사용되는 작은 주석 캔."
+
+#: data/json/items/containers/containers.data.lua
+msgid "medium tin can"
+msgid_plural "medium tin cans"
+msgstr[0] "중형 주석 캔"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A medium tin can, like what soup comes in."
+msgstr "수프를 담는데 사용되는 중간 크기의 주석 캔."
+
+#: data/json/items/corpses/corpses.data.lua
+#: data/mods/dda/generic_items/items/corpses/corpses.lua
+#: data/mods/dda/inherited_items/items/corpses/corpses.lua
+msgid "corpse"
+msgid_plural "corpses"
+msgstr[0] "시체"
+
+#: data/json/items/corpses/corpses.data.lua
+msgid "A dead body."
+msgstr "시체."
+
 #: data/json/items/corpses/corpses.data.lua
 msgid "carcass"
 msgid_plural "carcasses"
@@ -43499,6 +44528,11 @@ msgstr[0] "시체"
 msgid "skinned %s"
 msgid_plural "skinned %s"
 msgstr[0] "가죽이 벗겨진 %s "
+
+#: data/json/items/corpses/corpses.data.lua
+msgid "carcass quarter"
+msgid_plural "carcass quarters"
+msgstr[0] "4분한 시체"
 
 #: data/json/items/corpses/dead_exodii.data.lua
 #: data/mods/Xedra_Evolved/mod_interactions/defense_mode/monster_corpses.data.lua
@@ -43586,6 +44620,15 @@ msgstr "거대한 살덩이 튜브"
 msgid "An oversized tube of faintly green raw flesh of nondescript origin.  It is vaguely shaped like a yugg."
 msgstr "옅은 녹색을 띤 생고기가 담긴 커다란 튜브. 출처를 알 수 없다. 어렴풋이 유그(Yugg) 모양을 하고 있다."
 
+#: data/json/items/electronics.data.lua
+msgid "explosively pumped flux compression generator"
+msgid_plural "explosively pumped flux compression generators"
+msgstr[0] "폭발 자속 압축 발생기"
+
+#: data/json/items/electronics.data.lua
+msgid "A large device consisting mainly of a tube of copper wire surrounding a large copper tube filled with high explosives.  When detonated properly, the explosives allow the device to produce large amounts of electrical energy in a very short time."
+msgstr "고 폭발물로 채워진 큰 구리 튜브를 둘러싼 구리 와이어 튜브로 구성된 대형 장치.  올바르게 폭발 할 때, 폭발물은 장치가 매우 짧은 시간 안에 많은 양의 전기 에너지를 생산할 수있게한다."
+
 #: data/json/items/fake.data.lua
 msgid "WearMan Music"
 msgid_plural "WearMan Musics"
@@ -43613,10 +44656,14 @@ msgid "Cranial EMF Shielding"
 msgid_plural "Cranial EMF Shieldings"
 msgstr[0] "두개골내 EMF 차폐"
 
-#: data/json/items/fake.data.lua
+#: data/json/items/fake.data.lua data/mods/dda/logic/bionics.lua
 msgid "Dimensional Anchor"
 msgid_plural "Dimensional Anchors"
 msgstr[0] "차원 앵커"
+
+#: data/json/items/fake.data.lua
+msgid "Custom software installed on your Infolink CBM for connecting to Pat's radio frequency.  If you have an integrated AR system CBM, or a compatible AR headset, activating this will put you in constant contact with Pat.  It is currently inactive.  Activate it to turn it on."
+msgstr "팻의 무전기의 주파수로 연결하는, 인포링크 CBM에 설치된 특수제작 소프트웨어입니다.  내장형 증강현실 시스템이나 호환되는 증강현실 헤드셋이 있다면 활성화하여 팻과 계속 연락할 수 있습니다.  현재 꺼져 있으며, 활성화하여 켭니다."
 
 #: data/json/items/fluff.data.lua
 msgid "pom poms (pair)"
@@ -43877,6 +44924,28 @@ msgid "A pile of dry grass.  Can be used to craft a straw bed if there is nothin
 msgstr "마른 풀 더미. 마땅히 잘 곳이 없다면 제작해서 위에 누워서 잘 수도 있습니다."
 
 #: data/json/items/generic.data.lua
+msgid "nanofabricator template"
+msgid_plural "nanofabricator templates"
+msgstr[0] "나노파브리케이터 템플릿"
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system.  This small slate of transparent glass holds, inscribed as a miniature pattern, the instructions required to create an item through a nanofabricator."
+msgstr "최첨단이란 말이 무색할 정도로 매우 정교한 데이터 저장 장치입니다. 작고 투명한 유리판에 작은 무늬가 새겨져 있습니다. 나노파브리케이터를 통해 물품을 만드는 데 필요한 정보를 담고 있습니다."
+
+#: data/json/items/generic.data.lua
+msgid "nanofabricator exoskeleton template"
+msgid_plural "nanofabricator exoskeleton templates"
+msgstr[0] "나노파브리케이터 외골격 템플릿"
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system.  This small slate of transparent glass holds, inscribed as a miniature pattern, the instructions required to create an item through a nanofabricator.  A small text at the bottom indicates that this one is specifically used to create combat exoskeletons."
+msgstr "최첨단 광학 저장 시스템입니다. 이 작은 투명 유리판에는 나노파브리케이터를 통해 물품을 제작하는 데 필요한 지침이 소형 패턴으로 새겨져 있습니다. 하단에는 이 장치가 전투용 외골격 제작에 특별히 사용되었음을 나타내는 작은 글씨가 적혀 있습니다."
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system, containing the instruction set to replicate itself."
+msgstr "자체 복제로 설정된 명령어가 포함 된 최첨단 광학 저장 시스템."
+
+#: data/json/items/generic.data.lua
 msgid "The smoke billowing from this cigar has a sweet, musty odor."
 msgstr "이 시가에서 피어오르는 연기에서 달콤하고 메케한 냄새가 납니다."
 
@@ -43916,6 +44985,10 @@ msgstr "대마담배를 끕니다."
 msgid "autoclave pouch"
 msgid_plural "autoclave pouches"
 msgstr[0] "오토클레이브 파우치"
+
+#: data/json/items/generic.data.lua
+msgid "A medical device that bears the approval of the FDA (Food and Drug Administration).  If used properly, this pouch can keep things sterile indefinitely."
+msgstr "FDA(미국 식품의약국)의 승인을 받은 의료기기입니다. 이 파우치를 올바르게 사용하면 물건을 무기한 멸균 상태로 유지할 수 있습니다."
 
 #: data/json/items/generic.data.lua
 #: data/mods/aftershock_exoplanet/items/currency.data.lua
@@ -44127,6 +45200,7 @@ msgid "A ceramic dinner plate, unremarkable in every way."
 msgstr "모든 면에서 평범한 도자기 접시."
 
 #: data/json/items/generic/dining_kitchen.data.lua
+#: data/mods/MMA/bludgeons.data.lua
 msgid "ladle"
 msgid_plural "ladles"
 msgstr[0] "국자"
@@ -47075,6 +48149,20 @@ msgstr "9mm 은닉형 휴대 권총."
 msgid "The SIG P365 is a modern compact 9mm pistol made by SIG.  Even though SIG promises to offer a lifetime warranty, you suspect that isn't true anymore."
 msgstr "SIG P365는 SIG에서 만든 최신형 소형 9mm 권총입니다. SIG는 평생 보증을 약속하지만, 이제는 그렇지 않은 것 같습니다."
 
+#: data/json/items/gun/9mm.data.lua
+msgid "MP5 operational briefcase"
+msgid_plural "MP5 operational briefcases"
+msgstr[0] "MP5 작전용 서류 가방"
+
+#: data/json/items/gun/9mm.data.lua
+msgid "A hard-sided briefcase with a trigger in the handle and a concealed hole in the side.  To fire the internally mounted MP5K-PDW, one braces the briefcase at the waist, ensures the hole is pointed at the enemy, and squeezes the trigger.  Precision and handling are severely hampered by the shape of the briefcase, but if you need to 'hand over the goods' or look low profile while bodyguarding, this is your gun.  When the briefcase is open, the MP5 may be reloaded or dismounted."
+msgstr "손잡이에 방아쇠가 있고 측면에 숨겨진 구멍이 있는 하드 케이스 서류 가방입니다. 내부에 장착된 MP5K-PDW를 발사하려면 서류 가방을 허리에 고정하고 구멍이 적을 향하도록 한 후 방아쇠를 당겨야 합니다. 서류 가방의 모양 때문에 정밀성과 조작성이 크게 떨어지지만, '물품을 넘겨주거나' 경호원으로서 눈에 띄지 않게 행동해야 할 때 이 총이 적합합니다. 서류 가방이 열려 있는 동안 MP5를 재장전하거나 내릴 수 있습니다."
+
+#: data/json/items/gun/9mm.data.lua
+msgid "H&K operational briefcase"
+msgid_plural "H&K operational briefcases"
+msgstr[0] "H&K 작전용 서류가방"
+
 #: data/json/items/gun/9x18.data.lua
 msgid "Makarov pistol"
 msgstr "마카로프 권총"
@@ -47295,9 +48383,25 @@ msgid_plural "Caotel Sr2.2 (Projectile)"
 msgstr[0] "카오텔 Sr2.2 (발사체)"
 
 #: data/json/items/gun/exodii.data.lua
+msgid "Nothing but ruins and ash-choked skies remained in the world where this exotic weapon was manufactured, and the Exodii, ever pragmatic, choose not to explore beyond what was necessary to perform a second, emergency escape.  A single discharge from the Caotel easily melts through conventional armor and flash-incinerates anything behind it, but its state of disrepair limits the number of shots it can fire in quick succession."
+msgstr "이 이국적인 무기가 제조된 세계에는 폐허와 재로 뒤덮인 하늘만이 남았고, 언제나 실용주의적인 엑소다이는 두 번째 비상 탈출에 필요한 것 이상의 탐험은 하지 않기로 했습니다. 카오텔의 단 한 번의 발사만으로도 일반 장갑을 쉽게 녹여 그 뒤에 있는 모든 것을 섬광처럼 태워버리지만, 그 황폐한 상태 때문에 연속으로 발사할 수 있는 탄환의 수는 제한적입니다."
+
+#: data/json/items/gun/exodii.data.lua
+msgid "A cacophony of symbols flash across the weapon's display, but it seems to stabilize nonetheless."
+msgstr "무기의 디스플레이에 수많은 기호가 번쩍거리지만, 그럼에도 불구하고 안정되는 듯합니다."
+
+#: data/json/items/gun/exodii.data.lua
+msgid "Switch Firing Mode"
+msgstr "사격방식 변경"
+
+#: data/json/items/gun/exodii.data.lua
 msgid "Caotel Sr2.2 (FAN)"
 msgid_plural "Caotel Sr2.2 (FAN)"
 msgstr[0] "카오텔 Sr2.2 (FAN)"
+
+#: data/json/items/gun/exodii.data.lua
+msgid "Nothing but ruins and ash-choked skies remained in the world where this exotic weapon was manufactured, and the Exodii, ever pragmatic, choose not to explore beyond what was necessary to perform a second, emergency escape.  Even a second of exposure to the Caotel's plasma fan is enough to flash-incinerate anything, but its state of disrepair limits the amount of time its destructive power can be sustained."
+msgstr "이 이국적인 무기가 제조된 세계에는 폐허와 재로 뒤덮인 하늘만이 남았고, 언제나 실용주의적인 엑소다이는 두 번째 비상 탈출에 필요한 것 이상의 탐험은 하지 않기로 했습니다. 카오텔의 플라즈마 팬에 단 1초만 노출되어도 무엇이든 순식간에 불태워 버릴 수 있지만, 그 황폐한 상태는 파괴력을 지속할 수 있는 시간을 제한합니다."
 
 #: data/json/items/gun/exodii.data.lua
 msgid "exodii naval rifle"
@@ -47320,6 +48424,23 @@ msgstr "DARPA 화염방사기"
 #: data/json/items/gun/flammable.data.lua
 msgid "A modernized flamethrower, using alloy components and composite pressure tanks.  Despite having been replaced by the M202 FLASH, due to the questionable effectiveness of the flamethrower in modern combat, it appears that someone, somewhere, needed a flamethrower for the modern age, as the date code on many of the components is within the past five years.  While this resembles the Vietnam War era M9-7, the wand ignition system has been improved with a piezoelectric one, in addition to the material improvements of the system overall."
 msgstr "합금 부품과 복합 압력 탱크를 사용하는 현대식 화염방사기입니다. 현대전에서 화염방사기의 효율성이 의심스러워 M202 FLASH로 대체되었지만, 많은 부품의 제조 연도가 5년 이내인 것으로 보아 누군가 현대에 맞는 화염방사기를 필요로 했던 것으로 보입니다. 베트남 전쟁 시대의 M9-7과 유사하지만, 점화봉 점화 시스템은 압전식 점화 시스템으로 개선되었고, 시스템 전체의 재질도 개선되었습니다."
+
+#: data/json/items/gun/flammable.data.lua
+msgid "M9-7 flamethrower"
+msgid_plural "M9-7 flamethrowers"
+msgstr[0] "M9-7 화염방사기"
+
+#: data/json/items/gun/flammable.data.lua
+msgid "A large flamethrower with substantial gas reserves.  The steel frame, with canvas accoutrements and aluminum cylinders, are all colored olive drab, like so many other pieces of equipment from the Vietnam War era."
+msgstr "상당한 양의 가스를 저장할 수 있는 대형 화염방사기입니다. 캔버스 장신구와 알루미늄 실린더가 장착된 강철 프레임은 베트남 전쟁 당시의 다른 많은 장비들처럼 모두 올리브색 드랍색입니다."
+
+#: data/json/items/gun/flammable.data.lua
+msgid "Jet"
+msgstr "분사"
+
+#: data/json/items/gun/flammable.data.lua
+msgid "Gout"
+msgstr "연사"
 
 #: data/json/items/gun/flintlock.data.lua
 msgid "flintlock carbine"
@@ -52830,6 +53951,7 @@ msgid "A small-sized, replaceable filter cartridge for an air filtration mask."
 msgstr "공기 여과 마스크에 사용되는 소형 교체형 필터 카트리지입니다."
 
 #: data/json/items/magazine/filter.data.lua
+#: data/mods/Migrated_Core/core_json_flags.lua
 #: data/mods/dda/flags/world_and_ui.lua
 msgid "CBRN filter canister"
 msgstr "CBRN 필터 캐니스터"
@@ -53084,6 +54206,15 @@ msgstr "MKA 1919 20발 탄창"
 msgid "Despite being intended to use with the Akdal MKA 1919, this type of magazine was adopted by multiple Turkish firearm manufacturers, and can be used with almost any Turkish-manufactured mag-fed shotgun.  This one is a drum, and can hold 20 shots."
 msgstr "이 유형의 탄창은 원래 Akdal MKA 1919와 함께 사용하도록 설계되었지만, 여러 터키 총기 제조업체에서 채택했으며, 거의 모든 터키산 탄창 급탄식 산탄총에 사용할 수 있습니다. 이 탄창은 드럼식이며 20발을 장전할 수 있습니다."
 
+#: data/json/items/magazine/shot.data.lua
+msgid "20-round shotshell belt"
+msgid_plural "20-round shotshell belts"
+msgstr[0] "산탄총 20발 탄약 벨트"
+
+#: data/json/items/magazine/shot.data.lua
+msgid "A non-disintegrating cloth ammo belt which can hold up to 20 shotgun shells.  Notably less reliable than metal ammo belts."
+msgstr "비분해성 직물 탄약 벨트로, 산탄을 20발까지 채울 수 있습니다. 금속 탄약 벨트에 비해 신뢰성이 눈에 띄게 낮습니다."
+
 #: data/json/items/magazine/weldgas.data.lua
 msgid "tiny welding tank"
 msgstr "초소형 용접 탱크"
@@ -53118,7 +54249,7 @@ msgstr[0] "나무 몽둥이"
 msgid "A plank of wood that's been snapped in half, with a crude handle whittled into one end.  It looks like a poorly-made cricket bat."
 msgstr "반으로 부러진 나무판자입니다.  한쪽 끝에는 투박한 손잡이가 깎여 있습니다.  엉성하게 만든 크리켓 배트처럼 보인다."
 
-#: data/json/items/melee/bludgeons.data.lua
+#: data/json/items/melee/bludgeons.data.lua data/mods/MMA/bludgeons.data.lua
 #: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
 msgid "cudgel"
 msgid_plural "cudgels"
@@ -53354,6 +54485,25 @@ msgid "This versatile implement is a custom-forged version of a traditional weap
 msgstr "네팔의 전통적인 무기인 쿠크리를 직접 단조한 것으로, 안쪽으로 휜 날이 특징입니다. 중강으로 만들어졌고, 사냥용품점에서 구할 수 있는 것과 품질이 비등할 듯 합니다."
 
 #: data/json/items/melee/swords_and_blades.data.lua
+msgid "tempered steel combat machete"
+msgid_plural "tempered steel combat machetes"
+msgstr[0] "연마한 전투용 마체테"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "This common gardening tool has been tempered to dramatically improve its performance as a weapon."
+msgstr "이 흔한 원예 도구는 무기로서의 성능을 극대화하기 위해 강화되었습니다."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "hazardous environment blade"
+msgid_plural "hazardous environment blades"
+msgstr[0] "유해 환경 블레이드"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "This black tempered steel bushcraft machete has been designed for use in exotic environments.  \"HE Blade\" is engraved in the steel."
+msgstr "이 검은색 강화 강철 부시크래프트 마체테는 유해 환경에서 사용하도록 설계되었습니다. 강철에 \"HE Blade\"가 새겨져 있습니다."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+#: data/mods/MMA/exemplar_weapons.data.lua
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "shamshir"
 msgid_plural "shamshirs"
@@ -53394,6 +54544,22 @@ msgstr ""
 "중강으로 만들어졌고, 칼자루는 철사를 감은 가죽으로 만들어졌습니다. 휘두루기엔 편하지만 무기의 균형이 완벽하지 않고, 칼날도 날카롭진 않습니다."
 
 #: data/json/items/melee/swords_and_blades.data.lua
+msgid "tempered steel shamshir"
+msgid_plural "tempered steel shamshirs"
+msgstr[0] "강화강 샴쉬르"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A curved sword associated with various Middle Eastern and Central Asian countries.  Designed for slashing, and quite deadly against unarmored targets.\n"
+"\n"
+"Made of tempered steel, this is a masterpiece.  The grip, the balance, the blade, all perfect.  This is the peak of the swordsmith's craft."
+msgstr ""
+"여러 중동 국가와 중앙아시아에서 사용된 곡선형 검입니다. 베기에 치중되도록 설계되었으며, 갑옷을 입지 않은 상대에겐 꽤 치명적입니다.\n"
+"\n"
+"강화강으로 만들어 흠잡을 데가 없습니다. 그립감, 균형, 칼날 모두 완벽합니다. 장인의 손길의 결정체라 할 수 있겠군요."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+#: data/mods/MMA/swords_and_blades.data.lua
 #: data/mods/Magiclysm/inherited_items/items/melee.lua
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "longsword"
@@ -53403,6 +54569,21 @@ msgstr[0] "롱소드"
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "A classic medieval sword, in between the lighter arming sword and later two-handed swords in size.  It's well-balanced and surprisingly easy to use due to its two-handed grip, but requires a larger baldric or scabbard compared to smaller swords."
 msgstr "아밍소드와 양손검의 중간 쯤 되는 중세시대의 대표적인 검입니다. 균형이 잘 잡혀있고, 양손으로 잡을 수 있도록 고안되어 놀랍도록 사용하기 쉽지만, 크기 때문에 큰 수대나 검집이 필요합니다."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "hardened steel estoc"
+msgid_plural "hardened steel estocs"
+msgstr[0] "표면경화강 에스톡"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A thin thrusting sword, a sort of predecessor to the rapier.  It requires a larger baldric or scabbard, compared to smaller swords.\n"
+"\n"
+"Made of hardened steel and with a molded grip that fits your hand perfectly, this weapon looks as good as any you might find in a museum.  The balance is perfect and the edge is as sharp as a razor."
+msgstr ""
+"레이피어의 조상격인 얇은 칼날의 검입니다. 크기 때문에 큰 수대나 검집이 필요합니다.\n"
+"\n"
+"표면경화강으로 만들어져 칼날이 정말로 날카롭습니다. 칼자루는 손에 착 감기고, 균형도 완벽합니다."
 
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "medium steel longsword"
@@ -53445,6 +54626,21 @@ msgid "A bronze sword of ancient Greek origin, wielded as a sidearm to the dory 
 msgstr "고대 그리스에서 기원한 황동 검으로, 그리스식 창인 도리를 사용할 때 보조무장으로 착용하곤 했습니다."
 
 #: data/json/items/melee/swords_and_blades.data.lua
+msgid "hardened steel arming sword"
+msgid_plural "hardened steel arming swords"
+msgstr[0] "표면경화강 아밍소드"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A classic medieval sword, just the right size to use one-handed.\n"
+"\n"
+"Made of hardened steel and with a molded grip that fits your hand perfectly, this weapon looks as good as any you might find in a museum.  The balance is perfect and the edge is as sharp as a razor."
+msgstr ""
+"한 손으로 쓰기 딱 좋은 중세시대의 대표적인 검입니다.\n"
+"\n"
+"표면경화강으로 만들어져 칼날이 정말로 날카롭습니다. 칼자루는 손에 착 감기고, 균형도 완벽합니다."
+
+#: data/json/items/melee/swords_and_blades.data.lua
 msgid "sword bayonet"
 msgid_plural "sword bayonets"
 msgstr[0] "베기용 총검"
@@ -53480,6 +54676,7 @@ msgstr ""
 "중강으로 만들어졌고, 칼자루는 철사를 감은 가죽으로 만들어졌습니다. 휘두루기엔 편하지만 무기의 균형이 완벽하지 않고, 칼날도 날카롭진 않습니다."
 
 #: data/json/items/melee/swords_and_blades.data.lua
+#: data/mods/MMA/exemplar_weapons.data.lua
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "zweihänder"
 msgid_plural "zweihänders"
@@ -53512,6 +54709,21 @@ msgstr[0] "속이 빈 지팡이"
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "A cane designed to conceal a blade.  This was a popular fashion accessory for the wealthy during the 18th and 19th centuries."
 msgstr "칼날을 숨길 수 있게 고안된 지팡이입니다. 18세기와 19세기의 부유층에게 인기가 많았던 악세서리였습니다."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "tempered steel zweihänder"
+msgid_plural "tempered steel zweihänders"
+msgstr[0] "강화강 쯔바이핸더"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A huge two-handed sword from Germany.  It packs a real wallop.\n"
+"\n"
+"Made of tempered steel, this is a masterpiece.  The grip, the balance, the blade, all perfect.  This is the peak of the swordsmith's craft."
+msgstr ""
+"독일에서 전래된 거대한 양손검입니다. 엄청난 강타력을 선사합니다.\n"
+"\n"
+"강화강으로 만들어 흠잡을 데가 없습니다. 그립감, 균형, 칼날 모두 완벽합니다. 장인의 손길의 결정체라 할 수 있겠군요."
 
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "medium steel broadsword"
@@ -53583,6 +54795,16 @@ msgstr "숙련된 대장장이가 유성처럼 반짝이는 바닷빛 돌에서 
 msgid "tempered steel katana"
 msgid_plural "tempered steel katana"
 msgstr[0] "강화강 카타나"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A rare sword from Japan.  Deadly against unarmored targets, and still very effective against armor.\n"
+"\n"
+"Made of tempered steel, this is a masterpiece.  The grip, the balance, the blade, all perfect.  This is the peak of the swordsmith's craft."
+msgstr ""
+"일본에서 전래된 희귀한 도검입니다. 방어구가 없는 적 상대로 매우 치명적이며, 방어구가 있더라도 충분히 위협적인 무기입니다.\n"
+"\n"
+"강화강으로 만들어 흠잡을 데가 없습니다. 그립감, 균형, 칼날 모두 완벽합니다. 장인의 손길의 결정체라 할 수 있겠군요."
 
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "Enfield No. 4 bayonet"
@@ -53690,9 +54912,17 @@ msgid_plural "portable portal"
 msgstr[0] "작은 포털"
 
 #: data/json/items/nether.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Looking at it you have a strange desire to call it a shelter."
+msgstr "이건 말로 설명하기가 어려워요. 단단한 느낌이 들지만 표면은 움푹 꺼져 있어요. 이걸 보면 이상하게도 '거처'라고 부르고 싶은 마음이 들죠."
+
+#: data/json/items/nether.data.lua
 msgid "unstable rift"
 msgid_plural "unstable rift"
 msgstr[0] "불안정한 균열"
+
+#: data/json/items/nether.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Looking at it you have a strange desire to call it a door."
+msgstr "이건 말로 설명하기가 쉽지 않네요. 단단한 느낌이 들지만 표면은 움푹 꺼져 있습니다. 이걸 보면 문이라고 부르고 싶은 이상한 욕망이 생깁니다."
 
 #: data/json/items/ranged/archery.data.lua
 msgid "crude wooden arrow"
@@ -53811,14 +55041,94 @@ msgid "An extremely large, powerful compound bow, made with enormous limbs and a
 msgstr "엄청나게 크고 강력한 컴파운드 활. 엄청난 팔다리와 두꺼운 줄로 만들어져 엄청난 에너지를 소모합니다. 활을 당기려면 엄청난 힘이 필요합니다."
 
 #: data/json/items/ranged/archery.data.lua
+msgid "Olympic style target bow"
+msgid_plural "Olympic style target bows"
+msgstr[0] "올림픽식 양궁"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A highly refined, modern bow, but not all that useful, as the draw weight is very low."
+msgstr "매우 세련되고 현대적인 활이지만, 인장력이 매우 낮아 그다지 유용하지는 않습니다."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "flammable arrow"
+msgid_plural "flammable arrows"
+msgstr[0] "불화살"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "This arrow has a rag soaked in a flammable liquid wrapped around the shaft near the head.  You need to light it before shooting."
+msgstr "이 화살은 촉 가까이의 화살대에 가연성 액체를 적신 천을 감아두었습니다. 사용하기 전에 불을 붙여야합니다."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You light the arrow."
+msgstr "화살에 불을 붙입니다."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Light arrow"
+msgstr "화살에 불 붙이기"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "flaming arrow"
+msgid_plural "flaming arrows"
+msgstr[0] "불 화살"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "This arrow has a flaming rag wrapped around the shaft near the head.  You should shoot it soon before it burns through the rag and fuel."
+msgstr "이 화살은 머리 근처 자루에 불타는 헝겊 조각이 감겨 있습니다. 헝겊 조각과 연료가 다 타버리기 전에 빨리 쏘세요."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Extinguish arrow"
+msgstr "화살 끄기"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A weak bow crudely crafted from a single uncured wood stave.  Weak and wildly inaccurate, but easy to make."
+msgstr "경화되지 않은 나무 막대 하나로 대충 만든 허약한 활. 약하고 정확도가 매우 낮지만, 만들기는 쉽습니다."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Emphasizing portability and agility over power, this all-wood bow is suitable for small game and harassing enemies."
+msgstr "힘보다는 휴대성과 민첩성을 중시한 이 나무 활은 작은 사냥감과 적을 괴롭히는 데 적합합니다."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "compound hunting bow"
+msgid_plural "compound hunting bows"
+msgstr[0] "사냥용 컴파운드 보우"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A high-powered bow with shaped cams and extra cables for high-velocity shots that can be used effectively by fairly strong archers.  Currently set to a medium weight."
+msgstr "빠른 속도의 활을 위한 형상 캠과 추가 케이블이 장착된 고출력 활로, 상당히 강한 궁수들이 효과적으로 사용할 수 있습니다. 현재 중량은 중간 정도로 설정되어 있습니다."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You tighten the limbs, increasing the strength of the bow."
+msgstr "활의 날개를 조여 장력을 증가시킵니다."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Tighten Limbs"
+msgstr "팔다리를 조여라"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "compound hunting bow (high)"
 msgid_plural "compound hunting bows (high)"
 msgstr[0] "사냥용 컴파운드 보우 (고탄성)"
 
 #: data/json/items/ranged/archery.data.lua
+msgid "A high-powered bow with shaped cams and extra cables for high-velocity shots that can be used effectively by very strong archers.  Currently set to a high weight, and ready to cause some real damage - if you can draw it."
+msgstr "초강력 궁수들이 효과적으로 사용할 수 있는, 빠른 속도의 사격을 위한 형상 캠과 추가 케이블이 장착된 고출력 활입니다. 현재 고중량으로 설정되어 있으며, 당길 수만 있다면 강력한 피해를 입힐 준비가 되어 있습니다."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You loosen the limbs, decreasing the strength of the bow."
+msgstr "활의 날개를 풀어 장력을 감소시킵니다."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Loosen Limbs"
+msgstr "팔다리를 풀어주세요"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "compound hunting bow (low)"
 msgid_plural "compound hunting bows (low)"
 msgstr[0] "사냥용 컴파운드 보우 (저탄성)"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A high-powered bow with shaped cams and extra cables for high-velocity shots that can be used effectively by average archers.  Currently set to a low weight, making it much easier to draw."
+msgstr "일반 궁수들이 효과적으로 사용할 수 있는 고속 활시위를 위한 형상 캠과 추가 케이블이 장착된 고출력 활입니다. 현재 무게가 가벼워서 활을 당기기가 훨씬 쉽습니다."
 
 #: data/json/items/ranged/archery.data.lua
 #: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
@@ -53827,15 +55137,79 @@ msgid_plural "composite bows (heavy)"
 msgstr[0] "컴포지트 보우 (고탄성)"
 
 #: data/json/items/ranged/archery.data.lua
+msgid "A traditionally-constructed bow made from wood, bone, and sinew.  It has a rather high draw weight."
+msgstr "나무, 뼈, 힘줄로 만든 전통적인 활입니다. 당김력이 다소 높습니다."
+
+#: data/json/items/ranged/archery.data.lua
 #: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
 msgid "composite bow (light)"
 msgid_plural "composite bows (light)"
 msgstr[0] "컴포지트 보우 (저탄성)"
 
 #: data/json/items/ranged/archery.data.lua
+msgid "A traditionally-constructed bow made from wood, horn and sinew.  It has a moderate draw weight."
+msgstr "나무, 뿔, 힘줄로 만든 전통적인 활입니다. 적당한 장력을 가집니다."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "modern recurve bow"
+msgid_plural "modern recurve bows"
+msgstr[0] "현대식 리커브 보우"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A modern fiberglass bow that can be used effectively by those of somewhat above-average strength."
+msgstr "평균 이상의 근력을 가진 사람들이 효과적으로 사용할 수 있는 현대식 유리섬유 활입니다."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "takedown recurve bow"
+msgid_plural "takedown recurve bows"
+msgstr[0] "테이크다운 리커브 보우"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A modern fiberglass bow that can be taken down for storage.  For use by those of somewhat above-average strength.  Use it to disassemble it for storage."
+msgstr "분해하여 보관할 수 있는 현대적인 유리 섬유 활입니다. 평균 이상의 근력을 가진 분들이 사용하세요. 분해하여 보관할 때 사용하세요."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You disassemble your bow."
+msgstr "활을 분해하세요."
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/dda/inherited_items/items/tool/fishing.lua
+msgid "Disassemble"
+msgstr "분해"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "takedown recurve bow (folded)"
 msgid_plural "takedown recurve bows (folded)"
 msgstr[0] "테이크다운 리커브 보우 (접음)"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A modern fiberglass bow that has been taken down for storage.  For use by those of somewhat above-average strength.  Use it to assemble it into shape."
+msgstr "보관을 위해 분해된 현대식 유리섬유 활입니다. 평균 이상의 근력을 가진 분들이 사용하실 수 있습니다. 이 활을 사용하여 모양을 조립하세요."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You assemble your bow."
+msgstr "활을 조립합니다."
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/dda/inherited_items/items/tool/fishing.lua
+msgid "Assemble"
+msgstr "모으다"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "disassembled"
+msgstr "분해됨"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A six-foot wooden hunting bow in the English style.  It can be used effectively by those of above-average strength."
+msgstr "영국식 6피트 길이의 나무 사냥용 활입니다. 평균 이상의 근력을 가진 사람들이 효과적으로 사용할 수 있습니다."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "An extremely large, stiff longbow, made with enormous limbs and a thick string to take an immense amount of energy.  Takes incredible strength to draw."
+msgstr "엄청나게 크고 단단한 장궁으로, 엄청난 팔다리와 굵은 줄로 만들어져 엄청난 에너지를 소모합니다. 활을 당기려면 엄청난 힘이 필요합니다."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A tall bow made from very finely grained black wood.  Its large asymmetrical limbs are improperly shaped to fire arrows of regular length, and they require incredible strength to pull back."
+msgstr "매우 고운 결의 검은 나무로 만든 긴 활입니다. 크고 비대칭적인 팔은 보통 길이의 화살을 쏘기에는 적합하지 않으며, 당기려면 엄청난 힘이 필요합니다."
 
 #: data/json/items/ranged/atlatl.data.lua
 msgid "steel tipped atlatl spear"
@@ -54424,6 +55798,15 @@ msgid "The skull of a beaver."
 msgstr "비버의 두개골."
 
 #: data/json/items/resources/bone.data.lua
+msgid "tainted human skull"
+msgid_plural "tainted human skulls"
+msgstr[0] "오염된 인간 두개골"
+
+#: data/json/items/resources/bone.data.lua
+msgid "The stained skull of what was once a human being.  It is rotted and noticeably warped from its lively form.  Carrying this around probably isn't going to win you any friends."
+msgstr "한때 인간이었던 것의 얼룩덜룩한 두개골. 썩어서 눈에 띄게 휘어져 있다. 이걸 가지고 다닌다고 해서 친구 하나 얻을 수 있는 건 아니겠지."
+
+#: data/json/items/resources/bone.data.lua
 msgid "pig skull"
 msgid_plural "pig skulls"
 msgstr[0] "돼지 두개골"
@@ -54449,6 +55832,15 @@ msgstr[0] "염소 두개골"
 #: data/json/items/resources/bone.data.lua
 msgid "The skull of a goat with the horns still attached."
 msgstr "뿔이 그대로 붙어 있는 염소의 두개골."
+
+#: data/json/items/resources/bone.data.lua
+msgid "dambreaker skull"
+msgid_plural "dambreaker skulls"
+msgstr[0] "댐브레이커 두개골"
+
+#: data/json/items/resources/bone.data.lua
+msgid "A skull of an abnormally large mutant beaver."
+msgstr "비정상적으로 큰 돌연변이 비버의 두개골."
 
 #: data/json/items/resources/bone.data.lua
 msgid "cow skull"
@@ -54809,6 +56201,25 @@ msgstr[0] "두꺼운 실타래"
 msgid "Some tough canvas-weight thread, sturdier than ordinary thread.  You could meticulously weave this into a sheet of canvas cloth.  It would also be useful for stitching such sheets together, though it's fine to use for normal tailoring projects too."
 msgstr "일반 실보다 더 튼튼한 캔버스 무게의 실입니다. 캔버스 천에 꼼꼼하게 엮어 넣을 수도 있습니다. 캔버스 천을 꿰매는 데도 유용하지만, 일반적인 재단 작업에도 사용해도 괜찮습니다."
 
+#: data/json/items/software.data.lua
+msgid "recipe catalog"
+msgid_plural "recipe catalogs"
+msgstr[0] "레시피 카탈로그"
+
+#: data/json/items/software.data.lua
+msgid "This is a filtered collection of PDFs, images, and texts that contains instructions for making useful items.  Any electronic recipe catalogs will be added to this one."
+msgstr "이것은 유용한 항목을 만들기위한 지침이 포함 된 PDF, 이미지 및 텍스트의 필터링 된 모음입니다.  모든 전자 레시피 카탈로그가 여기에 추가됩니다."
+
+#: data/json/items/software.data.lua
+msgid "scientific recipe catalog"
+msgid_plural "scientific recipe catalogs"
+msgstr[0] "과학 레시피 카탈로그"
+
+#: data/json/items/software.data.lua
+msgid "medical recipe catalog"
+msgid_plural "medical recipe catalogs"
+msgstr[0] "의료 레시피 카탈로그"
+
 #: data/json/items/tool/cooking.data.lua
 msgid "electric carver (off)"
 msgid_plural "electric carvers (off)"
@@ -54844,6 +56255,14 @@ msgstr "고온 고압에서 음식을 조리하도록 설계된 밀폐형 냄비
 msgid "multi-cooker - cooking"
 msgid_plural "multi-cookers - cooking"
 msgstr[0] "멀티쿠커 (조리중)"
+
+#: data/json/items/tool/cooking.data.lua
+msgid "A professional-grade multi-cooker, with a battery slot for camping trips or tailgating.  There is a dish cooking inside it."
+msgstr "전문가용 멀티쿠커. 캠핑 여행이나 야외 파티에 쓸 수 있도록 배터리 장착부가 달려있습니다. 지금은 음식이 담겨있습니다."
+
+#: data/json/items/tool/deployable.data.lua
+msgid "A small, improvised wood stove, made from a metal can or similar container of the right size.  It's too small to fit anything much larger than splintered wood.  Activate it to deploy."
+msgstr "적당한 크기의 금속 캔이나 비슷한 용기로 만든 작고 즉석 나무 난로입니다. 너무 작아서 나무 조각보다 훨씬 큰 것은 넣을 수 없습니다. 작동시키면 작동합니다."
 
 #: data/json/items/tool/electronics.data.lua
 msgid "camera"
@@ -55031,6 +56450,27 @@ msgid "smartphone (locked)"
 msgid_plural "smartphones (locked)"
 msgstr[0] "스마트폰 (잠김)"
 
+#: data/json/items/tool/electronics.data.lua
+msgid "A popular, fancy smartphone.  Sadly for you, its previous user used its security features, rendering you unable to use most of its qualities.  You are still able to check the time and use a flashlight.  Runs on a small, rechargeable power cell compatible with a Unified Power Supply."
+msgstr "인기 있는 고급 스마트폰입니다. 안타깝게도 이전 사용자가 보안 기능을 사용하여 대부분의 기능을 사용할 수 없게 되었습니다. 하지만 여전히 시간을 확인하고 손전등을 사용할 수 있습니다. UPS(Unified Power Supply)와 호환되는 소형 충전식 배터리로 작동합니다."
+
+#: data/json/items/tool/electronics.data.lua
+msgid "laptop"
+msgid_plural "laptops"
+msgstr[0] "노트북"
+
+#: data/json/items/tool/electronics.data.lua
+msgid "e-ink tablet"
+msgid_plural "e-ink tablets"
+msgstr[0] "전자 잉크 태블릿"
+
+#: data/json/items/tool/electronics.data.lua
+#: data/mods/dda/generic_items/items/tool/electronics.lua
+#: data/mods/dda/inherited_items/items/tool/electronics.lua
+msgid "memory card"
+msgid_plural "memory cards"
+msgstr[0] "메모리 카드"
+
 #: data/json/items/tool/explosives.data.lua
 msgid "C-4 explosive"
 msgid_plural "C-4 explosives"
@@ -55049,12 +56489,47 @@ msgid "The fuse on this dynamite is lit and hissing.  It'll explode any moment n
 msgstr "이 다이너마이트의 도화선이 치직거리며 타고 있습니다. 금방이라도 폭발할 것 같습니다."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "dynamite"
+msgid_plural "dynamites"
+msgstr[0] "다이너마이트"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "Several sticks of explosives, bundled together with a fuse attached.  Use this item to light the fuse.  You will, of course, need a lighter or matches in your inventory to do this.  Shortly after lighting the fuse, this item will explode, so get away!"
+msgstr "여러 개의 폭약이 도화선과 함께 묶여 있습니다. 이 물품을 사용하여 도화선에 불을 붙입니다. 물론, 이를 위해서는 라이터나 성냥이 필요합니다. 도화선에 불을 붙이면 곧 폭발하므로, 빨리 도망치세요!"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the dynamite."
+msgstr "다이너마이트에 불을 붙입니다!"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "The fuse on this dynamite bomb is lit and hissing.  It'll explode any moment now."
 msgstr "이 다이너마이트의 도화선이 치직거리며 타고 있습니다. 금방이라도 폭발할 것 같습니다."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "dynamite bomb"
+msgid_plural "dynamite bombs"
+msgstr[0] "다이너마이트 묶음"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "Several sticks of explosives stuffed inside a metal container and surrounded with shrapnel.  The fuse is sticking out through a small hole.  Use this item to light the fuse.  You will, of course, need a lighter or matches in your inventory to do this.  Shortly after lighting the fuse, this item will explode, so get away!"
+msgstr "금속 용기 안에 여러 개의 폭발물이 들어 있고, 그 주변을 파편으로 둘러싼 형태입니다. 도화선이 작은 구멍으로 튀어나와 있습니다. 이 물품을 사용하여 도화선에 불을 붙이세요. 물론 라이터나 성냥이 필요합니다. 도화선에 불을 붙이면 곧 폭발하므로, 빨리 피하세요!"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "This EMP bomb is active and will shortly detonate, creating a large EMP field that damages robots and drains bionic energy, as well as a sizeable explosion.  You may not want to be holding it much longer."
 msgstr "이 EMP 폭탄은 작동 중이며 곧 폭발하여 로봇에 피해를 입히고 생체 에너지를 소모하는 거대한 EMP 장을 생성하며, 상당한 폭발을 일으킵니다. 너무 오래 들고 있지 않는 것이 좋습니다."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "EMP bomb"
+msgid_plural "EMP bombs"
+msgstr[0] "EMP 폭탄"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "This substantial device is a bomb that generates an electromagnetic pulse.  When activated, the plutonium fuel cell is drained into a flux compression generator, the detonation of which creates a strong magnetic field.  When this magnetic field is fed into the antenna, it creates a strong electro-magnetic pulse."
+msgstr "이 거대한 장치는 전자기 펄스를 생성하는 폭탄입니다. 작동되면 플루토늄 연료 전지는 플럭스 압축 발생기로 배출되고, 이 발생기가 폭발하면서 강력한 자기장이 생성됩니다. 이 자기장이 안테나에 공급되면 강력한 전자기 펄스가 생성됩니다."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You activate the EMP bomb."
+msgstr "EMP 폭탄을 활성화했습니다."
 
 #: data/json/items/tool/explosives.data.lua
 msgid "firecracker"
@@ -55177,14 +56652,6 @@ msgid "A bottle of flammable liquid with a rag inserted.  Use this item to light
 msgstr "천이 끼워진 인화성 액체가 담긴 병입니다. 천에 불을 붙임으로써 사용할 수 있습니다. 물론, 당신은 라이터나 성냥을 가지고 있어야 합니다. 불을 붙인 뒤에, 던져서 불길을 일으킬 수 있습니다."
 
 #: data/json/items/tool/explosives.data.lua
-msgid "You light the Molotov cocktail!"
-msgstr "화염병에 불을 붙입니다!"
-
-#: data/json/items/tool/explosives.data.lua
-msgid "Light rag"
-msgstr "불 붙이기"
-
-#: data/json/items/tool/explosives.data.lua
 msgid "A bottle of flammable liquid with a flaming rag stoppered in its neck.  Throwing it will shatter the bottle on impact and ignite a fireball.  Dropping it will set you on fire, so don't do that unless you want to burn to death."
 msgstr "병 안에 인화성 액체와 불에 잘 붙는 천이 들어가 있습니다. 던지면 병이 깨질 것이고, 불이 확산할 것입니다. 당신이 던지지 않으면 불이 꺼질 것입니다. 불붙은 상태로 버리는 것은 안전하지 않습니다."
 
@@ -55228,28 +56695,149 @@ msgid "The fuse on this improvised grenade is lit, and it will explode any secon
 msgstr "이 즉석 수류탄의 도화선에 불이 붙었으니, 이제 곧 터질 겁니다. 던지는 게 좋겠습니다!"
 
 #: data/json/items/tool/explosives.data.lua
+msgid "military explosive small homemade grenade"
+msgid_plural "military explosive small homemade grenades"
+msgstr[0] "군용 화약 소형 수제 수류탄"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "An improvised explosive device cobbled together from parts.  Use this item to light the fuse.  You will then have five seconds before it explodes; throwing it would be a good idea."
+msgstr "부품을 엉성하게 조립한 즉석 폭발 장치입니다. 이 물품을 사용하여 도화선에 불을 붙이세요. 폭발하기 전까지 5초의 시간이 주어지는데, 던지는 것이 좋습니다."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the fuse on the improvised grenade.  Throw it before it blows up in your face!"
+msgstr "즉석 수류탄에 불을 붙여라. 얼굴에 터지기 전에 던져라!"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive homemade grenade"
+msgid_plural "military explosive homemade grenades"
+msgstr[0] "군용 화약 수제 수류탄"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive pipebomb"
+msgid_plural "military explosive pipebombs"
+msgstr[0] "군용 화약 파이프 폭탄"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A section of steel pipe filled with military explosives.  Use this item to pull the pin, giving you six seconds to get away from it before it detonates."
+msgstr "군용 폭발물로 가득 찬 강철 파이프입니다. 이 물품을 사용하면 핀을 뽑을 수 있으며, 폭발하기 전에 6초 동안 탈출할 수 있습니다."
+
+#: data/json/items/tool/explosives.data.lua
 msgid "A homemade explosive device, consisting of a large plastic jug filled with military explosives and scrap metal.  Its fuse has been lit, its final countdown starting."
 msgstr "군사용 폭발물과 고철로 가득 찬 커다란 플라스틱 병으로 구성된, 수제 폭발 장치. 도화선에 불이 붙었고, 마지막 카운트다운이 시작되었습니다."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive bomb"
+msgid_plural "military explosive bombs"
+msgstr[0] "군용 화약 폭탄"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A homemade explosive device, consisting of a large plastic jug filled with military explosives and scrap metal, equipped with a delayed fuse.  Use this item to pull the pin.  Once you do, it should explode after about 20 seconds."
+msgstr "군용 폭발물과 고철로 채워진 큰 플라스틱 용기에 지연 신관이 장착된 수제 폭발 장치입니다. 이 장치를 사용하여 핀을 뽑으세요. 핀을 뽑으면 약 20초 후에 폭발할 것입니다."
 
 #: data/json/items/tool/explosives.data.lua
 msgid "A metal keg filled with military explosives.  It has been activated and will soon explode, delivering its entire destructive power to everything in sight."
 msgstr "군용 폭발물로 가득 찬 금속 통. 작동 중이며 곧 폭발하여, 눈앞에 있는 모든 것에 파괴력을 쏟을 것입니다."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "military explosive 50 L barrel bomb"
+msgid_plural "military explosive 50 L barrel bombs"
+msgstr[0] "군용 폭발물 50L 드럼통 폭탄"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A metal keg filled with military explosives.  Once it has been activated, it will explode after 100 seconds, raining fire and steel on everything in sight."
+msgstr "군용 폭발물로 가득 찬 금속 통입니다. 작동되면 100초 후에 폭발하여 시야에 보이는 모든 것에 불과한 불과 강철을 쏟아냅니다."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You activate the fuse on the barrel bomb.  Clear the area!"
+msgstr "통폭탄의 퓨즈를 작동시켜 주변을 정리하세요!"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "Activate fuse"
+msgstr "퓨즈 활성화"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "A 100 L metal barrel filled with military explosives.  It has been activated and will soon explode, delivering its entire destructive power to everything in sight."
 msgstr "군용 폭발물로 가득 찬 100L짜리 금속 통. 작동 중이며 곧 폭발하여 시야에 보이는 모든 것에 파괴력을 쏟을 것입니다."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive 100 L barrel bomb"
+msgid_plural "military explosive 100 L barrel bombs"
+msgstr[0] "군용 폭발물 100L 드럼통 폭탄"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A 100 L metal barrel filled with military explosives.  Once it has been activated it will explode after 100 seconds, raining fire and steel on everything in sight."
+msgstr "군용 폭발물로 가득 찬 100L짜리 금속 통. 작동되면 100초 후에 폭발하여 시야에 보이는 모든 것에 불과한 불과 강철을 쏟아붓습니다."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "small homemade grenade"
+msgid_plural "small homemade grenades"
+msgstr[0] "소형 수제 수류탄"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "An improvised explosive device cobbled together from spare parts.  Use this item to light the fuse.  You will then have 5 seconds before it explodes; throwing it would be a good idea."
+msgstr "예비 부품으로 조립한 즉석 폭발 장치입니다. 이 물품을 사용하여 도화선에 불을 붙이세요. 폭발하기 전까지 5초의 시간이 주어지는데, 던지는 것이 좋습니다."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "homemade grenade"
+msgid_plural "homemade grenades"
+msgstr[0] "수제 수류탄"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "pipebomb"
+msgid_plural "pipebombs"
+msgstr[0] "파이프 폭탄"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A section of steel pipe filled with explosives.  Use this item to light the fuse, giving you six seconds to get away from it before it detonates.  You'll need a lighter or some matches to use it."
+msgstr "폭발물이 가득 찬 강철 파이프입니다. 이 물품을 사용하면 도화선에 불을 붙여 폭발하기 전에 6초 동안 도망칠 수 있습니다. 사용하려면 라이터나 성냥이 필요합니다."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the fuse on the pipe bomb."
+msgstr "파이프 폭탄의 도화선에 불을 붙입니다."
 
 #: data/json/items/tool/explosives.data.lua
 msgid "A homemade explosive device, consisting of a large plastic jug filled with stable explosives and scrap metal.  Its fuse has been lit, its final countdown starting."
 msgstr "안정적인 폭발물과 고철로 가득 찬 커다란 플라스틱 병으로 구성된, 수제 폭발 장치. 도화선에 불이 붙었고, 마지막 카운트다운이 시작되었습니다."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "homemade bomb"
+msgid_plural "homemade bombs"
+msgstr[0] "수제 폭탄"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A homemade explosive device, consisting of a large plastic jug filled with stable explosives and scrap metal, equipped with a long fuse.  Use this item to light the fuse.  Once you do, it should explode after about 20 seconds."
+msgstr "수제 폭발 장치입니다. 안정적인 폭발물과 고철로 채워진 큰 플라스틱 용기에 긴 도화선이 장착되어 있습니다. 이 물건을 사용하여 도화선에 불을 붙이세요. 불을 붙이면 약 20초 후에 폭발할 것입니다."
+
+#: data/json/items/tool/explosives.data.lua
 msgid "The fuse on this primitive demolition charge is lit and hissing.  It'll explode any moment now."
 msgstr "이 원시적인 폭발물에 달린 도화선에 불이 붙어있습니다. 언제든지 폭발할 수 있습니다."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "homemade demolition charge"
+msgid_plural "homemade demolition charges"
+msgstr[0] "수제 철거 폭발물"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "An improvised demolition charge.  Use this item to light the fuse.  You will, of course, need a lighter or matches in your inventory to do this.  20 seconds after lighting the fuse, it will explode, so get away!"
+msgstr "즉석 폭약입니다. 이 물품을 사용하여 도화선에 불을 붙이세요. 물론, 라이터나 성냥이 필요합니다. 도화선에 불을 붙인 후 20초 후에 폭발하니, 빨리 도망치세요!"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "A metal keg filled with stable explosives.  The fuse has been lit and once it ignites the primary explosive, the bomb will detonate and rain fire and steel on everything in sight."
 msgstr "안정적인 폭발물이 가득 찬 금속 통. 도화선에 불이 붙었고, 주 폭발물에 불이 붙으면 폭탄이 폭발하여 시야에 보이는 모든 것에 불과한 화염과 강철을 쏟아붓게 될 것이다."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "50 L barrel bomb"
+msgid_plural "50 L barrel bombs"
+msgstr[0] "50 L 통폭탄"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A metal keg filled with stable explosives.  Contains a volatile explosive core, so 100 seconds after the fuse has been lit the charge will detonate completely, delivering its entire destructive power to everything in sight."
+msgstr "안정적인 폭발물로 가득 찬 금속 통. 휘발성 폭발물이 내장되어 있어, 도화선에 불이 붙은 후 100초가 지나면 폭발물이 완전히 폭발하여 시야에 보이는 모든 것에 파괴력을 뿜어냅니다."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "100 L barrel bomb"
+msgid_plural "100 L barrel bombs"
+msgstr[0] "100 L 통폭탄"
 
 #: data/json/items/tool/fire.data.lua
 msgid "electric lighter"
@@ -55311,16 +56899,29 @@ msgid_plural "integrated multitool"
 msgstr[0] "내장형 도구모음"
 
 #: data/json/items/tool/integrated.data.lua
+msgid "Integrated bionic tools implanted in your fingers."
+msgstr "손가락에 이식된 통합 바이오닉 도구입니다."
+
+#: data/json/items/tool/integrated.data.lua
 msgid "integrated welder"
 msgid_plural "integrated welder"
 msgstr[0] "내장형 용접기"
+
+#: data/json/items/tool/integrated.data.lua
+msgid "Integrated bionic miniature welding tool implanted in your fingers."
+msgstr "손가락에 이식된 통합 생체 소형 용접 도구입니다."
 
 #: data/json/items/tool/integrated.data.lua
 msgid "integrated multimeter"
 msgid_plural "integrated multimeter"
 msgstr[0] "통합 멀티미터"
 
+#: data/json/items/tool/integrated.data.lua
+msgid "Integrated bionic multimeter implanted in your fingers."
+msgstr "손가락에 이식된 통합 바이오닉 멀티미터."
+
 #: data/json/items/tool/landscaping.data.lua
+#: data/mods/MMA/swords_and_blades.data.lua
 msgid "sickle"
 msgid_plural "sickles"
 msgstr[0] "낫"
@@ -55546,6 +57147,15 @@ msgid "A sharpened piece of charcoal used as an improvised pencil.  Almost guara
 msgstr "즉석 연필로 쓸 수 있는 깎은 목탄 조각. 손에 목탄이 묻을 확률이 거의 확실합니다. 활성화해서 뭔가를 적어 보세요."
 
 #: data/json/items/tool/misc.data.lua
+msgid "spray can"
+msgid_plural "spray cans"
+msgstr[0] "스프레이캔"
+
+#: data/json/items/tool/misc.data.lua
+msgid "An aerosol spray can filled with paint.  Activate it to make graffiti on the floor."
+msgstr "페인트가 담긴 에어로졸 스프레이 캔입니다. 작동시키면 바닥에 낙서가 됩니다."
+
+#: data/json/items/tool/misc.data.lua
 msgid "telescoping umbrella (collapsed)"
 msgid_plural "telescoping umbrellas (collapsed)"
 msgstr[0] "접이식 우산 (접힘)"
@@ -55640,6 +57250,24 @@ msgid "horse tack"
 msgid_plural "horse tacks"
 msgstr[0] "마구"
 
+#: data/json/items/tool/pets.data.lua
+msgid "livestock scale"
+msgid_plural "livestock scales"
+msgstr[0] "가축 저울"
+
+#: data/json/items/tool/pets.data.lua
+msgid "A giant electronic scale with a rubber mat meant for weighing a single horse, cow, or other large animal.  You could also weigh yourself with it."
+msgstr "고무 매트가 깔린 거대한 전자 저울로, 말이나 소, 또는 다른 큰 동물 한 마리의 무게를 잴 때 사용합니다. 직접 무게를 측정할 수도 있습니다."
+
+#: data/json/items/tool/radio_tools.data.lua
+msgid "modified radio"
+msgid_plural "modified radios"
+msgstr[0] "개조된 라디오"
+
+#: data/json/items/tool/radio_tools.data.lua
+msgid "A modified portable radio.  A mess of metal and wires has been attached to the back and the frequency dial has been removed."
+msgstr "개조된 휴대용 라디오입니다. 뒷면에는 금속과 전선이 잔뜩 붙어 있고, 주파수 다이얼은 제거되어 있습니다."
+
 #: data/json/items/tool/science.data.lua
 #: data/mods/innawood/items/electronics.data.lua
 msgid "electrolysis kit"
@@ -55684,6 +57312,10 @@ msgid_plural "Mi-go Biotech"
 msgstr[0] "미고 생명공학"
 
 #: data/json/items/tool/science.data.lua
+msgid "A piece of mi-go biotechnology."
+msgstr "미고 생명공학의 한 부분입니다."
+
+#: data/json/items/tool/science.data.lua
 #, lua-format
 msgid "%s (happy)"
 msgid_plural "%s (happy)"
@@ -55706,6 +57338,43 @@ msgstr[0] "%s (진통)"
 msgid "%s (wake up)"
 msgid_plural "%s (wake up)"
 msgstr[0] "%s (각성)"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "large tent"
+msgid_plural "large tents"
+msgstr[0] "대형 텐트"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A family sized tent in a storage bag.  It provides a large amount of space, but is very bulky."
+msgstr "수납 가방에 담긴 가족용 텐트입니다. 넉넉한 공간을 제공하지만, 부피가 매우 큽니다."
+
+#: data/json/items/tool/shelters.data.lua
+msgid "shelter kit"
+msgid_plural "shelter kits"
+msgstr[0] "피난처 키트"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A disassembled small shelter made of sticks and skins.  Activate it to set it up."
+msgstr "막대기와 가죽으로 만든 작은 은신처를 분해하여 설치합니다. 작동시키면 설치가 완료됩니다."
+
+#: data/json/items/tool/shelters.data.lua
+msgid "large shelter kit"
+msgid_plural "large shelter kits"
+msgstr[0] "대형 대피소 키트"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A large disassembled shelter made of sticks and skins.  Activate it to set it up."
+msgstr "막대기와 가죽으로 만든 크고 분해된 거처입니다. 작동시켜 설치하세요."
+
+#: data/json/items/tool/shelters.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
+msgid "tent"
+msgid_plural "tents"
+msgstr[0] "텐트"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A small personal tent in a storage bag.  It's just big enough to fit one person comfortably."
+msgstr "보관 가방에 작은 개인용 텐트를 넣어요. 한 사람이 편안하게 들어갈 만큼 딱 좋은 크기예요."
 
 #: data/json/items/tool/stationery.data.lua
 msgid "pen"
@@ -55831,6 +57500,7 @@ msgstr "폴리아라미드 직물부터 견고한 플라스틱, 얇은 금속까
 #: data/mods/Magiclysm/items/tools.data.lua
 #: data/mods/Xedra_Evolved/items/tools.data.lua
 #: data/mods/Xedra_Evolved/mod_interactions/magiclysm/tools.data.lua
+#: data/mods/innawood/items/tool_tailoring.data.lua
 msgid "tailor's kit"
 msgid_plural "tailor's kits"
 msgstr[0] "재단용 도구"
@@ -55838,6 +57508,55 @@ msgstr[0] "재단용 도구"
 #: data/json/items/tool/tailoring.data.lua
 msgid "A high-quality kit consisting of a variety of needles, some plastic spools for thread, scissors and shears, and an awl.  Use a tailor's kit on an article of clothing to attempt to repair or refit if applicable.  This uses your tailoring skill."
 msgstr "다양한 바늘, 실을 위한 플라스틱 실패, 가위와 전단, 그리고 송곳으로 구성된 고품질 키트입니다. 필요한 경우 옷을 수선하거나 다시 맞추는 데 재단 키트를 사용하세요. 이 작업에는 재단 기술이 필요합니다."
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "bathroom scale"
+msgid_plural "bathroom scales"
+msgstr[0] "욕실 체중계"
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "A small bathroom scale, meant to weigh a person while naked."
+msgstr "알몸으로 사람의 무게를 측정하기 위한 작은 욕실 저울."
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "hair dye kit"
+msgid_plural "hair dye kits"
+msgstr[0] "염색약 키트"
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "A kit featuring all the tools needed to dye hair, including an applicator brush, combs, and plastic gloves."
+msgstr "머리카락을 염색하는 데 필요한 모든 도구(도포 브러시, 빗, 비닐 장갑 등)가 들어 있는 키트입니다."
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "folded Bicycle"
+msgid_plural "folded Bicycles"
+msgstr[0] "접힌 자전거"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "A folded Bicycle."
+msgstr "접힌 자전거."
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "folded wheelchair"
+msgid_plural "folded wheelchairs"
+msgstr[0] "접힌 휠체어"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "A folded Wheelchair."
+msgstr "접힌 휠체어."
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "This rubber rowboat (with oars included) is deflated for storage.  Activate it with an air pump in your inventory to inflate and launch it."
+msgstr "이 고무 보트(노 포함)는 보관 시 공기를 빼야 합니다. 인벤토리에 있는 공기 펌프를 사용하여 보트를 부풀리고 출발시키세요."
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "skateboard"
+msgid_plural "skateboards"
+msgstr[0] "스케이트보드"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "A skateboard."
+msgstr "스케이트보드."
 
 #: data/json/items/tool/woodworking.data.lua
 msgid "pole saw (off)"
@@ -55971,6 +57690,43 @@ msgstr[0] "휴대용 납땜용 인두"
 #: data/mods/Magiclysm/items/tools.data.lua
 msgid "A device with a metal tip that can get very hot.  It is necessary for advanced electronics crafting.  This one is a portable version, and contains a slot for a battery."
 msgstr "금속 팁이 매우 뜨거워질 수 있는 장치입니다. 고급 전자 제품 제작에 필수적입니다. 휴대용으로 제작되었으며, 배터리 슬롯이 있습니다."
+
+#: data/json/items/tool/workshop.data.lua
+msgid "arc welder"
+msgid_plural "arc welders"
+msgstr[0] "아크 용접기"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A cable-powered tool for welding metal pieces together using an electric arc.  It is an indispensable tool for construction or repair."
+msgstr "전기 아크를 이용하여 금속 조각을 용접하는 케이블 구동식 공구입니다. 건설이나 수리에 필수적인 도구입니다."
+
+#: data/json/items/tool/workshop.data.lua
+msgid "makeshift arc welder"
+msgid_plural "makeshift arc welders"
+msgstr[0] "수제 아크 용접기"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A crude arc welder fashioned from a few small transformers, some wire, an improvised electrode holder, and a complete disregard for personal safety.  While it's not as efficient as a factory-made welder, it will serve in a pinch."
+msgstr "작은 변압기 몇 개, 전선 몇 개, 임시 전극 홀더, 그리고 개인 안전에 대한 철저한 무시로 만들어진 조잡한 아크 용접기입니다. 공장에서 만든 용접기만큼 효율적이지 않더라도, 긴급 상황에는 충분히 활용할 수 있습니다."
+
+#: data/json/items/tool/workshop.data.lua
+msgid "high-temperature welding kit"
+msgid_plural "high-temperature welding kits"
+msgstr[0] "고온 용접키트"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A welder combined with a fireproof insulating blanket allows for advanced welds and repairs to tempered steels."
+msgstr "내화 단열 블랭킷과 결합된 용접기는 강화 강철에 대한 고급 용접 및 수리를 가능하게 합니다."
+
+#: data/json/items/tool/workshop.data.lua
+#: data/mods/dda/inherited_items/items/fake.lua
+msgid "concrete mixer"
+msgid_plural "concrete mixers"
+msgstr[0] "콘크리트 믹서기"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A portable concrete mixer.  It is large and heavy, but it can be operated solo.  Unfold to use."
+msgstr "휴대용 콘크리트 믹서기입니다. 크고 무겁지만, 혼자서 작동할 수 있을 만큼 사용이 간편합니다. 사용하여 펼칩니다."
 
 #: data/json/items/tool_armor.data.lua
 msgid "arm splint"
@@ -56177,6 +57933,10 @@ msgstr "이 고급 스마트 워치는 음악을 재생하여 꾸준히 사기�
 msgid "advanced smart watch"
 msgid_plural "advanced smart watches"
 msgstr[0] "고급 스마트 워치"
+
+#: data/json/items/tool_armor.data.lua
+msgid "A touchscreen watch that comes with many uses, such as a calendar, alarm, and even a fitness app, for when you want to check your health on the go!  This is a more expensive model, featuring a shock-resistant and waterproof case and a bunch of additional sensors."
+msgstr "이동 중에도 건강을 체크하고 싶을 때, 캘린더, 알람, 심지어 피트니스 앱까지 다양한 기능을 갖춘 터치스크린 시계! 이 모델은 충격 방지 및 방수 케이스와 다양한 추가 센서를 탑재한 고가 모델입니다."
 
 #: data/json/items/tool_armor.data.lua
 msgid "fitness band"
@@ -56569,6 +58329,11 @@ msgstr "IR 카메라와 함께 적외선 LED를 사용하는 한 쌍의 배터�
 msgid "PAPR blower (off)"
 msgid_plural "PAPR blowers (off)"
 msgstr[0] "PAPR 송풍기 (꺼짐)"
+
+#: data/json/items/tool_armor.data.lua
+#, lua-format
+msgid "You activate your %s and the fan starts to audibly whoosh."
+msgstr "%s의 스위치를 켜자 팬이 휙 소리를 내며 돌아가기 시작합니다."
 
 #: data/json/items/tool_armor.data.lua
 msgid "PAPR blower (on)"
@@ -57889,6 +59654,20 @@ msgstr[0] "차량 태양광 패널"
 msgid "An electronic device that can convert solar radiation into electric power.  Useful for a vehicle or a static power grid."
 msgstr "태양 복사열을 전력으로 변환할 수 있는 전자 장치입니다. 차량이나 정전식 전력망에 유용합니다."
 
+#: data/json/items/vehicle/solar.data.lua
+msgid "solar suitcase"
+msgid_plural "solar suitcases"
+msgstr[0] "태양광 패널 여행가방"
+
+#: data/json/items/vehicle/solar.data.lua
+msgid "A large, ready-to-deploy set of solar panels, designed for portable off-the-grid use."
+msgstr "그리드 외부에서 휴대하고 사용할 수 있도록 설계된, 즉시 설치 가능한 대형 태양광 패널 세트입니다."
+
+#: data/json/items/vehicle/solar.data.lua
+msgid "small folding solar panel"
+msgid_plural "small folding solar panels"
+msgstr[0] "소형 접이식 태양광 패널"
+
 #: data/json/items/vehicle/wheel.data.lua
 msgid "wheel"
 msgid_plural "wheels"
@@ -58123,6 +59902,19 @@ msgid "inflatable ghost"
 msgid_plural "inflatable ghosts"
 msgstr[0] "유령 모양 풍선 인형"
 
+#: data/json/monsters/yrax.data.lua
+#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture.data.lua
+#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
+msgid "golden monolith"
+msgid_plural "golden monoliths"
+msgstr[0] "황금 모노리스"
+
+#: data/json/monsters/yrax.data.lua
+#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
+#: data/mods/dda/inherited_items/items/corpses/inactive_bots.lua
+msgid "A large golden monolith.  Carefully carved asymmetric edges betray its artificial origin."
+msgstr "거대한 황금빛을 띄는 기둥입니다.  정교하게 조각된 비대칭적인 모서리가 눈에 띕니다."
+
 #: data/json/overmap/map_extras.data.lua data/mods/dda/item_categories.lua
 msgid "Corpses"
 msgstr "시체"
@@ -58133,6 +59925,12 @@ msgstr "시체"
 msgid "wind turbine"
 msgid_plural "wind turbines"
 msgstr[0] "풍력발전용 터빈"
+
+#: data/json/pet_slots/pet_slots.data.lua
+#: data/mods/dda/generic_items/items/vehicle/seating.lua
+msgid "saddle"
+msgid_plural "saddles"
+msgstr[0] "안장"
 
 #: data/json/traps.data.lua data/mods/dda/inherited_items/items/tool/traps.lua
 msgid "bubble wrap"
@@ -58662,7 +60460,14 @@ msgid "Security: black zone badge"
 msgid_plural "Security: black zone badges"
 msgstr[0] "보안: 검은색 구역 배지"
 
+#: data/mods/MMA/exemplar_weapons.data.lua
+#: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
+msgid "rapier"
+msgid_plural "rapiers"
+msgstr[0] "레이피어"
+
 #: data/mods/Magiclysm/active_items/items/enchanted_belts.lua
+#: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 #: data/mods/aftershock_exoplanet/active_items/items/armor/exosuit/exosuit_melee.lua
 #: data/mods/dda/active_items/items/fluff.lua
 #: data/mods/dda/active_items/items/melee/bludgeons.lua
@@ -58787,12 +60592,6 @@ msgstr[0] "이빨칼날 마쿠아후이틀"
 #: data/mods/dda/active_items/items/melee/bludgeons.lua
 msgid "Expand"
 msgstr "펼치기"
-
-#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture.data.lua
-#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
-msgid "golden monolith"
-msgid_plural "golden monoliths"
-msgstr[0] "황금 모노리스"
 
 #: data/mods/Xedra_Evolved/generic_items/items/inventor/spark_artifact_items.lua
 #: data/mods/dda/generic_items/artifact/artifact_item_types.lua
@@ -73697,12 +75496,6 @@ msgid "A badly mangled human body.  A giant puncture wound is visible on its upp
 msgstr "심하게 훼손된 인체. 가슴 윗부분에 커다란 자상이 보이고, 무언가가 사체의 수분을 대부분 빨아들여 말라붙어 시신의 연대를 측정할 수 없게 되었습니다."
 
 #: data/mods/dda/generic_items/items/corpses/corpses.lua
-#: data/mods/dda/inherited_items/items/corpses/corpses.lua
-msgid "corpse"
-msgid_plural "corpses"
-msgstr[0] "시체"
-
-#: data/mods/dda/generic_items/items/corpses/corpses.lua
 msgid "A lifeless human body."
 msgstr "생명이 없는 인간의 몸."
 
@@ -73770,11 +75563,6 @@ msgstr[0] "트리아키스 잔해"
 #: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
 msgid "Its broken shell reveals an interior made from a single piece of quartz, intricately carved into a series of nested tetrahedra."
 msgstr "깨진 껍질을 통해 내부가 단일 석영 조각으로 이루어져 있고, 정교하게 조각된 여러 개의 사면체가 중첩되어 있는 모습이 드러났습니다."
-
-#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
-#: data/mods/dda/inherited_items/items/corpses/inactive_bots.lua
-msgid "A large golden monolith.  Carefully carved asymmetric edges betray its artificial origin."
-msgstr "거대한 황금빛을 띄는 기둥입니다.  정교하게 조각된 비대칭적인 모서리가 눈에 띕니다."
 
 #: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
 msgid "inert delta"
@@ -82288,12 +84076,6 @@ msgid "A waffle iron, generally used for making waffles."
 msgstr "와플 제조기는 일반적으로 와플을 만드는 데 사용됩니다."
 
 #: data/mods/dda/generic_items/items/tool/electronics.lua
-#: data/mods/dda/inherited_items/items/tool/electronics.lua
-msgid "memory card"
-msgid_plural "memory cards"
-msgstr[0] "메모리 카드"
-
-#: data/mods/dda/generic_items/items/tool/electronics.lua
 msgid "memory card (XEDRA)"
 msgid_plural "memory cards (XEDRA)"
 msgstr[0] "메모리 카드 (XEDRA)"
@@ -83633,11 +85415,6 @@ msgstr[0] "벤치 시트"
 msgid "leather bench seat"
 msgid_plural "leather bench seats"
 msgstr[0] "가죽 벤치 시트"
-
-#: data/mods/dda/generic_items/items/vehicle/seating.lua
-msgid "saddle"
-msgid_plural "saddles"
-msgstr[0] "안장"
 
 #: data/mods/dda/generic_items/items/vehicle/solar.lua
 msgid "vehicle reinforced solar panel"
@@ -85394,11 +87171,6 @@ msgstr[0] "튼튼한 도르래"
 msgid "heavy-duty hoist"
 msgid_plural "heavy-duty hoists"
 msgstr[0] "고강도 도르래"
-
-#: data/mods/dda/inherited_items/items/fake.lua
-msgid "concrete mixer"
-msgid_plural "concrete mixers"
-msgstr[0] "콘크리트 믹서기"
 
 #: data/mods/dda/inherited_items/items/farrier.lua
 msgid "hoof pick"
@@ -89710,11 +91482,6 @@ msgstr ""
 "강화강으로 만들어 흠잡을 데가 없습니다. 그립감, 균형, 칼날 모두 완벽합니다. 장인의 손길의 결정체라 할 수 있겠군요."
 
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
-msgid "rapier"
-msgid_plural "rapiers"
-msgstr[0] "레이피어"
-
-#: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "A blunted, cheap replica of a thin sword with an ornate handguard.  It looks like the preferred weapon of gentlemen and swashbucklers.  Light and quick, it makes any battle a stylish battle."
 msgstr "화려하게 장식된 핸드가드가 달린 얇은 검의 싸구려 복제품입니다. 신사와 검술가들이 선호합니다. 가볍고 빠르며, 어떤 전투든 화려하게 만들어줍니다."
 
@@ -91621,10 +93388,6 @@ msgid "A commercial two-piece fishing rod that has been disassembled for ease of
 msgstr "운반과 보관의 편리성을 위해 분해된 2단 낚싯대입니다."
 
 #: data/mods/dda/inherited_items/items/tool/fishing.lua
-msgid "Assemble"
-msgstr "모으다"
-
-#: data/mods/dda/inherited_items/items/tool/fishing.lua
 msgid "You put together your two-piece fishing rod."
 msgstr "두 조각으로 된 낚싯대를 조립했습니다."
 
@@ -91636,10 +93399,6 @@ msgstr[0] "분리형 낚싯대"
 #: data/mods/dda/inherited_items/items/tool/fishing.lua
 msgid "A commercial two-piece fishing rod, assembled and ready for use."
 msgstr "조립이 완료되어 바로 사용할 수 있는 상업용 2피스 낚싯대입니다."
-
-#: data/mods/dda/inherited_items/items/tool/fishing.lua
-msgid "Disassemble"
-msgstr "분해"
 
 #: data/mods/dda/inherited_items/items/tool/fishing.lua
 msgid "You take apart your two-piece fishing rod."

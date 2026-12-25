@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:37\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:23\n"
 "Last-Translator: None\n"
 "Language-Team: Norwegian Bokmal\n"
 "Language: nb_NO\n"
@@ -539,6 +539,11 @@ msgstr "Mål lysnivå"
 msgid "Calories intake tracker"
 msgstr "Kalori-inntak måler"
 
+#: data/json/martialarts.data.lua
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgid "On Fire"
+msgstr "Brenner"
+
 #: data/json/mutations/mutation_techs.data.lua
 #: data/mods/dda/native_effects/weather_and_sleep.lua
 msgid "Bite"
@@ -690,6 +695,7 @@ msgstr "Du kan skyve vekk nesten alt! Du får 30% bonus på alle hitpoeng."
 
 #: data/json/mutations/mutations.data.lua
 #: data/mods/Xedra_Evolved/effects/effects.data.lua
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
 msgid "Unbreakable"
 msgstr "Uknuselig"
 
@@ -1925,7 +1931,7 @@ msgctxt "scenario_male"
 msgid "Challenge - Mi-Go Camp"
 msgstr "Utfordring - Mi-Go leir "
 
-#: data/json/start_locations.data.lua
+#: data/json/start_locations.data.lua data/mods/dda/overmap_land_use_codes.lua
 msgid "Cemetery"
 msgstr "Gravgård"
 
@@ -1948,6 +1954,10 @@ msgstr "en zombie"
 #: data/mods/dda/activity_types.lua
 msgid "meditating"
 msgstr "mediterer"
+
+#: data/mods/Magiclysm/dreams.lua data/mods/dda/dreams.lua
+msgid "Your dreams give you a strange scaly feeling."
+msgstr "Drømmene dine gir deg en merkelig skjellende følelse."
 
 #: data/mods/Magiclysm/effects/effects.lua
 #: data/mods/aftershock_exoplanet/effects.lua
@@ -2071,6 +2081,7 @@ msgid "You're stunned!"
 msgstr "Du er lamslått!"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua data/mods/dda/bionics.lua
 msgid "Electrical Discharge"
 msgstr "Elektrisk Utladning"
@@ -3119,10 +3130,87 @@ msgstr "Bygg Smalere Ende av en Betongrampe"
 msgid "Build Concrete Roof"
 msgstr "Bygg Betongtak"
 
+#: data/mods/dda/dreams.lua
+msgid "Your dreams give you an oddly medicated feeling."
+msgstr "Drømmene dine gir deg en merkelig medisinsk følelse."
+
+#: data/mods/dda/dreams.lua
+msgid "Your dreams give you a strange furry feeling."
+msgstr "Drømmene dine gir deg en merkelig pels-følelse."
+
+#: data/mods/dda/dreams.lua
+msgid "Your dreams give you a strange feathered feeling."
+msgstr "Drømmene dine gir deg en merkelig fjæret følelse."
+
+#: data/mods/dda/dreams.lua
+msgid "Your dreams give you a strange wet, scaly feeling."
+msgstr "Drømmene dine gir deg en merkelig våt, skjellende følelse."
+
+#: data/mods/dda/dreams.lua
+msgid "Your dreams give you a rough furry feeling."
+msgstr "Drømmene dine gir deg en merkelig røff pels-følelse."
+
+#: data/mods/dda/dreams.lua
+msgid "Your dreams give you a sleek furry feeling."
+msgstr "Drømmene dine gir deg en elegant pels-følelse."
+
+#: data/mods/dda/dreams.lua
+msgid "Your dreams give you a thick furry feeling."
+msgstr "Drømmene dine gir deg en tykk pels-følelse."
+
+#: data/mods/dda/dreams.lua
+msgid "You feel warm."
+msgstr "Du føler deg varm."
+
+#: data/mods/dda/dreams.lua
+msgid "You feel like you're cracking a combination lock."
+msgstr "Du føler at du knekker en kombinasjonslås."
+
+#: data/mods/dda/dreams.lua
+msgid "You feel smug, knowing that the Queen is dependent on you."
+msgstr "Du føler deg selvtilfreds, vel vitende om at dronningen er avhengig av deg."
+
+#: data/mods/dda/faction_missions.lua
+msgid "Combat Patrol"
+msgstr "Kamppatrulje"
+
 #: data/mods/dda/legacy_effects.lua
 #: data/mods/dda/native_effects/environmental_and_hazards.lua
 msgid "You're covered in bile!"
 msgstr "Du er dekket av galle!"
+
+#: data/mods/dda/logic/bionics.lua
+msgid "Adrenaline Pump"
+msgstr "Adrenalinpumpe"
+
+#: data/mods/dda/logic/bionics.lua
+msgid "A stimulator system has been surgically implanted alongside your adrenal glands, allowing you to trigger your body's adrenaline response at the cost of some bionic power."
+msgstr "Et stimulatorsystem er blitt implantert ved siden av binyrene, slik at du kan utløse kroppens adrenalinsvar på bekostning av noe bionisk kraft."
+
+#: data/mods/dda/logic/bionics.lua
+msgid "Blood Filter"
+msgstr "Blodfilter"
+
+#: data/mods/dda/logic/bionics.lua
+msgid "Ethanol Burner"
+msgstr "Etanolbrenner"
+
+#: data/mods/dda/logic/bionics.lua
+msgid "You burn alcohol as fuel in an extremely efficient reaction."
+msgstr "Du brenner alkohol som drivstoff i en ekstremt effektiv reaksjon."
+
+#: data/mods/dda/logic/bionics.lua
+msgid "Hydraulic Muscles"
+msgstr "Hydrauliske Muskler"
+
+#: data/mods/dda/logic/bionics.lua
+msgid "Metabolic Interchange"
+msgstr "Metabolsk Utveksling"
+
+#: data/mods/dda/logic/bionics_mutations_core.lua
+#: data/mods/dda/morale_types.lua
+msgid "Music"
+msgstr "Musikk"
 
 #: data/mods/dda/morale_types.lua
 msgid "Enjoyed a hot meal"
@@ -3131,10 +3219,6 @@ msgstr "nøt varm mat"
 #: data/mods/dda/morale_types.lua
 msgid "Enjoyed a conversation"
 msgstr "nøt en samtale"
-
-#: data/mods/dda/morale_types.lua
-msgid "Music"
-msgstr "Musikk"
 
 #: data/mods/dda/morale_types.lua
 msgid "Enjoyed honey"
@@ -3193,6 +3277,14 @@ msgstr "Normalt Menneske"
 #: data/mods/dda/mutations.lua
 msgid "You're a normal human; there's nothing wrong with you.  No need to worry."
 msgstr "Du er et normalt menneske; det er ikke noe galt med deg. Ingen grunn til å bekymre seg."
+
+#: data/mods/dda/mutations.lua
+msgid "Violent Monster"
+msgstr "Voldelig Monster"
+
+#: data/mods/dda/mutations.lua
+msgid "Anger clouds your mind; you can't think straight, but you feel strong."
+msgstr "Sinne skyer tankene dine; du kan ikke tenke rett, men du føler deg sterk."
 
 #: data/mods/dda/native_effects/ai_and_status.lua
 msgid "Shrieking"
@@ -4120,8 +4212,24 @@ msgid "Your vision starts to blur."
 msgstr "Ditt syn begynner å bli tåkete."
 
 #: data/mods/dda/native_effects/weather_and_sleep.lua
-msgid "On Fire"
-msgstr "Brenner"
+msgctxt "memorial_female"
+msgid "Caught on fire."
+msgstr "Tar fyr."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_male"
+msgid "Caught on fire."
+msgstr "Tar fyr."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_female"
+msgid "Put out the fire."
+msgstr "Slokket brannen."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_male"
+msgid "Put out the fire."
+msgstr "Slokket brannen."
 
 #: data/mods/dda/native_effects/weather_and_sleep.lua
 msgid ""
@@ -4130,6 +4238,26 @@ msgid ""
 msgstr ""
 "Tap av helse - Hele kroppen\n"
 "Klærne dine og annet utstyr kan bli fortært av flammene."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_female"
+msgid "Received a deep bite wound."
+msgstr "Fikk et dypt bittsår."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_male"
+msgid "Received a deep bite wound."
+msgstr "Fikk et dypt bittsår."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_female"
+msgid "Recovered from a bite wound."
+msgstr "Helbredet fra et bittsår."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_male"
+msgid "Recovered from a bite wound."
+msgstr "Helbredet fra et bittsår."
 
 #: data/mods/dda/native_effects/weather_and_sleep.lua
 msgid "You have a nasty bite wound."
@@ -4142,6 +4270,26 @@ msgstr "Bitesåret føles veldig dypt..."
 #: data/mods/dda/native_effects/weather_and_sleep.lua
 msgid "Painful Bite"
 msgstr "Smertefullt Bitt"
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_female"
+msgid "Contracted an infection."
+msgstr "Fikk en infeksjon."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_male"
+msgid "Contracted an infection."
+msgstr "Fikk en infeksjon."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_female"
+msgid "Recovered from an infection… this time."
+msgstr "Helbredet fra en infeksjon... Denne gangen."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_male"
+msgid "Recovered from an infection… this time."
+msgstr "Helbredet fra en infeksjon... Denne gangen."
 
 #: data/mods/dda/native_effects/weather_and_sleep.lua
 msgid "Infected"
@@ -4168,8 +4316,38 @@ msgid "Itchy skin"
 msgstr "Kløende hud"
 
 #: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_female"
+msgid "Contracted a fungal infection."
+msgstr "Fikk en soppinfeksjon."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_male"
+msgid "Contracted a fungal infection."
+msgstr "Fikk en soppinfeksjon."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_female"
+msgid "Cured the fungal infection."
+msgstr "Helbredet soppinfeksjonen."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_male"
+msgid "Cured the fungal infection."
+msgstr "Helbredet soppinfeksjonen."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
 msgid "You feel sick inside."
 msgstr "Du føler deg syk inni deg."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_female"
+msgid "Caught a cold."
+msgstr "Fikk forkjølelse."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_male"
+msgid "Caught a cold."
+msgstr "Fikk forkjølelse."
 
 #: data/mods/dda/native_effects/weather_and_sleep.lua
 msgid "Common Cold"
@@ -4432,6 +4610,12 @@ msgstr "Din dyktighet i å slåss med kniver, spyd og andre slike stikkverktøy.
 #: data/mods/dda/skills.lua
 msgid "Your skill in hand-to-hand fighting.  For the unskilled, it's a good way to get hurt, but those with enough practice can perform special blows and techniques to quickly dispatch enemies."
 msgstr "Din dyktighet i hånd-til-hånd-kamp. For ufaglærte er det en god måte å bli skadet, men de med nok trening kan utføre spesielle slag og teknikker for å raskt avsende fiender."
+
+#: data/mods/dda/statistics/avatar_and_movement.lua
+msgid "zombie killed"
+msgid_plural "zombies killed"
+msgstr[0] "zombie drept"
+msgstr[1] "zombier drept"
 
 #: data/mods/dda/tool_qualities.lua
 msgid "digging"

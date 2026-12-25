@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:38\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:25\n"
 "Last-Translator: None\n"
 "Language-Team: Dutch\n"
 "Language: nl\n"
@@ -320,6 +320,15 @@ msgstr "Consumeer"
 msgid "Write something"
 msgstr "Schrijf iets"
 
+#: data/json/martialarts.data.lua
+msgid "No style"
+msgstr "Geen stijl"
+
+#: data/json/martialarts.data.lua
+#: data/mods/aftershock_exoplanet/martialarts.data.lua
+msgid "Fencing"
+msgstr "Schermen"
+
 #: data/json/mutations/appearance_hair_styles.data.lua
 #: data/json/mutations/appearance_hair_styles_artificial.data.lua
 msgid "You are bald."
@@ -383,6 +392,7 @@ msgid "Spiritual"
 msgstr "Spiritueel"
 
 #: data/json/mutations/mutations.data.lua
+#: data/mods/Xedra_Evolved/logic/changeling_folk_other.lua
 msgid "Bear"
 msgstr "Beer"
 
@@ -464,6 +474,7 @@ msgid "Antennae"
 msgstr "Antennes"
 
 #: data/json/mutations/mutations.data.lua
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
 msgid "Weakening"
 msgstr "Verzwakkend"
 
@@ -1340,7 +1351,7 @@ msgstr "Boerderij"
 msgid "Church"
 msgstr "Kerk"
 
-#: data/json/start_locations.data.lua
+#: data/json/start_locations.data.lua data/mods/dda/overmap_land_use_codes.lua
 msgid "Cemetery"
 msgstr "Begraafplaats"
 
@@ -1609,6 +1620,10 @@ msgstr "rechteroor"
 msgid "eyes"
 msgstr "ogen"
 
+#: data/mods/Magiclysm/dreams.lua data/mods/dda/dreams.lua
+msgid "Your dreams give you a strange scaly feeling."
+msgstr "Je dromen geven je een vreemd, geschubt gevoel."
+
 #: data/mods/Magiclysm/effects/effects.lua
 #: data/mods/aftershock_exoplanet/effects.lua
 #: data/mods/dda/native_effects/bionics_and_limbs.lua
@@ -1689,6 +1704,12 @@ msgstr "erg beschadigd"
 msgid "thoroughly damaged"
 msgstr "voluit beschadigd"
 
+#. TRANSLATORS: Leave the tags in angle brackets unchanged.
+#: data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/equipment_and_apparel.lua
+msgid "This gear <good>completely protects</good> you from <info>high temperatures</info>."
+msgstr "Deze uitrusting biedt je <good>volledige bescherming</good> van <info>hoge temperaturen</info>."
+
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_penalty.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
@@ -1733,6 +1754,22 @@ msgstr "ogen"
 msgid "Poison"
 msgstr "Gif"
 
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua data/mods/dda/body_parts.lua
+msgid "left arm"
+msgstr "linkerarm"
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua data/mods/dda/body_parts.lua
+msgid "right arm"
+msgstr "rechterarm"
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua data/mods/dda/body_parts.lua
+msgid "left leg"
+msgstr "linkerbeen"
+
+#: data/mods/Xedra_Evolved/logic/vampire_core.lua data/mods/dda/body_parts.lua
+msgid "right leg"
+msgstr "rechterbeen"
+
 #: data/mods/Xedra_Evolved/materials.lua
 #: data/mods/dda/materials/metals_and_alloys.lua
 #: data/mods/dda/materials/misc_and_exotic.lua
@@ -1775,6 +1812,18 @@ msgstr "reizen"
 #: data/mods/dda/activity_types.lua
 msgid "welding"
 msgstr "lassen"
+
+#: data/mods/dda/addictions.lua
+msgid "mutation"
+msgstr "mutatie"
+
+#: data/mods/dda/addictions.lua
+msgid "caffeine"
+msgstr "cafeïne"
+
+#: data/mods/dda/addictions.lua
+msgid "sleeping pills"
+msgstr "slaappillen"
 
 #: data/mods/dda/ammunition_types.lua
 msgid "nails"
@@ -1909,17 +1958,9 @@ msgid "mouth"
 msgstr "mond"
 
 #: data/mods/dda/body_parts.lua
-msgid "left arm"
-msgstr "linkerarm"
-
-#: data/mods/dda/body_parts.lua
 msgctxt "bodypart_accusative"
 msgid "left arm"
 msgstr "linkerarm"
-
-#: data/mods/dda/body_parts.lua
-msgid "right arm"
-msgstr "rechterarm"
 
 #: data/mods/dda/body_parts.lua
 msgctxt "bodypart_accusative"
@@ -1949,17 +1990,9 @@ msgid "right hand"
 msgstr "rechterhand"
 
 #: data/mods/dda/body_parts.lua
-msgid "left leg"
-msgstr "linkerbeen"
-
-#: data/mods/dda/body_parts.lua
 msgctxt "bodypart_accusative"
 msgid "left leg"
 msgstr "linkerbeen"
-
-#: data/mods/dda/body_parts.lua
-msgid "right leg"
-msgstr "rechterbeen"
 
 #: data/mods/dda/body_parts.lua
 msgctxt "bodypart_accusative"
@@ -2365,6 +2398,10 @@ msgid "cut"
 msgstr "gesneden"
 
 #: data/mods/dda/dialogue/camps_ranch_traders.lua
+msgid "<npc_name> sets a glass of water on the counter."
+msgstr "<npc_name> zet een glas water op de toog."
+
+#: data/mods/dda/dialogue/camps_ranch_traders.lua
 msgid "These will have to do…"
 msgstr "Deze zullen goed genoeg moeten zijn..."
 
@@ -2376,6 +2413,70 @@ msgstr "Beledigd"
 msgid "Oh, you went there."
 msgstr "Oh, je ging er naartoe."
 
+#: data/mods/dda/dreams.lua
+msgid "You have a strange dream about lizards."
+msgstr "Je hebt een vreemde droom over hagedissen."
+
+#: data/mods/dda/dreams.lua
+msgid "You have a strange dream about rabbits."
+msgstr "Je hebt een vreemde droom over konijnen."
+
+#: data/mods/dda/dreams.lua
+msgid "Your dreams give you a strange furry feeling."
+msgstr "Je dromen geven je een vreemd, harig gevoel."
+
+#: data/mods/dda/dreams.lua
+msgid "You have a strange dream about birds."
+msgstr "Je hebt een vreemde droom over vogels."
+
+#: data/mods/dda/dreams.lua
+msgid "Your dreams give you a strange feathered feeling."
+msgstr "Je dromen geven je een vreemd, gevederd gevoel."
+
+#: data/mods/dda/dreams.lua
+msgid "You feel a yearning…"
+msgstr "Je voelt een diep verlangen..."
+
+#: data/mods/dda/dreams.lua
+msgid "You dream about the zoo, for some reason."
+msgstr "Je droomt over de dierentuin, om een of andere reden."
+
+#: data/mods/dda/dreams.lua
+msgid "Your dreams… are complex and multifaceted."
+msgstr "Je dromen zijn... complex, met meerdere facetten."
+
+#: data/mods/dda/dreams.lua
+msgid "You dream of the tropics."
+msgstr "Je droomt over de tropen."
+
+#: data/mods/dda/dreams.lua
+msgid "You feel warm."
+msgstr "Je voelt je warm."
+
+#: data/mods/dda/dreams.lua
+msgid "You have a disturbing dream about running from dogs."
+msgstr "Je hebt een angstaanjagend droom over weglopen van honden."
+
+#: data/mods/dda/dreams.lua
+msgid "You dream of being a primitive cave dweller."
+msgstr "Je droomt dat je een primitieve holbewoner bent."
+
+#: data/mods/dda/dreams.lua
+msgid "You dream of living on the ocean floor."
+msgstr "Je droomt van een leven op de zeebodem."
+
+#: data/mods/dda/dreams.lua
+msgid "You have a confusing and scary dream of becoming a plant."
+msgstr "Je hebt een verwarrende en enge droom waarin je in een plant verandert."
+
+#: data/mods/dda/dreams.lua
+msgid "You wonder if your nest will be good enough."
+msgstr "Je vraagt je af of je nest goed genoeg zal zijn."
+
+#: data/mods/dda/dreams.lua
+msgid "You dream of bees fighting over your sweet nectar.  Mmm."
+msgstr "Je droomt over bijen die vechten voor je zoete nectar. Mmm."
+
 #: data/mods/dda/field_types.lua
 msgid "Detected something"
 msgstr "Detecteerde iets"
@@ -2384,11 +2485,6 @@ msgstr "Detecteerde iets"
 msgid "last known position"
 msgstr "laatst gekende positie"
 
-#. TRANSLATORS: Leave the tags in angle brackets unchanged.
-#: data/mods/dda/flags/equipment_and_apparel.lua
-msgid "This gear <good>completely protects</good> you from <info>high temperatures</info>."
-msgstr "Deze uitrusting biedt je <good>volledige bescherming</good> van <info>hoge temperaturen</info>."
-
 #: data/mods/dda/labyrinth_tile_interactions.lua
 msgid "What do you see down there?"
 msgstr "Wat zie je daarbeneden?"
@@ -2396,6 +2492,46 @@ msgstr "Wat zie je daarbeneden?"
 #: data/mods/dda/labyrinth_tile_interactions.lua
 msgid "Jump into the darkness."
 msgstr "Spring de duisternis in."
+
+#: data/mods/dda/logic/bionics.lua
+msgid "Blood Filter"
+msgstr "Bloedfilter"
+
+#: data/mods/dda/logic/bionics.lua
+msgid "Oil Generator"
+msgstr "Oliegenerator"
+
+#: data/mods/dda/logic/bionics.lua
+msgid "Hydraulic Muscles"
+msgstr "Hydraulische Spieren"
+
+#: data/mods/dda/logic/items.lua
+msgid "You have a slight feeling of being watched."
+msgstr "Je hebt een licht gevoel dat je bekeken wordt."
+
+#: data/mods/dda/logic/items.lua
+msgid "You have an intense feeling of being watched."
+msgstr "Je hebt een intens gevoel dat je bekeken wordt."
+
+#: data/mods/dda/logic/items.lua
+msgid "You feel amazing!"
+msgstr "Je voelt je geweldig!"
+
+#: data/mods/dda/logic/items.lua
+msgid "You feel incredibly focused!"
+msgstr "Je voelt je enorm gefocust!"
+
+#: data/mods/dda/logic/items.lua
+msgid "You feel your aches and pains fade away!"
+msgstr "Je voelt als je kwalen en pijn vervagen!"
+
+#: data/mods/dda/logic/items.lua
+msgid "You instantly feel more awake!"
+msgstr "Je voelt je meteen meer wakker!"
+
+#: data/mods/dda/logic/items.lua data/mods/desert_region/items.lua
+msgid "Touch the opening."
+msgstr "Raak de opening aan."
 
 #: data/mods/dda/materials/metals_and_alloys.lua
 msgid "Diamond"
@@ -2819,14 +2955,6 @@ msgstr "Bloedend"
 msgid "You feel quite full, and a bit sluggish."
 msgstr "Je voelt je redelijk vol, en een beetje sloom."
 
-#: data/mods/dda/native_effects/vision_and_hallucinations.lua
-msgid "Lonely"
-msgstr "Eenzaam"
-
-#: data/mods/dda/native_effects/vision_and_hallucinations.lua
-msgid "Crowded"
-msgstr "Druk"
-
 #: data/mods/dda/native_effects/weather_and_sleep.lua
 msgid "You have a nasty bite wound."
 msgstr "Je hebt een nare bijtwond"
@@ -3006,6 +3134,38 @@ msgstr "steekwapens"
 #: data/mods/dda/species.lua
 msgid "an insect"
 msgstr "een insect"
+
+#: data/mods/dda/speed_descriptions.lua
+msgid "<color_red>It is much faster than you.</color>"
+msgstr "<color_red>Het is veel sneller dan jij.</color>"
+
+#: data/mods/dda/speed_descriptions.lua
+msgid "<color_light_red>It is faster than you.</color>"
+msgstr "<color_light_red>Het is sneller dan jij.</color>"
+
+#: data/mods/dda/speed_descriptions.lua
+msgid "<color_yellow>It is a bit faster than you.</color>"
+msgstr "<color_yellow>Het is een beetje sneller dan jij.</color>"
+
+#: data/mods/dda/speed_descriptions.lua
+msgid "<color_white>It is about as fast as you.</color>"
+msgstr "<color_white>Het is ongeveer even snel als jij.</color>"
+
+#: data/mods/dda/speed_descriptions.lua
+msgid "<color_light_cyan>It is a bit slower than you.</color>"
+msgstr "<color_light_cyan>Het is een beetje trager dan jij.</color>"
+
+#: data/mods/dda/speed_descriptions.lua
+msgid "<color_cyan>It is slower than you.</color>"
+msgstr "<color_cyan>Het is trager dan jij.</color>"
+
+#: data/mods/dda/speed_descriptions.lua
+msgid "<color_light_green>It is much slower than you.</color>"
+msgstr "<color_light_green>Het is veel trager dan jij.</color>"
+
+#: data/mods/dda/speed_descriptions.lua
+msgid "<color_green>It is practically immobile.</color>"
+msgstr "<color_green>Het is practisch immobiel.</color>"
 
 #: data/mods/dda/sub_body_parts.lua
 msgid "neck"

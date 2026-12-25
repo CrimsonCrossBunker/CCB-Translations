@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:39\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:26\n"
 "Last-Translator: None\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
@@ -179,6 +179,10 @@ msgstr "신문 지면 한 장. 실종자에 대한 중요한 기사가 실린 �
 #: data/mods/Backrooms/inherited_items/items.lua
 msgid "A single sheet of newspaper broadsheet.  It was printed within the last few months.  Most of the information on there is terribly trivial, or out of date, but one thing catches your eye briefly."
 msgstr "신문 지면 한 장입니다. 최근 몇 달 사이에 인쇄된 내용입니다. 대부분의 정보는 매우 사소하거나 오래되었지만, 한 가지가 잠깐 눈길을 사로잡습니다."
+
+#: data/mods/Backrooms/items.data.lua
+msgid "A bottle of what looks like slightly-cloudy water."
+msgstr "약간 탁한 물이 담긴 병."
 
 #: data/mods/Backrooms/map_extras.data.lua
 msgid "Red room"
@@ -607,6 +611,22 @@ msgstr[0] "빨간 청바지"
 #: data/mods/CrazyCataclysm/crazy_items.data.lua
 msgid "A pair of tight-fitting candy-apple-red jeans with two deep pockets."
 msgstr "두 개의 깊은 주머니를 가진 캔디 애플 레드색 청바지. 몸에 딱 달라붙습니다."
+
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "This is a katana with a nozzle just behind the cutting edge of the blade.  People love fire, and people love katana, so why not put them together?  The gas burners attached to this blade can really turn up the heat on your foes.  Use to ignite."
+msgstr "이건 칼날 바로 뒤에 노즐이 달린 카타나입니다. 사람들은 불을 좋아하고, 카타나도 좋아합니다. 그러니 이 둘을 함께 사용해 보는 건 어떨까요? 이 칼날에 부착된 가스 버너는 적에게 엄청난 화력을 선사합니다. 불을 붙이는 데 사용하세요."
+
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "The Sun rises."
+msgstr "태양이 떠오른 것처럼 밝은 불꽃을 뿜기 시작합니다."
+
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "This is a katana that glows with the fury and heat of the SUN!  Well, okay it's not THAT hot, but getting hit with it still stings like the dickens.  Use to shut off the gas."
+msgstr "우리의 분노와 \"태양\"의 열기를 담은 카타나입니다! 아니, 뭐, 사실 그 정도로 뜨겁진 않습니다만 여기에 얻어맞으면 엄청나게 아플 겁니다. 사용하면 가스를 끕니다."
+
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
+msgid "The Sun sets."
+msgstr "태양이 지듯 불꽃이 꺼집니다."
 
 #: data/mods/CrazyCataclysm/crazy_items.data.lua
 msgid "Louisville Slaughterer"
@@ -2375,14 +2395,6 @@ msgid "You can't leave your fortress behind!"
 msgstr "요새를 뒤에 남겨둘 수는 없어!"
 
 #: data/mods/Defense_Mode/logic/defense_waves.lua
-msgid "You stop seeking trouble for now."
-msgstr "판을 벌이는 걸 그만둡니다."
-
-#: data/mods/Defense_Mode/logic/defense_waves.lua
-msgid "You start seeking trouble."
-msgstr "판을 벌일 준비가 되었습니다."
-
-#: data/mods/Defense_Mode/logic/defense_waves.lua
 msgid "A caravan approaches!"
 msgstr "캐러밴이 다가옵니다!"
 
@@ -2412,6 +2424,10 @@ msgid "Gain [<trait_name:perk_money_maker_merc>]"
 msgstr "습득 [<trait_name:perk_money_maker_merc>]"
 
 #: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Must have completed a wave"
+msgstr "파도를 완료했어야 합니다"
+
+#: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_slice&dice>]"
 msgstr "습득 [<trait_name:perk_slice&dice>]"
 
@@ -2428,8 +2444,16 @@ msgid "Gain [<trait_name:perk_melee_master>]"
 msgstr "습득 [<trait_name:perk_melee_master>]"
 
 #: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Requires Slice & Dice, Bash & Mash, and Knifey"
+msgstr "Slice & Dice, Bash & Mash, Knifey가 필요합니다."
+
+#: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_gymrat_king>]"
 msgstr "습득 [<trait_name:perk_gymrat_king>]"
+
+#: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
+msgid "Requires athletics 5 and Gym Rat"
+msgstr "운동 5와 체육관 쥐가 필요합니다."
 
 #: data/mods/Defense_Mode/mod_interactions/bombastic_perks/perkmenu.data.lua
 msgid "Gain [<trait_name:perk_extra_life>]"
@@ -3166,6 +3190,23 @@ msgstr "리볼버 유탄발사기"
 msgid "Looking something like a large revolver from a cartoon this launcher is capable of firing six grenades in rapid succession.  Its huge cylinder is wound by a clock spring, which hastens firing, but slows reloading, as it must be re-wound.  Needless to say, six well placed shots is an incredible amount of firepower, depending on the cartridges loaded."
 msgstr "만화에 나오는 대형 리볼버처럼 생긴 이 발사기는 유탄 여섯 발을 연속으로 빠르게 발사할 수 있습니다. 거대한 실린더는 클록 스프링으로 감겨 있어 발사 속도는 빨라지지만, 재장전 속도는 느려집니다. 다시 감아야 하기 때문입니다. 장전된 탄약에 따라 다르지만, 여섯 발의 정확한 위치에 발사된다는 것은 말할 필요도 없이 엄청난 화력입니다."
 
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "grenade pistol"
+msgid_plural "grenade pistols"
+msgstr[0] "수류탄 권총"
+
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "A stubby single shot pistol with a large bore barrel, suitable for launching grenades or flares.  This is a slightly more convenient way to transport a grenade launcher than mounted to one's rifle, a practice more common among special forces.  In more recent years, variants were sold commercially to ostensibly launch flares.  With the right cartridges, this would be devastating against hard or soft targets.  This could be attached to a suitable rifle, if so desired."
+msgstr "대구경 총열을 가진 뭉툭한 단발 권총으로, 수류탄이나 조명탄 발사에 적합합니다. 이 권총은 특수부대에서 흔히 볼 수 있는 소총에 장착하는 방식보다 유탄 발사기를 휴대하기에 약간 더 편리합니다. 최근 몇 년 동안은 조명탄 발사용으로 개조된 유탄 발사기가 상업적으로 판매되었습니다. 적절한 탄약을 사용한다면 단단한 표적이든 약한 표적이든 파괴적인 위력을 발휘할 것입니다. 원한다면 적합한 소총에 장착할 수도 있습니다."
+
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "You make the launcher ready for attachment."
+msgstr "발사기를 부착할 준비를 합니다."
+
+#: data/mods/Generic_Guns/firearms/grenade.data.lua
+msgid "Deploy as attachment"
+msgstr "첨부 파일로 배포"
+
 #: data/mods/Generic_Guns/firearms/pistol.data.lua
 msgid "cowboy carbine"
 msgstr "카우보이 카빈소총"
@@ -3676,10 +3717,6 @@ msgid "A flush fitting magazine for use with target pistols, capable of feeding 
 msgstr "타겟 권총과 함께 사용할 수 있는 플러시 피팅 탄창으로, 작은 권총 카트리지 10개를 공급할 수 있습니다."
 
 #: data/mods/Generic_Guns/magazines/rifle.data.lua
-msgid "ammo belt"
-msgstr "탄약 벨트"
-
-#: data/mods/Generic_Guns/magazines/rifle.data.lua
 msgid "An ammo belt consisting of metal linkages which separate from the belt upon firing.  Holds rifle ammunition."
 msgstr "발사 시 벨트에서 분리되는 금속 연결 고리로 구성된 탄약 벨트입니다. 소총 탄약을 보관합니다."
 
@@ -4145,8 +4182,52 @@ msgid "You ram the %s with the shell of your tank treads."
 msgstr "당신은 탱크의 궤도 껍질로 %s를 들이받았습니다."
 
 #: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
-msgid "Do nothing for now."
-msgstr "아무것도 하지 않는다."
+msgid "Restore Right Leg"
+msgstr "오른쪽 다리 복원"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Attempt to restore your right leg."
+msgstr "오른쪽 다리를 회복해 보세요."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "You have a right leg or equivalent thereof.  If it's a prosthetic, please take it off before restoring your leg."
+msgstr "오른쪽 다리 또는 그에 상응하는 다리가 있습니다. 의족인 경우, 다리를 복구하기 전에 의족을 제거해 주세요."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Restore Left Leg"
+msgstr "왼쪽 다리 복원"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Attempt to restore your left leg."
+msgstr "왼쪽 다리를 회복해보세요."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "You have a left leg or equivalent thereof.  If it's a prosthetic, please take it off before restoring your leg."
+msgstr "왼쪽 다리 또는 그에 상응하는 다리가 있습니다. 의족인 경우, 다리를 복구하기 전에 의족을 제거해 주세요."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Restore Right Arm"
+msgstr "오른팔 복구"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Attempt to restore your right arm."
+msgstr "오른팔을 회복해보세요."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "You have a right arm or equivalent thereof.  If it's a prosthetic, please take it off before restoring your arm."
+msgstr "오른팔 또는 그에 상응하는 팔이 있으십니다. 의수인 경우, 팔을 복구하기 전에 의수를 제거해 주세요."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Restore Left Arm"
+msgstr "왼팔 복구"
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "Attempt to restore your left arm."
+msgstr "왼팔을 회복해보세요."
+
+#: data/mods/Limb_WIP/logic/prosthetic_limbs.lua
+msgid "You have a left arm or equivalent thereof.  If it's a prosthetic, please take it off before restoring your arm."
+msgstr "왼팔 또는 그에 상응하는 팔이 있으십니다. 의수인 경우, 팔을 복구하기 전에 의수를 제거해 주세요."
 
 #: data/mods/Limb_WIP/mod.lua
 msgid "Work in Progress Limb Stuff"
@@ -4713,6 +4794,11 @@ msgctxt "start_name"
 msgid "Somewhere in New England"
 msgstr "뉴 잉글랜드 어딘가"
 
+#: data/mods/MMA/bludgeons.data.lua
+msgid "stick"
+msgid_plural "sticks"
+msgstr[0] "막대기"
+
 #: data/mods/MMA/book_items/martial.lua
 msgid "Scorching Sirocco"
 msgid_plural "copies of Scorching Sirocco"
@@ -4848,6 +4934,11 @@ msgstr[0] "살무사 웨이 파이"
 msgid "A complete guide to Viper Kung Fu."
 msgstr "바이퍼 쿵푸에 대한 완벽한 가이드."
 
+#: data/mods/MMA/exemplar_weapons.data.lua
+msgid "kukri"
+msgid_plural "kukris"
+msgstr[0] "쿠크리"
+
 #: data/mods/MMA/martial.data.lua
 msgid "dragon hand scroll"
 msgid_plural "dragon hand scrolls"
@@ -4860,6 +4951,610 @@ msgstr "기를 마법 공격에 집중하세요."
 #: data/mods/MMA/martial.data.lua
 msgid "You unroll the dragon scroll…"
 msgstr "용 두루마리를 펼치면…"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Desert Wind"
+msgstr "사막의 바람"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Followers of the Desert Wind discipline learn to channel their inner strength into powerful spirals of fire.  Always on the move, Desert Wind students use their weapons as a conduit to burn their opponents with searing flames.  Furthermore, these flames expand outward with explosive force, damaging anyone nearby."
+msgstr "사막의 바람 수련생들은 내면의 힘을 강력한 불꽃의 나선으로 엮는 법을 배웁니다. 끊임없이 움직이는 사막의 바람 수련생들은 무기를 매개체로 삼아 적을 맹렬한 불꽃으로 태웁니다. 더욱이, 이 불꽃은 폭발적인 힘으로 바깥쪽으로 퍼져 나가 주변 모든 사람에게 피해를 입힙니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You feel a wave of heat wash over you as you assume a running combat stance."
+msgstr "달리는 전투 자세를 취하자 열기의 파도가 온몸을 휩쓸고 지나가는 것을 느낀다."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s assumes into a running combat stance."
+msgstr "%s는 달리는 전투 자세를 취합니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your movement is hastened as if a strong wind is always at your back.\n"
+"\n"
+"+1.0 Dodging skill.\n"
+"Lasts 1 turn.  Stacks 2 times."
+msgstr ""
+"마치 강풍이 항상 뒤에서 불어오는 듯 움직임이 빨라집니다.\n"
+"\n"
+"회피 숙련도 +1.0.\n"
+"1턴 동안 지속됩니다. 2회 중첩됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your graceful and fluid movements allow you to avoid attacks with ease.\n"
+"\n"
+"+1.0 Dodging skill, +1 dodge attempt.\n"
+"Lasts 2 turns."
+msgstr ""
+"우아하고 유려한 움직임으로 공격을 쉽게 피할 수 있습니다.\n"
+"\n"
+"회피 기술 +1.0, 회피 시도 +1.\n"
+"2턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Diamond Mind"
+msgstr "다이아몬드 마인드"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "A student of the Diamond Mind discipline has honed their mind to defeat any opponent.  With quick reflexes and surgical precision, they are able to move so fast that their opponents are unable react.  Marked by unparalleled confidence, those that hesitate for even a moment will fall before them in the blink of an eye."
+msgstr "다이아몬드 마인드 수련생은 어떤 상대도 물리칠 수 있도록 정신력을 갈고닦았습니다. 빠른 반사신경과 정밀한 움직임으로 상대가 반응하지 못할 정도로 빠르게 움직입니다. 비할 데 없는 자신감으로 무장한 그들은, 단 한 순간이라도 망설이는 자는 눈 깜짝할 새에 그들의 앞에 쓰러질 것입니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You concentrate and become very still for a moment."
+msgstr "당신은 집중하고 잠시 동안 움직이지 않습니다."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s becomes very still for a moment."
+msgstr "%s는 잠시 동안 매우 움직이지 않습니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your mind is clearer than normal.  This clarity allows you to move slightly faster in combat.\n"
+"\n"
+"-15% move cost."
+msgstr ""
+"평소보다 정신이 맑아집니다. 이 맑음 덕분에 전투에서 조금 더 빠르게 움직일 수 있습니다.\n"
+"\n"
+"이동 비용 -15%."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Taking a moment to concentrate, you surge forward with incredible speed and act in the blink of an eye.\n"
+"\n"
+"+50 speed.\n"
+"Lasts 1 turn."
+msgstr ""
+"잠시 집중하면 엄청난 속도로 앞으로 돌진하여 눈 깜짝할 새에 행동합니다.\n"
+"\n"
+"속도 +50.\n"
+"1턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Each attack that misses you casts doubt on your opponents' skill.  It becomes more obvious with each failed attack how untouchable you are.\n"
+"\n"
+"+1 dodge attempt.\n"
+"Lasts 1 turn.  Stacks 2 times."
+msgstr ""
+"공격이 빗나갈 때마다 상대의 실력에 의심을 품게 됩니다. 공격이 실패할 때마다 당신이 얼마나 무적인지 더욱 분명해집니다.\n"
+"\n"
+"회피 시도 횟수 +1.\n"
+"1턴 동안 지속됩니다. 2회 중첩됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your well trained mind allows you to briefly shrug off the effects of pain while in combat.\n"
+"\n"
+"+1 accuracy.\n"
+"Lasts 1 turn.  Stacks 2 times."
+msgstr ""
+"잘 훈련된 정신력 덕분에 전투 중 고통의 영향을 잠시나마 떨쳐낼 수 있습니다.\n"
+"\n"
+"명중률 +1.\n"
+"1턴 동안 지속됩니다. 2회 중첩됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Hylian Swordsmanship"
+msgstr "하일리안 검술"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "This rare form of combat has been practiced by many legendary heroes throughout the ages.  Hylian Swordsmanship favors mobility for offense and defense by using spins, jumps, and flips to confuse enemies and strike from unexpected angles."
+msgstr "이 희귀한 전투 방식은 오랜 세월 수많은 전설적인 영웅들이 사용해 왔습니다. 하일리아 검술은 회전, 점프, 뒤집기를 통해 적을 혼란에 빠뜨리고 예상치 못한 각도에서 공격하는 등, 공격과 방어에 기동성을 중시합니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You begin to step lightly from side to side."
+msgstr "옆으로 가볍게 스텝을 밟기 시작합니다."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s begins to step lightly from side to side."
+msgstr "%s(이)가 옆으로 가볍게 스텝을 밟기 시작합니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Always stay light on your feet.  It is better to evade than be hit.\n"
+"\n"
+"+1 accuracy."
+msgstr ""
+"항상 발걸음을 가볍게 유지합니다.  맞는 것보다 피하는 게 좋습니다.\n"
+"\n"
+"명중률 +1"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"After a great deal of practice, you have become even more nimble in a battle.\n"
+"\n"
+"+1.0 Dodging skill."
+msgstr ""
+"엄청난 연습 이후에, 당신은 전투에서 보다 민첩해졌습니다.\n"
+"\n"
+"회피 기술 +1.0"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You have seen so much combat that your dodging skills have become top notch!\n"
+"\n"
+"+1.0 Dodging skill."
+msgstr ""
+"너무나도 많은 전투를 겪은 이후에 당신의 회피 기술이 정점에 달했습니다!\n"
+"\n"
+"회피 기술 +1.0"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Taking advantage of momentum, you rush towards foes to deliver a powerful strike.\n"
+"\n"
+"+10% damage.\n"
+"Lasts 1 turn.  Stacks 3 times."
+msgstr ""
+"가속도를 활용하여 적에게 달려들어 강력한 일격을 선사합니다.\n"
+"\n"
+"피해 +10%\n"
+"1턴 간 지속.  3회 중첩."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"By taking a moment to prepare, you can unleash a strong, spinning slash!\n"
+"\n"
+"+20% damage.\n"
+"Enables \"Spin Attack\" technique.\n"
+"Lasts 1 turn."
+msgstr ""
+"잠시 멈추어 강력한 회전베기를 준비합니다!\n"
+"\n"
+"피해 +20%\n"
+"\"회전 공격\" 기술 활성화\n"
+"1턴 간 지속"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"By charging a second time, you are able to keep on spinning with slightly less destructive force after the first spin.\n"
+"\n"
+"Lasts 1 turn."
+msgstr ""
+"두 번째 충전을 하면 첫 번째 회전 후 파괴력이 약간 감소한 상태로 계속 회전할 수 있습니다.\n"
+"\n"
+"1턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You keep on spinning!  You can still move while spinning but it slows you down quite a bit.\n"
+"\n"
+"+25% move cost.\n"
+"Enables \"Spin Attack\" technique.\n"
+"Lasts 5 turns after your last spin."
+msgstr ""
+"빙빙 돌아보세요!  도는 동안에도 움직일 수 있지만 이동 속도가 꽤나 느려질 것입니다.\n"
+"\n"
+"행동력 소모 +25%\n"
+"\"회전 공격\" 기술 활성화\n"
+"마지막 회전 이후 5턴 간 지속"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"When you perfectly dodge an attack, you can attack rapidly for a short time.\n"
+"\n"
+"-25% move cost.\n"
+"Lasts 1 turn."
+msgstr ""
+"공격을 정확하게 회피했을 때 짧은 시간 안에 신속하게 공격할 수 있습니다.\n"
+"\n"
+"행동력 소모 -25%\n"
+"1턴 간 지속"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Iron Heart"
+msgstr "아이언 하트"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "The Iron Heart discipline is the study of combat.  Nothing more but also nothing less.  Iron Heart students practice endlessly to achieve a complete and absolute mastery of their weapon.  Users of Iron Heart are easily able to disable and dispatch opponents with superior skill and technique.  Only the fool would attempt to fight an Iron Heart student head-on."
+msgstr "아이언 하트 수련은 전투를 연구하는 학문입니다. 그 이상도 그 이하도 아닙니다. 아이언 하트 수련생들은 무기를 완벽하고 완벽하게 숙달하기 위해 끊임없이 수련합니다. 아이언 하트 수련생들은 뛰어난 기술과 기교로 적을 쉽게 무력화하고 처치할 수 있습니다. 아이언 하트 수련생과 정면으로 싸우려는 사람은 바보뿐일 것입니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You push away your fear and stand tall."
+msgstr "당신은 두려움을 물리치고 당당하게 섰습니다."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s takes a bold and fearless stance."
+msgstr "%s는 대담하고 두려움 없는 입장을 취합니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Panzer Kunst"
+msgstr "판처 쿤스트"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Panzer Kunst or \"Armor Art\" is a futuristic martial art devised for cyborgs fighting in zero-gravity environments."
+msgstr "판처 쿤스트, 혹은 \"기갑술\"이라고 일컫는 무중력 환경에서 사이보그들 간의 싸움을 위해 고안된 미래지향적인 무술입니다."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s adopts a panzer kunst stance."
+msgstr "%s(은)는 판처 쿤스트의 자세를 취했다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You adopt a panzer kunst stance."
+msgstr "판처 쿤스트의 자세를 취했다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"\"Shadow Tracking\"\n"
+"As a künstler, you are trained to stay in your target's blind spot.\n"
+"\n"
+"+1 dodge attempt, Dodging skill increased by 15% of Perception."
+msgstr ""
+"\"그림자 추적\"\n"
+"예술가로서 당신은 대상의 사각지대에 머무르도록 훈련받습니다.\n"
+"\n"
+"회피 시도 +1, 회피 숙련도가 지각의 15%만큼 증가합니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"\"Personal Wisdom\"\n"
+"Through your mastery of Panzer Kunst, you have earned the ability to manipulate deadly plasma into all of your attacks!\n"
+"\n"
+"Electric damage equal to 50% of Perception."
+msgstr ""
+"\"개인의 지혜\"\n"
+"판처 쿤스트(Panzer Kunst)에 대한 숙달을 통해, 당신은 모든 공격에 치명적인 플라즈마를 사용할 수 있는 능력을 얻었습니다!\n"
+"\n"
+"감지력의 50%에 해당하는 전기 피해."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"\"Armor Penetration\"\n"
+"By attuning to the rhythm of your opponent, you can strike where their guard is the weakest.\n"
+"\n"
+"+1 accuracy, armor penetration increased by 50% of Perception.\n"
+"Lasts 3 turns."
+msgstr ""
+"\"방어구 관통\"\n"
+"상대의 리듬에 맞춰 상대의 방어력이 가장 약한 곳을 공격할 수 있습니다.\n"
+"\n"
+"명중률 +1, 방어구 관통력이 지각력의 50%만큼 증가합니다.\n"
+"3턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Pokken"
+msgstr "천연두"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Pokken or \"Pocket Fist\" is a strange martial art developed from the famous Pokémon video game series.  Somehow, a group of dedicated fans managed to combine the moves used by various Pokémon with multiple existing martial arts such as boxing and karate.  Amazingly, it actually works.  Some might even say it's a super effective way to fight."
+msgstr "폭권 또는 \"포켓 피스트\"는 유명한 포켓몬 비디오 게임 시리즈에서 개발된 기묘한 무술입니다. 어떻게 된 일인지, 몇몇 열성 팬들이 다양한 포켓몬의 기술을 복싱이나 가라테 같은 여러 기존 무술과 결합하는 데 성공했습니다. 놀랍게도, 실제로 효과가 있었습니다. 어떤 사람들은 이것이 매우 효과적인 싸움 방법이라고 말하기도 합니다."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s is about to challenge someone to a battle."
+msgstr "%s가 누군가에게 전투를 신청하려고 합니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You get ready to battle."
+msgstr "전투 준비를 하세요."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Boosts your defense after you get hit.\n"
+"\n"
+"Bash, cut, and stab armor increased by 50% of Strength.\n"
+"Lasts 3 turns."
+msgstr ""
+"피격 시 방어력이 증가합니다.\n"
+"\n"
+"베기, 베기, 찌르기 방어력이 힘의 50%만큼 증가합니다.\n"
+"3턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Powers up your techniques after you score a critical hit.\n"
+"\n"
+"+50% damage.\n"
+"Lasts 1 turn."
+msgstr ""
+"치명타를 적중시키면 기술이 강화됩니다.\n"
+"\n"
+"+50% 데미지.\n"
+"1턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Boosts your damage after defeating an opponent.\n"
+"\n"
+"+50% damage.\n"
+"Lasts 3 turns."
+msgstr ""
+"적을 처치하면 공격력이 증가합니다.\n"
+"\n"
+"+50%의 공격력을 얻습니다.\n"
+"3턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Setting Sun"
+msgstr "석양"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "The Setting Sun discipline teaches its initiates to turn their opponents' advantages into disadvantages.  Students of this discipline are able to able to fool their opponents and then turn their strength against them with a powerful throw."
+msgstr "석양 무술은 수련생들에게 상대의 장점을 단점으로 바꾸는 법을 가르칩니다. 이 무술을 수련하는 수련생들은 상대를 속인 후 강력한 던지기 기술로 자신의 힘을 역이용하여 상대에게 불리하게 사용할 수 있습니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You shift your weight and prepare to defend yourself."
+msgstr "무게를 실어 몸을 방어할 준비를 합니다."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s shifts their weight and assumes a new stance."
+msgstr "%s는 체중을 옮겨 새로운 자세를 취합니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You ready yourself for your opponent attack while preparing to send them flying!\n"
+"\n"
+"Dodging skill increased by 20% of Intelligence.\n"
+"Enables \"Mighty Throw\" and \"Ballista Throw\" techniques.\n"
+"Lasts 2 turns."
+msgstr ""
+"상대의 공격에 대비하며 적을 날려버릴 준비를 합니다!\n"
+"\n"
+"회피 스킬이 지능의 20%만큼 증가합니다.\n"
+"\"강력 던지기\"와 \"발리스타 던지기\" 기술을 사용할 수 있습니다.\n"
+"2턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"By faking an opening, you able to throw your opponent off balance and act quicker for a short time.\n"
+"\n"
+"+20 speed.\n"
+"Lasts 1 turn."
+msgstr ""
+"허점을 노려 상대의 균형을 깨뜨리고 잠시 동안 더 빠르게 행동할 수 있습니다.\n"
+"\n"
+"속도 +20.\n"
+"1턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You moved in such a deceptive way that you have turned your opponent's attack against them.\n"
+"\n"
+"+20% damage.\n"
+"Lasts 2 turns."
+msgstr ""
+"당신은 너무나 교묘하게 움직여 상대의 공격을 자신에게로 돌렸습니다.\n"
+"\n"
+"+20% 피해.\n"
+"2턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Shii-Cho, \"The way of the Sarlacc\" was the first form lightsaber combat developed by the Jedi during their transition from metal weaponry to lightsabers.  Shii-Cho is regarded as a training form that all Jedi learn to understand the basics of armed combat.  Shii-Cho excels at fighting against groups but lacks the offensive power of the other lightsaber forms."
+msgstr "시이초, \"사를라크의 길\"은 제다이들이 금속 무기에서 광선검으로 전환하는 과정에서 개발한 최초의 광선검 전투 형태입니다. 시이초는 모든 제다이가 무장 전투의 기본을 이해하기 위해 배우는 훈련 형태로 여겨집니다. 시이초는 집단과의 전투에 탁월하지만 다른 광선검 형태들만큼 공격력이 부족합니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You place one foot back and hold your weapon vertically on your dominant side."
+msgstr "한쪽 발을 뒤로 딛고 무기를 우세한 쪽 면에 수직으로 잡습니다."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s places one foot back and hold their weapon vertically."
+msgstr "%s는 한 발을 뒤로 빼고 무기를 수직으로 잡습니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You are a determined warrior.  Your inner calm aids you in landing your strikes and protecting yourself.\n"
+"\n"
+"Blocked damage reduced by 100% of Strength, +1 accuracy."
+msgstr ""
+"당신은 단호한 전사입니다. 내면의 평온함이 공격을 적중시키고 자신을 보호하는 데 도움이 됩니다.\n"
+"\n"
+"방어된 피해는 힘의 100%만큼 감소하고, 명중률은 +1입니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Your training in Shii-Cho teaches you how to combat multiple opponents.\n"
+"\n"
+"+1 block attempt, +1 blocking effectiveness."
+msgstr ""
+"시초(Shii-Cho)에서 수련하면 여러 상대와 싸우는 법을 배울 수 있습니다.\n"
+"\n"
+"+1 블록 시도, +1 블록 효과."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Further training in Shii-Cho improves your ability to combat multiple opponents.\n"
+"\n"
+"+1 block attempt, +1 blocking effectiveness."
+msgstr ""
+"시초(Shii-Cho)를 더욱 심도 있게 수련하면 여러 상대와 싸우는 능력이 향상됩니다.\n"
+"\n"
+"+1 블록 시도, +1 블록 효과."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"As a master of Shii-Cho, your ability to fight against groups is second to none.\n"
+"\n"
+"+1 block attempt, +1 blocking effectiveness."
+msgstr ""
+"시초의 달인으로서, 무리를 상대로 싸우는 당신의 능력은 그 누구보다 뛰어납니다.\n"
+"\n"
+"+1 방어 시도, +1 방어 효율."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You are able to deflect an attack and counter in the same motion.\n"
+"\n"
+"-25% move cost.\n"
+"Lasts 1 turn."
+msgstr ""
+"같은 동작으로 공격을 튕겨내고 반격할 수 있습니다.\n"
+"\n"
+"이동 비용 -25%.\n"
+"1턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Stone Dragon"
+msgstr "스톤 드래곤"
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "Strength, endurance, and patience are the cornerstones of the Stone Dragon discipline.  Stone Dragon students are taught to end battles with a single, powerful blow.  By standing still for a moment, the user can fortify themselves with the power of stone."
+msgstr "힘, 인내, 그리고 참을성은 스톤 드래곤 수련의 초석입니다. 스톤 드래곤 수련생들은 단 한 번의 강력한 일격으로 전투를 끝내도록 훈련받습니다. 잠시 멈춰 서는 것만으로도 돌의 힘으로 자신을 강화할 수 있습니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You dig your heels into the ground and steady yourself."
+msgstr "발꿈치를 땅에 박고 균형을 잡습니다."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s digs their heels into the ground."
+msgstr "%s는 발꿈치를 땅에 박습니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You maintain a steady stance that improves your combat prowess.  However, moving too much will break your stance.\n"
+"\n"
+"+10% damage, +2 bash, cut, and stab armor."
+msgstr ""
+"안정적인 자세를 유지하여 전투력을 향상시킵니다. 하지만 너무 많이 움직이면 자세가 무너집니다.\n"
+"\n"
+"+10% 피해, +2 배쉬, 베기, 찌르기 방어구."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Moving too much will negate the effects of Surefoot Stance.  Stay still to avoid shattering your stance!\n"
+"\n"
+"Enables \"Shattered Stone\" buff.\n"
+"Lasts 1 turn."
+msgstr ""
+"너무 많이 움직이면 슈어풋 스탠스의 효과가 무효화됩니다. 스탠스가 깨지지 않도록 가만히 있으세요!\n"
+"\n"
+"\"부서진 돌\" 버프를 활성화합니다.\n"
+"1턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You are unable to maintain your Surefoot Stance and must stop moving for a short time to regain its benefits.\n"
+"\n"
+"-10% damage, -2 bash, cut, and stab armor.\n"
+"Lasts 1 turn."
+msgstr ""
+"슈어풋 스탠스를 유지할 수 없으며, 효과를 회복하려면 잠시 움직임을 멈춰야 합니다.\n"
+"\n"
+"피해량 -10%, 베기, 찌르기, 강타 방어력 -2.\n"
+"1턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Each attack against your opponents slowly steels your defenses.\n"
+"\n"
+"+1 bash, cut, and stab armor.\n"
+"Lasts 3 turns.  Stacks 5 times."
+msgstr ""
+"상대를 공격할 때마다 방어력이 서서히 강화됩니다.\n"
+"\n"
+"베기, 찌르기, 내리치기 방어구에 +1.\n"
+"3턴 동안 지속됩니다. 5회 중첩됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"With a powerful strike, you further fortify yourself again counterattacks!\n"
+"\n"
+"+5 bash, cut, and stab armor.\n"
+"Lasts 1 turn."
+msgstr ""
+"강력한 일격으로 반격에 더욱 강력해집니다!\n"
+"\n"
+"베기, 찌르기, 베기 방어구 +5.\n"
+"1턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "The Tiger Claw discipline embraces the fury and power of a wild beast.  Attacks from a Tiger Claw student are vicious and very few can stand against the might of a frenzied animal."
+msgstr "타이거 클로 수련은 맹수의 분노와 힘을 포용합니다. 타이거 클로 수련생의 공격은 잔혹하며, 광분한 맹수의 위력에 맞설 수 있는 자는 거의 없습니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid "You emit a low growl as you prepare for battle."
+msgstr "전투를 준비하며 낮은 으르렁거림을 내뱉습니다."
+
+#: data/mods/MMA/martialarts.data.lua
+#, lua-format
+msgid "%s hunkers down like a wild animal."
+msgstr "%s는 야생 동물처럼 웅크리고 있습니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"Always strike with full force.  Never hold back anything unless you want to die.\n"
+"\n"
+"+5% critical hit chance."
+msgstr ""
+"항상 온 힘을 다해 공격하세요. 죽고 싶지 않다면 아무것도 아끼지 마세요.\n"
+"\n"
+"치명타 확률 +5%."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You recklessly throw yourself into battle to overpower your prey.  Strike first and strike hard.\n"
+"\n"
+"+2 accuracy, +10% damage.\n"
+"Lasts 1 turn."
+msgstr ""
+"당신은 먹잇감을 제압하기 위해 무모하게 전투에 뛰어듭니다. 먼저 공격하고 강하게 공격하세요.\n"
+"\n"
+"명중률 +2, 피해량 +10%.\n"
+"1턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"A cornered animal is a terrifying and dangerous creature.  You are no different.\n"
+"\n"
+"-20% move cost.\n"
+"Lasts 1 turn."
+msgstr ""
+"궁지에 몰린 동물은 무섭고 위험한 존재입니다. 당신도 마찬가지입니다.\n"
+"\n"
+"이동 비용 -20%.\n"
+"1턴 동안 지속됩니다."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"The scent of blood is near.  You want more.  NOW!\n"
+"\n"
+"+1 accuracy, +15% damage.\n"
+"Lasts 1 turn.  Stacks 2 times."
+msgstr ""
+"피 냄새가 가까이 난다. 더 원한다. 지금 당장!\n"
+"\n"
+"명중률 +1, 피해량 +15%.\n"
+"1턴 동안 지속. 2회 중첩."
+
+#: data/mods/MMA/martialarts.data.lua
+msgid ""
+"You have started culling the herd.  It should be easier remove the rest now.\n"
+"\n"
+"+30 speed.\n"
+"Lasts 2 turns.  Stacks 2 times."
+msgstr ""
+"무리를 도태하기 시작했습니다. 이제 나머지를 제거하는 것이 더 쉬워질 것입니다.\n"
+"\n"
+"속도 +30.\n"
+"2턴 동안 지속됩니다. 2회 중첩됩니다."
 
 #: data/mods/MMA/mod.lua
 msgid "Mythical Martial Arts"
@@ -5446,6 +6141,24 @@ msgstr "글립토테리움 껍질"
 #: data/mods/Megafauna/items/animal_products.data.lua
 msgid "A huge shell laboriously carved from a glyptotherium."
 msgstr "글립토테리움에서 힘들게 조각한 거대한 조개껍질."
+
+#: data/mods/Megafauna/items/tool/shelters.data.lua
+msgid "mammoth shelter kit"
+msgid_plural "mammoth shelter kits"
+msgstr[0] "맘모스 대피소 키트"
+
+#: data/mods/Megafauna/items/tool/shelters.data.lua
+msgid "This is a small shelter, made of large bones, mammoth tusks, and skins.  Use it to place."
+msgstr "이건 큰 뼈, 매머드 상아, 가죽으로 만든 작은 은신처입니다. 이걸 사용해서 집을 짓습니다."
+
+#: data/mods/Megafauna/items/tool/shelters.data.lua
+msgid "large mammoth shelter kit"
+msgid_plural "large mammoth shelter kits"
+msgstr[0] "대형 맘모스 대피소 키트"
+
+#: data/mods/Megafauna/items/tool/shelters.data.lua
+msgid "This is a big shelter, made of large bones, mammoth tusks, and skins.  Use it to place."
+msgstr "이건 커다란 뼈, 매머드 상아, 가죽으로 만든 커다란 은신처예요. 이걸 이용해서 집을 짓으세요."
 
 #: data/mods/Megafauna/mf_weakpoint_sets.data.lua
 #, lua-format
@@ -6051,6 +6764,16 @@ msgstr "슈가 킨"
 #: data/mods/My_Sweet_Cataclysm/mutation_categories.lua
 msgid "How sweet!"
 msgstr "너무 달콤합니다!"
+
+#: data/mods/My_Sweet_Cataclysm/mutation_categories.lua
+msgctxt "memorial_female"
+msgid "Crystallized."
+msgstr "결정화됨."
+
+#: data/mods/My_Sweet_Cataclysm/mutation_categories.lua
+msgctxt "memorial_male"
+msgid "Crystallized."
+msgstr "결정화됨."
 
 #: data/mods/My_Sweet_Cataclysm/snippets.lua
 msgid "A flyer for some kind of candy.  It shows a picture of a gleaming human made of smooth candy looking at you in terror.  \"SugarKin the first life-size human candy!  Are you a real monster?  Will you be able to devour it all?\""
@@ -6725,6 +7448,30 @@ msgstr "깊은 놈의 시체. 이마에는 큰 총상이 있고, 머리 뒤쪽�
 #: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
 msgid "The upper half of a dead deep one body, as if torn apart with enormous force.  Some organs are hanging out."
 msgstr "마치 엄청난 힘에 찢겨진 듯, 죽은 듯 깊은 한 몸의 상반신. 몇몇 장기가 삐죽삐죽 튀어나와 있다."
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one shot several times in the back with a low-caliber weapon."
+msgstr "시체의 등에는 구경이 작은 무기로 여러 발의 총격이 가해졌습니다."
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "A deep one corpse gored by arms fire chest to thighs, leaving the face eerily and fishily pristine."
+msgstr "팔에 찔려 가슴부터 허벅지까지 깊이 찢긴 시체는 으스스하고 물고기처럼 깨끗한 얼굴을 남겼습니다."
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one.  It appears to have been shot in the forehead at a very close range leaving you a good view of its brain matter."
+msgstr "깊은 곳의 시체입니다. 아주 가까운 거리에서 이마에 총을 맞은 듯하여 뇌조직이 잘 보입니다."
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one, its legs and arms covered in blood.  It appears to have been shot in the thigh."
+msgstr "다리와 팔이 피로 뒤덮인 깊은 놈의 시체. 허벅지에 총을 맞은 듯하다."
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one who appears to have been shot to death.  Its right arm is only barely still attached to his shoulder."
+msgstr "총에 맞아 죽은 듯한 딥원의 시체. 오른팔이 어깨에 간신히 붙어 있다."
+
+#: data/mods/Mythos-Creatures/items/corpses/mythos.data.lua
+msgid "The corpse of a deep one unblemished but for the bloody hole atop its head, its bald scalp intermixed now with brain, viscera and shotgun pellets."
+msgstr "머리 위의 피투성이 구멍 외에는 흠집 하나 없는 깊은 괴물의 시체. 벗겨진 두피에는 이제 뇌, 내장, 산탄총 알갱이가 뒤섞여 있었습니다."
 
 #: data/mods/Mythos-Creatures/mod.lua
 msgid "Mythos Mod - Mythos Creatures Only"
@@ -7538,10 +8285,6 @@ msgid "gardening store"
 msgstr "원예점"
 
 #: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
-msgid "underground"
-msgstr "지하철"
-
-#: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
 msgid "sewer?"
 msgstr "하수도?"
 
@@ -8126,6 +8869,43 @@ msgstr "미스틱 샷"
 msgid "Insight empowers your ranged attacks with bows and crossbows."
 msgstr "통찰력은 활과 석궁을 이용한 원거리 공격을 강화합니다."
 
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Fighting Style"
+msgstr "격투 스타일"
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Fight in accordance with your training or lack thereof."
+msgstr "훈련 여부에 따라 싸우세요."
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+#, lua-format
+msgid "%s remembers their training."
+msgstr "%s는 자신의 훈련을 기억합니다."
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "You focus on your training."
+msgstr "당신은 훈련에 집중합니다."
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Momentum"
+msgstr "기세"
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Strike with the momentum of your previous movement."
+msgstr "이전 동작의 추진력을 이용해 공격하세요."
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Tempo"
+msgstr "시간"
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "The rhythm of combat is in your favor."
+msgstr "전투의 리듬이 당신에게 유리합니다."
+
+#: data/mods/Perk_melee/martial_arts.data.lua
+msgid "Successful blocking has left you in a favorable position."
+msgstr "성공적으로 차단하면 유리한 위치에 서게 됩니다."
+
 #: data/mods/Perk_melee/menu.data.lua
 msgid ""
 "Level <u_val:ma_current_level>.\n"
@@ -8167,12 +8947,20 @@ msgid "Learn [<trait_name:MELEE_PERK_COMBAT_TEMPO_2>]"
 msgstr "[<trait_name:MELEE_PERK_COMBAT_TEMPO_2>](을)를 배우기"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Combat Tempo I"
+msgstr "전투 템포 I 필요"
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_TEMPO_SHIFT>]"
 msgstr "[<trait_name:MELEE_PERK_TEMPO_SHIFT>](을)를 배우기"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_TEMPO_ASSAULT>]"
 msgstr "[<trait_name:MELEE_PERK_TEMPO_ASSAULT>](을)를 배우기"
+
+#: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Combat Tempo I and Perfect Tempo"
+msgstr "전투 템포 I 및 완벽한 템포 스킬이 필요합니다."
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_TEMPO_ZONING>]"
@@ -8207,12 +8995,20 @@ msgid "Learn [<trait_name:MELEE_PERK_MOMENTUM_2>]"
 msgstr "[<trait_name:MELEE_PERK_MOMENTUM_2>](을)를 배우기"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Momentum I"
+msgstr "모멘텀 I이 필요합니다"
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_MOMENTUM_DUELIST>]"
 msgstr "[<trait_name:MELEE_PERK_MOMENTUM_DUELIST>](을)를 배우기"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_MOMENTUM_BULLET_DODGE>]"
 msgstr "[<trait_name:MELEE_PERK_MOMENTUM_BULLET_DODGE>](을)를 배우기"
+
+#: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Momentum I and Spry Footwork"
+msgstr "모멘텀 I과 스프리 풋워크가 필요합니다."
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_COILING_STRIKE>]"
@@ -8239,6 +9035,10 @@ msgid "Learn [<trait_name:MELEE_PERK_INSIGHT_INFINITE>]"
 msgstr "[<trait_name:MELEE_PERK_INSIGHT_INFINITE>](을)를 배우기"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Insight I"
+msgstr "통찰력이 필요합니다 I"
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_TWILIGHT_FORM>]"
 msgstr "[<trait_name:MELEE_PERK_TWILIGHT_FORM>](을)를 배우기"
 
@@ -8255,6 +9055,10 @@ msgid "Learn [<trait_name:MELEE_PERK_MYSTIC_SHOT_2>]"
 msgstr "[<trait_name:MELEE_PERK_MYSTIC_SHOT_2>](을)를 배우기"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Insight I and Mystic Shot I"
+msgstr "Insight I 및 Mystic Shot I이 필요합니다."
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_SIXTH_SENSE>]"
 msgstr "[<trait_name:MELEE_PERK_SIXTH_SENSE>](을)를 배우기"
 
@@ -8263,12 +9067,20 @@ msgid "Learn [<trait_name:MELEE_PERK_BLIND_CALCULUS>]"
 msgstr "[<trait_name:MELEE_PERK_BLIND_CALCULUS>](을)를 배우기"
 
 #: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Insight I and Sixth Sense"
+msgstr "Insight I과 Sixth Sense가 필요합니다."
+
+#: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_POISE>]"
 msgstr "[<trait_name:MELEE_PERK_POISE>](을)를 배우기"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_SHRUG_OFF>]"
 msgstr "[<trait_name:MELEE_PERK_SHRUG_OFF>](을)를 배우기"
+
+#: data/mods/Perk_melee/menu.data.lua
+msgid "Requires defensive stance"
+msgstr "방어 자세 필요"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_POISE_RECKLESS>]"
@@ -8345,6 +9157,10 @@ msgstr "[<trait_name:MELEE_PERK_EXECUTION>](을)를 배우기"
 #: data/mods/Perk_melee/menu.data.lua
 msgid "Learn [<trait_name:MELEE_PERK_BRUTALITY>]"
 msgstr "[<trait_name:MELEE_PERK_BRUTALITY>](을)를 배우기"
+
+#: data/mods/Perk_melee/menu.data.lua
+msgid "Requires Execution"
+msgstr "실행이 필요합니다"
 
 #: data/mods/Perk_melee/menu.data.lua
 msgid ""
@@ -11140,6 +11956,10 @@ msgid "calculator watch"
 msgid_plural "calculator watches"
 msgstr[0] "계산기 시계"
 
+#: data/mods/classic_zombies/items/jewelry.data.lua
+msgid "A watch with a built-in calculator, for when you need to determine exactly how many zombies are in that horde."
+msgstr "좀비 떼가 몇 마리나 있는지 정확히 계산해야 할 때 유용한 계산기가 내장된 시계."
+
 #: data/mods/classic_zombies/items/tools.data.lua
 msgid "portable cassette player (off)"
 msgid_plural "portable cassette players (off)"
@@ -11161,6 +11981,10 @@ msgstr "이 카세트 플레이어는 켜져서 멋진 음악을 재생하며, �
 #: data/mods/classic_zombies/items/tools.data.lua
 msgid "The cassette player turns off."
 msgstr "카세트 플레이어가 꺼집니다."
+
+#: data/mods/classic_zombies/logic/items.lua
+msgid "Use the calculator"
+msgstr "계산기 사용"
 
 #: data/mods/classic_zombies/mod.lua
 msgid "Dark Days of the Dead"
@@ -11999,6 +12823,15 @@ msgstr "먼지 구름"
 #: data/mods/desert_region/weather/fd_dust.data.lua
 msgid "wall of dust"
 msgstr "먼지의 벽"
+
+#: data/mods/desert_region/weather/weather_eoc.data.lua
+msgid "test dust storm causer"
+msgid_plural "test dust storm causers"
+msgstr[0] "테스트 먼지 폭풍 유발 장치"
+
+#: data/mods/desert_region/weather/weather_eoc.data.lua
+msgid "Causes dust storms."
+msgstr "먼지 폭풍을 일으킵니다."
 
 #: data/mods/desert_region/weather_types.lua
 msgid "Early Dust Storm"
@@ -13365,38 +14198,6 @@ msgstr "어두운 지하"
 #: data/mods/railroads/mod.lua
 msgid "Railroads"
 msgstr "철도"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad"
-msgstr "철도"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad bridge"
-msgstr "다리 철도"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad bridge (overpass)"
-msgstr "철도교(고가도로)"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad bridgehead (ground)"
-msgstr "철도 교두보(지상)"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad bridgehead (ramp)"
-msgstr "철도 교두보(램프)"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad level crossing"
-msgstr "철도 건널목"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad station"
-msgstr "기차역"
-
-#: data/mods/railroads/overmap/overmap_terrain/overmap_terrain_transportation.data.lua
-msgid "railroad station parking lot"
-msgstr "기차역 주차장"
 
 #: data/mods/rural_biome/mod.lua
 msgid "Rural-Only Mapgen"

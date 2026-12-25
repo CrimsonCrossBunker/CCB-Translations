@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:39\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:26\n"
 "Last-Translator: None\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
@@ -27,6 +27,7 @@ msgstr "오래된 황금빛이 세상을 뒤덮고, 현실은 멈춰섭니다."
 #: data/mods/Magiclysm/Spells/stormshaper.data.lua
 #: data/mods/Magiclysm/monster_attacks.data.lua
 #: data/mods/MindOverMatter/monsters/monsters_spells.data.lua
+#: data/mods/Xedra_Evolved/mutations/paraclesians/sylph_mutation_spells.data.lua
 #: data/mods/aftershock_exoplanet/spells/spells.data.lua
 msgid "a crackle"
 msgstr "파지직"
@@ -152,6 +153,7 @@ msgstr "이 벽은 보는 사람에 따라 모자이크처럼 보입니다."
 #: data/mods/Sky_Island/map_tiles.lua
 #: data/mods/Xedra_Evolved/mapgen/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "open air"
 msgstr "허공"
 
@@ -1882,10 +1884,6 @@ msgstr "다리 달린 높은 금속 접시로, 내용물들을 안전하게 불�
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A metal bucket with holes, in which you can safely start a fire.  It's too small to fit any fuel item larger than some splintered wood."
 msgstr "구멍이 뚫린 금속 양동이로, 안전하게 불을 피울 수 있습니다. 나무 조각보다 큰 연료는 넣을 수 없을 만큼 작습니다."
-
-#: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
-msgid "hobo stove"
-msgstr "간이 조리기구"
 
 #: data/json/furniture_and_terrain/furniture-fireplaces.data.lua
 msgid "A small improvised wood stove, made from a metal can.  It's too small to fit any fuel much larger than splintered wood."
@@ -3743,6 +3741,14 @@ msgstr "화물을 담고 덮개가 찢어진 나무 팔레트입니다. 내용�
 msgid "An imposing kiln produced by the Exodii, used to produce their ceramic armor."
 msgstr "엑소다이가 도자기 갑옷을 만드는 데 사용했던 인상적인 가마입니다."
 
+#: data/json/furniture_and_terrain/furniture-storage.data.lua
+msgid "map board"
+msgstr "지도 게시판"
+
+#: data/json/furniture_and_terrain/furniture-storage.data.lua
+msgid "A secure metal board with a locked glass panel used to display a map."
+msgstr "지도를 표시하는 데 사용되는 잠긴 유리 패널이 달린 안전한 금속판입니다."
+
 #: data/json/furniture_and_terrain/furniture-surfaces.data.lua
 msgid "counter"
 msgstr "계산대"
@@ -5030,14 +5036,6 @@ msgid "A wall of tangled roots blocks the path here, you'd have destroy it to ge
 msgstr "엉킨 뿌리 벽이 길을 막고 있다. 지나가려면 파괴해야 할 것이다."
 
 #: data/json/furniture_and_terrain/furniture-triffid.data.lua
-#: data/json/furniture_and_terrain/terrain-fungal.data.lua
-#: data/mods/Magiclysm/furniture_and_terrain/furniture.data.lua
-#: data/mods/XedraWood/furniture_and_terrain/furniture_plants.data.lua
-#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture-plants.data.lua
-msgid "smash"
-msgstr "콰직"
-
-#: data/json/furniture_and_terrain/furniture-triffid.data.lua
 msgid "composting midden"
 msgstr "퇴비 더미"
 
@@ -5088,6 +5086,14 @@ msgstr "위장 무늬로 칠해진 크고 강력한 발전기."
 #: data/json/furniture_and_terrain/furniture_generators.data.lua
 msgid "Big and powerful, yet portable generator."
 msgstr "크고 강력하지만 휴대 가능한 발전기."
+
+#: data/json/furniture_and_terrain/furniture_military.data.lua
+msgid "M224 mortar"
+msgstr "M224 박격포"
+
+#: data/json/furniture_and_terrain/furniture_military.data.lua
+msgid "Deployed and ready to be used 60 mm mortar.  You are lucky you don't need to scavenge actual firing tables, as they are clipped tightly to the mortar itself.  However you can use it only for indirect fire, with a substantial precision loss."
+msgstr "60mm 박격포를 배치하여 사용할 준비가 되었습니다. 다행히 실제 사격대를 따로 구할 필요는 없습니다. 박격포 자체에 단단히 고정되어 있기 때문입니다. 하지만 간접 사격용으로만 사용할 수 있으며, 정확도가 상당히 떨어집니다."
 
 #: data/json/furniture_and_terrain/furniture_misc.data.lua
 msgid "For your banking convenience, this Automated Teller Machine is fully capable of operating autonomously in the event of complete network failure.  You can deposit funds from cash cards and migrate all of your inflation-adjusted earnings to a single card.  This thing has seen better days; there's been a run on the bank, and this machine has the dents and cracks to prove it."
@@ -6410,6 +6416,7 @@ msgstr "평범한 나무로 만든 망가진 문인데, 이 문에는 문틈으�
 
 #: data/json/furniture_and_terrain/terrain-doors.data.lua
 #: data/mods/Isolation-Protocol/Map/furniture-terrain/terrain.data.lua
+#: data/mods/aftershock_exoplanet/maps/furniture_and_terrain/terrain_habitat_doors.data.lua
 msgid "closed metal door"
 msgstr "닫힌 금속 문"
 
@@ -7710,6 +7717,7 @@ msgid "A large area mulched with shredded rubber.  It's a softer place to land t
 msgstr "파쇄 된 고무로 가득 찬 넓은 지역.  일반 흙보다 착륙하기에 더 부드러운 곳입니다."
 
 #: data/json/furniture_and_terrain/terrain-floors-outdoors.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 #: data/mods/innawood/furniture_and_terrain/terrain-floors-outdoors.data.lua
 msgid "pavement"
 msgstr "도로"
@@ -14546,6 +14554,7 @@ msgstr "%1$s(이)가 <npcname>(을)를 공격했지만 피했습니다!"
 #: data/mods/Magiclysm/monsters/orcs.data.lua
 #: data/mods/XedraWood/monsters/undead.data.lua
 #: data/mods/Xedra_Evolved/monster_special_attacks/monster_special_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "%1$s hits your %2$s without penetrating your armor."
 msgstr "%1$s(이)가 %2$s(을)를 공격했지만, 방어구를 뚫지 못했습니다."
 
@@ -14557,6 +14566,7 @@ msgstr "%1$s(이)가 %2$s(을)를 공격했지만, 방어구를 뚫지 못했습
 #: data/mods/Magiclysm/monsters/orcs.data.lua
 #: data/mods/XedraWood/monsters/undead.data.lua
 #: data/mods/Xedra_Evolved/monster_special_attacks/monster_special_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "%1$s hits <npcname>'s %2$s without penetrating their armor."
 msgstr "%1$s는 <npcname>의 %2$s의 갑옷을 관통하지 않고 공격합니다."
 
@@ -14904,11 +14914,15 @@ msgid "%1$s bites <npcname>'s %2$s and latches on tightly!"
 msgstr "%1$s(이)가 <npcname>의 %2$s(을)를 물고 꽉 붙잡았습니다!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
 msgid "%1$s tries to bite you, but you dodge!"
 msgstr "%1$s가 당신을 물려고 하지만, 당신은 피합니다!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/json/monsters/nether.data.lua
 #: data/mods/Xedra_Evolved/monster_special_attacks/monster_special_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
 msgid "%1$s tries to bite <npcname>, but they dodge!"
 msgstr "%1$s가 <npcname>을 물려고 하지만, 그들은 피합니다!"
 
@@ -15275,29 +15289,35 @@ msgid "%s slashes at <npcname>, but they duck!"
 msgstr "%s가 <npcname>을 공격하지만, 그들은 몸을 숙인다!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "%1$s takes a powerful swing at your %2$s, pulverizing it!"
 msgstr "%1$s(이)가 %2$s에 강력한 공격을 휘둘러 가루로 만듭니다!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 msgid "%1$s takes a powerful swing at <npcname>!"
 msgstr "%1$s(이)가 <npcname>에게 강력한 공격을 휘두릅니다!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 #, lua-format
 msgid "%s takes a swing at you, but it's blunted by your armor."
 msgstr "%s(이)가 당신에게 휘둘렀지만, 방어구에 막혔습니다."
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 #, lua-format
 msgid "%s takes a swing at <npcname>, but they appear unharmed."
 msgstr "%s(이)가 <npcname>에게 휘둘렀지만, 방어구에 막혔습니다."
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 #, lua-format
 msgid "%s takes a powerful swing at you, but you dodge it!"
 msgstr "%s가 당신에게 강력한 공격을 가하지만, 당신은 그것을 피합니다!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/Xedra_Evolved/monsters/changeling.data.lua
 #, lua-format
 msgid "%s takes a powerful swing at <npcname>, who dodges it!"
 msgstr "%s가 <npcname>에게 강력한 스윙을 가했지만, <npcname>은 이를 피했습니다!"
@@ -15676,11 +15696,13 @@ msgid "%1$s pulls its arm back and swings wide, smashing into your %2$s!"
 msgstr "%1$s(이)가 팔을 뒤로 젖혔다가 크게 휘둘러 당신의 %2$s(을)를 강타했습니다!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s tries to touch you, but you dodge!"
 msgstr "%1$s가 당신을 만지려고 하지만, 당신은 피합니다!"
 
 #: data/json/monster_special_attacks/monster_attacks.data.lua
+#: data/mods/MindOverMatter/monsters/amalgamations.data.lua
 #: data/mods/MindOverMatter/monsters/monster_overrides.data.lua
 msgid "%1$s tries to touch <npcname>, but they dodge!"
 msgstr "%1$s가 <npcname>을 만지려고 하지만, 그들은 피합니다!"
@@ -20268,6 +20290,10 @@ msgid "oversized silverfish"
 msgid_plural "oversized silverfish"
 msgstr[0] "커다란 좀벌레"
 
+#: data/json/monsters/insect_spider.data.lua
+msgid "An oversized mutated silverfish the size of a small dog."
+msgstr "작은 개만한 크기의 돌연변이 은색 물고기."
+
 #: data/json/monsters/jabberwock.data.lua
 msgid "fleshy shambler"
 msgid_plural "fleshy shamblers"
@@ -20344,6 +20370,10 @@ msgstr "작은 쿼드콥터 드론으로, 카메라와 스피커가 보입니다
 #: data/json/monsters/lab_security_drones.data.lua
 msgid "Remain still.  Scanning for authorization."
 msgstr "움직이지 마세요. 승인을 위해 스캔 중입니다."
+
+#: data/json/monsters/lab_security_drones.data.lua
+msgid "the drone scans for your ID badge."
+msgstr "드론이 당신의 신분증을 스캔합니다."
 
 #: data/json/monsters/lab_security_drones.data.lua
 msgid "OM security drone"
@@ -22070,6 +22100,16 @@ msgid "The distortion fades as the %s crumbles."
 msgstr "%s가 무너지면서 왜곡이 사라집니다."
 
 #: data/json/monsters/nether.data.lua
+msgid "hanging maw"
+msgid_plural "hanging maws"
+msgstr[0] "매달린 아귀"
+
+#: data/json/monsters/nether.data.lua
+msgid "hanging limb"
+msgid_plural "hanging limbs"
+msgstr[0] "매달린 사지"
+
+#: data/json/monsters/nether.data.lua
 msgid "weaver juvenile"
 msgid_plural "weaver juveniles"
 msgstr[0] "직조자 유체"
@@ -22303,6 +22343,114 @@ msgstr[0] "뒤틀린 육체"
 #: data/json/monsters/nether.data.lua
 msgid "A human body, but with its limbs, neck, and hair impossibly twisted.  It clambers around swiftly, making awful screeching sounds."
 msgstr "인간의 시체입니다만, 사지와 목, 머리카락이 믿기 어려울 정도로 뒤틀려있습니다. 잽싸게 주위를 기어다니며, 끔찍할 정도로 거슬리는 소리를 내고 있습니다."
+
+#: data/json/monsters/nether.data.lua
+msgid "star vampire"
+msgid_plural "star vampires"
+msgstr[0] "별 흡혈귀"
+
+#: data/json/monsters/nether.data.lua
+msgid "Originally invisible, you can now see the myriad thin tentacles tipped with gnashing maws that make up this creature.  The small central body is dominated by an enormous fanged mouth from which emerges a near-constant high-pitched tittering."
+msgstr "원래는 보이지 않았지만, 이제는 이 생물을 구성하는 무수히 많은 가느다란 촉수 끝에 갈고리 같은 이빨이 나 있는 것을 볼 수 있습니다. 작은 몸 중앙에는 거대한 송곳니가 난 입이 자리 잡고 있으며, 그 입에서는 거의 끊임없이 높은 음의 낄낄거리는 소리가 납니다."
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s bites your %2$s with its fang-filled maw!"
+msgstr "%1$s가 송곳니가 가득한 입으로 당신의 %2$s을 물어뜯습니다!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to bite your %2$s, but can't penetrate your armor."
+msgstr "%1$s(이)가 %2$s(을)를 물려고 하지만 갑옷을 뚫을 수 없습니다."
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s bites <npcname>'s %2$s with its fang-filled maw!"
+msgstr "%1$s가 송곳니가 가득한 입으로 <npcname>의 %2$s을 물었습니다!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to bite <npcname>'s %2$s, but can't penetrate their armor."
+msgstr "%1$s가 <npcname>의 %2$s를 물려고 하지만, 갑옷을 뚫을 수 없습니다."
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s fastens onto your %2$s and greedily drinks your blood!"
+msgstr "%1$s가 당신의 %2$s에게 달라붙어 탐욕스럽게 당신의 피를 마셔요!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto you, but you dodge!"
+msgstr "%1$s가 당신에게 달라붙으려고 하지만, 당신은 피합니다!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto your %2$s, but can't penetrate your armor."
+msgstr "%1$s(이)가 %2$s에 달라붙으려 하지만 갑옷을 뚫을 수 없습니다."
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s fastens onto <npcname>'s %2$s and greedily drinks their blood!"
+msgstr "%1$s가 <npcname>의 %2$s에게 달라붙어 탐욕스럽게 그들의 피를 마십니다!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto you <npcname>, but they dodge!"
+msgstr "%1$s(이)가 당신 <npcname>에게 달라붙으려고 하지만, 그들은 피합니다!"
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto <npcname>'s %2$s, but can't penetrate their armor."
+msgstr "%1$s(이)가 <npcname>의 %2$s에 달라붙으려 하지만, 갑옷을 뚫을 수 없습니다."
+
+#: data/json/monsters/nether.data.lua
+#: data/mods/Xedra_Evolved/monsters/bloodsuckers.data.lua
+msgid "%1$s tries to fasten onto <npcname>, but they dodge!"
+msgstr "%1$s가 <npcname>에게 달라붙으려 하지만, 그들은 피합니다!"
+
+#: data/json/monsters/nether.data.lua
+msgid "Originally invisible, you can now see the thick coiling tentacles tipped with rather flat maws that make up this creature.  The small central body is dominated by an enormous mouth from which emerges a near-constant high-pitched tittering."
+msgstr "원래는 보이지 않았지만, 이제는 납작한 입이 끝에 달린 두껍고 꼬인 촉수가 이 생물을 이루고 있습니다. 작은 몸 중앙에는 거대한 입이 자리 잡고 있는데, 그 입에서는 거의 끊임없이 높은 음의 낄낄거리는 소리가 납니다."
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s bites your %2$s with its maw!"
+msgstr "%1$s가 당신의 %2$s을 입으로 물어뜯습니다!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s bites <npcname>'s %2$s with its maw!"
+msgstr "%1$s(이)가 <npcname>의 %2$s(을)를 입으로 물었습니다!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s clutches onto your %2$s and starts sucking up your blood!"
+msgstr "%1$s가 %2$s를 붙잡고 피를 빨아들이기 시작했습니다!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s tries to clutch onto you, but you dodge!"
+msgstr "%1$s가 당신을 붙잡으려 하지만, 당신은 피합니다!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s tries to clutch onto your %2$s, but can't penetrate your armor."
+msgstr "%1$s(이)가 %2$s을 붙잡으려고 하지만 갑옷을 뚫을 수 없습니다."
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s clutches onto <npcname>'s %2$s and starts sucking up their blood!"
+msgstr "%1$s가 <npcname>의 %2$s에게 달라붙어 피를 빨아들이기 시작했습니다!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s tries to clutch onto you <npcname>, but they dodge!"
+msgstr "%1$s(이)가 당신 <npcname>에게 매달리려 하지만, 그들은 피합니다!"
+
+#: data/json/monsters/nether.data.lua
+msgid "%1$s tries to clutch onto <npcname>'s %2$s, but can't penetrate their armor."
+msgstr "%1$s(이)가 <npcname>의 %2$s을 붙잡으려 하지만, 갑옷을 뚫을 수 없습니다."
+
+#: data/json/monsters/nether.data.lua
+msgid "A huge, slimy worm-like creature.  Its pale, flattened head drips an oily mucus as it breaches the ground, searching for prey.  Its pinkish mouth opens and closes, revealing long fangs glistening with ropey strands of saliva, which leave smoldering stains wherever they drip."
+msgstr "거대하고 끈적끈적한 벌레 같은 생물. 창백하고 납작한 머리에서 먹이를 찾아 땅을 파고드는 동안 기름진 점액이 뚝뚝 떨어진다. 분홍빛 입이 열렸다 닫혔다 하면서, 밧줄처럼 엉킨 침 줄기로 반짝이는 긴 송곳니가 드러나는데, 침이 떨어지는 곳마다 그을린 얼룩이 남는다."
+
+#: data/json/monsters/nether.data.lua
+msgid "The yugg launches a viscous barb!"
+msgstr "유그가 끈적끈적한 가시를 발사합니다!"
 
 #: data/json/monsters/nether.data.lua
 msgid "vortex"
@@ -22731,6 +22879,15 @@ msgid "A writhing mass of strange flesh and something that oddly resembles tenta
 msgstr "이상한 살덩어리와 기묘하게 촉수를 닮은 무언가가 꿈틀거리는 모습이었다. 시간이 지날수록 점점 창백해지고 있었다."
 
 #: data/json/monsters/nether.data.lua
+msgid "waterbed skulker"
+msgid_plural "waterbed skulkers"
+msgstr[0] "물침대 은둔자"
+
+#: data/json/monsters/nether.data.lua
+msgid "Pink and translucent, with all of its otherworldly organs visible through its skin, this meter-high conical creature creeps along the seabed with its stubby, furry legs.  It retracts some sort of barbed filaments into an orifice at its rear as it aims at potential prey."
+msgstr "분홍색에 반투명한 이 생물은 피부를 통해 온갖 이세계적인 장기를 드러냅니다. 키 1미터에 달하는 이 원뿔형 생물은 뭉툭하고 털이 난 다리를 이용해 바닷속을 기어다닙니다. 가시가 돋은 실 같은 것을 뒤쪽 구멍으로 집어넣어 잠재적인 먹이를 노립니다."
+
+#: data/json/monsters/nether.data.lua
 msgid "A multitude of thin, fluorescent purple strings violently writhe about the air.  Occasionally, individual strings lash out extremely far before retracting almost instantly.  The strings are so dense that they form a nearly solid, suffocating mass."
 msgstr "수많은 가늘고 형광 보라색 실들이 허공에서 격렬하게 꿈틀거린다. 때때로 실 하나하나가 엄청나게 멀리 뻗어 나갔다가 거의 즉시 오므라든다. 실들은 매우 촘촘하게 얽혀 있어 숨 막힐 듯한 단단한 덩어리를 이룬다."
 
@@ -22738,6 +22895,24 @@ msgstr "수많은 가늘고 형광 보라색 실들이 허공에서 격렬하게
 #, lua-format
 msgid "The %s shatters into innumerable, impossibly small fragments!"
 msgstr "%s(이)가 셀 수 없이 많은, 믿을 수 없을 만큼 작은 조각들로 산산이 조각난다!"
+
+#: data/json/monsters/nether.data.lua
+msgid "dish-head"
+msgid_plural "dish-heads"
+msgstr[0] "접시머리"
+
+#: data/json/monsters/nether.data.lua
+msgid "This creature would look almost like a small human, except for its proportions.  Its emaciated body sits below a massive, bloated head.  In place of a face is a deep divot, almost like a satellite dish - surrounding it is a thin line of razor sharp, fang-like teeth.  When stopped, it stands eerily still.  When it moves, it takes several small measured steps at a time, rotating slowly to scan its surroundings, as if it were performing a practiced dance."
+msgstr "이 생물은 비례만 빼면 거의 작은 인간처럼 보일 것이다. 비대한 머리가 삐죽 튀어나온 채, 그 아래로 쇠약해진 몸이 축 늘어져 있다. 얼굴 자리에는 위성 안테나처럼 깊은 움푹 패인 자국이 있고, 그 주변을 날카로운 송곳니 같은 이빨들이 가느다란 선을 이루며 둘러싸고 있다. 멈춰 서 있을 때는 섬뜩할 정도로 가만히 서 있다가, 움직일 때는 한 번에 몇 걸음씩 작고 절제된 걸음을 내디디며 주변을 살피듯 천천히 몸을 돌린다. 마치 연습된 춤을 추는 듯한 모습이다."
+
+#: data/json/monsters/nether.data.lua
+msgid "amigara horror"
+msgid_plural "amigara horrors"
+msgstr[0] "아미가라 괴물"
+
+#: data/json/monsters/nether.data.lua
+msgid "A hellish, vaguely humanoid horror, two stories tall.  Its face is grotesquely stretched out, its limbs deformed to unrecognizable outgrowths."
+msgstr "약 15 미터 정도의 키를 가지고 있으며, 인간을 닮았지만 그야말로 공포스러운 존재입니다. 얼굴은 괴기스럽게 늘어나있으며, 사지는 촉수처럼 길게 늘어져 흐느적거립니다."
 
 #: data/json/monsters/nether_animal.data.lua
 msgid "iridescent cat"
@@ -23990,6 +24165,25 @@ msgid_plural "Yrax sphenocoronae"
 msgstr[0] "이락스 스페노코로나"
 
 #: data/json/monsters/yrax.data.lua
+msgid "Manipulator arrays seamlessly protract from asymmetric facets, their testing spaces undisturbed by the forces affixing it to the sky."
+msgstr "조작기 배열은 비대칭적인 면에서 매끄럽게 뻗어 있으며, 하늘에 고정된 힘에 의해 테스트 공간이 방해받지 않습니다."
+
+#: data/json/monsters/yrax.data.lua
+#, lua-format
+msgid "The %s abruptly falls to the ground!"
+msgstr "%s가 갑자기 땅에 떨어집니다!"
+
+#: data/json/monsters/yrax.data.lua
+#, lua-format
+msgid "Shards of gleaming alloy detach from the %s's surface!"
+msgstr "반짝이는 합금 파편이 %s 표면에서 떨어져 나갑니다!"
+
+#: data/json/monsters/yrax.data.lua
+#, lua-format
+msgid "The %s unfolds into an alien robot!"
+msgstr "%s가 외계 로봇으로 변신합니다!"
+
+#: data/json/monsters/yrax.data.lua
 msgid "Yrax apeirohedron"
 msgid_plural "Yrax apeirohedra"
 msgstr[0] "이락스 아페이로헤드론"
@@ -24017,6 +24211,32 @@ msgstr "금속으로 만든 연 모양의 칼날이 공기와 적을 헤치고 �
 #, lua-format
 msgid "A bolt of electricity arcs from %s!"
 msgstr "%s에서 전기 아크가 뿜어져 나옵니다!"
+
+#: data/json/monsters/yrax.data.lua
+msgid "Yrax quadraphract"
+msgid_plural "Yrax quadraphracts"
+msgstr[0] "이락스 쿼드라프랙트"
+
+#: data/json/monsters/yrax.data.lua
+msgid "A gleaming, burnished gold, four legged structure the size of a small vehicle, but much taller; this looks vaguely robotic, but too smooth and perfect to fit in this world.  Its legs are smooth faceted figures, with no visible joints, and hold its gem-like body aloft with an eery, sculpted grace.  At the peak of the gem-body is a deep, goblet-shaped crown that slowly swivels about, pointing at nothing in specific.  Though nothing about its appearance is familiar to you, it nevertheless strikes you with a mixture of awe and dread."
+msgstr "반짝이는 금빛으로 빛나는 네 발 달린, 소형 차량보다 키가 훨씬 큰 크기의 구조물입니다.  언뜻 보면 기계같지만, 이 세상에서 온 것이 아니라는 걸 보여주는 듯 너무 매끄럽고 완벽해 보입니다.  관절 없이 부드러운 다리로 보석 같은 몸을 으스스하면서도 우아하게 빈틈 없이 받치고 있으며, 보석으로 만들어진 몸통 꼭대기에는 깊은 잔 모양의 왕관이 천천히 아무렇게나 회전하고 있습니다.  이런 낯선 외형에도 불구하고 경외감과 공포가 느껴집니다."
+
+#: data/json/monsters/yrax.data.lua
+msgid "reality seems to warp around the quadraphract's crown as it fires."
+msgstr "현실은 사방팔방의 왕관 주위를 휘감아 도는 듯합니다."
+
+#: data/json/monsters/yrax.data.lua
+msgid "a deep thrumming sound."
+msgstr "깊고 울리는 소리."
+
+#: data/json/monsters/yrax.data.lua
+msgid "quadraphract leg"
+msgid_plural "quadraphract legs"
+msgstr[0] "쿼드라프랙트 다리"
+
+#: data/json/monsters/yrax.data.lua
+msgid "A morphing lune of burnished gold attached to the greater structure.  Seemingly jointless it moves with a fluid grace, allowing the quadraphract to glide aboveground with a speed and agility that belies its size."
+msgstr "윤기 나는 금빛을 띄는 달 모양의 물체가 달린 거대한 구조물입니다.  쿼드라프랙트는 이 관절이 없는 듯 유연하고 우아하게 움직이는 다리로 그 크기에 어울리지 않는 속도와 민첩함으로 땅 위를 활공합니다."
 
 #: data/json/monsters/zanimal_upgrade.data.lua
 msgid "skeletal dog"
@@ -24390,6 +24610,18 @@ msgstr[0] "좀비 순록"
 #: data/json/monsters/zed-animal.data.lua
 msgid "Once a majestic caribou, this undead creature barely resembles Santa's helpful reindeer and seems to only be interested in human flesh."
 msgstr "한때 위풍당당한 순록이었던 이 언데드 생물은 산타의 친절한 순록과 닮지 않았으며 인간의 살에만 관심이 있는 듯합니다."
+
+#: data/json/monsters/zed-classic.data.lua
+#: data/json/monsters/zed_dormant.data.lua
+#: data/mods/classic_zombies/monsters/zombies.data.lua
+#: data/mods/dda/snippets_tarot_butchery_farewells.lua
+msgid "zombie"
+msgid_plural "zombies"
+msgstr[0] "좀비"
+
+#: data/json/monsters/zed-classic.data.lua
+msgid "A human body, swaying as it moves, an unstoppable rage visible in its oily black eyes."
+msgstr "흐느적거리며 움직이는 사람의 형체로, 검고 기름진 눈에는 끝없는 분노가 비치고 있습니다."
 
 #: data/json/monsters/zed-classic.data.lua
 msgid "scarred zombie"
@@ -25119,13 +25351,6 @@ msgid "A twisted visage of the human body decked in bone from head to toe.  Its 
 msgstr "머리부터 발끝까지 뼈로 뒤덮인 뒤틀린 인체의 모습. 그 모호한 형체는 마치 탁상 괴물을 연상시키며, 차갑고 계산적인 태도로 당신의 행동을 살피며 걸어 다닙니다."
 
 #: data/json/monsters/zed_dormant.data.lua
-#: data/mods/classic_zombies/monsters/zombies.data.lua
-#: data/mods/dda/snippets_tarot_butchery_farewells.lua
-msgid "zombie"
-msgid_plural "zombies"
-msgstr[0] "좀비"
-
-#: data/json/monsters/zed_dormant.data.lua
 msgid "a zombie moaning!"
 msgstr "좀비가 신음한다!"
 
@@ -25294,6 +25519,15 @@ msgstr[0] "녹슨 주먹 짐승"
 msgid "This brute of a zombie is covered in rusted metal detritus.  Chunks of metal smashed through its arms have deformed them into hammers."
 msgstr "이 좀비 같은 괴물은 온몸이 녹슨 금속 파편으로 뒤덮여 있습니다. 팔을 뚫고 나온 금속 조각들이 망치로 변형되었습니다."
 
+#: data/json/monsters/zed_ferrous.data.lua
+msgid "rust urchin"
+msgid_plural "rust urchins"
+msgstr[0] "녹 성게"
+
+#: data/json/monsters/zed_ferrous.data.lua
+msgid "A spiked horror of a zombie covered in long, rusty spikes.  A walking tetanus infection waiting to happen."
+msgstr "길고 녹슨 가시로 뒤덮인 끔찍한 좀비. 걸어다니는 파상풍 감염이 곧 일어날 것이다."
+
 #: data/json/monsters/zed_fusion.data.lua
 msgid "crawler"
 msgid_plural "crawlers"
@@ -25324,6 +25558,11 @@ msgstr "그 생물은 잠시 그 자리에 굳어버리기 전에 점점 둔해�
 msgid "hekatonkheire devourer"
 msgid_plural "hekatonkheire devourers"
 msgstr[0] "헤카톤케이레스 포식자"
+
+#: data/json/monsters/zed_fusion.data.lua
+msgid "daitya devourer"
+msgid_plural "daitya devourers"
+msgstr[0] "다이티야 포식자"
 
 #: data/json/monsters/zed_fusion.data.lua
 msgid "daitya clone"
@@ -25405,6 +25644,15 @@ msgstr "합쳐진 몸과 변형된 살덩어리가 거대한 덩어리를 이룬
 msgid "A great lump of mutated flesh.  It resembles the innards of some gigantic creature, and is covered in a grid of diminutive veins."
 msgstr "거대한 변이된 살덩이. 마치 거대한 생물의 내장을 닮았고, 격자처럼 작은 혈관으로 뒤덮여 있다."
 
+#: data/json/monsters/zed_fusion.data.lua
+msgid "dissoluted devourer"
+msgid_plural "dissoluted devourers"
+msgstr[0] "녹아내린 포식자"
+
+#: data/json/monsters/zed_fusion.data.lua
+msgid "Human bodies fused together into a colossus, with heads and limbs sticking out of its bloated body.  The nature of the thing makes it difficult to estimate how close it is to dying, and its capabilities might change if it manages to assimilate more zombies into itself."
+msgstr "인간의 형체 여럿이 융합되어 터질듯한 몸에서 머리와 팔다리가 튀어나온 거상이 되었습니다.  이러한 특성 때문에 녀석의 상태를 추정하는 데 어려움을 겪을 수 있으며 더 많은 좀비와 동화될수록 능력이 변할 수 있습니다."
+
 #: data/json/monsters/zed_lab.data.lua
 #: data/mods/MindOverMatter/monsters/zombies.data.lua
 msgid "zombie scientist"
@@ -25445,6 +25693,15 @@ msgstr "차원문 폭풍에 길을 잃은 연구원의 잔해는, 자연스러�
 #: data/json/monsters/zed_lab.data.lua
 msgid "The shrike shifts and disappears amidst an electric surge!"
 msgstr "찌르레기가 전기 서지 속에서 움직이며 사라졌습니다!"
+
+#: data/json/monsters/zed_lab.data.lua
+msgid "zombie security guard"
+msgid_plural "zombie security guards"
+msgstr[0] "보안요원 좀비"
+
+#: data/json/monsters/zed_lab.data.lua
+msgid "A shambling human corpse wearing a gray uniform and a bulletproof vest with \"SECURITY\" emblazoned across the front.  It looks like this guard was quite physically fit before its death; it moves quickly and powerfully, albeit clumsily."
+msgstr "회색 제복과 앞면에 \"SECURITY\"라고 새겨진 방탄조끼를 입고 비틀거리는 시체. 죽기 전에는 꽤 건장했던 듯하다. 움직임은 빠르고 강력하지만, 서툴다."
 
 #: data/json/monsters/zed_misc.data.lua
 msgid "slavering biter"
@@ -25506,6 +25763,15 @@ msgid "Somehow, this brute hides in the dark like some kind of boogeyman.  Very 
 msgstr "이 괴물은 어떤 방법을 썼는지 무슨 부기맨처럼 어둠 속에 숨을 수 있습니다. 크기에 비해 매우 민첩합니다."
 
 #: data/json/monsters/zed_misc.data.lua
+msgid "zombie brute"
+msgid_plural "zombie brutes"
+msgstr[0] "브루트 좀비"
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "This zombie's entire body bulges with distended muscles and swollen, festering wounds."
+msgstr "몸 전체가 부풀어 오른 근육과 곪은 상처로 가득한 좀비입니다."
+
+#: data/json/monsters/zed_misc.data.lua
 msgid "zombie prowler"
 msgid_plural "zombie prowlers"
 msgstr[0] "프라울러 좀비"
@@ -25551,6 +25817,15 @@ msgid "This zombie's hollow black eyes survey its surroundings as it stretches a
 msgstr "어둠으로 물든 텅빈 눈으로 주변을 둘러보면서 움직일때 마다 좀비가 되기 전이라면 도저히 생각 할 수 없을 정도로 몸이 휘어집니다. 단단해 보이는 것은 단 한가지, 유연하면서도 갈라진 검은 몸에 붙어있는 날카로운 검은 이빨입니다. 피부 만이 이것이 과거 인간이었다는 걸 알려주지만 그 마저 피부로서가 아니라 뭔가 옷 처럼 입고 있는 것 같습니다."
 
 #: data/json/monsters/zed_misc.data.lua
+msgid "relentless hulk"
+msgid_plural "relentless hulks"
+msgstr[0] "가차없는 헐크"
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "A hulking zombie swollen to the size of six men.  Its inky black eyes are locked on you.  No matter how far you run, it always seems to find you."
+msgstr "여섯 명만 한 크기로 부풀어 오른 거대한 좀비. 새까만 눈이 당신을 뚫어져라 쳐다보고 있습니다. 아무리 멀리 달려도, 항상 당신을 찾아내는 듯합니다."
+
+#: data/json/monsters/zed_misc.data.lua
 msgid "zombie hunter"
 msgid_plural "zombie hunters"
 msgstr[0] "헌터 좀비"
@@ -25567,6 +25842,15 @@ msgstr[0] "스내퍼 좀비"
 #: data/json/monsters/zed_misc.data.lua
 msgid "With a crocodile-like snout and rows of protruding teeth, this swimwear-clad zombie lurks in the water."
 msgstr "일렬로 늘어선 이빨과 악어와 비슷한 주둥이를 지닌 좀비. 이 수영복 차림의 좀비는 물속에 숨어 있습니다."
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "zombie hulk"
+msgid_plural "zombie hulks"
+msgstr[0] "헐크 좀비"
+
+#: data/json/monsters/zed_misc.data.lua
+msgid "A human corpse swollen to the size of six men, with arms as wide as trash cans."
+msgstr "보통 사람보다 6배는 되는 덩치에, 팔은 쓰레기통만큼 굵은 인간 시체입니다."
 
 #: data/json/monsters/zed_misc.data.lua
 msgid "zombie master"
@@ -26078,6 +26362,15 @@ msgstr[0] "베테랑 생존자 좀비"
 #: data/json/monsters/zed_survivor.data.lua
 msgid "This zombie once was a survivor like you, and a pretty good one at that.  Unfortunately they didn't make it, despite the custom-made, heavy armor pieces they wear and the gear that they are still lugging around."
 msgstr "한때 당신과 같은 생존자였으며 꽤 잘 살아온 것 같습니다. 불행히도, 수제작한 무거운 갑옷 쪼가리와 여전히 짊어지고 다니는 풍족한 장비에도 불구하고 안일사 당한 것 같습니다."
+
+#: data/json/monsters/zed_survivor.data.lua
+msgid "survivor zombie"
+msgid_plural "survivor zombies"
+msgstr[0] "생존자 좀비"
+
+#: data/json/monsters/zed_survivor.data.lua
+msgid "Still wearing the tattered remnants of improvised armor and weaponry, it is plain to see that this zombie was once a survivor like you."
+msgstr "아직도 누더기가 된 급조 방어구를 입고 조각난 무기를 들고 있는 이 좀비는 당신과 같은 생존자였을 것이 분명합니다."
 
 #: data/json/monsters/zed_tentacle.data.lua
 msgid "lashing zombie"
@@ -26646,6 +26939,7 @@ msgstr "네더 씹힌 들판"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain.data.lua
 #: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "city building"
 msgstr "도시 건물"
 
@@ -26691,6 +26985,7 @@ msgstr "작은 등대"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "island"
 msgstr "섬"
 
@@ -26764,6 +27059,7 @@ msgstr "사냥꾼 오두막 지하"
 #: data/json/overmap/overmap_terrain/overmap_terrain_special.data.lua
 #: data/mods/Magiclysm/worldgen/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "forest"
 msgstr "숲"
 
@@ -26946,6 +27242,7 @@ msgstr "추락한 여객기"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "wreckage"
 msgstr "난파"
 
@@ -27135,6 +27432,7 @@ msgstr "도예가 오두막"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_agricultural.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "farm field"
 msgstr "경작지"
 
@@ -28549,6 +28847,7 @@ msgstr "지붕"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_hardcoded.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "swamp"
 msgstr "늪"
 
@@ -28702,6 +29001,12 @@ msgstr "광산 입구 지붕"
 #: data/mods/alt_map_key/overmap_terrain.data.lua
 msgid "mine shaft"
 msgstr "수직 갱도"
+
+#: data/json/overmap/overmap_terrain/overmap_terrain_industrial.data.lua
+#: data/json/overmap/overmap_terrain/overmap_terrain_microlab.data.lua
+#: data/mods/alt_map_key/overmap_terrain.data.lua
+msgid "subway station?"
+msgstr "지하철역?"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_industrial.data.lua
 #: data/mods/Magiclysm/worldgen/overmap_terrain.data.lua
@@ -28918,11 +29223,6 @@ msgstr "미고 구조 지붕"
 #: data/mods/alt_map_key/overmap_terrain.data.lua
 msgid "science lab"
 msgstr "과학 연구소"
-
-#: data/json/overmap/overmap_terrain/overmap_terrain_microlab.data.lua
-#: data/mods/alt_map_key/overmap_terrain.data.lua
-msgid "subway station?"
-msgstr "지하철역?"
 
 #: data/json/overmap/overmap_terrain/overmap_terrain_microlab.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
@@ -29754,6 +30054,7 @@ msgstr "미로"
 #: data/json/overmap/overmap_terrain/overmap_terrain_retirement_community.data.lua
 #: data/mods/No_Hope/overmap/overmap_terrain_necropolis.data.lua
 #: data/mods/alt_map_key/overmap_terrain.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
 msgid "basement"
 msgstr "지하실"
 
@@ -31821,10 +32122,6 @@ msgstr "경주용 카약"
 #: data/json/vehicles/boats.data.lua
 msgid "raft"
 msgstr "뗏목"
-
-#: data/json/vehicles/boats.data.lua
-msgid "inflatable boat"
-msgstr "고무보트"
 
 #: data/json/vehicles/boats.data.lua
 msgid "motor boat"

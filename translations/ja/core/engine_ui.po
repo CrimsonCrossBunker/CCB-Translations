@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 21:08+0000\n"
-"PO-Revision-Date: 2026-12-24 22:40\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:24\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -1604,19 +1604,522 @@ msgstr "通常のゲームプレイと異なる独自性の高い体験を提供
 msgid "Aftershock has been merged with \"Aftershock: Exoplanet\" as Exoplanet's mapgen is at a level where it's no longer considered WIP.  If your world is using Exoplanet already you can remove this without issue.  Adding Exoplanet to saves without it would not work well because it drastically changes world gen, consider finishing your save on the version you were using before."
 msgstr "「Aftershock」はもはや開発中と見なされないレベルに達した「Aftershock: 太陽系外惑星」に統合されました。「Aftershock: 太陽系外惑星」を既に導入している世界の場合、「Aftershock」を削除しても問題ありませんが、未導入のデータに「Aftershock: 太陽系外惑星」を追加すると世界生成が大幅に変更され、正常に動作しなくなります。以前のバージョンでのセーブデータは削除することをお勧めします。"
 
+#: data/core/world_option_sliders.lua
+msgid "Megacity"
+msgstr "変更 - 大都会"
+
+#: data/core/world_option_sliders.lua
+msgid "Cakewalk?"
+msgstr "とても簡単"
+
+#: data/core/world_option_sliders.lua
+msgid "Monsters are much easier to deal with, and plenty of items can be found."
+msgstr "モンスターの対処が楽になり、アイテムもたくさん見つけられます。"
+
+#: data/core/world_option_sliders.lua
+msgid "Be nice to me"
+msgstr "少し簡単"
+
+#: data/core/world_option_sliders.lua
+msgid "Monsters are weaker, appear in smaller numbers, and evolve at a slower rate."
+msgstr "モンスターが弱くなり、出現数が減り、進化速度が遅くなります。"
+
+#: data/core/world_option_sliders.lua
+msgid "The default monster hunting and item collecting experience."
+msgstr "モンスターとの戦闘やアイテム収集の既定のモードです。"
+
+#: data/core/world_option_sliders.lua
+msgid "Hurt me"
+msgstr "少し手強い"
+
+#: data/core/world_option_sliders.lua
+msgid "Monsters are stronger, appear 50% more often, and evolve faster."
+msgstr "モンスターがより強くなり、出現数が50%増加し、進化速度が速くなります。"
+
+#: data/core/world_option_sliders.lua
+msgid "Punish me"
+msgstr "手強い"
+
+#: data/core/world_option_sliders.lua
+msgid "Monsters are significantly tougher and faster, spawn more, and evolve faster.  Items are a bit rarer too."
+msgstr "モンスターがとても頑丈で素早くなり、生成量も増え、進化速度も早まります。アイテムは少し貴重になります。"
+
+#: data/core/world_option_sliders.lua
+msgid "Punish me more!"
+msgstr "手強すぎる！"
+
+#: data/core/world_option_sliders.lua
+msgid "Monsters are much tougher, extremely fast, and spawn 3x more.  Items are half as likely to spawn."
+msgstr "モンスターが更に頑丈になり、はるかに素早くなり、通常の3倍多く生成されます。アイテム生成量は通常の1/2です。"
+
+#: data/core/world_option_sliders.lua
+msgid "Random NPCs"
+msgstr "ランダムNPC"
+
+#: data/core/world_option_sliders.lua
+msgid "Where is everyone?"
+msgstr "ほぼ無人"
+
+#: data/core/world_option_sliders.lua
+msgid "You are very unlikely to encounter random NPCs."
+msgstr "ランダムNPCに遭遇する確率は非常に低くなっています。"
+
+#: data/core/world_option_sliders.lua
+msgid "The default: NPCs are rare, but as expected in this ruined world."
+msgstr "既定の設定です。NPCとは稀にしか遭遇できませんが、崩壊した世界にも確かに存在しています。"
+
+#: data/core/world_option_sliders.lua
+msgid "Party time"
+msgstr "パーティー"
+
+#: data/core/world_option_sliders.lua
+msgid "You are twice as likely to encounter random NPCs."
+msgstr "ランダムNPCに遭遇する確率は通常の2倍です。"
+
+#: data/core/world_option_sliders.lua
+msgid "Random NPCs are fairly common.  Go meet some friends!"
+msgstr "ランダムNPCとかなり頻繁に遭遇します。友達を作りましょう！"
+
 #: data/json/faults/faults_melee.data.lua data/json/ui/bodypart_status.data.lua
 #: data/mods/aftershock_exoplanet/materials.lua
 #: data/mods/dda/materials/polymers_and_composites.lua
 msgid "broken"
 msgstr "壊れた"
 
-#: data/json/proficiencies/tailoring.data.lua data/json/ui/ma_style.data.lua
-msgid "Spinning"
-msgstr "紡糸"
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Aikido Stance"
+msgstr "合気道の構え"
 
-#: data/json/techniques.data.lua data/json/ui/ma_style.data.lua
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Intermediate Aikido"
+msgstr "合気道の修練"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Advanced Aikido"
+msgstr "合気道の熟達"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Fluid Dodging"
+msgstr "受け流し"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Fluid Blocking"
+msgstr "受け止め"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Bōjutsu Stance"
+msgstr "棒術の構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Skilled Striking"
+msgstr "巧みな打撃"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Rolling Staff"
+msgstr "武器回し"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Barbaran Represa"
+msgstr "バルバランの構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Ricasso Step"
+msgstr "防御の足取り"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Vulgar Preparation"
+msgstr "振りかぶり"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Reversing Destreza"
+msgstr "反転攻勢"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Movimiento Natural"
+msgstr "脱力の構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Boxing Stance"
+msgstr "ボクシングの構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Footwork"
+msgstr "足捌き"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Counter Chance"
+msgstr "カウンターの好機"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Enhanced Blocking"
+msgstr "強化ブロック"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Preparation to Hit"
+msgstr "攻撃準備"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Capoeira Stance"
+msgstr "カポエイラの構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Capoeira Momentum"
+msgstr "カポエイラの攻勢"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Capoeira Tempo"
+msgstr "カポエイラのステップ"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Crane's Precision"
+msgstr "鶴の一撃"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Crane's Stance"
+msgstr "鶴の構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Crane's Grace"
+msgstr "鶴の身かわし"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Crane's Flight"
+msgstr "鶴の飛翔"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Dragon's Knowledge"
+msgstr "龍の知恵"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Dragon Power"
+msgstr "龍の力量"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Dragon Wing"
+msgstr "龍の翼"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Dragon's Vortex"
+msgstr "龍の旋風"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Eskrima Stance"
+msgstr "エスクリマの構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Eskrima Combination"
+msgstr "エスクリマの連携技"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Fencing Stance"
+msgstr "フェンシングの構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Counter Time"
+msgstr "防御カウンター"
+
+#: data/json/martialarts.data.lua data/json/techniques.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/Perk_melee/martial_arts.data.lua
 msgid "Parry"
 msgstr "受け流し"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Remise"
+msgstr "ルミーズ"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Stand Your Ground"
+msgstr "固守"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Tactical Retreat"
+msgstr "戦術的撤退"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Defense Break"
+msgstr "防御崩し"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Tactical Feinting"
+msgstr "巧妙なフェイント"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Judo Stance"
+msgstr "柔道の構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Perfect Position"
+msgstr "完璧なポジション"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Karate Stance"
+msgstr "空手の構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Karate Kata"
+msgstr "空手の形"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Kick stance"
+msgstr "キックの構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Krav Maga Stance"
+msgstr "クラヴマガの構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Strike Vitals"
+msgstr "決定的一撃"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Leopard's Strategy"
+msgstr "豹の戦術"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Leopard's Ambush"
+msgstr "豹の伏撃"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Leopard's Agility"
+msgstr "豹の敏捷"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Swordsman's Stance"
+msgstr "西洋剣術の構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Half Swording"
+msgstr "ハーフソード"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Conserve Momentum"
+msgstr "西洋剣術の攻勢"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Mastercut"
+msgstr "名人の剣捌き"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Muay Thai Stance"
+msgstr "ムエタイの構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+#: data/mods/MMA/martialarts.data.lua
+msgid "Determination"
+msgstr "決意"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Ninjutsu Stance"
+msgstr "忍術の構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Sneak Attack"
+msgstr "不意打ち"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Momentum Shift"
+msgstr "緩急自在"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Loss of Surprise"
+msgstr "不意打ち失敗"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Escape Plan"
+msgstr "撤退"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Niten Ichi-Ryu Stance"
+msgstr "二天一流の構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Waning Moon"
+msgstr "下弦之月"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Stillness"
+msgstr "静寂"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Falling Leaf"
+msgstr "朽葉"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Moonlight"
+msgstr "月影"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Close Combat"
+msgstr "接近戦"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Silat Stance"
+msgstr "シラットの構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Silat Ambush"
+msgstr "シラットの伏撃"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Silat Appraisal"
+msgstr "見切り(シラット)"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Snake's Sight"
+msgstr "蛇の洞察"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Snake's Coil"
+msgstr "とぐろ巻き"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Snake Bite"
+msgstr "蛇の捕食"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Snake Fang"
+msgstr "蛇の痛撃"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Sōjutsu Stance"
+msgstr "槍術の構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Superior Positioning"
+msgstr "攻勢"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Taekwondo Stance"
+msgstr "テコンドーの構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Unhindered"
+msgstr "全力攻撃"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Tai Chi Stance"
+msgstr "太極拳の構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Cross Hands"
+msgstr "十字手"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Repulse the Monkey"
+msgstr "猿戯"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Tiger Fury"
+msgstr "虎の憤怒"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Chi-Sao Sensitivity"
+msgstr "黐手"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Biu Ji"
+msgstr "標指"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Chain Punch"
+msgstr "連続パンチ"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Zui Quan Stance"
+msgstr "酔拳の構え"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Drunken Stumble"
+msgstr "酔歩"
+
+#: data/json/martialarts.data.lua data/json/ui/ma_style.data.lua
+msgid "Drunken Dodging"
+msgstr "酔避"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Biojutsu Stance"
+msgstr "サイボーグ格闘術の構え"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Binary Hardening"
+msgstr "バイナリ堅牢化"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Optimization"
+msgstr "最適化"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Centipede's Frenzy"
+msgstr "ムカデの激高"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Centipede's Venom"
+msgstr "百足の毒"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Lizard's Cunning"
+msgstr "ヤモリの狡猾"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Lizard's Haven"
+msgstr "ヤモリの安息"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Lizard's Leap"
+msgstr "ヤモリの跳躍"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Lizard's Perch"
+msgstr "ヤモリの俯瞰"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Lizard's Venom"
+msgstr "ヤモリの毒"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Scorpion's Venom"
+msgstr "サソリの毒"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Scorpion's Charge"
+msgstr "サソリの突撃"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Scorpion's Intimidation"
+msgstr "蠍の威嚇"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Toad's Iron Skin"
+msgstr "蝦蟇の硬皮"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Iron Skin Dissipation"
+msgstr "硬皮消失"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Toad's Meditation"
+msgstr "蝦蟇の瞑想"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Toad's Venom"
+msgstr "蝦蟇の毒"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Viper's Patience"
+msgstr "毒蛇の忍耐"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Viper's Rattle"
+msgstr "毒蛇の威圧"
+
+#: data/json/martialarts_fictional.data.lua data/json/ui/ma_style.data.lua
+msgid "Viper's Venom"
+msgstr "蛇毒"
+
+#: data/json/proficiencies/tailoring.data.lua data/json/ui/ma_style.data.lua
+#: data/mods/MMA/martialarts.data.lua
+msgid "Spinning"
+msgstr "紡糸"
 
 #: data/json/ui/activity.data.lua data/json/ui/zenfs/activity.data.lua
 msgid "Activity"
@@ -2025,567 +2528,143 @@ msgstr "環境"
 msgid "Place/Date/Time"
 msgstr "場所/日付/時刻"
 
-#: data/json/ui/ma_style.data.lua
-msgid "Sōjutsu Stance"
-msgstr "槍術の構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Superior Positioning"
-msgstr "攻勢"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Bōjutsu Stance"
-msgstr "棒術の構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Skilled Striking"
-msgstr "巧みな打撃"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Rolling Staff"
-msgstr "武器回し"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Muay Thai Stance"
-msgstr "ムエタイの構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Determination"
-msgstr "決意"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Ninjutsu Stance"
-msgstr "忍術の構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Sneak Attack"
-msgstr "不意打ち"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Loss of Surprise"
-msgstr "不意打ち失敗"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Momentum Shift"
-msgstr "緩急自在"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Escape Plan"
-msgstr "撤退"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Niten Ichi-Ryu Stance"
-msgstr "二天一流の構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Waning Moon"
-msgstr "下弦之月"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Falling Leaf"
-msgstr "朽葉"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Moonlight"
-msgstr "月影"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Stillness"
-msgstr "静寂"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Aikido Stance"
-msgstr "合気道の構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Intermediate Aikido"
-msgstr "合気道の修練"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Advanced Aikido"
-msgstr "合気道の熟達"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Fluid Blocking"
-msgstr "受け止め"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Fluid Dodging"
-msgstr "受け流し"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Enhanced Blocking"
-msgstr "強化ブロック"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Preparation to Hit"
-msgstr "攻撃準備"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Barbaran Represa"
-msgstr "バルバランの構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Reversing Destreza"
-msgstr "反転攻勢"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Movimiento Natural"
-msgstr "脱力の構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Ricasso Step"
-msgstr "防御の足取り"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Vulgar Preparation"
-msgstr "振りかぶり"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Boxing Stance"
-msgstr "ボクシングの構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Footwork"
-msgstr "足捌き"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Counter Chance"
-msgstr "カウンターの好機"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Zui Quan Stance"
-msgstr "酔拳の構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Drunken Stumble"
-msgstr "酔歩"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Drunken Dodging"
-msgstr "酔避"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Eskrima Stance"
-msgstr "エスクリマの構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Eskrima Combination"
-msgstr "エスクリマの連携技"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Fencing Stance"
-msgstr "フェンシングの構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Remise"
-msgstr "ルミーズ"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Counter Time"
-msgstr "防御カウンター"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Stand Your Ground"
-msgstr "固守"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Tactical Retreat"
-msgstr "戦術的撤退"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Tactical Feinting"
-msgstr "巧妙なフェイント"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Defense Break"
-msgstr "防御崩し"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Judo Stance"
-msgstr "柔道の構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Perfect Position"
-msgstr "完璧なポジション"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Karate Stance"
-msgstr "空手の構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Karate Kata"
-msgstr "空手の形"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Krav Maga Stance"
-msgstr "クラヴマガの構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Strike Vitals"
-msgstr "決定的一撃"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Swordsman's Stance"
-msgstr "西洋剣術の構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Mastercut"
-msgstr "名人の剣捌き"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Conserve Momentum"
-msgstr "西洋剣術の攻勢"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Half Swording"
-msgstr "ハーフソード"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Capoeira Stance"
-msgstr "カポエイラの構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Capoeira Tempo"
-msgstr "カポエイラのステップ"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Capoeira Momentum"
-msgstr "カポエイラの攻勢"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Close Combat"
-msgstr "接近戦"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Silat Stance"
-msgstr "シラットの構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Silat Appraisal"
-msgstr "見切り(シラット)"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Silat Ambush"
-msgstr "シラットの伏撃"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Taekwondo Stance"
-msgstr "テコンドーの構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Unhindered"
-msgstr "全力攻撃"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Tai Chi Stance"
-msgstr "太極拳の構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Repulse the Monkey"
-msgstr "猿戯"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Cross Hands"
-msgstr "十字手"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Crane's Precision"
-msgstr "鶴の一撃"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Crane's Stance"
-msgstr "鶴の構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Crane's Grace"
-msgstr "鶴の身かわし"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Crane's Flight"
-msgstr "鶴の飛翔"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Dragon's Knowledge"
-msgstr "龍の知恵"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Dragon's Vortex"
-msgstr "龍の旋風"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Dragon Wing"
-msgstr "龍の翼"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Dragon Power"
-msgstr "龍の力量"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Leopard's Strategy"
-msgstr "豹の戦術"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Leopard's Ambush"
-msgstr "豹の伏撃"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Leopard's Agility"
-msgstr "豹の敏捷"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Snake's Sight"
-msgstr "蛇の洞察"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Snake Bite"
-msgstr "蛇の捕食"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Snake Fang"
-msgstr "蛇の痛撃"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Snake's Coil"
-msgstr "とぐろ巻き"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Tiger Fury"
-msgstr "虎の憤怒"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Chi-Sao Sensitivity"
-msgstr "黐手"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Chain Punch"
-msgstr "連続パンチ"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Biu Ji"
-msgstr "標指"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Biojutsu Stance"
-msgstr "サイボーグ格闘術の構え"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Binary Hardening"
-msgstr "バイナリ堅牢化"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Optimization"
-msgstr "最適化"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Centipede's Frenzy"
-msgstr "ムカデの激高"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Centipede's Venom"
-msgstr "百足の毒"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Lizard's Cunning"
-msgstr "ヤモリの狡猾"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Lizard's Haven"
-msgstr "ヤモリの安息"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Lizard's Leap"
-msgstr "ヤモリの跳躍"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Lizard's Perch"
-msgstr "ヤモリの俯瞰"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Lizard's Venom"
-msgstr "ヤモリの毒"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Scorpion's Venom"
-msgstr "サソリの毒"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Scorpion's Intimidation"
-msgstr "蠍の威嚇"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Scorpion's Charge"
-msgstr "サソリの突撃"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Toad's Iron Skin"
-msgstr "蝦蟇の硬皮"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Iron Skin Dissipation"
-msgstr "硬皮消失"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Toad's Meditation"
-msgstr "蝦蟇の瞑想"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Toad's Venom"
-msgstr "蝦蟇の毒"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Viper's Patience"
-msgstr "毒蛇の忍耐"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Viper's Venom"
-msgstr "蛇毒"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Viper's Rattle"
-msgstr "毒蛇の威圧"
-
-#: data/json/ui/ma_style.data.lua
-msgid "Kick stance"
-msgstr "キックの構え"
-
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Zephyr Dance"
 msgstr "軟風の舞"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Wind Stride"
 msgstr "旋風の足取り"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Stance of Alacrity"
 msgstr "躍動の構え"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Pearl of Black Doubt"
 msgstr "疑心の黒真珠"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Mind over Body"
 msgstr "肉体を超越する精神"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Quicksilver Motion"
 msgstr "水銀の構え"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Combat Acrobat"
 msgstr "アクロバット(序位)"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Intermediate Combat Acrobat"
 msgstr "アクロバット(中位)"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Master Combat Acrobat"
 msgstr "アクロバット(極位)"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Flurry Rush"
 msgstr "ラッシュ攻撃"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Dash Attack"
 msgstr "ダッシュ攻撃"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Charge Up"
 msgstr "突進"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Greater Charge Up"
 msgstr "力溜め"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Einzug Rüstungen"
 msgstr "遊撃功律動"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Schatten Folgen"
 msgstr "影身歩法"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Seinerweisen"
 msgstr "固有流儀"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Sniper"
 msgstr "スナイパー"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Moxie"
 msgstr "自信過剰"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Fool's Strike"
 msgstr "愚弄攻撃"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Feigned Opening"
 msgstr "偽装降伏"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Baffling Defense"
 msgstr "奇妙な構え"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Apprentice Training"
 msgstr "見習いの訓練"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Knight Training"
 msgstr "騎士の訓練"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Master Training"
 msgstr "マスターの訓練"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Flowing Water"
 msgstr "伏流の反撃"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Stonefoot Stance"
 msgstr "岩足の構え"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Iron Bones"
 msgstr "鉄の骨"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Stone Bones"
 msgstr "岩の骨"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Cracked Stone"
 msgstr "ヒビ割れた岩"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Shattered Stone"
 msgstr "砕けた岩"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Improved Critical"
 msgstr "強化会心攻撃"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Blood In The Water"
 msgstr "血潮の香り"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Cornered Predator"
 msgstr "手負いの獣"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Prey on the Weak"
 msgstr "弱肉強食"
 
-#: data/json/ui/ma_style.data.lua
+#: data/json/ui/ma_style.data.lua data/mods/MMA/martialarts.data.lua
 msgid "Pouncing Charge"
 msgstr "先制攻撃"
 
@@ -44869,6 +44948,10 @@ msgstr "%sのカスタム色: "
 msgid "Save changes?"
 msgstr "変更を保存しますか？"
 
+#: src/legacy_frontends/imgui/debug_console_hooks_tab.cpp
+msgid "!"
+msgstr "！"
+
 #: src/legacy_frontends/imgui/debug_console_items_tab.cpp
 msgid "Select an item to inspect"
 msgstr "検証対象のアイテムを選択"
@@ -46636,6 +46719,15 @@ msgid "median"
 msgstr "中央値"
 
 #: src/legacy_frontends/menus/calendar_ui.cpp
+msgid "Set year to?"
+msgstr "年を入力"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
+#, c-format
+msgid "Set turn to?  (One day is %i turns)"
+msgstr "ターンを入力(1日は%iターン)"
+
+#: src/legacy_frontends/menus/calendar_ui.cpp
 #, c-format
 msgid ""
 "Old date: %1$s\n"
@@ -46695,23 +46787,6 @@ msgstr "分"
 #: src/legacy_frontends/menus/calendar_ui.cpp
 msgid "turn"
 msgstr "ターン"
-
-#: src/legacy_frontends/menus/calendar_ui.cpp
-msgid "Set year to?"
-msgstr "年を入力"
-
-#: src/legacy_frontends/menus/calendar_ui.cpp
-msgid "Set hour to?"
-msgstr "時を入力"
-
-#: src/legacy_frontends/menus/calendar_ui.cpp
-msgid "Set minute to?"
-msgstr "分を入力"
-
-#: src/legacy_frontends/menus/calendar_ui.cpp
-#, c-format
-msgid "Set turn to?  (One day is %i turns)"
-msgstr "ターンを入力(1日は%iターン)"
 
 #: src/legacy_frontends/menus/choice_spec_ui.cpp
 msgid "Finish selection"
@@ -58146,6 +58221,10 @@ msgstr "-- メモ: --"
 #: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Safe"
 msgstr "SAFE"
+
+#: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
+msgid "Fatigue"
+msgstr "倦怠"
 
 #: src/legacy_frontends/sdl/sdltiles_terminal_metrics.cpp
 msgid "Power"

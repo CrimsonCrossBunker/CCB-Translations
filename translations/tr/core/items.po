@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:37\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:23\n"
 "Last-Translator: None\n"
 "Language-Team: Turkish\n"
 "Language: tr\n"
@@ -15,6 +15,16 @@ msgstr ""
 "X-Crowdin-Language: tr\n"
 "X-Crowdin-File: /sources/core/items.pot\n"
 "X-Crowdin-File-ID: 14\n"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/med.data.lua
+msgid "cocaine"
+msgid_plural "cocaine"
+msgstr[0] "kokain"
+msgstr[1] "kokainler"
+
+#: data/json/addictions.data.lua data/json/items/comestibles/seed.data.lua
+msgid "cannabis"
+msgstr "kenevir"
 
 #: data/json/furniture_and_terrain/appliances.data.lua
 #: data/json/furniture_and_terrain/furniture-tools.data.lua
@@ -1009,6 +1019,7 @@ msgstr "Işıldat"
 
 #: data/json/item_actions.data.lua data/json/items/gunmod/stock.data.lua
 #: data/json/items/gunmod/underbarrel.data.lua
+#: data/mods/Xedra_Evolved/spells/dreamer_spells.data.lua
 msgid "Unfold"
 msgstr "Aç"
 
@@ -1413,10 +1424,68 @@ msgstr[0] "karışık dumansız barut"
 msgstr[1] "karışık dumansız barut"
 
 #: data/json/items/ammo.data.lua
+msgid "Firearm-quality gunpowder, mixed without concern for composition, burn rate, or shape, making it thoroughly useless for reloading ammunition.  It has been slightly ground to make its properties more uniform."
+msgstr "Ateşli silah kalitesinde barut, bileşim, yanma hızı veya şekil konusunda endişe edilmeden karıştırılmış, bu nedenle mermi yeniden doldurma için tamamen işe yaramaz hale gelmiştir. Özelliklerinin daha homojen olması için hafifçe öğütülmüştür."
+
+#: data/json/items/ammo.data.lua
 msgid "oxidizer powder"
 msgid_plural "oxidizer powder"
 msgstr[0] "oksitleyici toz"
 msgstr[1] "oksitleyici tozlar"
+
+#: data/json/items/ammo.data.lua
+msgid "Volatile powdered chemical oxidizer."
+msgstr "Uçucu ve oksitleyici toz kimyasal"
+
+#: data/json/items/ammo.data.lua
+msgid "shotgun primer"
+msgid_plural "shotgun primers"
+msgstr[0] "pompalı fünyesi"
+msgstr[1] "pompalı fünyeleri"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a shotgun shell."
+msgstr "Bir av tüfeği kartuşundan bir kapsül."
+
+#: data/json/items/ammo.data.lua
+msgid "small pistol primer"
+msgid_plural "small pistol primers"
+msgstr[0] "küçük tabanca fünyesi"
+msgstr[1] "küçük tabanca fünyeleri"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a small-caliber pistol round."
+msgstr "Küçük kalibreli bir tabanca mermisinden bir kapsül."
+
+#: data/json/items/ammo.data.lua
+msgid "large pistol primer"
+msgid_plural "large pistol primers"
+msgstr[0] "büyük tabanca fünyesi"
+msgstr[1] "büyük tabanca fünyeleri"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a large-caliber pistol round."
+msgstr "Büyük kalibreli bir tabanca mermisinden bir kapsül."
+
+#: data/json/items/ammo.data.lua
+msgid "small rifle primer"
+msgid_plural "small rifle primers"
+msgstr[0] "küçük tüfek kapsülü"
+msgstr[1] "küçük tüfek kapsülleri"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a small-caliber rifle round."
+msgstr "Küçük kalibreli bir tüfek mermisinden bir kapsül."
+
+#: data/json/items/ammo.data.lua
+msgid "large rifle primer"
+msgid_plural "large rifle primers"
+msgstr[0] "büyük tüfek kapsülü"
+msgstr[1] "büyük tüfek kapsülleri"
+
+#: data/json/items/ammo.data.lua
+msgid "A primer from a large-caliber rifle round."
+msgstr "Büyük kalibreli bir tüfek mermisinden bir kapsül."
 
 #: data/json/items/ammo.data.lua data/mods/dda/ammunition_types.lua
 msgid "charcoal"
@@ -1497,6 +1566,7 @@ msgid "Potassium superoxide powder, used as oxygen regenerating agent in rebreat
 msgstr "Rebreather'larda oksijen yenileyici ajan olarak kullanılan potasyum süperoksit tozu. Sudan uzak tutun."
 
 #: data/json/items/ammo.data.lua data/json/items/magazine/filter.data.lua
+#: data/mods/Migrated_Core/core_json_flags.lua
 #: data/mods/dda/ammunition_types.lua data/mods/dda/flags/world_and_ui.lua
 msgid "filter mask cartridge"
 msgstr "filtre maske kartuşu"
@@ -1618,10 +1688,18 @@ msgstr[0] "RPG zarı"
 msgstr[1] "RPG zarları"
 
 #: data/json/items/ammo.data.lua
+msgid "A plastic die used to play various role-playing games."
+msgstr "Çeşitli rol yapma oyunları oynamak için kullanılan plastik zar."
+
+#: data/json/items/ammo.data.lua
 msgid "metal RPG die"
 msgid_plural "metal RPG dice"
 msgstr[0] "metal RPG zar"
 msgstr[1] "metal RPG zarlar"
+
+#: data/json/items/ammo.data.lua
+msgid "A metal die used to play various role-playing games."
+msgstr "Çeşitli rol yapma oyunları oynamak için kullanılan metal zar."
 
 #: data/json/items/ammo.data.lua data/mods/dda/ammunition_types.lua
 msgid "glowstick juice"
@@ -1708,6 +1786,10 @@ msgid "match"
 msgid_plural "matches"
 msgstr[0] "kibrit"
 msgstr[1] "kibritler"
+
+#: data/json/items/ammo.data.lua
+msgid "A small stick with a red part at the end.  Strike it against a matchbook to light it."
+msgstr "Ucunda kırmızı bir parça olan küçük bir çubuk.Bir kibrite sürterek yanmasını sağla."
 
 #: data/json/items/ammo/10mm.data.lua
 msgid "10mm Auto FMJ"
@@ -4119,11 +4201,82 @@ msgstr "sinyal fişeği"
 msgid "A heavy plastic cartridge made for use in flare guns.  It appears to be a modified 12 gauge shotgun shell."
 msgstr "Sinyal tabancalarında kullanılmak üzere yapılmış ağır plastik bir kartuş.  Modifiye edilmiş bir 12 kalibre pompalı tüfek mermisi gibi görünüyor."
 
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready Molotov cocktail"
+msgid_plural "sling-ready Molotov cocktails"
+msgstr[0] "sapan için hazır Molotof kokteyli"
+msgstr[1] "sapan için hazır Molotof kokteylleri"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the Molotov cocktail!"
+msgstr "Molotov kokteylini ateşlediniz!"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "Light rag"
+msgstr "Ateşli bez"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready grenade"
+msgid_plural "sling-ready grenades"
+msgstr[0] "sapan için hazır el bombası"
+msgstr[1] "sapan için hazır el bombaları"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "You snap the retaining fuse on the grenade."
+msgstr "Bombanın tutma fitilini koparıyorsun."
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready small homemade grenade"
+msgid_plural "sling-ready small homemade grenades"
+msgstr[0] "sapan için hazır küçük ev yapımı el bombası"
+msgstr[1] "sapan için hazır küçük ev yapımı el bombaları"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "An improvised explosive device cobbled together from spare parts and modified with a retaining fuse for use in a staff sling.  To throw this item without a sling, use it to snap the fuse and activate the grenade.  You will then have 5 seconds before it explodes; throwing it would be a good idea."
+msgstr "Yedek parçalardan bir araya getirilen ve bir sapan için tutma fitili ile modifiye edilmiş bir el yapımı patlayıcı cihaz. Bu öğeyi sapan olmadan atmak için, fitili koparıp bombayı etkinleştir. Patlamadan önce 5 saniyen olacak; atmak iyi bir fikir olur."
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "You light the retaining fuse on the improvised grenade.  Throw it before it blows in your face!"
+msgstr "El yapımı bombanın tutma fitilini yakıyorsun. Yüzüne patlamadan önce at!"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+#: data/json/items/tool/explosives.data.lua
+msgid "Light fuse"
+msgstr "Fitili yak"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready homemade grenade"
+msgid_plural "sling-ready homemade grenades"
+msgstr[0] "sapan için hazır ev yapımı el bombası"
+msgstr[1] "sapan için hazır ev yapımı el bombaları"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready military explosive small homemade grenade"
+msgid_plural "sling-ready military explosive small homemade grenades"
+msgstr[0] "sling'e hazır askeri patlayıcı küçük ev yapımı el bombası"
+msgstr[1] "sling'e hazır askeri patlayıcı küçük ev yapımı el bombaları"
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "An improvised explosive device cobbled together from parts and modified with a retaining fuse for use in a staff sling.  To throw this item without a sling, use it to snap the fuse and activate the grenade.  You will then have some amount of time before it explodes; throwing it would be a good idea."
+msgstr "Parçalardan bir araya getirilen ve bir sapan için tutma fitili ile modifiye edilmiş bir el yapımı patlayıcı cihaz. Bu öğeyi sapan olmadan atmak için, fitili koparıp bombayı etkinleştir. Patlamadan önce bir miktar zamanın olacak; atmak iyi bir fikir olur."
+
+#: data/json/items/ammo/sling-ready_grenade.data.lua
+msgid "sling-ready military explosive homemade grenade"
+msgid_plural "sling-ready military explosive homemade grenades"
+msgstr[0] "sling'e hazır askeri patlayıcı ev yapımı el bombası"
+msgstr[1] "sling'e hazır askeri patlayıcı ev yapımı el bombaları"
+
 #: data/json/items/ammo/weldgas.data.lua
 msgid "oxyacetylene"
 msgid_plural "oxyacetylene"
 msgstr[0] "oksiasetilen"
 msgstr[1] "oksiasetilenler"
+
+#: data/json/items/ammo/weldgas.data.lua
+msgid "Pressurized, dangerous acetylene gas.  Can be used for welding or cutting with a torch."
+msgstr "Baskılı, tehlikeli asetilen gazı. Kaynak veya kesim için bir torçla kullanılabilir."
 
 #: data/json/items/armor/ammo_pouch.data.lua
 #: data/mods/Generic_Guns/bandoliers/bandolier.data.lua
@@ -6056,6 +6209,7 @@ msgid "You turn the climate control on."
 msgstr "iklim kontrolünü açıyorsunuz."
 
 #: data/json/items/armor/bespoke_armor/custom_bodysuits.data.lua
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
 #: data/json/items/armor/suits_protection.data.lua
 msgid "Your internal reservoir is empty."
 msgstr "İç rezervuarınız boş."
@@ -6201,6 +6355,28 @@ msgid_plural "nomad harnesses"
 msgstr[0] "göçebe koşum takımı"
 msgstr[1] "göçebe koşum takımları"
 
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "A custom-built lightweight set of weight distributing pouches over your entire body.  Its cunningly placed and stabilized pockets can store a remarkable amount of useful stuff without getting in the way or sacrificing balance.  Has a flashlight mounted on the shoulder and an internal reservoir for water purification in the field, both exclusively powered by your internal bionic energy."
+msgstr "Tüm vücudunuz üzerinde ağırlık dağıtan özel yapım hafif cepler seti.  Akıllıca yerleştirilmiş ve stabilize edilmiş cepleri, dengeyi bozmadan veya engel olmadan dikkate değer miktarda kullanışlı eşya saklayabilir.  Omuzda bir el feneri ve sahada su arıtımı için bir iç rezervuar bulunur, her ikisi de yalnızca iç biyonik enerjinizle çalışır."
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "Liquid storage compartment."
+msgstr "Sıvı depolama bölmesi."
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "Archaic holster."
+msgstr "Eski tip kılıf."
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+msgid "You turn the shoulder mounted flashlight on."
+msgstr "Omuzda monte edilmiş el fenerini açıyorsun."
+
+#: data/json/items/armor/bespoke_armor/custom_storage.data.lua
+#: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
+msgid "Attached with a carabiner or strap."
+msgstr "Bir karabina veya kayış ile bağlı."
+
 #: data/json/items/armor/bespoke_armor/custom_underwear.data.lua
 msgid "nomad bodyglove"
 msgstr "göçebe vücut eldiveni"
@@ -6214,6 +6390,10 @@ msgid "nomad bodymesh"
 msgid_plural "nomad bodymeshes"
 msgstr[0] "göçebe vücut ağı"
 msgstr[1] "göçebe vücut ağları"
+
+#: data/json/items/armor/bespoke_armor/custom_underwear.data.lua
+msgid "A simple, thin, skintight layer of breathable fabric that protects your skin.  It has integrated feet and precisely placed rubberized pads to protect critical points from impact and abrasion, and has been reinforced with a loose mesh of advanced polymer threads."
+msgstr "Cildinizi koruyan basit, ince, vücuda oturan nefes alabilen bir kumaş katmanı. Entegre ayakları ve kritik noktaları darbe ve aşınmadan korumak için hassas bir şekilde yerleştirilmiş kauçuk pedleri vardır ve gelişmiş polimer ipliklerden gevşek bir ağ ile güçlendirilmiştir."
 
 #: data/json/items/armor/bespoke_armor/cuttingroom.data.lua
 msgid "survivor fireboots (pair)"
@@ -7171,6 +7351,7 @@ msgstr[1] "kırmızı çoraplar (çift)"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored red."
 msgstr "Bu kırmızı renkte."
 
@@ -7203,6 +7384,7 @@ msgstr[1] "sarı çoraplar (çift)"
 #: data/json/items/armor/boots.data.lua
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored yellow."
 msgstr "Bu sarı renkte."
 
@@ -7216,6 +7398,7 @@ msgstr[1] "yeşil çoraplar (çift)"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored green."
 msgstr "Bu yeşil renkte."
 
@@ -7239,6 +7422,7 @@ msgstr[1] "mavi çoraplar (çift)"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored blue."
 msgstr "Bu mavi renkte."
 
@@ -7325,6 +7509,7 @@ msgstr[1] "pembe çoraplar (çift)"
 #: data/json/items/armor/legs_clothes.data.lua
 #: data/json/items/armor/torso_clothes.data.lua
 #: data/json/items/armor/undergarment.data.lua
+#: data/json/items/containers/containers.data.lua
 msgid "This one is colored pink."
 msgstr "Bu pembe renkte."
 
@@ -9738,6 +9923,20 @@ msgid_plural "distorted air"
 msgstr[0] "bozulmuş hava"
 msgstr[1] "bozulmuş havalar"
 
+#: data/json/items/armor/cloaks.data.lua
+msgid "The empty air around you vibrates faintly."
+msgstr "Etrafınızdaki boş hava hafifçe titreşiyor."
+
+#: data/json/items/armor/cloaks.data.lua
+msgid "weak energy shield"
+msgid_plural "weak energy shields"
+msgstr[0] "zayıf enerji kalkanı"
+msgstr[1] "zayıf enerji kalkanları"
+
+#: data/json/items/armor/cloaks.data.lua
+msgid "A weak energy shield that protects against ballistic damage."
+msgstr "Balistik hasara karşı koruyan zayıf bir enerji kalkanı."
+
 #: data/json/items/armor/coats.data.lua
 msgid "turnout coat"
 msgstr "turnik ceket"
@@ -10812,6 +11011,68 @@ msgstr "Tamamen siyah, mandarin yaka kısmından eteklerine kadar, bu ceket, gec
 msgid "A loose-fitting, full-length outer garment generally worn over clothing by Muslim women."
 msgstr "Müslüman kadınlar tarafından genellikle giysilerin üzerine giyilen, bol kesim, tam boy dış giyim."
 
+#: data/json/items/armor/coats.data.lua
+msgid "shell jacket"
+msgid_plural "shell jackets"
+msgstr[0] "kabuk ceket"
+msgstr[1] "kabuk ceketler"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A lightweight waterproof shell jacket designed to block wind and rain.  It has deep pockets and provides a moderate amount of warmth."
+msgstr "Rüzgar ve yağmuru engellemek için tasarlanmış hafif su geçirmez bir dış ceket. Derin cepleri vardır ve orta düzeyde sıcaklık sağlar."
+
+#: data/json/items/armor/coats.data.lua
+msgid "jean jacket"
+msgid_plural "jean jackets"
+msgstr[0] "kot ceket"
+msgstr[1] "kot ceketler"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim."
+msgstr "Denimden yapılmış bir ceket."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim.  This one is haphazardly covered with patches featuring metal band logos."
+msgstr "Denimden yapılmış bir ceket. Bu, metal grup logolarını içeren yamalarla dağınık bir şekilde kaplanmış."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A jacket made from denim, dyed black."
+msgstr "Siyah renge boyanmış denimden yapılmış bir ceket."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A denim jacket ornamented with yellow filament patterns."
+msgstr "Sarı filament desenleriyle süslenmiş bir denim ceket."
+
+#: data/json/items/armor/coats.data.lua
+msgid "An old denim jacket.  It has wears in several places and has lost its blue color, but its overall integrity is preserved."
+msgstr "Eski bir denim ceket. Birkaç yerinde aşınmalar var ve mavi rengini kaybetmiş, ancak genel bütünlüğü korunmuş."
+
+#: data/json/items/armor/coats.data.lua
+msgid "jean vest"
+msgid_plural "jean vests"
+msgstr[0] "kot yelek"
+msgstr[1] "kot yelekler"
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim."
+msgstr "Denimden yapılmış bir yelek."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim.  This one is haphazardly covered with patches featuring metal band logos."
+msgstr "Denimden yapılmış bir yelek. Bu, metal grup logolarını içeren yamalarla dağınık bir şekilde kaplanmış."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim, dyed black."
+msgstr "Siyah renge boyanmış denimden yapılmış bir yelek."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A stone washed blue vest made from denim."
+msgstr "Denimden yapılmış, taş yıkanmış mavi bir yelek."
+
+#: data/json/items/armor/coats.data.lua
+msgid "A vest made from denim.  Its armholes have filament and torn fabric sticking out, as if someone just ripped the sleeves off."
+msgstr "Kot kumaştan yapılmış bir yelek. Kol deliklerinden iplik ve yırtık kumaş çıkıyor, sanki birisi kollarını koparmış gibi."
+
 #: data/json/items/armor/combat_exoskeleton.data.lua
 msgid "Compartment for a tool battery."
 msgstr "Bir alet bataryası için bölme."
@@ -11175,6 +11436,10 @@ msgstr[0] "yaralı et tabağı"
 msgstr[1] "yaralı et tabakları"
 
 #: data/json/items/armor/exotic.data.lua
+msgid "A chunk of otherworldly flesh that seems to have been forced into the shape of a ballistic plate with a slightly concave profile.  There is no armor left on this plate, just a mass of writhing alien flesh oozing in pain.  However, it looks like it is slowly growing back."
+msgstr "Diğer dünyaya ait bir et parçası, hafifçe içe doğru kavisli bir profil ile balistik plaka şekline zorlanmış gibi görünüyor. Bu plakanın üzerinde hiç zırh kalmamış, sadece acı içinde kıvrılan uzaylı et kütlesi var. Ancak, yavaş yavaş geri büyüyormuş gibi görünüyor."
+
+#: data/json/items/armor/exotic.data.lua
 msgid "second skin"
 msgid_plural "second skins"
 msgstr[0] "ikinci deri"
@@ -11193,6 +11458,8 @@ msgstr "Gorget vınlıyor ve sıvı geri emiliyor."
 #: data/mods/aftershock_exoplanet/inherited_items/items/weapons.lua
 #: data/mods/aftershock_exoplanet/items/armor/exosuit/exosuit_modules.data.lua
 #: data/mods/aftershock_exoplanet/items/armor/jetpacks.data.lua
+#: data/mods/aftershock_exoplanet/items/weapons.data.lua
+#: data/mods/aftershock_exoplanet/logic/items.lua
 msgid "Deactivate"
 msgstr "Devre dışı bırak"
 
@@ -18408,6 +18675,156 @@ msgid "An expensive silver toe ring."
 msgstr "Pahalı bir gümüş ayak halkası."
 
 #: data/json/items/armor/jewelry.data.lua
+msgid "handgun-cartridge necklace"
+msgid_plural "handgun-cartridge necklaces"
+msgstr[0] "tabanca-mermi kolye"
+msgstr[1] "tabanca-mermi kolyeleri"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant."
+msgstr "Basit, ama oldukça kaba bir Kıyamet sonrası takı parçası: bir tabanca mermisinden ya da benzeri bir mühimmat türünden tek bir mermi kovanı, bir ip, iplik veya sicim üzerine dizilerek geçici bir kolye oluşturulmuş."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant.  The shell's neck has been daintily drilled through with two tiny holes on opposite sides, through which the cord has been fed and tied off to form a poor man's excuse for a chain, and from where the cartridge hangs, dimpled primer-down."
+msgstr "Basit, ancak oldukça kaba bir Kıyamet sonrası takısı: bir tabanca mermisinden ya da benzeri bir mühimmat türünden tek bir mermi kovanı, bir ip, iplik veya sicim parçasına dizilerek geçici bir kolye oluşturulmuş. Kovanın boynu, karşıt taraflarda iki küçük delikle nazikçe delinmiş, ip buradan geçirilip bağlanarak fakir bir adamın zincir için yaptığı bahane haline getirilmiş ve merminin asılı olduğu yer, çukur primer aşağıda kalacak şekilde."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant.  The dimpled section of the shell's primer has been punched out, and a second hole has been drilled through the casing's side just shy of the base, with the ballistic accoutrement hanging from a section of tied-off cord that has been threaded through both entry points."
+msgstr "Basit, ancak oldukça kaba bir Kıyamet sonrası takısı: bir tabanca mermisinden ya da benzeri bir mühimmat türünden tek bir mermi kovanı, bir ip, iplik veya sicim parçasına dizilerek geçici bir kolye oluşturulmuş. Kovanın primerinin çukur kısmı delinmiş ve kovanın yan tarafında, tabanın hemen altında ikinci bir delik açılmış, balistik aksesuar, her iki giriş noktasından geçirilmiş bağlı bir ip parçasından sarkmaktadır."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A simple, if rather crude, piece of post-Cataclysm jewelry: a solitary bullet casing from a handgun cartridge or other such form of ammunition strung upon a length of string, cord, or twine to form a makeshift pendant.  The shell's throat has been twisted closed by a set of pliers, creating a spiraled taper where the neck would be, while a hole has been drilled on opposite hemispheres of the pendant's sides, through which a length of string has been threaded.  The cord's loose ends have been wrapped several times around the casing before being tied off, forming a sort of little bullet cocoon."
+msgstr "Basit, ancak oldukça kaba bir Kıyamet sonrası takısı: bir tabanca mermisinden ya da benzeri bir mühimmat türünden tek bir mermi kovanı, bir ip, iplik veya sicim parçasına dizilerek geçici bir kolye oluşturulmuş. Kovanın boğazı bir pense setiyle kapatılmış, boynun olduğu yerde spiral bir daralma oluşturulmuşken, kolyenin yan taraflarında karşıt yarım kürelerde bir delik açılmış, buradan bir ip parçası geçirilmiştir. İpin gevşek uçları, kovanın etrafında birkaç kez sarılmış ve bağlanarak küçük bir mermi kozası oluşturulmuştur."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "light rifle-cartridge necklace"
+msgid_plural "light rifle-cartridge necklaces"
+msgstr[0] "hafif tüfek mermisi kolyesi"
+msgstr[1] "hafif tüfek mermisi kolyeleri"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "revolver-cartridge necklace"
+msgid_plural "revolver-cartridge necklaces"
+msgstr[0] "revolver-kartuş kolye"
+msgstr[1] "revolver-kartuş kolyeleri"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "automatic-cartridge necklace"
+msgid_plural "automatic-cartridge necklaces"
+msgstr[0] "otomatik-makaralı kolye"
+msgstr[1] "otomatik-makaralı kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "magnum-cartridge necklace"
+msgid_plural "magnum-cartridge necklaces"
+msgstr[0] "magnum-kartuş kolye"
+msgstr[1] "magnum-kartuş kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "rifle-cartridge necklace"
+msgid_plural "rifle-cartridge necklaces"
+msgstr[0] "tüfek mermisi kolye"
+msgstr[1] "tüfek mermisi kolyeleri"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace."
+msgstr "Oldukça kaba ve açıkça düşük bir bütçeyle bir araya getirilmiş, bu Kıyamet sonrası—sözde—takı, sadece bir ip, iplik veya sicim parçasına geçirilmiş, cilasız, tek bir tüfek kovanından oluşan bir kolye."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace.  The cartridge's neck has been carefully drilled through, leaving behind a tiny hole on either side of the shell's throat through which the cord has been fed and tied off, forming a pedestrian facsimile of a chain from where the round hangs, primer-down."
+msgstr "Oldukça kaba ve açıkça bir bütçeyle bir araya getirilmiş olan bu, post-Kataklizmik - sözde - mücevherin bir parçasıdır - sadece bir ip, iplik veya sicim üzerine geçirilmiş, cilasız, tek bir tüfek kovanından oluşan bir kolye. Kartuşun boynu dikkatlice deliklenmiş, kovanın boğazının her iki tarafında küçük bir delik bırakılmış ve ip buradan geçirilip bağlanarak, merminin asılı durduğu yerden bir zincir benzeri bir görünüm oluşturulmuştur, primer aşağıda."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace.  The primer's indented portion has been drilled away, with a second hole situated in the casing's side just shy of the base and a length of tied-off cordage looping through both entry points to form a makeshift chain for the apparel."
+msgstr "Oldukça kaba ve açıkça bir bütçeyle bir araya getirilmiş olan bu, post-Kataklizmik - sözde - mücevherin bir parçasıdır - sadece bir ip, iplik veya sicim üzerine geçirilmiş, cilasız, tek bir tüfek kovanından oluşan bir kolye. Primerin çukur kısmı deliklenmiş, kovanın yan tarafında tabana yakın ikinci bir delik açılmış ve her iki giriş noktasından geçerek giysi için geçici bir zincir oluşturmak üzere bağlı bir ip uzunluğu geçirilmiştir."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Rather crude and clearly put together on a budget, this is a piece of post-Cataclysmic—so-called—jewelry—little more than an unpolished, solitary rifle casing threaded on a length of cord, string, or twine to form a pendent necklace.  The jaws of a set of pliers have twisted closed the cartridge's throat with a spiral flourish, while a hole has been drilled through opposite sides of the pendant's shoulder, through which a loop of cord has been threaded.  The string's loose ends have been wrapped several times around the casing in a vague X-pattern before being tied off, creating a form of mini-bullet cocoon."
+msgstr "Oldukça kaba ve açıkça bir bütçeyle bir araya getirilmiş olan bu, post-Kataklizmik - sözde - mücevherin bir parçasıdır - sadece bir ip, iplik veya sicim üzerine geçirilmiş, cilasız, tek bir tüfek kovanından oluşan bir kolye. Bir pense setinin çeneleri, kartuşun boğazını spiral bir şekilde kapatacak şekilde bükmüştür, pendantın omzunun karşı tarafında bir delik açılmış ve buradan bir ip döngüsü geçirilmiştir. İpin gevşek uçları, kovanın etrafında belirsiz bir X deseni oluşturacak şekilde birkaç kez sarılmış ve ardından bağlanarak mini bir mermi kozası oluşturulmuştur."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "brush gun-cartridge necklace"
+msgid_plural "brush gun-cartridge necklaces"
+msgstr[0] "fırça tabanca-kartuş kolye"
+msgstr[1] "fırça tabanca-kartuş kolyeleri"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "carbine-cartridge necklace"
+msgid_plural "carbine-cartridge necklaces"
+msgstr[0] "karabin mermisi kolye"
+msgstr[1] "karabin mermisi kolyeleri"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "alien-cartridge necklace"
+msgid_plural "alien-cartridge necklaces"
+msgstr[0] "uzaylı-kartuş kolye"
+msgstr[1] "uzaylı-kartuş kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "Thumper-cartridge necklace"
+msgid_plural "Thumper-cartridge necklaces"
+msgstr[0] "Thumper-kartuş kolye"
+msgstr[1] "Thumper-kartuş kolyeleri"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "ordnance-cartridge necklace"
+msgid_plural "ordnance-cartridge necklaces"
+msgstr[0] "cephane-kartuş kolye"
+msgstr[1] "cephane-kartuş kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent."
+msgstr "Kendi ateş gücünü sergilemenin pratik bir yolu veya tarif edilmesi en iyi bırakılan konularda aşırı telafi etme çabası olarak kaba bir girişim olan bu el yapımı mücevher, esasen bir parça ip ve üç parça mamut mermi kovanından oluşmaktadır: dev kartuş, ya bir el bombası mermisinden ya da başka bir ağır mühimmat türünden, göğüs üzerinde asılı duracak şekilde geçirilmiştir."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent.  The shell's neck has been carefully tapped, leaving a hole on either side of the casing's throat through which the makeshift neck chain has been fed and tied off."
+msgstr "Kendi ateş gücünü sergilemenin pratik bir yolu veya tarif edilmesi en iyi bırakılan konularda aşırı telafi etme çabası olarak kaba bir girişim olan bu el yapımı mücevher, esasen bir parça ip ve üç parça mamut mermi kovanından oluşmaktadır: dev kartuş, ya bir el bombası mermisinden ya da başka bir ağır mühimmat türünden, göğüs üzerinde asılı duracak şekilde geçirilmiştir. Kovanın boynu dikkatlice vurulmuş, geçici boyun zincirinin geçirildiği ve bağlandığı kovanın boğazının her iki tarafında bir delik bırakılmıştır."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent.  The center of the shell's struck primer has been punched out, and a second hole has been drilled shy of the rim, with a section of tied-off cordage stringing through both entry points to form a makeshift neck chain."
+msgstr "Kendi ateş gücünü sergilemenin pratik bir yolu veya tarif edilmesi en iyi bırakılan konularda aşırı telafi etme çabası olarak kaba bir girişim olan bu el yapımı mücevher, esasen bir parça ip ve üç parça mamut mermi kovanından oluşmaktadır: dev kartuş, ya bir el bombası mermisinden ya da başka bir ağır mühimmat türünden, göğüs üzerinde asılı duracak şekilde geçirilmiştir. Kovanın vurulmuş primerinin ortası deliklenmiş ve kenarına yakın ikinci bir delik açılmış, her iki giriş noktasından geçerek geçici bir boyun zinciri oluşturmak üzere bağlı bir ip uzunluğu geçirilmiştir."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An expedient means of flaunting one's gunnery prowess, or a crude attempt at overcompensating for matters best left undescribed, this article of craft-produced jewelry is, essentially, one part cordage and three parts mammoth bullet casing: the giant cartridge, either from a grenade round or some other form of heavy munitions, strung to hang upon the chest as a pendent.  The jaws of a set of pliers have been laid to work, with the shell's neck twisted closed in a tapered spiral, while a hole has been bored through opposite sides of the cartridge's base, through which a loop of cord has been tugged.  The string's loose ends have been wrapped around the casing in a serpentine pattern before being tied off, creating a manner of bullet cocoon."
+msgstr "Kendi ateş gücünü sergilemenin pratik bir yolu veya tarif edilmesi en iyi bırakılan konularda aşırı telafi etme çabası olarak kaba bir girişim olan bu el yapımı mücevher, esasen bir parça ip ve üç parça mamut mermi kovanından oluşmaktadır: dev kartuş, ya bir el bombası mermisinden ya da başka bir ağır mühimmat türünden, göğüs üzerinde asılı duracak şekilde geçirilmiştir. Bir pense setinin çeneleri, kovanın boynunu konik bir spiral şeklinde kapatacak şekilde çalıştırılmış, kartuşun tabanının karşı tarafında bir delik açılmış ve buradan bir ip döngüsü geçirilmiştir. İpin gevşek uçları, kovanın etrafında yılan benzeri bir desen oluşturacak şekilde sarılmış ve ardından bağlanarak bir tür mermi kozası oluşturulmuştur."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "grenade-cartridge necklace"
+msgid_plural "grenade-cartridge necklaces"
+msgstr[0] "grenade-kartuş kolye"
+msgstr[1] "grenade-kartuş kolyeleri"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "shotgun-cartridge necklace"
+msgid_plural "shotgun-cartridge necklaces"
+msgstr[0] "pompalı tüfek mermisi kolyesi"
+msgstr[1] "pompalı tüfek mermisi kolyeleri"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "alien-ordnance necklace"
+msgid_plural "alien-ordnance necklaces"
+msgstr[0] "uzaylı mühimmat kolye"
+msgstr[1] "uzaylı mühimmat kolyeleri"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "refined pistol-cartridge necklace"
+msgid_plural "refined pistol-cartridge necklaces"
+msgstr[0] "rafine tabanca mermisi kolyesi"
+msgstr[1] "rafine tabanca mermisi kolyeleri"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "The product of a gun nut and a fashionista proverbially shaking one another's hand, this plain, though elegant, necklace has been strung with a solitary, sparklingly polished casing from a handgun cartridge or other such form of ammunition."
+msgstr "Bir silah meraklısı ile bir moda tasarımcısının mecazi olarak el sıkışmasının ürünü olan bu sade ama şık kolye, bir tabanca mermisinden veya benzeri bir mühimmat türünden tek bir, parıldayan şekilde cilalanmış kovan ile dizilmiştir."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "The product of a gun nut and a fashionista proverbially shaking one another's hand, this plain, though elegant, necklace has been strung with a solitary, sparklingly polished casing from a handgun cartridge or other such form of ammunition.  The shell's primer and rim have been neatly sawed away, and in place of the projectile, a little gemstone has been wrapped with a length of fine-gauge wire and bedded into the casing's throat.  The rest of the wire's length trails back through the cartridge's body, feeding out the base and entwining with a link in the chain."
+msgstr "Bir silah meraklısı ile bir moda tasarımcısının mecazi olarak birbirinin elini sıktığı bu sade ama zarif kolye, bir tabanca mermisinin veya benzeri bir mühimmatın tek bir, parlayan şekilde cilalanmış kovanı ile dizilmiştir. Kovanın kapsülü ve kenarı düzgün bir şekilde kesilmiştir ve merminin yerine, küçük bir değerli taş ince tel ile sarılmış ve kovanın boğazına yerleştirilmiştir. Telin geri kalan uzunluğu, merminin gövdesinden geri sarkmakta, tabandan çıkmakta ve zincirin bir halkasıyla dolanmaktadır."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "The product of a gun nut and a fashionista proverbially shaking one another's hand, this plain, though elegant, necklace has been strung with a solitary, sparklingly polished casing from a handgun cartridge or other such form of ammunition.  The teeth of a saw have been put to work upon this shell, whose base and primer have been neatly cut away, and in the throat of which has been seated a small, shining gem.  A length of fine wire has been tightly wrapped around both the cartridge and gemstone in a top-down pattern, with the cord's loose ends eventually tugged through a small drill hole at the cartridge's base and finally wrapped among the neck chain's links."
+msgstr "Bir silah meraklısı ile bir moda tasarımcısının mecazi olarak birbirinin elini sıktığı bu sade ama zarif kolye, bir tabanca mermisinin veya benzeri bir mühimmatın tek bir, parlayan şekilde cilalanmış kovanı ile dizilmiştir. Bu kovanın tabanı ve kapsülü düzgün bir şekilde kesilmiş, boğazında ise küçük, parlayan bir değerli taş yerleştirilmiştir. İnce bir tel, hem mermi hem de değerli taş etrafında yukarıdan aşağıya doğru sıkıca sarılmış, ipliğin gevşek uçları sonunda merminin tabanındaki küçük bir delikten geçirilmiş ve nihayet boyun zincirinin halkaları arasında sarılmıştır."
+
+#: data/json/items/armor/jewelry.data.lua
 msgid "Varmints' Bane"
 msgid_plural "Varmints' Bane"
 msgstr[0] "Varmintlerin Laneti"
@@ -18498,6 +18915,137 @@ msgstr[0] "Bebek Browning"
 msgstr[1] "Bebek Browningler"
 
 #: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s diamond necklace"
+msgid_plural "%s diamond necklaces"
+msgstr[0] "%s elmas kolye"
+msgstr[1] "%s elmas kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s garnet necklace"
+msgid_plural "%s garnet necklaces"
+msgstr[0] "%s yakut kolye"
+msgstr[1] "%s yakut kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s amethyst necklace"
+msgid_plural "%s amethyst necklaces"
+msgstr[0] "%s ametist kolye"
+msgstr[1] "%s ametist kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s aquamarine"
+msgid_plural "%s aquamarines"
+msgstr[0] "%s akvamarin"
+msgstr[1] "%s akvamarinler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s emerald necklace"
+msgid_plural "%s emerald necklaces"
+msgstr[0] "%s zümrüt kolye"
+msgstr[1] "%s zümrüt kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s alexandrite necklace"
+msgid_plural "%s alexandrite necklaces"
+msgstr[0] "%s alexandrit kolye"
+msgstr[1] "%s alexandrit kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s malachite necklace"
+msgid_plural "%s malachite necklaces"
+msgstr[0] "%s malakit kolye"
+msgstr[1] "%s malakit kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s pearl necklace"
+msgid_plural "%s pearl necklaces"
+msgstr[0] "%s inci kolye"
+msgstr[1] "%s inci kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s ruby necklace"
+msgid_plural "%s ruby necklaces"
+msgstr[0] "%s zümrüt kolye"
+msgstr[1] "%s zümrüt kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s peridot necklace"
+msgid_plural "%s peridot necklaces"
+msgstr[0] "%s peridot kolye"
+msgstr[1] "%s peridot kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s sapphire necklace"
+msgid_plural "%s sapphire necklaces"
+msgstr[0] "%s safir kolye"
+msgstr[1] "%s safir kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s opal necklace"
+msgid_plural "%s opal necklaces"
+msgstr[0] "%s opal kolye"
+msgstr[1] "%s opal kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s tourmaline necklace"
+msgid_plural "%s tourmaline necklaces"
+msgstr[0] "%s turmalin kolye"
+msgstr[1] "%s turmalin kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s citrine necklace"
+msgid_plural "%s citrine necklaces"
+msgstr[0] "%s sitrin kolye"
+msgstr[1] "%s sitrin kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s topaz necklace"
+msgid_plural "%s topaz necklaces"
+msgstr[0] "%s topaz kolye"
+msgstr[1] "%s topaz kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+#, lua-format
+msgid "%s onyx necklace"
+msgid_plural "%s onyx necklaces"
+msgstr[0] "%s oniks kolye"
+msgstr[1] "%s oniks kolyeler"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "refined rifle-cartridge necklace"
+msgid_plural "refined rifle-cartridge necklaces"
+msgstr[0] "rafine tüfek mermisi kolye"
+msgstr[1] "rafine tüfek mermisi kolyeleri"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A gentlemanly article of craft-produced jewelry for the most spiffy ladies and gentlemen of the post-apocalypse, this plain chain of precious metal has been retrofitted with a fired rifle cartridge that hangs from it as a pendant."
+msgstr "Post-apokaliptik dönemin en şık hanımları ve beyefendileri için üretilmiş bir zanaat ürünü olan bu sade değerli metal zincir, üzerine asılı bir tüfek mermisi ile yeniden tasarlanmıştır."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A gentlemanly article of craft-produced jewelry for the most spiffy ladies and gentlemen of the post-apocalypse, this plain chain of precious metal has been retrofitted with a fired rifle cartridge that hangs from it as a pendant.  With its brass polished to a mirror-like sheen, the shell's primer and rim have been neatly extricated at the edge of a saw, with a little gemstone peeking out the casing's throat.  The gem's wrapped within the embrace of a length of fine-gauge wire, whose remaining length has been tugged back through the cartridge's body, fed out the base, and entwined with a link in the chain."
+msgstr "Post-apokaliptik en şık bayanlar ve baylar için üretilmiş bir zanaat mücevheri, bu sade değerli metal zinciri, üzerinde bir kolye olarak asılı duran ateşlenmiş bir tüfek mermisi ile yeniden tasarlanmıştır. Pirinç, ayna gibi parlayan bir cilaya sahipken, kabuğun kapsül ve kenarı düzgün bir şekilde bir testerenin kenarında çıkarılmıştır ve küçük bir değerli taş, kapsülün boğazından dışarı sarkmaktadır. Değerli taş, ince telin kucaklaması içinde sarılmıştır; telin kalan kısmı merminin gövdesinden geri çekilmiş, tabandan dışarı verilmiş ve zincirdeki bir halka ile dolanmıştır."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "A gentlemanly article of craft-produced jewelry for the most spiffy ladies and gentlemen of the post-apocalypse, this plain chain of precious metal has been retrofitted with a fired rifle cartridge that hangs from it as a pendant.  With its brass polished to a mirror-like sheen, the shell has grown shorter by virtue of its base having been sawed away, and a glittering jewel has been seated comfortably within the throat.  A length of wire is tightly wrapped around both cartridge and gemstone in a top-down pattern, forming an X-grid as it wines, with the cord's loose ends trailing through a small drill hole at the cartridge's base and tied to the chain's links."
+msgstr "Post-apokaliptik en şık bayanlar ve baylar için üretilmiş bir zanaat mücevheri, bu sade değerli metal zinciri, üzerinde bir kolye olarak asılı duran ateşlenmiş bir tüfek mermisi ile yeniden tasarlanmıştır. Pirinç, ayna gibi parlayan bir cilaya sahipken, kabuk, tabanının kesilmesi nedeniyle daha kısa hale gelmiştir ve parlayan bir mücevher, boğazın içinde rahatça yerleştirilmiştir. Bir tel, hem mermi hem de değerli taş etrafında sıkıca sarılmıştır ve üstten aşağıya doğru bir X-ızgara oluşturacak şekilde dolanmıştır; telin gevşek uçları, merminin tabanındaki küçük bir delikten geçerek zincirin halkalarına bağlanmıştır."
+
+#: data/json/items/armor/jewelry.data.lua
+#: data/mods/CrazyCataclysm/crazy_items.data.lua
 msgid "Rising Sun"
 msgid_plural "Rising Sun"
 msgstr[0] "Yükselen Güneş"
@@ -18574,6 +19122,24 @@ msgid "Marksman's"
 msgid_plural "Marksman's"
 msgstr[0] "Keskin nişancının"
 msgstr[1] "Keskin nişancıların"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "refined ordnance-cartridge necklace"
+msgid_plural "refined ordnance-cartridge necklaces"
+msgstr[0] "rafine mühimmat-kartuş kolye"
+msgstr[1] "rafine mühimmat-kartuş kolyeleri"
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An article of hand-produced apparel that George Washington himself could look down upon with an approving smile, the daintiness of this necklace's precious metal chain looks rather comical when compared against the gargantuan pendant that hangs from it: an expended casing from a grenade round, shotgun cartridge, or some other form of sizable munition."
+msgstr "George Washington'un bile onaylayarak bakabileceği el yapımı bir giysi, bu kolyenin değerli metal zincirinin zarafeti, üzerinde asılı duran devasa kolye ile karşılaştırıldığında oldukça komik görünmektedir: bir el bombası mermisi, av tüfeği mermisi veya başka bir büyük mühimmatın kullanılmış kapsülü."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An article of hand-produced apparel that George Washington himself could look down upon with an approving smile, the daintiness of this necklace's precious metal chain looks rather comical when compared against the gargantuan pendant that hangs from it: an expended casing from a grenade round, shotgun cartridge, or some other form of sizable munition.  With its brass polished to a mirror-like sheen and its rim cleanly extricated by the saw, a well-sized gemstone peers at the world from out of this shell's throat.  The jewel's wrapped within a length of fine-gauge wire, whose remaining length has been tugged through the cartridge's body, fed out the base, and entwined with a link in the chain."
+msgstr "George Washington'un onaylayarak bakabileceği el yapımı bir giysi parçası olan bu kolyenin değerli metal zincirinin zarifliği, ona asılı olan devasa madalyonla karşılaştırıldığında oldukça komik görünüyor: bir el bombası mermisinin, pompalı tüfek kartuşunun veya başka bir büyük mühimmatın harcanmış kovanı. Pirinç, ayna gibi parlayan bir cilaya sahip ve kenarı temiz bir şekilde testereyle kesilmiş, iyi boyutlu bir değerli taş bu kovanın boğazından dünyaya bakıyor. Mücevher, kartuşun gövdesinden çekilmiş, tabandan dışarı çıkarılmış ve zincirdeki bir halka ile dolanmış ince tel ile sarılmış."
+
+#: data/json/items/armor/jewelry.data.lua
+msgid "An article of hand-produced apparel that George Washington himself could look down upon with an approving smile, the daintiness of this necklace's precious metal chain looks rather comical when compared against the gargantuan pendant that hangs from it: an expended casing from a grenade round, shotgun cartridge, or some other form of sizable munition.  The shell has, essentially, been rendered into a tiny brass pipe: its base and primer are neatly sawed off, and its head is capped by a large, glittering gemstone that regards the Cataclysm from its seat within the throat.  A length of wire is tightly wrapped around both the cartridge and jewel, with the cord's loose ends trailing through a small drill hole at the shell's base and linked to the neck chain."
+msgstr "George Washington'un onaylayarak bakabileceği el yapımı bir giysi parçası olan bu kolyenin değerli metal zincirinin zarifliği, ona asılı olan devasa madalyonla karşılaştırıldığında oldukça komik görünüyor: bir el bombası mermisinin, pompalı tüfek kartuşunun veya başka bir büyük mühimmatın harcanmış kovanı. Kovan, esasen, küçük bir pirinç boruya dönüştürülmüştür: tabanı ve kapsülü düzgün bir şekilde kesilmiş ve başı, boğazındaki yerinden Kıyamet'e bakan büyük, parıldayan bir değerli taşla kaplanmıştır. Bir tel parçası hem kartuşun hem de mücevherin etrafına sıkıca sarılmış, telin gevşek uçları kovanın tabanındaki küçük bir delikten geçerek boyun zincirine bağlanmıştır."
 
 #: data/json/items/armor/jewelry.data.lua
 msgid "Grenadier's"
@@ -19581,10 +20147,46 @@ msgstr[0] "vintage kot pantolon"
 msgstr[1] "vintage kot pantolonlar"
 
 #: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of vintage jeans that has started to lose its color.  It appears to be slightly heavier and thicker; but hey, don't let that stop you from wearing the fashion of the olden days!"
+msgstr "Rengini kaybetmeye başlamış bir çift vintage kot pantolon. Görünüşe göre biraz daha ağır ve kalın; ama hey, eski günlerin modasını giymekten seni alıkoymasın!"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of vintage jeans that has been around for so long that very little remains of its once vibrant blue color.  Otherwise it's surprisingly well preserved though."
+msgstr "Uzun zamandır var olan, bir zamanlar canlı mavi renginden çok az kalmış vintage bir kot pantolon. Yine de oldukça iyi korunmuş."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A very old pair of black vintage jeans.  From paint marks here and there you assume this belonged to a painter."
+msgstr "Çok eski bir çift siyah vintage kot pantolon. Burada burada bulunan boya lekelerinden bunun bir ressama ait olduğunu varsayıyorsunuz."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A groovy pair of stone washed denim jeans from the 80s.  It gets baggy around the ankles.  Perfect for pretending as if Cataclysm never happened and you are on your way to dance floor."
+msgstr "80'lerden, taş yıkanmış bir çift groovy kot pantolon. Bileklerde bol duruyor. Cataclysm'ın hiç olmamış gibi davranmak ve dans pistine gitmek için mükemmel."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of vintage blue jeans that has been preserved perfectly.  You can see the leather brand on its behind of company that hasn't been around for a long while, even before the Cataclysm.  This would have made a fortune if; well, you know, it wasn't apocalypse."
+msgstr "Mükemmel bir şekilde korunmuş vintage mavi kot pantolon. Cataclysm'dan çok önce, uzun zamandır var olmayan bir şirketin arkasında deri markasını görebilirsiniz. Eğer; iyi, biliyorsunuz, kıyamet olmasaydı bir servet kazandırırdı."
+
+#: data/json/items/armor/legs_clothes.data.lua
 msgid "skinny jeans"
 msgid_plural "skinny jeans"
 msgstr[0] "dar kot pantolon"
 msgstr[1] "dar kot pantolonlar"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of skinny jeans with four pockets."
+msgstr "Dört cebi olan bir çift dar kot pantolon."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of blue skinny jeans with four pockets."
+msgstr "Dört cebi olan bir çift mavi dar kot pantolon."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of black skinny jeans with four pockets."
+msgstr "Dört cebi olan bir çift siyah dar kot pantolon."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of red skinny jeans with four pockets."
+msgstr "Dört cebi olan bir çift kırmızı dar kot pantolon."
 
 #: data/json/items/armor/legs_clothes.data.lua
 msgid "kilt"
@@ -20035,6 +20637,34 @@ msgstr[0] "ordu pantolonu"
 msgstr[1] "ordu pantolonları"
 
 #: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of pants lined with pockets.  Favored by the military."
+msgstr "Ceplerle kaplı dayanıklı bir pantolon çifti. Askeri tarafından tercih edilmektedir."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of pants.  Favored by the military.  This pair sports the US Army's gray, green and tan Universal Camouflage Pattern.  The pattern is notable for its lack of black."
+msgstr "Dayanıklı bir pantolon çifti. Askeri tarafından tercih edilmektedir. Bu pantolon, ABD Ordusu'nun gri, yeşil ve kahverengi Evrensel Kamuflaj Deseni'ni taşımaktadır. Desen, siyahın eksikliği ile dikkat çekmektedir."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants patterned in desert camouflage.  They are lined with deep pockets."
+msgstr "Çöl kamuflaj desenine sahip dayanıklı bir askeri pantolon çifti. Derin ceplerle kaplıdır."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants with a black, green and tan pixel camouflage pattern.  Commonly seen worn by US Marines."
+msgstr "Siyah, yeşil ve kahverengi piksel kamuflaj desenine sahip dayanıklı bir askeri pantolon çifti. Genellikle ABD Deniz Piyadeleri tarafından giyilmektedir."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants with the black, brown, green and tan Battle Dress camouflage pattern.  They look old."
+msgstr "Siyah, kahverengi, yeşil ve kahverengi Savaş Elbisesi kamuflaj desenine sahip dayanıklı bir askeri pantolon çifti. Eski görünüyorlar."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough and breathable pair of military pants in Operational Camouflage Pattern."
+msgstr "Operasyonel Kamuflaj Deseni'nde dayanıklı ve nefes alabilen bir askeri pantolon çifti."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A tough pair of military pants with a predominantly dark blue camouflage.  Favored by the US Navy."
+msgstr "Ağırlıklı olarak koyu mavi kamuflajdan oluşan sert bir askeri pantolon. ABD Donanması tarafından tercih edilmektedir."
+
+#: data/json/items/armor/legs_clothes.data.lua
 #: data/mods/hunvre/json/items/clothing/pants.data.lua
 msgid "cargo pants"
 msgid_plural "cargo pants"
@@ -20175,6 +20805,22 @@ msgstr[0] "şort"
 msgstr[1] "şortlar"
 
 #: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of denim shorts."
+msgstr "Bir çift kot şort."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of stone wash denim shorts."
+msgstr "Bir çift taş yıkama kot şort."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "An old pair of denim jeans that have been cut down into shorts."
+msgstr "Eski bir çift kot pantolon, şort haline getirilmiş."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of brand-name black denim shorts."
+msgstr "Bir çift markalı siyah kot şort."
+
+#: data/json/items/armor/legs_clothes.data.lua
 msgid "jean skirt"
 msgstr "kot etek"
 
@@ -20268,6 +20914,18 @@ msgstr[1] "çizgili pantolonlar"
 #: data/json/items/armor/legs_clothes.data.lua
 msgid "A pair of pants with horizontal black and white stripes."
 msgstr "Yatay siyah ve beyaz çizgilerle süslenmiş bir pantolon."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of gray canvas work pants."
+msgstr "Gri kanvas iş pantolonu."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of blue canvas work pants."
+msgstr "Mavi kanvas iş pantolonu."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of light-blue canvas work pants."
+msgstr "Açık mavi kanvas iş pantolonu."
 
 #: data/json/items/armor/legs_clothes.data.lua
 msgid "army winter pants"
@@ -20421,6 +21079,26 @@ msgid "jeans"
 msgid_plural "jeans"
 msgstr[0] "kot pantolon"
 msgstr[1] "kot pantolonlar"
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of jeans with two deep pockets."
+msgstr "İki derin cebin olduğu bir çift kot pantolon."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of blue jeans with two deep pockets."
+msgstr "İki derin cebin olduğu bir çift mavi kot pantolon."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of black jeans with two deep pockets."
+msgstr "İki derin cebin olduğu bir çift siyah kot pantolon."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A stylish pair of bleached denim jeans."
+msgstr "Şık bir çift ağartılmış denim kot pantolon."
+
+#: data/json/items/armor/legs_clothes.data.lua
+msgid "A pair of old baggy jeans.  The heels are all ripped up."
+msgstr "Eski bol kot pantolon. Topuklar tamamen yırtılmış."
 
 #: data/json/items/armor/masks.data.lua
 msgid "balaclava"
@@ -21281,6 +21959,38 @@ msgstr[0] "kaynamış deri at zırhı ile kaplama"
 msgstr[1] "kaynamış deri at zırhları ile kaplama"
 
 #: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a battle between a monstrous dragon and regal griffin.  You could put this on a friendly horse."
+msgstr "Kaynar deri ve kumaş alt kaplamadan oluşan atlar için tam bir zırh. Bu kaplama, canavarımsı bir ejderha ile asil bir griffin arasındaki bir savaşı tasvir ediyor. Bunu dost bir ata giydirebilirsin."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a red dragon breathing fire on cities.  You could put this on a friendly horse."
+msgstr "Kaynamış deri ve kumaş alt kaplamadan oluşan tam bir at zırhı. Bu kaplama, şehirlere ateş püsküren kırmızı bir ejderhayı tasvir ediyor. Bunu dost bir ata giydirebilirsin."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a bear standing on its hind legs, forelegs outstretched in a menacing manner.  You could put this on a friendly horse."
+msgstr "Kaynamış deri ve kumaş alt kaplamadan oluşan tam bir at zırhı. Bu kaplama, arka ayakları üzerinde duran, ön ayakları tehditkar bir şekilde uzatılmış bir ayıyı tasvir ediyor. Bunu dost bir ata giydirebilirsin."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts an assortment of fruits and vegetables with a very large orange featured in the foreground.  You could put this on a friendly horse."
+msgstr "Kaynamış deriden ve kumaş astardan oluşan tam bir at zırhı. Bu kaplama, ön planda çok büyük bir portakalın yer aldığı çeşitli meyve ve sebzeleri tasvir ediyor. Bunu dost bir ata giydirebilirsin."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts a massive vulture perched on a mountain.  You could put this on a friendly horse."
+msgstr "Kaynamış deri ve kumaş alt kaplamadan oluşan tam bir at zırhı. Bu kaplama, bir dağın üzerinde oturan dev bir akbabayla tasvir edilmiştir. Bunu dost bir ata giydirebilirsin."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison depicts the mythical Erymanthian boar in various artistic forms.  You could put this on a friendly horse."
+msgstr "Kaynamış deri ve kumaş alt kaplamadan oluşan tam bir at zırhı. Bu kaplama, çeşitli sanatsal formlarda efsanevi Erymanthian domuzunu tasvir ediyor. Bunu dost bir ata giydirebilirsin."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison seems to be sponsored by Rycon Construction, with a tag line of \"From down under to your home, we play all the roles from start to finish!\".  You could put this on a friendly horse."
+msgstr "Kaynamış deri ve kumaş örtüden oluşan tam bir at zırhı. Bu kaplama, \"Aşağıdan evinize, başlangıçtan sona kadar tüm rolleri oynuyoruz!\" sloganıyla Rycon Construction tarafından destekleniyor gibi görünüyor. Bunu dost canlısı bir ata giydirebilirsiniz."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
+msgid "A full barding for horses consisting of boiled leather and cloth undercovering.  This caparison seems to be sponsored by Core Generator Tech, with a tag line of \"Providing power solutions from culinary to graphic design, we have the magic touch for your problems!\".  You could put this on a friendly horse."
+msgstr "Kaynamış deri ve kumaş alt kaplamadan oluşan tam bir at zırhı. Bu kaplama, \"Mutfaktan grafik tasarıma kadar güç çözümleri sağlıyoruz, sorunlarınız için sihirli dokunuşumuz var!\" sloganıyla Core Generator Tech tarafından destekleniyor gibi görünüyor. Bunu dost bir ata giydirebilirsiniz."
+
+#: data/json/items/armor/pets_horse_armor.data.lua
 msgid "saddle bags (pair)"
 msgid_plural "saddle bags (pair)"
 msgstr[0] "sırt çantası (çift)"
@@ -21333,6 +22043,12 @@ msgid "RM13 combat armor (on)"
 msgid_plural "RM13 combat armors (on)"
 msgstr[0] "RM13 savaş zırhı (üzerinde)"
 msgstr[1] "RM13 savaş zırhları (üzerinde)"
+
+#: data/json/items/armor/rm13_combat_armor.data.lua
+msgid "RM13 combat armor"
+msgid_plural "RM13 combat armors"
+msgstr[0] "RM13 savaş zırhı"
+msgstr[1] "RM13 savaş zırhları"
 
 #: data/json/items/armor/robofac_armor.data.lua
 msgid "Hub 01 modular defense system"
@@ -22285,7 +23001,7 @@ msgstr "Kılıçlar ve diğer büyük bıçaklar için tutma yeri ayarlanabilir 
 msgid "Sheath sword"
 msgstr "Kılıf kılıcı"
 
-#: data/json/items/armor/sheath.data.lua
+#: data/json/items/armor/sheath.data.lua data/json/items/armor/storage.data.lua
 #: data/json/items/melee/swords_and_blades.data.lua
 #: data/mods/Magiclysm/items/enchanted_belts.data.lua
 #, lua-format
@@ -22361,6 +23077,7 @@ msgid "A small leather backpack.  Good storage for a little encumbrance."
 msgstr "Küçük bir deri sırt çantası.  Az bir yük için iyi depolama."
 
 #: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
 msgid "Tucked between your back and the backpack."
 msgstr "Sırtınız ile sırt çantanız arasında gizlenmiş."
 
@@ -22371,6 +23088,16 @@ msgstr "kot sırt çantası"
 #: data/json/items/armor/storage.data.lua
 msgid "A denim backpack.  Solid storage for few encumbrance.  The texture feels nice."
 msgstr "Bir kot sırt çantası.  Az yük için sağlam depolama.  Doku hoş hissettiriyor."
+
+#: data/json/items/armor/storage.data.lua
+msgid "large tactical backpack"
+msgid_plural "large tactical backpacks"
+msgstr[0] "büyük taktik sırt çantası"
+msgstr[1] "büyük taktik sırt çantaları"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large tactical multi-compartment backpack that has great lower back support."
+msgstr "Büyük alt sırt desteği olan çok bölmeli büyük bir taktik sırt çantası."
 
 #: data/json/items/armor/storage.data.lua
 msgid "high-volume rucksack"
@@ -22387,6 +23114,16 @@ msgstr "bağlama"
 #: data/json/items/armor/storage.data.lua
 msgid "You're ready for a trip down some train tracks.  Also known as a hobo stick."
 msgstr "Bir tren raylarının üzerinden geçmek için hazırsınız.  Ayrıca bir hobo çubuğu olarak da bilinir."
+
+#: data/json/items/armor/storage.data.lua
+msgid "box backpack"
+msgid_plural "box backpacks"
+msgstr[0] "kutulu sırt çantası"
+msgstr[1] "kutulu sırt çantaları"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A makeshift backpack comprised of a wooden box and a pair of ropes."
+msgstr "Bir tahta kutu ve bir çift ipten oluşan geçici bir sırt çantası."
 
 #: data/json/items/armor/storage.data.lua
 msgid "briefcase"
@@ -22445,6 +23182,16 @@ msgstr "keman çantası"
 #: data/json/items/armor/storage.data.lua
 msgid "Useful to carry your precious musical instrument around protected from any harm."
 msgstr "Değerli müzik aletinizi herhangi bir zarardan koruyarak taşımak için kullanışlı."
+
+#: data/json/items/armor/storage.data.lua
+msgid "daypack"
+msgid_plural "daypacks"
+msgstr[0] "sırt çantası"
+msgstr[1] "sırt çantaları"
+
+#: data/json/items/armor/storage.data.lua
+msgid "An ultralight nylon backpack intended for one-day hiking trips.  Waterproof, slim, and spacious."
+msgstr "Bir günlük yürüyüş gezileri için tasarlanmış ultrahafif naylon sırt çantası. Su geçirmez, ince ve geniş."
 
 #: data/json/items/armor/storage.data.lua
 msgid "deployment bag"
@@ -22628,6 +23375,26 @@ msgid "A garishly colored red, white, and blue bag that can be worn on the thigh
 msgstr "Üzerinde George Washington'un yüzünün stilize edilmiş tasvirinin sert bir şekilde yan taraftan baktığı, düzenlenebilir tokalı kayışlar kullanılarak uyluklarda ve kalçalarda giyilebilen, göz alıcı renklerde kırmızı, beyaz ve mavi bir çanta. Kurucu babaların hayallerini gittiğiniz her yere taşımak için mükemmel."
 
 #: data/json/items/armor/storage.data.lua
+msgid "hide bag"
+msgid_plural "hide bags"
+msgstr[0] "çanta sakla"
+msgstr[1] "çantaları sakla"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The raw skin of an animal, quickly turned into a makeshift bag for storage.  It will still rot, and needs to be cured and tanned."
+msgstr "Bir hayvanın ham derisi, depolama için hızlıca geçici bir çantaya dönüştürülmüştür. Hala çürüyebilir ve kurutulup tabaklanması gerekir."
+
+#: data/json/items/armor/storage.data.lua
+msgid "tainted hide bag"
+msgid_plural "tainted hide bags"
+msgstr[0] "kirli deri çantası"
+msgstr[1] "kirli deri çantaları"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The raw skin of a monster, quickly turned into a makeshift bag for storage.  It will still rot, and needs to be cured and tanned."
+msgstr "Bir canavarın ham derisi, depolama için hızlıca geçici bir çantaya dönüştürülmüştür. Hala çürüyebilir ve kurutulup tabaklanması gerekir."
+
+#: data/json/items/armor/storage.data.lua
 msgid "Adjust on the arm"
 msgstr "Kolda ayarlayın"
 
@@ -22688,6 +23455,51 @@ msgid "A bag woven together from strings, with straps to wear it on back.  Light
 msgstr "İplerden dokunmuş bir çanta, sırtında taşımak için kayışları var. Standart bir sırt çantasından daha hafif, ancak yüklü olduğunda taşınması daha zor ve küçük veya ağır eşyaları tutamaz."
 
 #: data/json/items/armor/storage.data.lua
+msgid "MOLLE assault pack"
+msgid_plural "MOLLE assault packs"
+msgstr[0] "MOLLE saldırı çantası"
+msgstr[1] "MOLLE saldırı çantaları"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military backpack.  Covered with pockets and straps, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "Modüler Hafif Yük Taşıma Ekipmanı, gelişmiş bir askeri sırt çantasıdır. Cepler ve kayışlarla kaplıdır, depolama alanı ile yük arasında iyi bir denge sağlar. Dış rigging'e aksesuar cepleri eklenebilir."
+
+#: data/json/items/armor/storage.data.lua
+#: data/mods/Xedra_Evolved/items/inventor/armor.data.lua
+msgid "Pouch sized for a hydration pack."
+msgstr "Hidratasyon paketi için boyutlandırılmış cepli."
+
+#: data/json/items/armor/storage.data.lua
+msgid "MOLLE medium rucksack"
+msgid_plural "MOLLE medium rucksacks"
+msgstr[0] "MOLLE orta sırt çantası"
+msgstr[1] "MOLLE orta sırt çantaları"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military medium rucksack.  Covered with straps for modularity, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "Modüler Hafif Yük Taşıma Ekipmanı, gelişmiş bir askeri orta sırt çantasıdır. Modülerlik için kayışlarla kaplıdır, depolama alanı ile yük arasında iyi bir denge sağlar. Dış rigging'e aksesuar cepleri eklenebilir."
+
+#: data/json/items/armor/storage.data.lua
+msgid "MOLLE large rucksack"
+msgid_plural "MOLLE large rucksacks"
+msgstr[0] "MOLLE büyük sırt çantası"
+msgstr[1] "MOLLE büyük sırt çantaları"
+
+#: data/json/items/armor/storage.data.lua
+msgid "The Modular Lightweight Load-carrying Equipment is an advanced military large rucksack.  Covered with straps for modularity, it strikes a fine balance between storage space and encumbrance.  Can attach accessory pockets to the outside rigging."
+msgstr "Modüler Hafif Yük Taşıma Ekipmanı, gelişmiş bir askeri büyük sırt çantasıdır. Modülerlik için kayışlarla kaplıdır, depolama alanı ile yük arasında iyi bir denge sağlar. Dış rigging'e aksesuar cepleri eklenebilir."
+
+#: data/json/items/armor/storage.data.lua
+msgid "petpack"
+msgid_plural "petpacks"
+msgstr[0] "evcil hayvan çantası"
+msgstr[1] "evcil hayvan çantaları"
+
+#: data/json/items/armor/storage.data.lua
+msgid "Before the Cataclysm this would allow your four-legged friend to see the world, now it's used to shield them from the world."
+msgstr "Kıyametten önce bu, dört ayaklı arkadaşınızın dünyayı görmesini sağlardı, şimdi onları dünyadan korumak için kullanılıyor."
+
+#: data/json/items/armor/storage.data.lua
 msgid "plastic shopping bag"
 msgstr "plastik alışveriş torbası"
 
@@ -22712,6 +23524,16 @@ msgstr[1] "torbalar"
 #: data/json/items/armor/storage.data.lua
 msgid "A makeshift bag, cobbled together from rags.  Really gets in the way, but provides a decent amount of storage."
 msgstr "Yırtık kumaşlardan bir araya getirilmiş geçici bir çanta. Gerçekten engel oluyor, ancak makul bir depolama alanı sağlıyor."
+
+#: data/json/items/armor/storage.data.lua
+msgid "military rucksack"
+msgid_plural "military rucksacks"
+msgstr[0] "askeri sırt çantası"
+msgstr[1] "askeri sırt çantaları"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A huge military rucksack, provides a lot of storage."
+msgstr "Büyük bir askeri sırt çantası, çok fazla depolama alanı sağlıyor."
 
 #: data/json/items/armor/storage.data.lua
 msgid "runner pack"
@@ -22852,6 +23674,10 @@ msgstr[0] "ip döngüsü"
 msgstr[1] "ip döngüleri"
 
 #: data/json/items/armor/storage.data.lua
+msgid "A length of rope tied with a sliding knot into a loop.  You can slip all sorts of large objects in and carry them as a bundle; if you want to tie a single item more securely you'd have to disassemble this loop.  It takes a while to untie it and get things out, and attackers might pull the whole thing undone if you're not careful."
+msgstr "Kayarak açılan bir düğüm ile bir halka haline getirilmiş bir ip uzunluğu.  Her türlü büyük nesneyi içine sokup bir paket olarak taşıyabilirsiniz; eğer tek bir nesneyi daha güvenli bir şekilde bağlamak isterseniz bu halkayı sökmeniz gerekir.  Onu çözmek ve eşyaları çıkarmak biraz zaman alır ve dikkat etmezseniz saldırganlar tüm halkayı açabilir."
+
+#: data/json/items/armor/storage.data.lua
 msgid "big trapper pack"
 msgstr "büyük tuzakçı paketi"
 
@@ -22894,6 +23720,40 @@ msgstr "Yeniden konuşlandırıldığında üniformalar gibi yumuşak eşyaları
 #: data/json/items/armor/storage.data.lua
 msgid "Tucked between your back and the seabag."
 msgstr "Sırtınız ile seabag arasında sıkışmış."
+
+#: data/json/items/armor/storage.data.lua
+msgid "backpack"
+msgid_plural "backpacks"
+msgstr[0] "sırt çantası"
+msgstr[1] "sırt çantaları"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A small backpack.  Good storage for a little encumbrance."
+msgstr "Küçük bir sırt çantası. Az bir yükle iyi depolama."
+
+#: data/json/items/armor/storage.data.lua
+msgid "hiking backpack"
+msgid_plural "hiking backpacks"
+msgstr[0] "dağ yürüyüşü sırt çantası"
+msgstr[1] "dağ yürüyüşü sırt çantaları"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large hiking backpack with plenty of storage space."
+msgstr "Bol depolama alanına sahip büyük bir dağ yürüyüşü çantası."
+
+#: data/json/items/armor/storage.data.lua
+msgid "hunting backpack"
+msgid_plural "hunting backpacks"
+msgstr[0] "av sırt çantası"
+msgstr[1] "av sırt çantaları"
+
+#: data/json/items/armor/storage.data.lua
+msgid "A large hunting backpack with plenty of storage space and additional external space possible for large camping items or game bags."
+msgstr "Bol depolama alanına sahip büyük bir av çantası ve büyük kamp eşyaları veya av çantaları için ek dış alan mümkün."
+
+#: data/json/items/armor/storage.data.lua
+msgid "The pack has been slid away from the frame leaving room to store large items."
+msgstr "Çanta, büyük eşyaları depolamak için yer bırakacak şekilde çerçeveden kaydırılmış."
 
 #: data/json/items/armor/storage_duffel.data.lua
 msgid "small gym bag"
@@ -23442,10 +24302,26 @@ msgstr[0] "kayak tulumu"
 msgstr[1] "kayak tulumları"
 
 #: data/json/items/armor/suits_clothes.data.lua
+msgid "A heavy, waterproof ski bib that covers the legs and torso.  It is made of a thick, durable material and is designed to keep the wearer warm in cold conditions, and includes a boot clip to keep snow out of your feet.  Activate them to unzip the front legs for ventilation and pull up the gaiters."
+msgstr "Bacakları ve gövdeyi kaplayan ağır, su geçirmez bir kayak tulumu. Kalın, dayanıklı bir malzemeden yapılmıştır ve soğuk koşullarda giyeni sıcak tutmak için tasarlanmıştır, ayrıca ayaklarınıza kar girmemesi için bir bot klipsi içerir. Havalandırma için ön bacakları açmak ve bacaklıkları yukarı çekmek için etkinleştirin."
+
+#: data/json/items/armor/suits_clothes.data.lua
+msgid "You open vents in the legs of the snow bib."
+msgstr "Kar tulumunun bacaklarındaki havalandırma deliklerini açıyorsunuz."
+
+#: data/json/items/armor/suits_clothes.data.lua
+msgid "Open vents"
+msgstr "Havalandırma deliklerini aç"
+
+#: data/json/items/armor/suits_clothes.data.lua
 msgid "denim overalls"
 msgid_plural "denim overalls"
 msgstr[0] "kot tulum"
 msgstr[1] "kot tulumlar"
+
+#: data/json/items/armor/suits_clothes.data.lua
+msgid "The basic denim overalls that is the symbol of the Proletariat (and some hipsters).  It covers the legs and a large portion of the torso, secured around the shoulders with straps.  It has many pockets and is relatively protective."
+msgstr "Proletaryanın (ve bazı hipsterların) sembolü olan temel kot tulum. Bacakları ve gövdenin büyük bir kısmını kaplar, omuzlarda kayışlarla sabitlenir. Birçok cebi vardır ve nispeten koruyucudur."
 
 #: data/json/items/armor/suits_protection.data.lua
 msgid "boiled leather armor"
@@ -26325,6 +27201,24 @@ msgid "A thick cotton shirt."
 msgstr "Kalın bir pamuk gömlek."
 
 #: data/json/items/armor/torso_clothes.data.lua
+msgid "work t-shirt"
+msgid_plural "work t-shirts"
+msgstr[0] "iş tişörtü"
+msgstr[1] "iş tişörtleri"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A gray work t-shirt with a small front pocket."
+msgstr "Küçük bir ön cebi olan gri iş tişörtü."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A blue work t-shirt with a small front pocket."
+msgstr "Küçük bir ön cebi olan mavi iş tişörtü."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A light-blue work t-shirt with a small front pocket."
+msgstr "Küçük bir ön cebi olan açık mavi iş tişörtü."
+
+#: data/json/items/armor/torso_clothes.data.lua
 #: data/mods/hunvre/json/items/clothing/shirts.data.lua
 msgid "t-shirt"
 msgstr "tişört"
@@ -26552,6 +27446,28 @@ msgstr "çin elbisesi"
 #: data/json/items/armor/torso_clothes.data.lua
 msgid "Also called qipao, it's a long, figure-fitting traditional chinese dress that covers the shoulders and features a standing collar, an asymmetric, left-over-right opening and two side slits."
 msgstr "Aynı zamanda qipao olarak da adlandırılan, omuzları kaplayan ve dik bir yaka, asimetrik, soldan sağa açılan bir yırtmaç ve iki yan yırtmaç içeren uzun, vücut hatlarını saran geleneksel bir Çin elbisesidir."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "denim shirt"
+msgid_plural "denim shirts"
+msgstr[0] "kot gömlek"
+msgstr[1] "kot gömlekler"
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down shirt made from denim."
+msgstr "Kottan yapılmış uzun kollu düğmeli gömlek."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down blue shirt made from denim."
+msgstr "Kottan yapılmış uzun kollu mavi düğmeli gömlek."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down shirt made from denim, dyed black."
+msgstr "Kottan yapılmış, siyaha boyanmış uzun kollu düğmeli gömlek."
+
+#: data/json/items/armor/torso_clothes.data.lua
+msgid "A long sleeved button-down cowboy wash shirt made from denim."
+msgstr "Kottan yapılmış, cowboy yıkama tarzında uzun kollu düğmeli gömlek."
 
 #: data/json/items/armor/undergarment.data.lua
 msgid "arm warmers (pair)"
@@ -27217,7 +28133,8 @@ msgstr "tulum"
 msgid "A skin-tight spandex garment resembling a crew-necked leotard combined with leggings.  Commonly used by gymnasts, dancers and equestrian vaulters, the unitard provides overall coverage with great flexibility."
 msgstr "Kısa kollu bir leotard ile taytın birleşimini andıran, vücuda oturan spandeks giysi. Genellikle jimnastikçiler, dansçılar ve ata sporu yapanlar tarafından kullanılır, mayokini mükemmel esneklik ile genel örtünme sağlar."
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "ultra-light battery"
 msgid_plural "ultra-light batteries"
 msgstr[0] "ultra hafif pil"
@@ -27247,7 +28164,8 @@ msgstr[1] "tek kullanımlık ışık pilleri"
 msgid "A light battery cell, popular for any consumer-grade electronic: from remotes to mice, from clocks to thermometers.  This one can't be recharged."
 msgstr "Tüketici sınıfı elektronikler için popüler olan hafif bir pil hücresi: uzaktan kumandalardan farelere, saatlerden termometrelere kadar. Bu pil şarj edilemez."
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "light battery"
 msgid_plural "light batteries"
 msgstr[0] "hafif pil"
@@ -27257,7 +28175,8 @@ msgstr[1] "hafif piller"
 msgid "A light battery cell, popular for any consumer-grade electronic: from remotes to mice, from clocks to thermometers."
 msgstr "Tüketici sınıfı elektronikler için popüler olan hafif bir pil hücresi: uzaktan kumandalardan farelere, saatlerden termometrelere kadar."
 
-#: data/json/items/battery.data.lua data/mods/dda/flags/world_and_ui.lua
+#: data/json/items/battery.data.lua data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
 msgid "medium battery"
 msgid_plural "medium batteries"
 msgstr[0] "orta pil"
@@ -28524,6 +29443,16 @@ msgid "Large black pellets of rotting material."
 msgstr "Çürüyen maddelerin büyük siyah pelletleri."
 
 #: data/json/items/biosignatures.data.lua
+msgid "fetid goop"
+msgid_plural "fetid goops"
+msgstr[0] "kötü kokulu sıvı"
+msgstr[1] "kötü kokulu sıvılar"
+
+#: data/json/items/biosignatures.data.lua
+msgid "A foul-smelling goop.  It has a disgusting texture and a powerful smell that overwhelms every other smell around it."
+msgstr "Kötü bir kokuya sahip bir sıvı. Çirkin bir dokuya ve etrafındaki diğer tüm kokuları bastıran güçlü bir kokuya sahiptir."
+
+#: data/json/items/biosignatures.data.lua
 msgid "chitin dust"
 msgid_plural "chitin dust"
 msgstr[0] "chitin tozu"
@@ -28576,6 +29505,10 @@ msgid "bird litter"
 msgid_plural "bird litter"
 msgstr[0] "kuş dışkısı"
 msgstr[1] "kuş dışkıları"
+
+#: data/json/items/biosignatures.data.lua
+msgid "Bird droppings, feathers, and soiled bits of rubbish."
+msgstr "Kuş dışkıları, tüyler ve kirli çöp parçaları."
 
 #: data/json/items/chemicals_and_resources.data.lua
 #: data/mods/dda/ammunition_types.lua
@@ -28874,6 +29807,16 @@ msgid "Also called glycerin, this clear, odorless liquid is both a handy skin mo
 msgstr "Ayrıca gliserin olarak da bilinen bu berrak, kokusuz sıvı hem pratik bir cilt nemlendiricisi hem de dinamit yapmak için gerekli bir bileşendir."
 
 #: data/json/items/chemicals_and_resources.data.lua
+msgid "water purification tablet"
+msgid_plural "water purification tablets"
+msgstr[0] "su arıtma tableti"
+msgstr[1] "su arıtma tabletleri"
+
+#: data/json/items/chemicals_and_resources.data.lua
+msgid "Intended for the clarification and disinfection of unsafe drinking water while camping or traveling, this sodium dichloroisocyanurate-based purification tablet removes dangerous contaminants using powerful chemicals.  The label says to use one tablet per liter (4 units of water)."
+msgstr "Kamp yaparken veya seyahat ederken güvenli olmayan içme suyunun arıtılması ve dezenfekte edilmesi için tasarlanmış bu sodyum dikloroisosiyanürat bazlı arıtma tableti, güçlü kimyasallar kullanarak tehlikeli kirleticileri ortadan kaldırır. Etiket, litre başına bir tablet (4 birim su) kullanılması gerektiğini söylüyor."
+
+#: data/json/items/chemicals_and_resources.data.lua
 msgid "latex"
 msgid_plural "latex"
 msgstr[0] "kullanımlık lateks"
@@ -28890,10 +29833,18 @@ msgstr[0] "asetilen"
 msgstr[1] "asetilenler"
 
 #: data/json/items/chemicals_and_resources.data.lua
+msgid "A flammable gas that explodes under pressure.  Combined with oxygen, acetylene makes a great welding gas."
+msgstr "Baskı altında patlayan yanıcı bir gaz. Oksijenle birleştiğinde, asetilen harika bir kaynak gazı oluşturur."
+
+#: data/json/items/chemicals_and_resources.data.lua
 msgid "formic acid"
 msgid_plural "formic acid"
 msgstr[0] "formik asit"
 msgstr[1] "formik asitler"
+
+#: data/json/items/chemicals_and_resources.data.lua
+msgid "Common in nature as an insect venom, this substance has a number of industrial uses such as preservation and manufacturing."
+msgstr "Doğada yaygın olarak bir böcek zehiri olarak bulunan bu madde, koruma ve üretim gibi birçok endüstriyel kullanım alanına sahiptir."
 
 #: data/json/items/chemicals_and_resources.data.lua
 msgid "wasp venom gland"
@@ -29069,6 +30020,10 @@ msgstr "Yapısal onarımlar veya diğer yüksek stres uygulamaları için kullan
 #: data/mods/aftershock_exoplanet/items/gun/shot.data.lua
 msgid "single"
 msgstr "tek"
+
+#: data/json/items/classes/magazine.data.lua
+msgid "An ammo belt consisting of metal linkages which disintegrate upon firing."
+msgstr "Ateş edildiğinde parçalanan metal bağlantılardan oluşan bir mermi kemeri."
 
 #: data/json/items/comestibles/alcohol.data.lua
 msgid "Mycus wine"
@@ -29264,6 +30219,14 @@ msgid "Irish coffee"
 msgid_plural "Irish coffee"
 msgstr[0] "İrlanda kahvesi"
 msgstr[1] "İrlanda kahveleri"
+
+#: data/json/items/comestibles/alcohol.data.lua
+msgid "Sweetened coffee and whiskey topped with milk.  Start your day the closeted alcoholic way!"
+msgstr "Sütle süslenmiş tatlandırılmış kahve ve viski.  Güne kapalı alkolik tarzında başlayın!"
+
+#: data/json/items/comestibles/alcohol.data.lua
+msgid "A cocktail made by mixing coffee and pure alcohol, typically moonshine, originating from Scandinavia.  Sometimes sugar is also added."
+msgstr "Kahve ve saf alkol, genellikle kaçak içki, karıştırılarak yapılan bir kokteyl, kökeni İskandinavya'ya dayanır. Bazen şeker de eklenir."
 
 #: data/json/items/comestibles/alcohol.data.lua
 msgid "gunfire cocktail"
@@ -30643,6 +31606,10 @@ msgstr[0] "kasaplık atık"
 msgstr[1] "kasaplık atıkları"
 
 #: data/json/items/comestibles/carnivore.data.lua
+msgid "Eugh.  This is a mess of dirt, excreta, connective tissue, and bits of matter like hair and claws, leftover from the butchering process.  Eating it isn't even worth thinking about."
+msgstr "Eugh. Bu, kasaplık işlemi sonrası kalan kir, dışkı, bağ dokusu ve saç ile pençe gibi maddelerin karışımı. Bunu yemek düşünmeye bile değmez."
+
+#: data/json/items/comestibles/carnivore.data.lua
 msgid "cooked meat"
 msgid_plural "cooked meat"
 msgstr[0] "pişirilmiş et"
@@ -31888,6 +32855,10 @@ msgid_plural "raw milk"
 msgstr[0] "ham süt"
 msgstr[1] "ham sütler"
 
+#: data/json/items/comestibles/dairy.data.lua
+msgid "This is raw, unhomogenized and unpasteurized milk from a cow.  It couldn't be any fresher unless you drank it straight from the cow, which might upset it.  Depending on your dietary sensibilities, you might want to pasteurize or even boil this before drinking."
+msgstr "Bu, bir inekten alınmış çiğ, homojenize edilmemiş ve pastörize edilmemiş süttür. Eğer doğrudan inekten içmezseniz daha taze olamazdı, bu da onu rahatsız edebilir. Diyet hassasiyetlerinize bağlı olarak, bunu içmeden önce pastörize etmeyi veya hatta kaynatmayı düşünebilirsiniz."
+
 #: data/json/items/comestibles/drink.data.lua
 msgid "apple cider"
 msgid_plural "apple cider"
@@ -32950,11 +33921,16 @@ msgstr "Sekiz sebze içerir! Besleyici ve lezzetli."
 
 #: data/json/items/comestibles/drink.data.lua
 #: data/mods/Xedra_Evolved/items/resources.data.lua
-#: data/mods/dda/ammunition_types.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/ammunition_types.lua
+#: data/mods/dda/overmap_visions.lua
 msgid "water"
 msgid_plural "water"
 msgstr[0] "su"
 msgstr[1] "sular"
+
+#: data/json/items/comestibles/drink.data.lua
+msgid "Water, the stuff of life, necessary for all kinds of crafting, cleaning, and avoiding an agonizing death by dehydration.  You should boil or purify it before using it as drinking water."
+msgstr "Su, yaşamın maddesi, her türlü zanaat, temizlik ve dehidrasyon nedeniyle acı bir ölümden kaçınmak için gereklidir. Kullanım öncesinde kaynatmalı veya arıtmalısınız."
 
 #: data/json/items/comestibles/drink.data.lua
 #: data/mods/Xedra_Evolved/items/resources.data.lua
@@ -32964,10 +33940,18 @@ msgstr[0] "bulanık su"
 msgstr[1] "bulanık sular"
 
 #: data/json/items/comestibles/drink.data.lua
+msgid "Water, the stuff of life.  This water looks like it has quite a bit of life in it in fact, and not the good kind.  You should filter and sterilize it if you want to drink it."
+msgstr "Su, yaşamın kaynağı. Bu su aslında içinde oldukça fazla yaşam barındırıyor gibi görünüyor, ama iyi türden değil. İçmek istiyorsanız filtreleyip sterilize etmelisiniz."
+
+#: data/json/items/comestibles/drink.data.lua
 msgid "clean water"
 msgid_plural "clean water"
 msgstr[0] "temiz su"
 msgstr[1] "temiz sular"
+
+#: data/json/items/comestibles/drink.data.lua
+msgid "Fresh, clean water.  Truly the best thing to quench your thirst."
+msgstr "Taze, temiz su. Gerçekten susuzluğunuzu gidermek için en iyi şey."
 
 #: data/json/items/comestibles/drink.data.lua
 msgid "spring water"
@@ -37634,12 +38618,6 @@ msgid "A mild opiate used in the suppression of pain, cough, and other ailments.
 msgstr "Ağrı, öksürük ve diğer rahatsızlıkların bastırılmasında kullanılan hafif bir opioid.  Bir narkotik için nispeten zayıf olmasına rağmen, yine de bağımlılık yapıcıdır ve aşırı doz riski taşır."
 
 #: data/json/items/comestibles/med.data.lua
-msgid "cocaine"
-msgid_plural "cocaine"
-msgstr[0] "kokain"
-msgstr[1] "kokainler"
-
-#: data/json/items/comestibles/med.data.lua
 msgid "Crystalline extract of the coca leaf, or at least, a white powder with some of that in it.  A topical analgesic, it is more commonly used for its stimulatory properties.  Highly addictive."
 msgstr "Koka yaprağının kristalize ekstraktı veya en azından içinde biraz olan beyaz bir toz.  Topikal analjezik olarak, daha çok uyarıcı özellikleri için kullanılır.  Son derece bağımlılık yapıcıdır."
 
@@ -37991,10 +38969,18 @@ msgstr[0] "gelin uykusu"
 msgstr[1] "gelin uykuları"
 
 #: data/json/items/comestibles/med.data.lua
+msgid "A potent sleep aid extracted from mutated poppy seeds.  Effective, but as an opiate it can be addictive."
+msgstr "Değişime uğramış haşhaş tohumlarından elde edilen güçlü bir uyku yardımı. Etkili, ancak bir opiat olarak bağımlılık yapabilir."
+
+#: data/json/items/comestibles/med.data.lua
 msgid "poppy cough syrup"
 msgid_plural "poppy cough syrup"
 msgstr[0] "haşhaş öksürük şurubu"
 msgstr[1] "haşhaş öksürük şurupları"
+
+#: data/json/items/comestibles/med.data.lua
+msgid "Cough syrup made from mutated poppy.  Will make you sleepy."
+msgstr "Mutasyona uğramış papatyadan yapılan öksürük şurubu.  Seni uykulu yapacak."
 
 #: data/json/items/comestibles/med.data.lua
 msgid "hemostatic powder"
@@ -38276,6 +39262,10 @@ msgid "broad-spectrum antibiotics"
 msgid_plural "broad-spectrum antibiotics"
 msgstr[0] "geniş spektrumlu antibiyotik"
 msgstr[1] "geniş spektrumlu antibiyotikler"
+
+#: data/json/items/comestibles/med.data.lua
+msgid "A broad-spectrum antibacterial medication designed to prevent or stop the spread of infection.  It contains nearly toxic levels of antibiotics, but can treat any bacterial infections you may encounter.  One dose lasts twelve hours."
+msgstr "Enfeksiyonun yayılmasını önlemek veya durdurmak için tasarlanmış geniş spektrumlu bir antibakteriyel ilaçtır. İçinde neredeyse toksik seviyelerde antibiyotik bulunur, ancak karşılaşabileceğiniz herhangi bir bakteriyel enfeksiyonu tedavi edebilir. Bir doz on iki saat sürer."
 
 #: data/json/items/comestibles/med.data.lua
 msgid "nicotine pouch"
@@ -42862,10 +43852,6 @@ msgid "Seeds of the cannabis plant.  Filled with vitamins, they can be roasted o
 msgstr "Kenevir bitkisinin tohumları. Vitaminler ile dolu, pişirilebilir veya çiğ yenilebilir"
 
 #: data/json/items/comestibles/seed.data.lua
-msgid "cannabis"
-msgstr "kenevir"
-
-#: data/json/items/comestibles/seed.data.lua
 msgid "fungal seeds"
 msgid_plural "fungal seeds"
 msgstr[0] "fungal tohum"
@@ -43369,10 +44355,6 @@ msgstr[1] "şişe kabak tohumları"
 #: data/json/items/comestibles/seed.data.lua
 msgid "Some bottle gourd seeds."
 msgstr "Biraz şişe kabağı tohumları."
-
-#: data/json/items/comestibles/seed.data.lua
-msgid "bottle gourd"
-msgstr "şişe kabağı"
 
 #: data/json/items/comestibles/seed.data.lua
 msgid "eggplant seeds"
@@ -45216,6 +46198,136 @@ msgstr "büyük su tulumu"
 msgid "A large watertight leather bag with a carrying strap, can hold 5 liters of water."
 msgstr "Taşıma kayışı olan büyük su geçirmez deri çanta, 5 litre su tutabilir."
 
+#: data/json/items/containers/containers.data.lua
+msgid "condom"
+msgid_plural "condoms"
+msgstr[0] "kondom"
+msgstr[1] "kondomlar"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A gentleman's balloon.  A single-use life preventer.  A thumbless latex mitten.  This could be used as a makeshift water container, but otherwise it's anyone's guess what it's for."
+msgstr "Bir beyefendinin balonu. Tek kullanımlık bir yaşam önleyici. Parmaksız bir lateks eldiven. Bu, geçici bir su kabı olarak kullanılabilir, ama başka ne için olduğu tamamen tahmin."
+
+#: data/json/items/containers/containers.data.lua
+msgid "This one is plain, no coloring or flavoring."
+msgstr "Bu sade, renksiz veya aromalı değil."
+
+#: data/json/items/containers/containers.data.lua
+msgid "blue condom"
+msgid_plural "blue condoms"
+msgstr[0] "mavi kondom"
+msgstr[1] "mavi kondomlar"
+
+#: data/json/items/containers/containers.data.lua
+msgid "red condom"
+msgid_plural "red condoms"
+msgstr[0] "kırmızı kondom"
+msgstr[1] "kırmızı kondomlar"
+
+#: data/json/items/containers/containers.data.lua
+msgid "green condom"
+msgid_plural "green condoms"
+msgstr[0] "yeşil kondom"
+msgstr[1] "yeşil kondomlar"
+
+#: data/json/items/containers/containers.data.lua
+msgid "yellow condom"
+msgid_plural "yellow condoms"
+msgstr[0] "sarı kondom"
+msgstr[1] "sarı kondomlar"
+
+#: data/json/items/containers/containers.data.lua
+msgid "pink condom"
+msgid_plural "pink condoms"
+msgstr[0] "pembe prezervatif"
+msgstr[1] "pembe prezervatifler"
+
+#: data/json/items/containers/containers.data.lua
+msgid "ribbed condom"
+msgid_plural "ribbed condoms"
+msgstr[0] "dalgalı prezervatif"
+msgstr[1] "dalgalı prezervatifler"
+
+#: data/json/items/containers/containers.data.lua
+msgid "This one is ribbed for pleasure!"
+msgstr "Bu, zevk için kabartmalı!"
+
+#: data/json/items/containers/containers.data.lua
+msgid "cherry flavored condom"
+msgid_plural "cherry flavored condoms"
+msgstr[0] "vişne aromalı prezervatif"
+msgstr[1] "vişne aromalı prezervatifler"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with cherry flavored lube, in red packaging to match."
+msgstr "Kiraz aromalı kayganlaştırıcı ile bir prezervatif, uyumlu kırmızı ambalajda."
+
+#: data/json/items/containers/containers.data.lua
+msgid "banana flavored condom"
+msgid_plural "banana flavored condoms"
+msgstr[0] "muz aromalı prezervatif"
+msgstr[1] "muz aromalı prezervatifler"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with banana flavored lube, in yellow packaging to match."
+msgstr "Muz aromalı kayganlaştırıcı ile bir prezervatif, uyumlu sarı ambalajda."
+
+#: data/json/items/containers/containers.data.lua
+msgid "strawberry flavored condom"
+msgid_plural "strawberry flavored condoms"
+msgstr[0] "çilek aromalı prezervatif"
+msgstr[1] "çilek aromalı prezervatifler"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with strawberry flavored lube, in red packaging to match."
+msgstr "Çilek aromalı kayganlaştırıcı ile bir prezervatif, uyumlu kırmızı ambalajda."
+
+#: data/json/items/containers/containers.data.lua
+msgid "orange flavored condom"
+msgid_plural "orange flavored condoms"
+msgstr[0] "portakal aromalı prezervatif"
+msgstr[1] "portakal aromalı prezervatifler"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A condom with orange flavored lube, in orange packaging to match."
+msgstr "Portakal aromalı kayganlaştırıcı ile bir prezervatif, uyumlu turuncu ambalajda."
+
+#: data/json/items/containers/containers.data.lua
+msgid "A hard, watertight container made from a dried bottle gourd.  Can be used similar to a canteen or just for storing liquids."
+msgstr "Kurumuş bir şişe kabakından yapılmış sert, su geçirmez bir kap.  Su matarası gibi kullanılabilir veya sadece sıvı depolamak için kullanılabilir."
+
+#: data/json/items/containers/containers.data.lua
+msgid "small tin can"
+msgid_plural "small tin cans"
+msgstr[0] "küçük teneke kutu"
+msgstr[1] "küçük teneke kutular"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A small tin can, like what tuna comes in."
+msgstr "Ton balığının geldiği gibi küçük bir teneke kutu."
+
+#: data/json/items/containers/containers.data.lua
+msgid "medium tin can"
+msgid_plural "medium tin cans"
+msgstr[0] "orta teneke kutu"
+msgstr[1] "orta teneke kutular"
+
+#: data/json/items/containers/containers.data.lua
+msgid "A medium tin can, like what soup comes in."
+msgstr "Çorbanın geldiği gibi orta boy bir teneke kutu."
+
+#: data/json/items/corpses/corpses.data.lua
+#: data/mods/dda/generic_items/items/corpses/corpses.lua
+#: data/mods/dda/inherited_items/items/corpses/corpses.lua
+msgid "corpse"
+msgid_plural "corpses"
+msgstr[0] "ceset"
+msgstr[1] "cesetler"
+
+#: data/json/items/corpses/corpses.data.lua
+msgid "A dead body."
+msgstr "Ölü bir beden."
+
 #: data/json/items/corpses/corpses.data.lua
 msgid "carcass"
 msgid_plural "carcasses"
@@ -45228,6 +46340,12 @@ msgid "skinned %s"
 msgid_plural "skinned %s"
 msgstr[0] "soyulmuş %s"
 msgstr[1] "soyulmuş %s"
+
+#: data/json/items/corpses/corpses.data.lua
+msgid "carcass quarter"
+msgid_plural "carcass quarters"
+msgstr[0] "ceset çeyreği"
+msgstr[1] "ceset çeyrekleri"
 
 #: data/json/items/corpses/dead_exodii.data.lua
 #: data/mods/Xedra_Evolved/mod_interactions/defense_mode/monster_corpses.data.lua
@@ -45322,6 +46440,16 @@ msgstr "dev etli boru"
 msgid "An oversized tube of faintly green raw flesh of nondescript origin.  It is vaguely shaped like a yugg."
 msgstr "Belirsiz bir kökenden gelen soluk yeşil çiğ etten yapılmış aşırı büyük bir tüp. Vaguely bir yugg şeklindedir."
 
+#: data/json/items/electronics.data.lua
+msgid "explosively pumped flux compression generator"
+msgid_plural "explosively pumped flux compression generators"
+msgstr[0] "patlayıcı şekilde pompalı akı sıkıştırma jeneratörü"
+msgstr[1] "patlayıcı şekilde pompalı akı sıkıştırma jeneratörleri"
+
+#: data/json/items/electronics.data.lua
+msgid "A large device consisting mainly of a tube of copper wire surrounding a large copper tube filled with high explosives.  When detonated properly, the explosives allow the device to produce large amounts of electrical energy in a very short time."
+msgstr "Büyük patlayıcılarla doldurulmuş büyük bir bakır tüpü çevreleyen bakır telden oluşan büyük bir cihaz. Doğru bir şekilde patlatıldığında, patlayıcılar cihazın çok kısa bir sürede büyük miktarda elektrik enerjisi üretmesini sağlar."
+
 #: data/json/items/fake.data.lua
 msgid "WearMan Music"
 msgid_plural "WearMan Musics"
@@ -45342,9 +46470,13 @@ msgstr[1] "WearMan Radyolar"
 msgid "A set of speakers implanted into your skull, that can receive local radiowaves and play downloaded music at a concert hall quality.  It is currently listening to the radio."
 msgstr "Kafatasınıza yerleştirilmiş bir hoparlör seti, yerel radyo dalgalarını alabilir ve indirilen müziği konser salonu kalitesinde çalabilir. Şu anda radyoyu dinliyor."
 
-#: data/json/items/fake.data.lua
+#: data/json/items/fake.data.lua data/json/items/tool/radio_tools.data.lua
 msgid "You switch off the transponder."
 msgstr "Transponderi kapatıyorsun."
+
+#: data/json/items/fake.data.lua data/json/items/tool/radio_tools.data.lua
+msgid "You switch on the transponder."
+msgstr "Transponderi açıyorsun."
 
 #: data/json/items/fluff.data.lua
 msgid "pom poms (pair)"
@@ -45619,6 +46751,30 @@ msgid "A pile of dry grass.  Can be used to craft a straw bed if there is nothin
 msgstr "Kuru ot yığını.  Üzerinde yatacak başka bir şey yoksa saman yatak yapmak için kullanılabilir."
 
 #: data/json/items/generic.data.lua
+msgid "nanofabricator template"
+msgid_plural "nanofabricator templates"
+msgstr[0] "nanofabrikator şablonu"
+msgstr[1] "nanofabrikator şablonları"
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system.  This small slate of transparent glass holds, inscribed as a miniature pattern, the instructions required to create an item through a nanofabricator."
+msgstr "Son teknoloji bir optik depolama sistemi.  Bu küçük şeffaf cam levha, bir nanofabrikator aracılığıyla bir nesne oluşturmak için gereken talimatları, minyatür bir desen olarak içerir."
+
+#: data/json/items/generic.data.lua
+msgid "nanofabricator exoskeleton template"
+msgid_plural "nanofabricator exoskeleton templates"
+msgstr[0] "nanofabrikator dış iskelet şablonu"
+msgstr[1] "nanofabrikator dış iskelet şablonları"
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system.  This small slate of transparent glass holds, inscribed as a miniature pattern, the instructions required to create an item through a nanofabricator.  A small text at the bottom indicates that this one is specifically used to create combat exoskeletons."
+msgstr "Son teknoloji bir optik depolama sistemi.  Bu küçük şeffaf cam levha, bir nanofabrikator aracılığıyla bir nesne oluşturmak için gereken talimatları, minyatür bir desen olarak içerir.  Alt kısımda yer alan küçük bir metin, bunun özellikle savaş dış iskeletleri oluşturmak için kullanıldığını belirtir."
+
+#: data/json/items/generic.data.lua
+msgid "A state-of-the-art optical storage system, containing the instruction set to replicate itself."
+msgstr "Kendini kopyalamak için talimat setini içeren son teknoloji bir optik depolama sistemi."
+
+#: data/json/items/generic.data.lua
 msgid "The smoke billowing from this cigar has a sweet, musty odor."
 msgstr "Bu purolardan çıkan duman tatlı, nemli bir kokuya sahip."
 
@@ -45659,6 +46815,10 @@ msgid "autoclave pouch"
 msgid_plural "autoclave pouches"
 msgstr[0] "otoklav poşeti"
 msgstr[1] "otoklav poşetleri"
+
+#: data/json/items/generic.data.lua
+msgid "A medical device that bears the approval of the FDA (Food and Drug Administration).  If used properly, this pouch can keep things sterile indefinitely."
+msgstr "FDA (Gıda ve İlaç İdaresi) onayını taşıyan bir tıbbi cihaz. Doğru kullanıldığında, bu torba eşyaları sonsuza kadar steril tutabilir."
 
 #: data/json/items/generic.data.lua
 #: data/mods/aftershock_exoplanet/items/currency.data.lua
@@ -45876,6 +47036,7 @@ msgid "A ceramic dinner plate, unremarkable in every way."
 msgstr "Her açıdan sıradan bir seramik yemek tabağı."
 
 #: data/json/items/generic/dining_kitchen.data.lua
+#: data/mods/MMA/bludgeons.data.lua
 msgid "ladle"
 msgid_plural "ladles"
 msgstr[0] "kepçe"
@@ -48505,6 +49666,22 @@ msgstr "9mm gizli taşınabilir tabanca."
 msgid "The SIG P365 is a modern compact 9mm pistol made by SIG.  Even though SIG promises to offer a lifetime warranty, you suspect that isn't true anymore."
 msgstr "SIG P365, SIG tarafından üretilen modern bir kompakt 9mm tabancadır. SIG'in ömür boyu garanti sunmayı vaat etmesine rağmen, bunun artık doğru olmadığını düşünüyorsunuz."
 
+#: data/json/items/gun/9mm.data.lua
+msgid "MP5 operational briefcase"
+msgid_plural "MP5 operational briefcases"
+msgstr[0] "MP5 operasyonel çantası"
+msgstr[1] "MP5 operasyonel çantaları"
+
+#: data/json/items/gun/9mm.data.lua
+msgid "A hard-sided briefcase with a trigger in the handle and a concealed hole in the side.  To fire the internally mounted MP5K-PDW, one braces the briefcase at the waist, ensures the hole is pointed at the enemy, and squeezes the trigger.  Precision and handling are severely hampered by the shape of the briefcase, but if you need to 'hand over the goods' or look low profile while bodyguarding, this is your gun.  When the briefcase is open, the MP5 may be reloaded or dismounted."
+msgstr "Sapında bir tetik ve yan tarafında gizli bir delik bulunan sert kenarlı bir evrak çantası. İçinde monte edilmiş MP5K-PDW'yi ateşlemek için, evrak çantasını belde destekler, deliğin düşmana dönük olduğundan emin olur ve tetiklen sıkar. Çantanın şekli nedeniyle hassasiyet ve kullanım ciddi şekilde kısıtlanır, ancak 'malları teslim etmeniz' veya koruma yaparken düşük profil görünmeniz gerekiyorsa, bu sizin silahınızdır. Evrak çantası açıldığında, MP5 yeniden doldurulabilir veya sökülebilir."
+
+#: data/json/items/gun/9mm.data.lua
+msgid "H&K operational briefcase"
+msgid_plural "H&K operational briefcases"
+msgstr[0] "H&K operasyonel çantası"
+msgstr[1] "H&K operasyonel çantaları"
+
 #: data/json/items/gun/9x18.data.lua
 msgid "Makarov pistol"
 msgstr "Makarov tabanca"
@@ -48725,10 +49902,26 @@ msgstr[0] "Caotel Sr2.2 (Projeksiyon)"
 msgstr[1] "Caotel Sr2.2 (Projeksiyonlar)"
 
 #: data/json/items/gun/exodii.data.lua
+msgid "Nothing but ruins and ash-choked skies remained in the world where this exotic weapon was manufactured, and the Exodii, ever pragmatic, choose not to explore beyond what was necessary to perform a second, emergency escape.  A single discharge from the Caotel easily melts through conventional armor and flash-incinerates anything behind it, but its state of disrepair limits the number of shots it can fire in quick succession."
+msgstr "Bu egzotik silahın üretildiği dünyada geriye sadece harabeler ve külle dolu gökyüzü kaldı ve Exodii, her zaman pragmatik bir şekilde, ikinci bir acil kaçış gerçekleştirmek için gerekli olandan daha fazlasını keşfetmeyi seçmedi. Caotel'den tek bir atış, konvansiyonel zırhı kolayca eritiyor ve arkasındaki her şeyi anında yakıyor, ancak bozulma durumu, hızlı bir şekilde ateşleyebileceği atış sayısını sınırlıyor."
+
+#: data/json/items/gun/exodii.data.lua
+msgid "A cacophony of symbols flash across the weapon's display, but it seems to stabilize nonetheless."
+msgstr "Silahın ekranında bir dizi sembol parlıyor, ancak yine de istikrara kavuşuyor gibi görünüyor."
+
+#: data/json/items/gun/exodii.data.lua
+msgid "Switch Firing Mode"
+msgstr "Ateş Modunu Değiştir"
+
+#: data/json/items/gun/exodii.data.lua
 msgid "Caotel Sr2.2 (FAN)"
 msgid_plural "Caotel Sr2.2 (FAN)"
 msgstr[0] "Caotel Sr2.2 (VANTİLATÖR)"
 msgstr[1] "Caotel Sr2.2 (VANTİLATÖRLER)"
+
+#: data/json/items/gun/exodii.data.lua
+msgid "Nothing but ruins and ash-choked skies remained in the world where this exotic weapon was manufactured, and the Exodii, ever pragmatic, choose not to explore beyond what was necessary to perform a second, emergency escape.  Even a second of exposure to the Caotel's plasma fan is enough to flash-incinerate anything, but its state of disrepair limits the amount of time its destructive power can be sustained."
+msgstr "Bu egzotik silahın üretildiği dünyada geriye sadece harabeler ve külle dolu gökyüzü kaldı ve Exodii, her zaman pragmatik olarak, ikinci bir acil kaçış gerçekleştirmek için gerekli olandan fazlasını keşfetmeyi seçmedi. Caotel'in plazma fanına maruz kalmak için bir saniye bile yeterli, ancak bozulma durumu, yıkıcı gücünün sürdürülebilir olduğu süreyi sınırlar."
 
 #: data/json/items/gun/exodii.data.lua
 msgid "exodii naval rifle"
@@ -48752,6 +49945,16 @@ msgstr "DARPA alev makinesi"
 #: data/json/items/gun/flammable.data.lua
 msgid "A modernized flamethrower, using alloy components and composite pressure tanks.  Despite having been replaced by the M202 FLASH, due to the questionable effectiveness of the flamethrower in modern combat, it appears that someone, somewhere, needed a flamethrower for the modern age, as the date code on many of the components is within the past five years.  While this resembles the Vietnam War era M9-7, the wand ignition system has been improved with a piezoelectric one, in addition to the material improvements of the system overall."
 msgstr "Alaşımlı bileşenler ve kompozit basınç tankları kullanan modernize edilmiş bir alev makinesi.  M202 FLASH ile değiştirilmiş olmasına rağmen, modern savaşta alev makinesinin sorgulanabilir etkinliği nedeniyle, görünüşe göre bir yerde, modern çağ için bir alev makinesine ihtiyaç duyan biri vardı, çünkü birçok bileşenin tarih kodu son beş yıl içinde.  Bu, Vietnam Savaşı dönemi M9-7'ye benzerken, çubuk ateşleme sistemi piezoelektrik bir sistemle geliştirilmiş, ayrıca sistemin genel malzeme iyileştirmeleri de yapılmıştır."
+
+#: data/json/items/gun/flammable.data.lua
+msgid "M9-7 flamethrower"
+msgid_plural "M9-7 flamethrowers"
+msgstr[0] "M9-7 alev makinesi"
+msgstr[1] "M9-7 alev makineleri"
+
+#: data/json/items/gun/flammable.data.lua
+msgid "A large flamethrower with substantial gas reserves.  The steel frame, with canvas accoutrements and aluminum cylinders, are all colored olive drab, like so many other pieces of equipment from the Vietnam War era."
+msgstr "Önemli gaz rezervlerine sahip büyük bir alev makineleri. Çerçeve, kanvas aksesuarlar ve alüminyum silindirlerle birlikte zeytin yeşili renkte boyanmış, Vietnam Savaşı döneminden birçok diğer ekipman gibi."
 
 #: data/json/items/gun/flintlock.data.lua
 msgid "flintlock carbine"
@@ -54006,6 +55209,7 @@ msgid "A small-sized, replaceable filter cartridge for an air filtration mask."
 msgstr "Hava filtreleme maskesi için küçük boyutlu, değiştirilebilir filtre kartuşu."
 
 #: data/json/items/magazine/filter.data.lua
+#: data/mods/Migrated_Core/core_json_flags.lua
 #: data/mods/dda/flags/world_and_ui.lua
 msgid "CBRN filter canister"
 msgstr "CBRN filtre tüpü"
@@ -54262,6 +55466,16 @@ msgstr "MKA 1919 20 mermilik şarjör"
 msgid "Despite being intended to use with the Akdal MKA 1919, this type of magazine was adopted by multiple Turkish firearm manufacturers, and can be used with almost any Turkish-manufactured mag-fed shotgun.  This one is a drum, and can hold 20 shots."
 msgstr "Akdal MKA 1919 ile kullanılması amaçlansa da, bu tür şarjör birden fazla Türk ateşli silah üreticisi tarafından benimsenmiş olup, neredeyse her Türk yapımı mermi beslemeli pompalı tüfekle kullanılabilir. Bu şarjör bir tamburdur ve 20 mermi tutabilir."
 
+#: data/json/items/magazine/shot.data.lua
+msgid "20-round shotshell belt"
+msgid_plural "20-round shotshell belts"
+msgstr[0] "20 mermili kartuş kemeri"
+msgstr[1] "20 mermili kartuş kemerleri"
+
+#: data/json/items/magazine/shot.data.lua
+msgid "A non-disintegrating cloth ammo belt which can hold up to 20 shotgun shells.  Notably less reliable than metal ammo belts."
+msgstr "20 pompalı tüfek kartuşu tutabilen, dağılmayan kumaş mermi kemeri.  Metal mermi kemerlerinden belirgin şekilde daha az güvenilir."
+
 #: data/json/items/magazine/weldgas.data.lua
 msgid "tiny welding tank"
 msgstr "küçük kaynak tankı"
@@ -54297,7 +55511,7 @@ msgstr[1] "ahşap sopalar"
 msgid "A plank of wood that's been snapped in half, with a crude handle whittled into one end.  It looks like a poorly-made cricket bat."
 msgstr "İkiye kırılmış bir ahşap parçası, bir ucunda kaba bir sap oyması var. Kötü yapılmış bir kriket sopasına benziyor."
 
-#: data/json/items/melee/bludgeons.data.lua
+#: data/json/items/melee/bludgeons.data.lua data/mods/MMA/bludgeons.data.lua
 #: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
 msgid "cudgel"
 msgid_plural "cudgels"
@@ -54511,6 +55725,15 @@ msgid "This versatile implement is a custom-forged version of a traditional weap
 msgstr "Bu çok yönlü alet, Nepal'de ortaya çıkan geleneksel bir silahın özel olarak dövülmüş versiyonudur. İçeriye doğru kavisli bir kenara sahip ağır bir bıçakla, bu versiyon orta çelikten yapılmıştır ve bir av dükkanında göreceğiniz türden bir şeydir."
 
 #: data/json/items/melee/swords_and_blades.data.lua
+msgid "This common gardening tool has been tempered to dramatically improve its performance as a weapon."
+msgstr "Bu yaygın bahçe aracı, silah olarak performansını dramatik şekilde artırmak için ısıl işlem görmüştür."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "This black tempered steel bushcraft machete has been designed for use in exotic environments.  \"HE Blade\" is engraved in the steel."
+msgstr "Bu siyah temperli çelik bushcraft machete, egzotik ortamlarda kullanılmak üzere tasarlanmıştır. Çelik üzerine \"HE Blade\" kazınmıştır."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+#: data/mods/MMA/exemplar_weapons.data.lua
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "shamshir"
 msgid_plural "shamshirs"
@@ -54554,6 +55777,23 @@ msgstr ""
 "Orta çelikten yapılmış ve çelik tel ile sarılmış deri bir tutma yeri ile bu silah elinizde rahattır, ancak dengesi mükemmel değildir ve keskinliği artırılabilir."
 
 #: data/json/items/melee/swords_and_blades.data.lua
+msgid "tempered steel shamshir"
+msgid_plural "tempered steel shamshirs"
+msgstr[0] "aşındırılmış çelik şamşir"
+msgstr[1] "aşındırılmış çelik şamşirler"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A curved sword associated with various Middle Eastern and Central Asian countries.  Designed for slashing, and quite deadly against unarmored targets.\n"
+"\n"
+"Made of tempered steel, this is a masterpiece.  The grip, the balance, the blade, all perfect.  This is the peak of the swordsmith's craft."
+msgstr ""
+"Çeşitli Orta Doğu ve Orta Asya ülkeleriyle ilişkilendirilen kavisli bir kılıç. Kesme için tasarlandı ve zırhsız hedeflere karşı oldukça ölümcül.\n"
+"\n"
+"Ateşlenmiş çelikten yapılmış, bu bir başyapıt. Tutma yeri, denge, bıçak, hepsi mükemmel. Bu, kılıç ustasının zanaatının zirvesidir."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+#: data/mods/MMA/swords_and_blades.data.lua
 #: data/mods/Magiclysm/inherited_items/items/melee.lua
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "longsword"
@@ -54564,6 +55804,22 @@ msgstr[1] "uzunkılıçlar"
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "A classic medieval sword, in between the lighter arming sword and later two-handed swords in size.  It's well-balanced and surprisingly easy to use due to its two-handed grip, but requires a larger baldric or scabbard compared to smaller swords."
 msgstr "Klasik bir ortaçağ kılıcı, daha hafif zırh kılıcı ile daha sonraki iki elli kılıçlar arasında boyut olarak yer alır. İyi dengelenmiştir ve iki elle tutuşu sayesinde şaşırtıcı derecede kullanımı kolaydır, ancak daha küçük kılıçlara kıyasla daha büyük bir baldric veya kını gerektirir."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid "hardened steel estoc"
+msgid_plural "hardened steel estocs"
+msgstr[0] "sertleştirilmiş çelik estok"
+msgstr[1] "sertleştirilmiş çelik estoklar"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A thin thrusting sword, a sort of predecessor to the rapier.  It requires a larger baldric or scabbard, compared to smaller swords.\n"
+"\n"
+"Made of hardened steel and with a molded grip that fits your hand perfectly, this weapon looks as good as any you might find in a museum.  The balance is perfect and the edge is as sharp as a razor."
+msgstr ""
+"İnce bir mızrak, rapierin bir tür öncüsü. Daha küçük kılıçlara kıyasla daha büyük bir baldric veya kını gerektirir.\n"
+"\n"
+"Sertleştirilmiş çelikten yapılmış ve elinize mükemmel bir şekilde oturan bir kalıplı tutamağa sahip olan bu silah, müzede bulabileceğiniz herhangi bir silah kadar iyi görünüyor. Denge mükemmel ve kenar, bir jilet kadar keskin."
 
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "medium steel longsword"
@@ -54594,6 +55850,16 @@ msgstr ""
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "A bronze sword of ancient Greek origin, wielded as a sidearm to the dory spear."
 msgstr "Antik Yunan kökenli bir bronz kılıç, dory mızrağına yan silah olarak kullanılır."
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A classic medieval sword, just the right size to use one-handed.\n"
+"\n"
+"Made of hardened steel and with a molded grip that fits your hand perfectly, this weapon looks as good as any you might find in a museum.  The balance is perfect and the edge is as sharp as a razor."
+msgstr ""
+"Klasik bir ortaçağ kılıcı, tek elle kullanmak için tam boyutta.\n"
+"\n"
+"Sertleştirilmiş çelikten yapılmış ve elinize mükemmel bir şekilde oturan bir kavrama sahip olan bu silah, müzelerde bulabileceğiniz herhangi bir silah kadar iyi görünüyor. Denge mükemmel ve kenarı bir jilet kadar keskin."
 
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "sword bayonet"
@@ -54658,6 +55924,22 @@ msgid "A cane designed to conceal a blade.  This was a popular fashion accessory
 msgstr "Bir bıçağı gizlemek için tasarlanmış bir baston. Bu, 18. ve 19. yüzyıllarda zenginler arasında popüler bir moda aksesuarıydı."
 
 #: data/json/items/melee/swords_and_blades.data.lua
+msgid "tempered steel zweihänder"
+msgid_plural "tempered steel zweihänders"
+msgstr[0] "temperlenmiş çelik zweihänder"
+msgstr[1] "temperlenmiş çelik zweihänders"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A huge two-handed sword from Germany.  It packs a real wallop.\n"
+"\n"
+"Made of tempered steel, this is a masterpiece.  The grip, the balance, the blade, all perfect.  This is the peak of the swordsmith's craft."
+msgstr ""
+"Almanya'dan dev bir iki elle tutulan kılıç. Gerçekten etkileyici bir güce sahip.\n"
+"\n"
+"Alevlendirilmiş çelikten yapılmış, bu bir başyapıt. Sapı, dengesi, bıçağı, hepsi mükemmel. Bu, kılıç ustasının zanaatının zirvesidir."
+
+#: data/json/items/melee/swords_and_blades.data.lua
 msgid ""
 "An early modern sword that saw use in the 16th, 17th, and 18th centuries.  Called 'broad' to contrast with the slimmer rapiers.\n"
 "\n"
@@ -54712,6 +55994,16 @@ msgid "tempered steel katana"
 msgid_plural "tempered steel katana"
 msgstr[0] "temperlenmiş katana"
 msgstr[1] "temperlenmiş katanalar"
+
+#: data/json/items/melee/swords_and_blades.data.lua
+msgid ""
+"A rare sword from Japan.  Deadly against unarmored targets, and still very effective against armor.\n"
+"\n"
+"Made of tempered steel, this is a masterpiece.  The grip, the balance, the blade, all perfect.  This is the peak of the swordsmith's craft."
+msgstr ""
+"Japonya'dan nadir bir kılıç. Zırhsız hedeflere karşı ölümcül ve zırhlı hedeflere karşı da oldukça etkili.\n"
+"\n"
+"Temperlenmiş çelikten yapılmış, bu bir başyapıt. Sapı, dengesi, bıçağı, hepsi mükemmel. Bu, kılıç ustasının sanatının zirvesidir."
 
 #: data/json/items/melee/swords_and_blades.data.lua
 msgid "This is a vintage spike bayonet for the British Lee Enfield No. 4 rifle, featuring a distinct cruciform blade and socket-based mounting system."
@@ -54784,10 +56076,18 @@ msgstr[0] "taşınabilir portal"
 msgstr[1] "taşınabilir portallar"
 
 #: data/json/items/nether.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Looking at it you have a strange desire to call it a shelter."
+msgstr "Bu kolayca tarif edilemez, katı gibi hissediyor ama yüzeyi esnek. Ona bakarken onu bir sığınak olarak adlandırma isteği duyuyorsunuz."
+
+#: data/json/items/nether.data.lua
 msgid "unstable rift"
 msgid_plural "unstable rift"
 msgstr[0] "istikrarsız yarık"
 msgstr[1] "istikrarsız yarıklar"
+
+#: data/json/items/nether.data.lua
+msgid "This defies easy description, it feels solid but the surface is yielding.  Looking at it you have a strange desire to call it a door."
+msgstr "Bu kolayca tarif edilemez, katı gibi hissediyor ama yüzeyi esnek. Ona bakarken onu bir kapı olarak adlandırma isteği duyuyorsunuz."
 
 #: data/json/items/ranged/archery.data.lua
 msgid "crude wooden arrow"
@@ -54902,16 +56202,94 @@ msgid "An extremely large, powerful compound bow, made with enormous limbs and a
 msgstr "Son derece büyük, güçlü bir bileşik yay, muazzam kollar ve büyük bir ip ile yapılmış, muazzam bir enerji miktarını almak için. Gerçekten büyük bir güç gerektirir."
 
 #: data/json/items/ranged/archery.data.lua
+msgid "A highly refined, modern bow, but not all that useful, as the draw weight is very low."
+msgstr "Son derece rafine, modern bir yay, ancak çekim ağırlığı çok düşük olduğu için pek de kullanışlı değil."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "flammable arrow"
+msgid_plural "flammable arrows"
+msgstr[0] "yanıcı ok"
+msgstr[1] "yanıcı oklar"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "This arrow has a rag soaked in a flammable liquid wrapped around the shaft near the head.  You need to light it before shooting."
+msgstr "Bu okun baş kısmına yakın bir yerde, yanıcı bir sıvıya batırılmış bir bez sarılmıştır. Ateşlemeden önce yakmanız gerekiyor."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You light the arrow."
+msgstr "Okunu aydınlatıyorsun."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Light arrow"
+msgstr "Işık oku"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "flaming arrow"
+msgid_plural "flaming arrows"
+msgstr[0] "ateşli ok"
+msgstr[1] "ateşli oklar"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "This arrow has a flaming rag wrapped around the shaft near the head.  You should shoot it soon before it burns through the rag and fuel."
+msgstr "Bu okun baş kısmına yakın bir ateşli bez sarılmış. Bezin ve yakıtın yanmadan önce onu hemen atmalısın."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Extinguish arrow"
+msgstr "Söndürme oku"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A weak bow crudely crafted from a single uncured wood stave.  Weak and wildly inaccurate, but easy to make."
+msgstr "Tek bir işlenmemiş ahşap parçasından kaba bir şekilde yapılmış zayıf bir yay. Zayıf ve son derece isabetsiz, ama yapması kolay."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Emphasizing portability and agility over power, this all-wood bow is suitable for small game and harassing enemies."
+msgstr "Taşınabilirliği ve çevikliği ön plana çıkaran tamamen odundan yapılmış bu yay, düşmanlara taciz atışları yapmak ve küçük hayvanları avlamak için kullanılabilir."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "compound hunting bow"
+msgid_plural "compound hunting bows"
+msgstr[0] "makaralı av yayı"
+msgstr[1] "makaralı av yayı"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A high-powered bow with shaped cams and extra cables for high-velocity shots that can be used effectively by fairly strong archers.  Currently set to a medium weight."
+msgstr "Şekillendirilmiş makaralar ve yüksek hızda atışlar için ekstra kablolarla donatılmış yüksek güçlü bir yay. Şu anda orta ağırlıkta ayarlanmış."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You tighten the limbs, increasing the strength of the bow."
+msgstr "Dalları sıkılaştırıyorsun, yayı güçlendiriyorsun."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Tighten Limbs"
+msgstr "Dalları Sıkılaştır"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "compound hunting bow (high)"
 msgid_plural "compound hunting bows (high)"
 msgstr[0] "bileşik av yayı (yüksek)"
 msgstr[1] "bileşik av yayları (yüksek)"
 
 #: data/json/items/ranged/archery.data.lua
+msgid "A high-powered bow with shaped cams and extra cables for high-velocity shots that can be used effectively by very strong archers.  Currently set to a high weight, and ready to cause some real damage - if you can draw it."
+msgstr "Şekillendirilmiş makaralar ve yüksek hızda atışlar için ekstra kablolarla donatılmış yüksek güçlü bir yay. Şu anda yüksek bir ağırlığa ayarlanmış durumda ve gerçekten zarar vermeye hazır - eğer çekebilirsen."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You loosen the limbs, decreasing the strength of the bow."
+msgstr "Uzuvları gevşetiyorsun, yayı zayıflatıyorsun."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "Loosen Limbs"
+msgstr "Uzuvları Gevşet"
+
+#: data/json/items/ranged/archery.data.lua
 msgid "compound hunting bow (low)"
 msgid_plural "compound hunting bows (low)"
 msgstr[0] "kompozit av yayı (düşük)"
 msgstr[1] "kompozit av yayları (düşük)"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A high-powered bow with shaped cams and extra cables for high-velocity shots that can be used effectively by average archers.  Currently set to a low weight, making it much easier to draw."
+msgstr "Şekillendirilmiş makaralar ve yüksek hızda atışlar için ekstra kablolarla donatılmış yüksek güçlü bir yay. Şu anda düşük bir ağırlığa ayarlanmış durumda, çekmeyi çok daha kolay hale getiriyor."
 
 #: data/json/items/ranged/archery.data.lua
 #: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
@@ -54921,11 +56299,77 @@ msgstr[0] "kompozit yay (ağır)"
 msgstr[1] "kompozit yaylar (ağır)"
 
 #: data/json/items/ranged/archery.data.lua
+msgid "A traditionally-constructed bow made from wood, bone, and sinew.  It has a rather high draw weight."
+msgstr "Ahşap, kemik ve sinirden yapılmış geleneksel bir yay. Oldukça yüksek bir çekim ağırlığına sahiptir."
+
+#: data/json/items/ranged/archery.data.lua
 #: data/mods/Xedra_Evolved/items/weapon_copy_extensions.data.lua
 msgid "composite bow (light)"
 msgid_plural "composite bows (light)"
 msgstr[0] "kompozit yay (hafif)"
 msgstr[1] "kompozit yaylar (hafif)"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A traditionally-constructed bow made from wood, horn and sinew.  It has a moderate draw weight."
+msgstr "Ahşap, boynuz ve sinirden yapılmış geleneksel bir yay. Orta seviyede bir çekim ağırlığına sahiptir."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "modern recurve bow"
+msgid_plural "modern recurve bows"
+msgstr[0] "modern geri çekilebilir yay"
+msgstr[1] "modern geri çekilebilir yaylar"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A modern fiberglass bow that can be used effectively by those of somewhat above-average strength."
+msgstr "Orta düzeyin biraz üzerinde bir güce sahip olanlar tarafından etkili bir şekilde kullanılabilecek modern bir fiberglass yay."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "takedown recurve bow"
+msgid_plural "takedown recurve bows"
+msgstr[0] "sökülebilir geri çekilebilir yay"
+msgstr[1] "sökülebilir geri çekilebilir yaylar"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A modern fiberglass bow that can be taken down for storage.  For use by those of somewhat above-average strength.  Use it to disassemble it for storage."
+msgstr "Depolama için sökülebilen modern bir fiberglass yay. Orta üstü güçte olanlar tarafından kullanılması için. Depolama için sökmek için kullanın."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You disassemble your bow."
+msgstr "Yayınızı söküyorsunuz."
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/dda/inherited_items/items/tool/fishing.lua
+msgid "Disassemble"
+msgstr "Sök"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A modern fiberglass bow that has been taken down for storage.  For use by those of somewhat above-average strength.  Use it to assemble it into shape."
+msgstr "Depolama için sökülmüş modern bir fiberglass yay. Orta üstü güçte olanlar tarafından kullanılması için. Şekline getirmek için kullanın."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "You assemble your bow."
+msgstr "Yayınızı birleştiriyorsunuz."
+
+#: data/json/items/ranged/archery.data.lua
+#: data/mods/dda/inherited_items/items/tool/fishing.lua
+msgid "Assemble"
+msgstr "Birleştir"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "disassembled"
+msgstr "sökülmüş"
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A six-foot wooden hunting bow in the English style.  It can be used effectively by those of above-average strength."
+msgstr "İngiliz tarzında altı fit uzunluğunda bir ahşap av yayı. Orta üstü güçte olanlar tarafından etkili bir şekilde kullanılabilir."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "An extremely large, stiff longbow, made with enormous limbs and a thick string to take an immense amount of energy.  Takes incredible strength to draw."
+msgstr "Son derece büyük, sert bir uzun yay, muazzam kollar ve büyük bir ip ile yapılmış, muazzam miktarda enerji alabilen bir yay. Gerilmesi için inanılmaz bir güç gerektirir."
+
+#: data/json/items/ranged/archery.data.lua
+msgid "A tall bow made from very finely grained black wood.  Its large asymmetrical limbs are improperly shaped to fire arrows of regular length, and they require incredible strength to pull back."
+msgstr "Çok ince taneli siyah ağaçtan yapılmış uzun bir yay. Büyük asimetrik kolları, normal uzunluktaki okları fırlatmak için yanlış şekillendirilmiştir ve geri çekmek için inanılmaz bir güç gerektirir."
 
 #: data/json/items/ranged/atlatl.data.lua
 msgid "steel tipped atlatl spear"
@@ -55316,6 +56760,14 @@ msgid_plural "red mp3 players (off)"
 msgstr[0] "kırmızı mp3 çalar (kapalı)"
 msgstr[1] "kırmızı mp3 çalarlar (kapalı)"
 
+#: data/json/items/relics/extradimensional_artifacts.data.lua
+msgid ""
+"A light-red mp3 player, you feel the text on the screen says \"TRAVEL // JOURNEY\".  Under that, \"Let's go on an adventure!\"\n"
+"The screen is dark, it's powered off."
+msgstr ""
+"Açık kırmızı bir mp3 çalar, ekrandaki metnin \"SEYAHAT // YOLCULUK\" dediğini hissediyorsun. Altında, \"Hadi bir maceraya çıkalım!\"  \n"
+"Ekran karanlık, kapalı."
+
 #: data/json/items/resources/bone.data.lua
 msgid "bone"
 msgid_plural "bones"
@@ -55543,6 +56995,16 @@ msgid "The skull of a beaver."
 msgstr "Bir kunduzun kafatası."
 
 #: data/json/items/resources/bone.data.lua
+msgid "tainted human skull"
+msgid_plural "tainted human skulls"
+msgstr[0] "kirli insan kafatası"
+msgstr[1] "kirli insan kafatasları"
+
+#: data/json/items/resources/bone.data.lua
+msgid "The stained skull of what was once a human being.  It is rotted and noticeably warped from its lively form.  Carrying this around probably isn't going to win you any friends."
+msgstr "Bir zamanlar insan olan bir varlığın lekeli kafatası. Çürümüş ve canlı formundan belirgin şekilde bozulmuş. Bunu taşımak muhtemelen sana arkadaş kazandırmayacak."
+
+#: data/json/items/resources/bone.data.lua
 msgid "pig skull"
 msgid_plural "pig skulls"
 msgstr[0] "domuz kafatası"
@@ -55571,6 +57033,16 @@ msgstr[1] "keçi kafatasları"
 #: data/json/items/resources/bone.data.lua
 msgid "The skull of a goat with the horns still attached."
 msgstr "Bir keçinin, boynuzları hala bağlı olan kafatası."
+
+#: data/json/items/resources/bone.data.lua
+msgid "dambreaker skull"
+msgid_plural "dambreaker skulls"
+msgstr[0] "dambreaker kafatası"
+msgstr[1] "dambreaker kafatasları"
+
+#: data/json/items/resources/bone.data.lua
+msgid "A skull of an abnormally large mutant beaver."
+msgstr "Anormal derecede büyük bir mutant kunduzun kafatası."
 
 #: data/json/items/resources/bone.data.lua
 msgid "cow skull"
@@ -55962,6 +57434,28 @@ msgstr[1] "ağır hizmet ipleri"
 msgid "Some tough canvas-weight thread, sturdier than ordinary thread.  You could meticulously weave this into a sheet of canvas cloth.  It would also be useful for stitching such sheets together, though it's fine to use for normal tailoring projects too."
 msgstr "Bazı sağlam kanvas ağırlığında iplik, sıradan iplikten daha dayanıklıdır. Bu ipliği dikkatlice bir kanvas kumaş parçasına dokuyabilirsiniz. Ayrıca, bu tür parçaları bir araya getirmek için dikiş yapmak için de faydalıdır, ancak normal terzilik projeleri için de kullanılabilir."
 
+#: data/json/items/software.data.lua
+msgid "recipe catalog"
+msgid_plural "recipe catalogs"
+msgstr[0] "tarif kataloğu"
+msgstr[1] "tarif katalogları"
+
+#: data/json/items/software.data.lua
+msgid "This is a filtered collection of PDFs, images, and texts that contains instructions for making useful items.  Any electronic recipe catalogs will be added to this one."
+msgstr "Faydalı eşyalar yapma talimatlarını içeren filtrelenmiş bir PDF, resim ve metin koleksiyonu. Herhangi bir elektronik tarif kataloğu buna eklenecektir."
+
+#: data/json/items/software.data.lua
+msgid "scientific recipe catalog"
+msgid_plural "scientific recipe catalogs"
+msgstr[0] "bilimsel tarif kataloğu"
+msgstr[1] "bilimsel tarif katalogları"
+
+#: data/json/items/software.data.lua
+msgid "medical recipe catalog"
+msgid_plural "medical recipe catalogs"
+msgstr[0] "tıbbi tarif kataloğu"
+msgstr[1] "tıbbi tarif katalogları"
+
 #: data/json/items/tool/cooking.data.lua
 msgid "electric carver (off)"
 msgid_plural "electric carvers (off)"
@@ -56001,6 +57495,14 @@ msgid "multi-cooker - cooking"
 msgid_plural "multi-cookers - cooking"
 msgstr[0] "çoklu pişirici - pişirme"
 msgstr[1] "çoklu pişiriciler - pişirme"
+
+#: data/json/items/tool/cooking.data.lua
+msgid "A professional-grade multi-cooker, with a battery slot for camping trips or tailgating.  There is a dish cooking inside it."
+msgstr "Kamp gezileri veya tailgating için bir pil yuvasına sahip profesyonel sınıf çok amaçlı pişirici.  İçinde bir yemek pişiriliyor."
+
+#: data/json/items/tool/deployable.data.lua
+msgid "A small, improvised wood stove, made from a metal can or similar container of the right size.  It's too small to fit anything much larger than splintered wood.  Activate it to deploy."
+msgstr "Doğru boyutta bir metal kutu veya benzeri bir kap kullanılarak yapılmış küçük, el yapımı bir odun sobası. İçine, parçalanmış odun gibi daha büyük bir şey sığmaz. Aktif hale getirmek için etkinleştir."
 
 #: data/json/items/tool/electronics.data.lua
 msgid "camera"
@@ -56204,6 +57706,24 @@ msgid_plural "smartphones (locked)"
 msgstr[0] "akıllı telefon (kilitli)"
 msgstr[1] "akıllı telefonlar (kilitli)"
 
+#: data/json/items/tool/electronics.data.lua
+msgid "A popular, fancy smartphone.  Sadly for you, its previous user used its security features, rendering you unable to use most of its qualities.  You are still able to check the time and use a flashlight.  Runs on a small, rechargeable power cell compatible with a Unified Power Supply."
+msgstr "Popüler, şık bir akıllı telefon. Ne yazık ki, önceki kullanıcısı güvenlik özelliklerini kullanmış, bu da çoğu özelliğini kullanmanızı engelliyor. Yine de saati kontrol edebilir ve bir fener kullanabilirsiniz. Birleşik Güç Kaynağı ile uyumlu küçük, şarj edilebilir bir güç hücresinde çalışır."
+
+#: data/json/items/tool/electronics.data.lua
+msgid "laptop"
+msgid_plural "laptops"
+msgstr[0] "dizüstü bilgisayar"
+msgstr[1] "dizüstü bilgisayarlar"
+
+#: data/json/items/tool/electronics.data.lua
+#: data/mods/dda/generic_items/items/tool/electronics.lua
+#: data/mods/dda/inherited_items/items/tool/electronics.lua
+msgid "memory card"
+msgid_plural "memory cards"
+msgstr[0] "hafıza kartı"
+msgstr[1] "hafıza kartları"
+
 #: data/json/items/tool/explosives.data.lua
 msgid "C-4 explosive"
 msgid_plural "C-4 explosives"
@@ -56223,12 +57743,50 @@ msgid "The fuse on this dynamite is lit and hissing.  It'll explode any moment n
 msgstr "Bu dinamitin fitili yanıyor ve tıslıyor. Her an patlayacak."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "dynamite"
+msgid_plural "dynamites"
+msgstr[0] "dinamit"
+msgstr[1] "dinamitler"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "Several sticks of explosives, bundled together with a fuse attached.  Use this item to light the fuse.  You will, of course, need a lighter or matches in your inventory to do this.  Shortly after lighting the fuse, this item will explode, so get away!"
+msgstr "Birbirine bağlanmış birkaç patlayıcı çubuk, bir fitil ile birlikte. Fitili ateşlemek için bu öğeyi kullanın. Bunu yapmak için en azından çakmak veya kibrit bulundurmanız gerekecek. Fitili ateşledikten kısa bir süre sonra bu öğe patlayacak, bu yüzden uzaklaşın!"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the dynamite."
+msgstr "Dinamit ateşliyorsunuz."
+
+#: data/json/items/tool/explosives.data.lua
 msgid "The fuse on this dynamite bomb is lit and hissing.  It'll explode any moment now."
 msgstr "Bu dinamit bombasının fitili yanıyor ve tıslıyor. Her an patlayacak."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "dynamite bomb"
+msgid_plural "dynamite bombs"
+msgstr[0] "dinamit bombası"
+msgstr[1] "dinamit bombaları"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "Several sticks of explosives stuffed inside a metal container and surrounded with shrapnel.  The fuse is sticking out through a small hole.  Use this item to light the fuse.  You will, of course, need a lighter or matches in your inventory to do this.  Shortly after lighting the fuse, this item will explode, so get away!"
+msgstr "Bir metal konteynere doldurulmuş ve şarapnel ile çevrelenmiş birkaç patlayıcı çubuk. Fitil küçük bir delikten dışarı çıkıyor. Fitili ateşlemek için bu öğeyi kullanın. Bunu yapmak için en azından çakmak veya kibrit bulundurmanız gerekecek. Fitili ateşledikten kısa bir süre sonra bu öğe patlayacak, bu yüzden uzaklaşın!"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "This EMP bomb is active and will shortly detonate, creating a large EMP field that damages robots and drains bionic energy, as well as a sizeable explosion.  You may not want to be holding it much longer."
 msgstr "Bu EMP bombası aktiftir ve kısa süre içinde patlayacak, robotlara zarar veren ve biyonik enerjiyi boşaltan büyük bir EMP alanı oluşturacak, ayrıca büyük bir patlama meydana getirecektir. Onu daha fazla tutmak istemeyebilirsin."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "EMP bomb"
+msgid_plural "EMP bombs"
+msgstr[0] "EMP bombası"
+msgstr[1] "EMP bombaları"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "This substantial device is a bomb that generates an electromagnetic pulse.  When activated, the plutonium fuel cell is drained into a flux compression generator, the detonation of which creates a strong magnetic field.  When this magnetic field is fed into the antenna, it creates a strong electro-magnetic pulse."
+msgstr "Bu önemli cihaz, elektromanyetik bir darbe üreten bir bombadır. Aktive edildiğinde, plütonyum yakıt hücresi bir akış sıkıştırma jeneratörüne boşaltılır; bunun patlaması güçlü bir manyetik alan oluşturur. Bu manyetik alan antene verildiğinde, güçlü bir elektromanyetik darbe oluşturur."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You activate the EMP bomb."
+msgstr "EMP bombasını aktive ediyorsun."
 
 #: data/json/items/tool/explosives.data.lua
 msgid "firecracker"
@@ -56358,14 +57916,6 @@ msgid "A bottle of flammable liquid with a rag inserted.  Use this item to light
 msgstr "Ateşli bir sıvı dolu bir şişe, içine bir bez yerleştirilmiş. Bu nesneyi bezi ateşlemek için kullanın. Bunu yapmak için envanterinizde bir çakmak veya kibrit bulundurmanız gerektiğini unutmayın. Ateşledikten sonra, yangın çıkarmak için atın."
 
 #: data/json/items/tool/explosives.data.lua
-msgid "You light the Molotov cocktail!"
-msgstr "Molotov kokteylini ateşlediniz!"
-
-#: data/json/items/tool/explosives.data.lua
-msgid "Light rag"
-msgstr "Ateşli bez"
-
-#: data/json/items/tool/explosives.data.lua
 msgid "A bottle of flammable liquid with a flaming rag stoppered in its neck.  Throwing it will shatter the bottle on impact and ignite a fireball.  Dropping it will set you on fire, so don't do that unless you want to burn to death."
 msgstr "Ateşli bir sıvı dolu bir şişe, boynunda alev alan bir bezle tıkanmış. Atıldığında, şişe çarpma anında parçalanacak ve bir ateş topu oluşturacak. Bunu düşürmek sizi ateşe verecektir, bu yüzden bunu yapmayın, yoksa yanarak ölmek istersiniz."
 
@@ -56411,28 +57961,162 @@ msgid "The fuse on this improvised grenade is lit, and it will explode any secon
 msgstr "Bu improvize el bombasının fitili yanıyor ve şimdi her an patlayacak. En iyisi fırlat!"
 
 #: data/json/items/tool/explosives.data.lua
+msgid "military explosive small homemade grenade"
+msgid_plural "military explosive small homemade grenades"
+msgstr[0] "askeri patlayıcı küçük ev yapımı el bombası"
+msgstr[1] "askeri patlayıcı küçük ev yapımı el bombaları"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "An improvised explosive device cobbled together from parts.  Use this item to light the fuse.  You will then have five seconds before it explodes; throwing it would be a good idea."
+msgstr "Parçalardan bir araya getirilmiş bir imal patlayıcı cihaz. Bu öğeyi kullanarak fitili ateşleyin. Patlamadan önce beş saniyeniz olacak; atmak iyi bir fikir olacaktır."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the fuse on the improvised grenade.  Throw it before it blows up in your face!"
+msgstr "İmprovize el bombası için fitili ateşliyorsun. Yüzüne patlamadan önce fırlat!"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive homemade grenade"
+msgid_plural "military explosive homemade grenades"
+msgstr[0] "askeri patlayıcı ev yapımı el bombası"
+msgstr[1] "askeri patlayıcı ev yapımı el bombaları"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive pipebomb"
+msgid_plural "military explosive pipebombs"
+msgstr[0] "askeri patlayıcı boru bombası"
+msgstr[1] "askeri patlayıcı boru bombaları"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A section of steel pipe filled with military explosives.  Use this item to pull the pin, giving you six seconds to get away from it before it detonates."
+msgstr "Askeri patlayıcılarla doldurulmuş bir çelik boru parçası. Bu öğeyi kullanarak pimini çek, patlamadan önce ondan uzaklaşmak için altı saniyen olacak."
+
+#: data/json/items/tool/explosives.data.lua
 msgid "A homemade explosive device, consisting of a large plastic jug filled with military explosives and scrap metal.  Its fuse has been lit, its final countdown starting."
 msgstr "Askeri patlayıcılar ve hurda metal ile doldurulmuş büyük bir plastik şişeden oluşan bir ev yapımı patlayıcı cihaz. Fitili ateşlenmiş, son geri sayımı başlamış."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive bomb"
+msgid_plural "military explosive bombs"
+msgstr[0] "askeri patlayıcı bomba"
+msgstr[1] "askeri patlayıcı bombalar"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A homemade explosive device, consisting of a large plastic jug filled with military explosives and scrap metal, equipped with a delayed fuse.  Use this item to pull the pin.  Once you do, it should explode after about 20 seconds."
+msgstr "Askeri patlayıcılar ve hurda metal ile doldurulmuş büyük bir plastik şişeden oluşan ev yapımı bir patlayıcı cihaz, gecikmeli fitil ile donatılmıştır. Bu öğeyi kullanarak pimini çek. Çektiğinde, yaklaşık 20 saniye sonra patlaması gerekir."
 
 #: data/json/items/tool/explosives.data.lua
 msgid "A metal keg filled with military explosives.  It has been activated and will soon explode, delivering its entire destructive power to everything in sight."
 msgstr "Askeri patlayıcılarla dolu bir metal fıçı. Aktive edildi ve yakında patlayacak, görüş alanındaki her şeye tüm yıkıcı gücünü iletecek."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "military explosive 50 L barrel bomb"
+msgid_plural "military explosive 50 L barrel bombs"
+msgstr[0] "askeri patlayıcı 50 L varil bombası"
+msgstr[1] "askeri patlayıcı 50 L varil bombaları"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A metal keg filled with military explosives.  Once it has been activated, it will explode after 100 seconds, raining fire and steel on everything in sight."
+msgstr "Askeri patlayıcılarla dolu bir metal fıçı. Aktive edildiğinde, 100 saniye sonra patlayacak ve görüş alanındaki her şeye ateş ve çelik yağdıracak."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You activate the fuse on the barrel bomb.  Clear the area!"
+msgstr "Varil bombasının fitilini aktifleştiriyorsun. Alanı boşalt!"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "Activate fuse"
+msgstr "füzeyi etkinleştir"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "A 100 L metal barrel filled with military explosives.  It has been activated and will soon explode, delivering its entire destructive power to everything in sight."
 msgstr "Askeri patlayıcılarla dolu 100 L'lik metal bir varil. Aktif hale getirildi ve yakında patlayacak, görüş alanındaki her şeye tüm yıkıcı gücünü iletecek."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "military explosive 100 L barrel bomb"
+msgid_plural "military explosive 100 L barrel bombs"
+msgstr[0] "askeri patlayıcı 100 L varil bombası"
+msgstr[1] "askeri patlayıcı 100 L varil bombaları"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A 100 L metal barrel filled with military explosives.  Once it has been activated it will explode after 100 seconds, raining fire and steel on everything in sight."
+msgstr "Askeri patlayıcılarla dolu 100 L'lik metal bir varil. Aktif hale getirildiğinde 100 saniye sonra patlayacak ve görüş alanındaki her şeye ateş ve çelik yağdıracak."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "small homemade grenade"
+msgid_plural "small homemade grenades"
+msgstr[0] "küçük ev yapımı el bombası"
+msgstr[1] "küçük ev yapımı el bombaları"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "An improvised explosive device cobbled together from spare parts.  Use this item to light the fuse.  You will then have 5 seconds before it explodes; throwing it would be a good idea."
+msgstr "Yedek parçalardan bir araya getirilmiş bir el yapımı patlayıcı cihaz. Bu öğeyi fitili ateşlemek için kullanın. Patlamadan önce 5 saniyeniz olacak; fırlatmak iyi bir fikir olacaktır."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "homemade grenade"
+msgid_plural "homemade grenades"
+msgstr[0] "ev yapımı el bombası"
+msgstr[1] "ev yapımı el bombaları"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "pipebomb"
+msgid_plural "pipebombs"
+msgstr[0] "boru bombası"
+msgstr[1] "boru bombaları"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A section of steel pipe filled with explosives.  Use this item to light the fuse, giving you six seconds to get away from it before it detonates.  You'll need a lighter or some matches to use it."
+msgstr "Patlayıcılarla dolu bir çelik boru parçası. Bu öğeyi fitili ateşlemek için kullanın, patlamadan önce uzaklaşmak için size altı saniye verecek. Kullanmak için bir çakmak veya kibritlere ihtiyacınız olacak."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "You light the fuse on the pipe bomb."
+msgstr "Boru bombasının fitilini ateşliyorsunuz."
 
 #: data/json/items/tool/explosives.data.lua
 msgid "A homemade explosive device, consisting of a large plastic jug filled with stable explosives and scrap metal.  Its fuse has been lit, its final countdown starting."
 msgstr "Büyük bir plastik şişeden oluşan, stabil patlayıcılar ve hurda metal ile doldurulmuş bir el yapımı patlayıcı cihaz. Fitili yanmış, son geri sayımı başlamıştır."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "homemade bomb"
+msgid_plural "homemade bombs"
+msgstr[0] "el yapımı bomba"
+msgstr[1] "el yapımı bombalar"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A homemade explosive device, consisting of a large plastic jug filled with stable explosives and scrap metal, equipped with a long fuse.  Use this item to light the fuse.  Once you do, it should explode after about 20 seconds."
+msgstr "Büyük bir plastik şişeden oluşan, stabil patlayıcılar ve hurda metal ile doldurulmuş bir el yapımı patlayıcı cihaz. Uzun bir fitil ile donatılmıştır. Bu öğeyi fitili ateşlemek için kullanın. Bir kez ateşlediğinizde, yaklaşık 20 saniye sonra patlamalıdır."
+
+#: data/json/items/tool/explosives.data.lua
 msgid "The fuse on this primitive demolition charge is lit and hissing.  It'll explode any moment now."
 msgstr "Bu ilkel yıkım yükünün fitili yanıyor ve cızırdıyor. Her an patlayacak."
 
 #: data/json/items/tool/explosives.data.lua
+msgid "homemade demolition charge"
+msgid_plural "homemade demolition charges"
+msgstr[0] "el yapımı patlayıcı"
+msgstr[1] "el yapımı patlayıcılar"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "An improvised demolition charge.  Use this item to light the fuse.  You will, of course, need a lighter or matches in your inventory to do this.  20 seconds after lighting the fuse, it will explode, so get away!"
+msgstr "Bir el yapımı yıkım yükü. Bu öğeyi fitili ateşlemek için kullanın. Bunu yapmak için elbette envanterinizde bir çakmak veya kibrit bulundurmanız gerekecek. Fitili ateşledikten 20 saniye sonra patlayacak, bu yüzden uzaklaşın!"
+
+#: data/json/items/tool/explosives.data.lua
 msgid "A metal keg filled with stable explosives.  The fuse has been lit and once it ignites the primary explosive, the bomb will detonate and rain fire and steel on everything in sight."
 msgstr "Kararlı patlayıcılarla dolu bir metal fıçı. Füze ateşlendi ve bir kez ana patlayıcıyı ateşlediğinde, bomba patlayacak ve gözle görülen her şeye ateş ve çelik yağdıracak."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "50 L barrel bomb"
+msgid_plural "50 L barrel bombs"
+msgstr[0] "50 L varil bombası"
+msgstr[1] "50 L varil bombaları"
+
+#: data/json/items/tool/explosives.data.lua
+msgid "A metal keg filled with stable explosives.  Contains a volatile explosive core, so 100 seconds after the fuse has been lit the charge will detonate completely, delivering its entire destructive power to everything in sight."
+msgstr "Stabil patlayıcılarla doldurulmuş bir metal fıçı. Uçucu bir patlayıcı çekirdek içeriyor, bu yüzden fitil yandıktan 100 saniye sonra yük tamamen patlayacak ve görünürdeki her şeye tüm yıkıcı gücünü iletecek."
+
+#: data/json/items/tool/explosives.data.lua
+msgid "100 L barrel bomb"
+msgid_plural "100 L barrel bombs"
+msgstr[0] "100 L varil bombası"
+msgstr[1] "100 L varil bombaları"
 
 #: data/json/items/tool/fire.data.lua
 msgid "electric lighter"
@@ -56501,10 +58185,18 @@ msgstr[0] "entegre çoklu alet"
 msgstr[1] "entegre çoklu alet"
 
 #: data/json/items/tool/integrated.data.lua
+msgid "Integrated bionic tools implanted in your fingers."
+msgstr "Parmaklarınıza yerleştirilmiş entegre biyonik aletler."
+
+#: data/json/items/tool/integrated.data.lua
 msgid "integrated welder"
 msgid_plural "integrated welder"
 msgstr[0] "entegre kaynak makinesi"
 msgstr[1] "entegre kaynak makineleri"
+
+#: data/json/items/tool/integrated.data.lua
+msgid "Integrated bionic miniature welding tool implanted in your fingers."
+msgstr "Parmaklarınıza yerleştirilmiş entegre biyonik mini kaynak aracı."
 
 #: data/json/items/tool/integrated.data.lua
 msgid "integrated multimeter"
@@ -56512,7 +58204,12 @@ msgid_plural "integrated multimeter"
 msgstr[0] "entegre multimetre"
 msgstr[1] "entegre multimetreler"
 
+#: data/json/items/tool/integrated.data.lua
+msgid "Integrated bionic multimeter implanted in your fingers."
+msgstr "Parmaklarınıza yerleştirilmiş entegre biyonik multimetre."
+
 #: data/json/items/tool/landscaping.data.lua
+#: data/mods/MMA/swords_and_blades.data.lua
 msgid "sickle"
 msgid_plural "sickles"
 msgstr[0] "orak"
@@ -56751,6 +58448,16 @@ msgid "A sharpened piece of charcoal used as an improvised pencil.  Almost guara
 msgstr "İmprovize kalem olarak kullanılan keskin bir kömür parçası. Ellerinizi neredeyse kesinlikle kömürle kaplayacak. Bir şeyler yazmak için etkinleştir."
 
 #: data/json/items/tool/misc.data.lua
+msgid "spray can"
+msgid_plural "spray cans"
+msgstr[0] "sprey kutusu"
+msgstr[1] "sprey kutuları"
+
+#: data/json/items/tool/misc.data.lua
+msgid "An aerosol spray can filled with paint.  Activate it to make graffiti on the floor."
+msgstr "Boyayla dolu bir aerosol sprey kutusu. Yerde grafiti yapmak için etkinleştir."
+
+#: data/json/items/tool/misc.data.lua
 msgid "telescoping umbrella (collapsed)"
 msgid_plural "telescoping umbrellas (collapsed)"
 msgstr[0] "telescopik şemsiye (kapalı)"
@@ -56848,6 +58555,16 @@ msgid_plural "horse tacks"
 msgstr[0] "at eyeri"
 msgstr[1] "at eyerleri"
 
+#: data/json/items/tool/pets.data.lua
+msgid "livestock scale"
+msgid_plural "livestock scales"
+msgstr[0] "hayvan tartısı"
+msgstr[1] "hayvan tartıları"
+
+#: data/json/items/tool/pets.data.lua
+msgid "A giant electronic scale with a rubber mat meant for weighing a single horse, cow, or other large animal.  You could also weigh yourself with it."
+msgstr "Tek bir at, inek veya diğer büyük hayvanları tartmak için tasarlanmış dev bir elektronik tartı. Bununla kendinizi de tartabilirsiniz."
+
 #: data/json/items/tool/radio_tools.data.lua
 msgid "transponder earpiece (off)"
 msgid_plural "transponder earpieces (off)"
@@ -56859,6 +58576,16 @@ msgid "transponder earpiece (on)"
 msgid_plural "transponder earpieces (on)"
 msgstr[0] "transponder kulaklık (açık)"
 msgstr[1] "transponder kulaklıklar (açık)"
+
+#: data/json/items/tool/radio_tools.data.lua
+msgid "modified radio"
+msgid_plural "modified radios"
+msgstr[0] "değiştirilmiş radyo"
+msgstr[1] "değiştirilmiş radyolar"
+
+#: data/json/items/tool/radio_tools.data.lua
+msgid "A modified portable radio.  A mess of metal and wires has been attached to the back and the frequency dial has been removed."
+msgstr "Değiştirilmiş taşınabilir bir radyo. Arka tarafa bir metal ve kablo karmaşası eklenmiş ve frekans düğmesi çıkarılmış."
 
 #: data/json/items/tool/science.data.lua
 #: data/mods/innawood/items/electronics.data.lua
@@ -56908,6 +58635,10 @@ msgstr[0] "Mi-go Biyoteknolojisi"
 msgstr[1] "Mi-go Biyoteknolojileri"
 
 #: data/json/items/tool/science.data.lua
+msgid "A piece of mi-go biotechnology."
+msgstr "Bir parça mi-go biyoteknolojisi."
+
+#: data/json/items/tool/science.data.lua
 #, lua-format
 msgid "%s (happy)"
 msgid_plural "%s (happy)"
@@ -56934,6 +58665,47 @@ msgid "%s (wake up)"
 msgid_plural "%s (wake up)"
 msgstr[0] "%s (uyanmak)"
 msgstr[1] "%s (uyanmaklar)"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "large tent"
+msgid_plural "large tents"
+msgstr[0] "büyük çadır"
+msgstr[1] "büyük çadırlar"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A family sized tent in a storage bag.  It provides a large amount of space, but is very bulky."
+msgstr "Bir aile boyu çadır, bir depolama torbasında. Büyük miktarda alan sağlıyor, ama çok hacimli."
+
+#: data/json/items/tool/shelters.data.lua
+msgid "shelter kit"
+msgid_plural "shelter kits"
+msgstr[0] "barınma kiti"
+msgstr[1] "barınma kitleri"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A disassembled small shelter made of sticks and skins.  Activate it to set it up."
+msgstr "Çubuklar ve derilerden yapılmış sökülmüş küçük bir sığınak. Kurmak için etkinleştir."
+
+#: data/json/items/tool/shelters.data.lua
+msgid "large shelter kit"
+msgid_plural "large shelter kits"
+msgstr[0] "büyük barınma kiti"
+msgstr[1] "büyük barınma kitleri"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A large disassembled shelter made of sticks and skins.  Activate it to set it up."
+msgstr "Çubuklar ve derilerden yapılmış büyük sökülmüş bir sığınak. Kurmak için etkinleştir."
+
+#: data/json/items/tool/shelters.data.lua
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
+msgid "tent"
+msgid_plural "tents"
+msgstr[0] "çadır"
+msgstr[1] "çadırlar"
+
+#: data/json/items/tool/shelters.data.lua
+msgid "A small personal tent in a storage bag.  It's just big enough to fit one person comfortably."
+msgstr "Bir depolama torbasında küçük bir kişisel çadır. Bir kişinin rahatça sığması için yeterince büyük."
 
 #: data/json/items/tool/stationery.data.lua
 msgid "pen"
@@ -57072,6 +58844,7 @@ msgstr "Ağır hizmet tipi, özellikle sert malzemeleri kesmek için uygun bir m
 #: data/mods/Magiclysm/items/tools.data.lua
 #: data/mods/Xedra_Evolved/items/tools.data.lua
 #: data/mods/Xedra_Evolved/mod_interactions/magiclysm/tools.data.lua
+#: data/mods/innawood/items/tool_tailoring.data.lua
 msgid "tailor's kit"
 msgid_plural "tailor's kits"
 msgstr[0] "terzi kiti"
@@ -57080,6 +58853,60 @@ msgstr[1] "terzi kitleri"
 #: data/json/items/tool/tailoring.data.lua
 msgid "A high-quality kit consisting of a variety of needles, some plastic spools for thread, scissors and shears, and an awl.  Use a tailor's kit on an article of clothing to attempt to repair or refit if applicable.  This uses your tailoring skill."
 msgstr "Çeşitli iğneler, ip için bazı plastik makaralar, makas ve keski ile bir araya getirilmiş yüksek kaliteli bir kit. Bir giysi üzerinde terzi kitini kullanarak onarmaya veya yeniden şekillendirmeye çalışın, eğer uygunsa. Bu, terzi becerinizi kullanır."
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "bathroom scale"
+msgid_plural "bathroom scales"
+msgstr[0] "banyo tartısı"
+msgstr[1] "banyo tartıları"
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "A small bathroom scale, meant to weigh a person while naked."
+msgstr "Bir kişinin çıplakken tartılması için tasarlanmış küçük bir banyo tartısı."
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "hair dye kit"
+msgid_plural "hair dye kits"
+msgstr[0] "saç boyama seti"
+msgstr[1] "saç boyama setleri"
+
+#: data/json/items/tool/toiletries.data.lua
+msgid "A kit featuring all the tools needed to dye hair, including an applicator brush, combs, and plastic gloves."
+msgstr "Saç boyamak için gerekli tüm araçları içeren bir kit, uygulayıcı fırça, taraklar ve plastik eldivenler içerir."
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "folded Bicycle"
+msgid_plural "folded Bicycles"
+msgstr[0] "katlanmış bisiklet"
+msgstr[1] "katlanmış bisikletler"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "A folded Bicycle."
+msgstr "Katlanmış bir Bisiklet."
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "folded wheelchair"
+msgid_plural "folded wheelchairs"
+msgstr[0] "katlanmış tekerlekli sandalye"
+msgstr[1] "katlanmış tekerlekli sandalyeler"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "A folded Wheelchair."
+msgstr "Katlanmış bir Tekerlekli Sandalye."
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "This rubber rowboat (with oars included) is deflated for storage.  Activate it with an air pump in your inventory to inflate and launch it."
+msgstr "Bu lastik kürek botu (kürekler dahil) depolama için havası indirilmiştir. Şişirmek ve suya bırakmak için envanterinizdeki bir hava pompası ile etkinleştirin."
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "skateboard"
+msgid_plural "skateboards"
+msgstr[0] "kaykay"
+msgstr[1] "kaykaylar"
+
+#: data/json/items/tool/unfoldable.data.lua
+msgid "A skateboard."
+msgstr "Bir kaykay."
 
 #: data/json/items/tool/woodworking.data.lua
 msgid "pole saw (off)"
@@ -57214,6 +59041,47 @@ msgstr[1] "taşınabilir lehimleme demirleri"
 #: data/mods/Magiclysm/items/tools.data.lua
 msgid "A device with a metal tip that can get very hot.  It is necessary for advanced electronics crafting.  This one is a portable version, and contains a slot for a battery."
 msgstr "Çok sıcak olabilen metal uçlu bir cihaz. Gelişmiş elektronik üretimi için gereklidir. Bu taşınabilir bir versiyondur ve bir pil için bir yuva içerir."
+
+#: data/json/items/tool/workshop.data.lua
+msgid "arc welder"
+msgid_plural "arc welders"
+msgstr[0] "arka kaynak makinesi"
+msgstr[1] "arka kaynak makineleri"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A cable-powered tool for welding metal pieces together using an electric arc.  It is an indispensable tool for construction or repair."
+msgstr "Metal parçaları elektrik arkı kullanarak birleştirmek için kablo ile çalışan bir alet. İnşaat veya onarım için vazgeçilmez bir araçtır."
+
+#: data/json/items/tool/workshop.data.lua
+msgid "makeshift arc welder"
+msgid_plural "makeshift arc welders"
+msgstr[0] "geçici arka kaynak makinesi"
+msgstr[1] "geçici arka kaynak makineleri"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A crude arc welder fashioned from a few small transformers, some wire, an improvised electrode holder, and a complete disregard for personal safety.  While it's not as efficient as a factory-made welder, it will serve in a pinch."
+msgstr "Birkaç küçük transformatör, biraz tel, doğaçlama bir elektrot tutucu ve kişisel güvenliğe tamamen kayıtsızlıkla yapılmış kaba bir ark kaynak makinesi. Fabrikada üretilen bir kaynak makinesi kadar verimli olmasa da, acil durumlarda iş görecektir."
+
+#: data/json/items/tool/workshop.data.lua
+msgid "high-temperature welding kit"
+msgid_plural "high-temperature welding kits"
+msgstr[0] "yüksek sıcaklık kaynak kiti"
+msgstr[1] "yüksek sıcaklık kaynak kitleri"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A welder combined with a fireproof insulating blanket allows for advanced welds and repairs to tempered steels."
+msgstr "Ateşe dayanıklı yalıtım battaniyesi ile birleştirilmiş bir kaynak makinesi, temperlenmiş çelikler için gelişmiş kaynaklar ve onarımlar yapmaya olanak tanır."
+
+#: data/json/items/tool/workshop.data.lua
+#: data/mods/dda/inherited_items/items/fake.lua
+msgid "concrete mixer"
+msgid_plural "concrete mixers"
+msgstr[0] "beton mikseri"
+msgstr[1] "beton mikserleri"
+
+#: data/json/items/tool/workshop.data.lua
+msgid "A portable concrete mixer.  It is large and heavy, but it can be operated solo.  Unfold to use."
+msgstr "Taşınabilir bir beton mikseri. Büyük ve ağırdır, ancak tek başına çalıştırılabilir. Kullanmak için açın."
 
 #: data/json/items/tool_armor.data.lua
 msgid "arm splint"
@@ -57438,6 +59306,10 @@ msgid "advanced smart watch"
 msgid_plural "advanced smart watches"
 msgstr[0] "gelişmiş akıllı saat"
 msgstr[1] "gelişmiş akıllı saatler"
+
+#: data/json/items/tool_armor.data.lua
+msgid "A touchscreen watch that comes with many uses, such as a calendar, alarm, and even a fitness app, for when you want to check your health on the go!  This is a more expensive model, featuring a shock-resistant and waterproof case and a bunch of additional sensors."
+msgstr "Bir takvim, alarm ve hatta hareket halindeyken sağlığınızı kontrol etmek için bir fitness uygulaması gibi birçok kullanıma sahip bir dokunmatik ekran saat! Bu, darbelere dayanıklı ve su geçirmez bir kasa ile birlikte gelen ve bir dizi ek sensör içeren daha pahalı bir modeldir."
 
 #: data/json/items/tool_armor.data.lua
 msgid "A fitness band that can track your heartbeat, exercise level, and calories, and also has a clock.  Activate to see your metrics."
@@ -57715,10 +59587,20 @@ msgstr[0] "modifiye edilmiş gelişmiş AR gözlükleri"
 msgstr[1] "modifiye edilmiş gelişmiş AR gözlükleri"
 
 #: data/json/items/tool_armor.data.lua
+#, lua-format
+msgid "You turn the %s on and put in your earbud."
+msgstr "%s'yi açıyorsunuz ve kulaklığınızı takıyorsunuz."
+
+#: data/json/items/tool_armor.data.lua
 msgid "modified advanced AR glasses (on)"
 msgid_plural "pairs of modified advanced AR glasses (on)"
 msgstr[0] "modifiye edilmiş ileri düzey AR gözlükleri (açık)"
 msgstr[1] "modifiye edilmiş ileri düzey AR gözlükleri (açık) çiftleri"
+
+#: data/json/items/tool_armor.data.lua
+#, lua-format
+msgid "You turn the %s off and remove your earbud."
+msgstr "%s'yi kapatıyorsunuz ve kulaklığınızı çıkarıyorsunuz."
 
 #: data/json/items/tool_armor.data.lua
 msgid "A mask worn over your mouth which, when loaded with the proper filters, recycles your exhaled breath for rebreathing while underwater.  Use it to turn it on."
@@ -57843,6 +59725,11 @@ msgid "PAPR blower (off)"
 msgid_plural "PAPR blowers (off)"
 msgstr[0] "PAPR üfleyici (kapalı)"
 msgstr[1] "PAPR üfleyiciler (kapalı)"
+
+#: data/json/items/tool_armor.data.lua
+#, lua-format
+msgid "You activate your %s and the fan starts to audibly whoosh."
+msgstr "%s'yi etkinleştiriyorsun ve fan duyulabilir bir şekilde vızıldamaya başlıyor."
 
 #: data/json/items/tool_armor.data.lua
 msgid "PAPR blower (on)"
@@ -59330,6 +61217,22 @@ msgstr[1] "araç güneş panelleri"
 msgid "An electronic device that can convert solar radiation into electric power.  Useful for a vehicle or a static power grid."
 msgstr "Güneş radyasyonunu elektrik enerjisine dönüştürebilen bir elektronik cihaz. Araçlar veya statik enerji şebekeleri için faydalıdır."
 
+#: data/json/items/vehicle/solar.data.lua
+msgid "solar suitcase"
+msgid_plural "solar suitcases"
+msgstr[0] "güneş çantası"
+msgstr[1] "güneş çantaları"
+
+#: data/json/items/vehicle/solar.data.lua
+msgid "A large, ready-to-deploy set of solar panels, designed for portable off-the-grid use."
+msgstr "Taşınabilir, şebekeden bağımsız kullanım için tasarlanmış büyük, kullanıma hazır bir güneş paneli seti."
+
+#: data/json/items/vehicle/solar.data.lua
+msgid "small folding solar panel"
+msgid_plural "small folding solar panels"
+msgstr[0] "küçük katlanabilir güneş paneli"
+msgstr[1] "küçük katlanabilir güneş panelleri"
+
 #: data/json/items/vehicle/wheel.data.lua
 msgid "wheel"
 msgid_plural "wheels"
@@ -59561,6 +61464,20 @@ msgid_plural "inflatable ghosts"
 msgstr[0] "şişme hayalet"
 msgstr[1] "şişme hayaletler"
 
+#: data/json/monsters/yrax.data.lua
+#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture.data.lua
+#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
+msgid "golden monolith"
+msgid_plural "golden monoliths"
+msgstr[0] "altın monolit"
+msgstr[1] "altın monolitler"
+
+#: data/json/monsters/yrax.data.lua
+#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
+#: data/mods/dda/inherited_items/items/corpses/inactive_bots.lua
+msgid "A large golden monolith.  Carefully carved asymmetric edges betray its artificial origin."
+msgstr "Büyük bir altın monolit. Asimetrik kenarları dikkatlice oyulmuş, yapay kökenini ele veriyor."
+
 #: data/json/overmap/map_extras.data.lua data/mods/dda/item_categories.lua
 msgid "Corpses"
 msgstr "Cesetler"
@@ -59572,6 +61489,13 @@ msgid "wind turbine"
 msgid_plural "wind turbines"
 msgstr[0] "rüzgar türbini"
 msgstr[1] "rüzgar türbinleri"
+
+#: data/json/pet_slots/pet_slots.data.lua
+#: data/mods/dda/generic_items/items/vehicle/seating.lua
+msgid "saddle"
+msgid_plural "saddles"
+msgstr[0] "sele"
+msgstr[1] "sele'ler"
 
 #: data/json/traps.data.lua data/mods/dda/inherited_items/items/tool/traps.lua
 msgid "bubble wrap"
@@ -60121,7 +62045,15 @@ msgid_plural "Security: black zone badges"
 msgstr[0] "Güvenlik: siyah bölge rozeti"
 msgstr[1] "Güvenlik: siyah bölge rozetleri"
 
+#: data/mods/MMA/exemplar_weapons.data.lua
+#: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
+msgid "rapier"
+msgid_plural "rapiers"
+msgstr[0] "kılıç"
+msgstr[1] "kılıçlar"
+
 #: data/mods/Magiclysm/active_items/items/enchanted_belts.lua
+#: data/mods/Magiclysm/items/enchanted_ranged.data.lua
 #: data/mods/aftershock_exoplanet/active_items/items/armor/exosuit/exosuit_melee.lua
 #: data/mods/dda/active_items/items/fluff.lua
 #: data/mods/dda/active_items/items/melee/bludgeons.lua
@@ -60248,13 +62180,6 @@ msgstr[1] "diş kenarlı macuahuitls"
 #: data/mods/dda/active_items/items/melee/bludgeons.lua
 msgid "Expand"
 msgstr "Genişlet"
-
-#: data/mods/Xedra_Evolved/furniture_and_terrain/furniture.data.lua
-#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
-msgid "golden monolith"
-msgid_plural "golden monoliths"
-msgstr[0] "altın monolit"
-msgstr[1] "altın monolitler"
 
 #: data/mods/Xedra_Evolved/generic_items/items/inventor/spark_artifact_items.lua
 #: data/mods/dda/generic_items/artifact/artifact_item_types.lua
@@ -76041,13 +77966,6 @@ msgid "A badly mangled human body.  A giant puncture wound is visible on its upp
 msgstr "Kötü bir şekilde parçalanmış bir insan bedeni. Göğsünün üst kısmında dev bir delik görünmekte ve cesetten çoğu nemin alındığı, bu nedenle bedenin yaşını belirlemenin imkansız hale geldiği görülmektedir."
 
 #: data/mods/dda/generic_items/items/corpses/corpses.lua
-#: data/mods/dda/inherited_items/items/corpses/corpses.lua
-msgid "corpse"
-msgid_plural "corpses"
-msgstr[0] "ceset"
-msgstr[1] "cesetler"
-
-#: data/mods/dda/generic_items/items/corpses/corpses.lua
 msgid "A lifeless human body."
 msgstr "Hayatsız bir insan bedeni."
 
@@ -76119,11 +78037,6 @@ msgstr[1] "triakis kalıntıları"
 #: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
 msgid "Its broken shell reveals an interior made from a single piece of quartz, intricately carved into a series of nested tetrahedra."
 msgstr "Kırık kabuğu, iç kısmının tek bir kuvars parçasından yapıldığını, iç içe geçmiş tetrahedronlar serisi şeklinde karmaşık bir şekilde oyulmuş olduğunu ortaya çıkarıyor."
-
-#: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
-#: data/mods/dda/inherited_items/items/corpses/inactive_bots.lua
-msgid "A large golden monolith.  Carefully carved asymmetric edges betray its artificial origin."
-msgstr "Büyük bir altın monolit. Asimetrik kenarları dikkatlice oyulmuş, yapay kökenini ele veriyor."
 
 #: data/mods/dda/generic_items/items/corpses/dead_yrax.lua
 msgid "A small piece of inscrutable alloy shaped like an arrow's broadhead.  It doesn't look like much of a robot once dead."
@@ -85383,13 +87296,6 @@ msgid "A waffle iron, generally used for making waffles."
 msgstr "Genellikle waffle yapmak için kullanılan bir waffle makinesi."
 
 #: data/mods/dda/generic_items/items/tool/electronics.lua
-#: data/mods/dda/inherited_items/items/tool/electronics.lua
-msgid "memory card"
-msgid_plural "memory cards"
-msgstr[0] "hafıza kartı"
-msgstr[1] "hafıza kartları"
-
-#: data/mods/dda/generic_items/items/tool/electronics.lua
 msgid "memory card (XEDRA)"
 msgid_plural "memory cards (XEDRA)"
 msgstr[0] "hafıza kartı (XEDRA)"
@@ -86851,12 +88757,6 @@ msgid "leather bench seat"
 msgid_plural "leather bench seats"
 msgstr[0] "deri bank koltuğu"
 msgstr[1] "deri bank koltukları"
-
-#: data/mods/dda/generic_items/items/vehicle/seating.lua
-msgid "saddle"
-msgid_plural "saddles"
-msgstr[0] "sele"
-msgstr[1] "sele'ler"
 
 #: data/mods/dda/generic_items/items/vehicle/solar.lua
 msgid "vehicle reinforced solar panel"
@@ -88800,12 +90700,6 @@ msgid "heavy-duty hoist"
 msgid_plural "heavy-duty hoists"
 msgstr[0] "ağır hizmet vinci"
 msgstr[1] "ağır hizmet vinçleri"
-
-#: data/mods/dda/inherited_items/items/fake.lua
-msgid "concrete mixer"
-msgid_plural "concrete mixers"
-msgstr[0] "beton mikseri"
-msgstr[1] "beton mikserleri"
 
 #: data/mods/dda/inherited_items/items/farrier.lua
 msgid "hoof pick"
@@ -93101,12 +94995,6 @@ msgstr ""
 "Temperlenmiş çelikten yapılmış, bu bir başyapıt. Sapı, dengesi, bıçağı, hepsi mükemmel. Bu, kılıç ustasının zanaatının zirvesidir."
 
 #: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
-msgid "rapier"
-msgid_plural "rapiers"
-msgstr[0] "kılıç"
-msgstr[1] "kılıçlar"
-
-#: data/mods/dda/inherited_items/items/melee/swords_and_blades.lua
 msgid "A blunted, cheap replica of a thin sword with an ornate handguard.  It looks like the preferred weapon of gentlemen and swashbucklers.  Light and quick, it makes any battle a stylish battle."
 msgstr "Süslemeli bir el korumasına sahip ince bir kılıcın köreltilmiş, ucuz bir replikası.  Görünüşe göre beyefendilerin ve kılıç şovmenlerinin tercih ettiği silah.  Hafif ve hızlı, her savaşı şık bir savaş haline getiriyor."
 
@@ -95111,10 +96999,6 @@ msgid "A commercial two-piece fishing rod that has been disassembled for ease of
 msgstr "Taşınması ve depolanması kolay olması için sökülmüş ticari iki parçalı olta."
 
 #: data/mods/dda/inherited_items/items/tool/fishing.lua
-msgid "Assemble"
-msgstr "Birleştir"
-
-#: data/mods/dda/inherited_items/items/tool/fishing.lua
 msgid "You put together your two-piece fishing rod."
 msgstr "İki parçalı oltanızı bir araya getiriyorsunuz."
 
@@ -95127,10 +97011,6 @@ msgstr[1] "iki parçalı oltalar"
 #: data/mods/dda/inherited_items/items/tool/fishing.lua
 msgid "A commercial two-piece fishing rod, assembled and ready for use."
 msgstr "Kullanıma hazır, birleştirilmiş ticari iki parçalı olta."
-
-#: data/mods/dda/inherited_items/items/tool/fishing.lua
-msgid "Disassemble"
-msgstr "Sök"
 
 #: data/mods/dda/inherited_items/items/tool/fishing.lua
 msgid "You take apart your two-piece fishing rod."

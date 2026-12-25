@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-24 11:15+0000\n"
-"PO-Revision-Date: 2026-12-24 13:38\n"
+"POT-Creation-Date: 2026-12-25 07:01+0000\n"
+"PO-Revision-Date: 2026-12-25 07:24\n"
 "Last-Translator: None\n"
 "Language-Team: Czech\n"
 "Language: cs\n"
@@ -91,6 +91,10 @@ msgstr "Přeživší Veterán"
 #: data/json/achievements.data.lua
 msgid "Hardened Survivor"
 msgstr "Protřelý Přeživší"
+
+#: data/json/addictions.data.lua
+msgid "amphetamine"
+msgstr "amfetamin"
 
 #: data/json/artifact/legacy_artifact_active.data.lua
 #: data/mods/MindOverMatter/artifact_spells.lua
@@ -547,6 +551,15 @@ msgstr "Pokácet strom"
 msgid "Chop a Tree Trunk into logs"
 msgstr "Nasekat kmen stromu na klády"
 
+#: data/json/martialarts.data.lua
+#: data/mods/aftershock_exoplanet/martialarts.data.lua
+msgid "Fencing"
+msgstr "Šerm"
+
+#: data/json/martialarts.data.lua
+msgid "Tiger's Strength"
+msgstr "Síla Tygra"
+
 #: data/json/martialarts_fictional.data.lua data/json/techniques.data.lua
 msgid "Roundhouse Kick"
 msgstr "Kop s otočkou"
@@ -560,6 +573,16 @@ msgstr "Kopem s otočkou jsi kopl %s"
 #, lua-format
 msgid "<npcname> roundhouse kicks %s"
 msgstr "<npcname>kopl kopem s otočkou %s"
+
+#: data/json/martialarts_fictional.data.lua
+msgid ""
+"Your body is as strong as iron, but only if you don't move.\n"
+"\n"
+"Bash, cut, and stab armor increased by 100% of Strength."
+msgstr ""
+"Tvé tělo bude jako lité ze železa, ale jen dokud setrváš na místě.\n"
+"\n"
+"Drtivá, sečná a bodná zbroj se zvýší o 100% Síly. "
 
 #: data/json/mutations/appearance_hair_styles.data.lua
 msgid "Hair: black, crew-cut"
@@ -938,6 +961,7 @@ msgid "Beak"
 msgstr "Zobák"
 
 #: data/json/mutations/mutations.data.lua
+#: data/mods/dda/vehicle_part_locations.lua
 msgid "Shell"
 msgstr "Schránka"
 
@@ -950,6 +974,7 @@ msgid "Antennae"
 msgstr "Tykadla"
 
 #: data/json/mutations/mutations.data.lua
+#: data/mods/Xedra_Evolved/spells/eater_spells.data.lua
 msgid "Weakening"
 msgstr "Oslabení"
 
@@ -1916,7 +1941,7 @@ msgstr "Ostrovní vězení typ B"
 msgid "Church"
 msgstr "Kostel"
 
-#: data/json/start_locations.data.lua
+#: data/json/start_locations.data.lua data/mods/dda/overmap_land_use_codes.lua
 msgid "Cemetery"
 msgstr "Hřbitov"
 
@@ -1992,6 +2017,17 @@ msgstr "oči"
 msgid "ripped"
 msgstr "roztrhaný"
 
+#. TRANSLATORS: Leave the tags in angle brackets unchanged.
+#: data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/items_and_combat.lua
+msgid "This clothing is designed to keep you <info>dry</info> in the rain."
+msgstr "Toto oblečení je uzpůsobeno tak, aby tě udrželo <info>suchého</info> v dešti."
+
+#: data/mods/Migrated_Core/core_json_flags.lua
+#: data/mods/dda/flags/world_and_ui.lua
+msgid "Airtight tanks for propane, natural gas, etc."
+msgstr "Vzduchotěsná bomba na propan, zemní plyn aj."
+
 #: data/mods/MindOverMatter/effects/effects_monster.lua
 #: data/mods/MindOverMatter/effects/effects_penalty.lua
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
@@ -2003,6 +2039,7 @@ msgid "Blind"
 msgstr "Slepota"
 
 #: data/mods/MindOverMatter/effects/effects_psionic.lua
+#: data/mods/MindOverMatter/logic/shared/psionics.lua
 #: data/mods/aftershock_exoplanet/effects_esper.lua data/mods/dda/bionics.lua
 msgid "Electrical Discharge"
 msgstr "Elektrické Vybití"
@@ -2051,6 +2088,14 @@ msgstr "Chléb"
 #: data/mods/dda/weather_types.lua
 msgid "Snowing"
 msgstr "Sněžení"
+
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
+msgid "large building"
+msgstr "velká budova"
+
+#: data/mods/alt_map_key/overmap_visions.lua data/mods/dda/overmap_visions.lua
+msgid "large industrial building"
+msgstr "velká industriální budova"
 
 #: data/mods/dda/activity_types.lua
 msgid "studying"
@@ -2292,6 +2337,14 @@ msgstr "používání drog"
 #: data/mods/dda/activity_types.lua
 msgid "fertilizing plots"
 msgstr "hnojení záhonů"
+
+#: data/mods/dda/addictions.lua
+msgid "Sleeping Pill Dependence"
+msgstr "Závislost na práškách na spaní"
+
+#: data/mods/dda/addictions.lua
+msgid "sleeping pills"
+msgstr "prášky na spaní"
 
 #: data/mods/dda/ammunition_types.lua
 msgid "nails"
@@ -2825,14 +2878,105 @@ msgstr "Namontuj Obrněného Trénovacího Panáka"
 msgid "<npc_name> marks the location of the LMOE shelter on your map."
 msgstr "<npc_name>označí lokaci úkrytu PČNP do tvé mapy."
 
-#. TRANSLATORS: Leave the tags in angle brackets unchanged.
-#: data/mods/dda/flags/items_and_combat.lua
-msgid "This clothing is designed to keep you <info>dry</info> in the rain."
-msgstr "Toto oblečení je uzpůsobeno tak, aby tě udrželo <info>suchého</info> v dešti."
+#: data/mods/dda/dreams.lua
+msgid "You have a strange dream about fish."
+msgstr "Zdá se ti zvláštní sen o rybách."
 
-#: data/mods/dda/flags/world_and_ui.lua
-msgid "Airtight tanks for propane, natural gas, etc."
-msgstr "Vzduchotěsná bomba na propan, zemní plyn aj."
+#: data/mods/dda/dreams.lua
+msgid "Your dreams give you a strange webbed feeling."
+msgstr "Tvé sny ti přináší zvláštní pocit, jako by jsi byl pokryt pavučinou."
+
+#: data/mods/dda/dreams.lua
+msgid "You dream of being cozy in a dark place."
+msgstr "Sníš o chladném temném místě."
+
+#: data/mods/dda/dreams.lua
+msgid "You have a strange dream of carrying a house on your back."
+msgstr "Máš zvláštní sen o nošení svého domu na zádech."
+
+#: data/mods/dda/dreams.lua
+msgid "In your dream, you see a strangely fishlike image of yourself."
+msgstr "Ve snu vidíš zvláštní rybí podobu tebe samotného."
+
+#: data/mods/dda/dreams.lua
+msgid "You dream of standing still in the rain, drinking in the falling drops… with your feet?"
+msgstr "Sníš o tom jak stojíš v dešti a polykáš deštové kapky.... svýma nohama?"
+
+#: data/mods/dda/dreams.lua
+msgid "You have a realistic dream of flying south with your flock for the winter."
+msgstr "Máš realisticky působící sen o tom, jak létáš se svým hejnem."
+
+#: data/mods/dda/dreams.lua
+msgid "You have a disturbing dream of swimming with a school of fish."
+msgstr "Máš znepokojivý sen, jak plaveš v hejnu ryb."
+
+#: data/mods/dda/dreams.lua
+msgid "You terrifyingly dream of being led to a slaughterhouse by a farmer."
+msgstr "Máš strašlivý sen, jak tě farmář vede na porážku."
+
+#: data/mods/dda/dreams.lua
+msgid "You swim with fish.  You fly with birds.  You run with the beasts of the land.  You change with the changing of seasons.  You are everything."
+msgstr "Plaveš s rybami. Létáš s ptáky. Uháníš krajinou se stádem. Měníš se jako roční období. Jsi úplně vším."
+
+#: data/mods/dda/dreams.lua
+msgid "You have a disturbing dream of living in a supermarket lobster tank."
+msgstr "Měl jsi znepokojivý sen, že jsi žil v nádrži na humry v supermarketu."
+
+#: data/mods/dda/dreams.lua
+msgid "You have a comforting dream of swimming with a school of fish."
+msgstr "Máš uklidňující sen o plavání s rybím hejnem."
+
+#: data/mods/dda/dreams.lua
+msgid "You sneak into a house, only to discover a full, intact cupboard of canned tuna!"
+msgstr "Vplížil jsi se do domu, kde jsi našel skříňku plnou tuňáků v konzervě."
+
+#: data/mods/dda/dreams.lua
+msgid "You dream of communing with an ancient pine.  Trees are the true survivors of this world, it tells you."
+msgstr "Sníš o tom, jak mluvíš s prastarou šiškou. \"Stromy jsou opravdoví přeživší tohoto světa\" vysvětluje ti."
+
+#: data/mods/dda/dreams.lua
+msgid "Mmm.  The shellfish dream again.  Yum!"
+msgstr "Mmm. Další sen o měkkýších. Mňam!"
+
+#: data/mods/dda/dreams.lua
+msgid "You dream of recruiting a cult of fishfolk to serve your needs."
+msgstr "Sníš o tom, jak jsi zachránil kult rybích lidí a oni ti teď slouží."
+
+#: data/mods/dda/gates.lua
+msgid "The door can't be closed!"
+msgstr "Tyto dveře nemohou být zavřeny."
+
+#: data/mods/dda/limb_scores.lua
+msgid "Lifting"
+msgstr "Zvedání"
+
+#: data/mods/dda/limb_scores.lua
+msgid "Grip Strength"
+msgstr "Síla úchopu"
+
+#: data/mods/dda/limb_scores.lua
+msgid "Breathing"
+msgstr "Prodyšnost"
+
+#: data/mods/dda/limb_scores.lua
+msgid "Reaction"
+msgstr "Reaktivnost"
+
+#: data/mods/dda/limb_scores.lua
+msgid "Movement speed"
+msgstr "Rychlost pohybu"
+
+#: data/mods/dda/limb_scores.lua
+msgid "Swimming"
+msgstr "Plavání"
+
+#: data/mods/dda/logic/bionics.lua
+msgid "Adrenaline Pump"
+msgstr "Adrenalinová Pumpa"
+
+#: data/mods/dda/logic/bionics.lua
+msgid "Blood Filter"
+msgstr "Krevní Filtr"
 
 #: data/mods/dda/materials/metals_and_alloys.lua
 msgid "Diamond"
@@ -2851,6 +2995,7 @@ msgid "Honey"
 msgstr "Med"
 
 #: data/mods/dda/materials/misc_and_exotic.lua
+#: data/mods/dda/overmap_land_use_codes.lua
 msgid "Water"
 msgstr "Voda"
 
@@ -2905,6 +3050,16 @@ msgstr "Strávil čas blízko ohni"
 #: data/mods/dda/morale_types.lua
 msgid "Communed with the trees"
 msgstr "Harmonie s lesem"
+
+#: data/mods/dda/mutation_categories.lua
+msgctxt "memorial_female"
+msgid "Found a place in the web of life."
+msgstr "Našla místo v síti života."
+
+#: data/mods/dda/mutation_categories.lua
+msgctxt "memorial_male"
+msgid "Found a place in the web of life."
+msgstr "Našel místo v síti života."
 
 #: data/mods/dda/mutation_categories.lua
 msgid "Rat"
@@ -3172,14 +3327,6 @@ msgstr "Vysoké"
 msgid "Your body is strangely difficult to move, as if it weighted more."
 msgstr "Tvé tělo se pohybuje se zvláštní tíhou, jakoby teď vážilo více."
 
-#: data/mods/dda/native_effects/vision_and_hallucinations.lua
-msgid "Lonely"
-msgstr "Samota"
-
-#: data/mods/dda/native_effects/vision_and_hallucinations.lua
-msgid "Crowded"
-msgstr "Všude plno"
-
 #: data/mods/dda/native_effects/weather_and_sleep.lua
 msgid "Infected"
 msgstr "Infikovaný"
@@ -3197,6 +3344,26 @@ msgid "Badly Infected"
 msgstr "Vážně Infikovaný"
 
 #: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_female"
+msgid "Caught a cold."
+msgstr "Chytila rýmu."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_male"
+msgid "Caught a cold."
+msgstr "Chytil rýmu."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_female"
+msgid "Got over the cold."
+msgstr "Vyléčila se z rýmy."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_male"
+msgid "Got over the cold."
+msgstr "Vyléčil se z rýmy."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
 msgid "Common Cold"
 msgstr "Běžná rýma"
 
@@ -3207,6 +3374,26 @@ msgstr "Nachladil ses 'běžným nachlazením'. Symptomy se dají zmírnit medik
 #: data/mods/dda/native_effects/weather_and_sleep.lua
 msgid "You feel a cold coming on…"
 msgstr "Cítíš přicházet rýmu..."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_female"
+msgid "Caught the flu."
+msgstr "Chytila chřipku."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_male"
+msgid "Caught the flu."
+msgstr "Chytil chřipku."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_female"
+msgid "Got over the flu."
+msgstr "Vyléčila se z chřipky."
+
+#: data/mods/dda/native_effects/weather_and_sleep.lua
+msgctxt "memorial_male"
+msgid "Got over the flu."
+msgstr "Vyléčil se z chřipky."
 
 #: data/mods/dda/native_effects/weather_and_sleep.lua
 msgid "Influenza"
@@ -3461,6 +3648,14 @@ msgstr "boj beze zbraně"
 #: data/mods/dda/skills.lua
 msgid "applied science"
 msgstr "aplikovaná věda"
+
+#: data/mods/dda/statistics/avatar_and_movement.lua
+msgid "tree cut down"
+msgid_plural "trees cut down"
+msgstr[0] "pokácený strom"
+msgstr[1] "pokácené stromy"
+msgstr[2] "pokácených stromů"
+msgstr[3] "pokácené stromy"
 
 #: data/mods/dda/tool_qualities.lua
 msgid "fine hammering"
