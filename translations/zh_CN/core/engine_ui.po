@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
 "POT-Creation-Date: 2026-12-24 21:08+0000\n"
-"PO-Revision-Date: 2026-12-24 22:40\n"
+"PO-Revision-Date: 2026-12-25 05:29\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -8904,6 +8904,36 @@ msgstr "你没有足够的麻醉剂安装生化插件。"
 #: src/domains/character/bionics.cpp
 msgid "You don't have the required components to perform the installation."
 msgstr "你没有所需要的部件来安装生化插件。"
+
+#: src/domains/character/bionics.cpp
+#, c-format
+msgid "100 %%"
+msgstr "100 %%"
+
+#: src/domains/character/bionics.cpp
+#, c-format
+msgid "90 %%"
+msgstr "90 %%"
+
+#: src/domains/character/bionics.cpp
+#, c-format
+msgid "70 %%"
+msgstr "70 %%"
+
+#: src/domains/character/bionics.cpp
+#, c-format
+msgid "50 %%"
+msgstr "50 %%"
+
+#: src/domains/character/bionics.cpp
+#, c-format
+msgid "30 %%"
+msgstr "30 %%"
+
+#: src/domains/character/bionics.cpp
+#, c-format
+msgid "10 %%"
+msgstr "10 %%"
 
 #: src/domains/character/bionics.cpp
 #: src/domains/systems/options_reg_general.cpp
@@ -57824,6 +57854,26 @@ msgstr "屏幕晃动强度"
 #: src/legacy_frontends/menus/options_graphics.cpp
 msgid "Scales how far the screen shakes, as a percentage.  0 disables the shake while leaving it enabled."
 msgstr "按百分比调整屏幕抖动幅度。0 表示禁用抖动效果，同时保持该功能启用。"
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Smooth camera movement"
+msgstr "平滑移动视角"
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "If true, smoothly glides the 2D map and overmap camera instead of snapping tile-by-tile."
+msgstr "开启时，平滑滑动2D地图和大地图，而不是逐格吸附。"
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Smooth camera damping time"
+msgstr "平滑视角缓冲时间"
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Damping time constant in milliseconds for smooth camera panning.  Lower is snappier; higher is softer."
+msgstr "平滑移动视角的缓冲时间常数（毫秒）。数值越低视角移动越快，越高则越柔。"
+
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Smooth entity and vehicle movement"
+msgstr "平滑移动实体和载具"
 
 #: src/legacy_frontends/menus/options_graphics.cpp
 msgid "Blinking effects speed"
