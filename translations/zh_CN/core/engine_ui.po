@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 21:11+0000\n"
-"PO-Revision-Date: 2026-12-25 22:42\n"
+"POT-Creation-Date: 2026-12-26 10:53+0000\n"
+"PO-Revision-Date: 2026-12-26 12:45\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -15088,13 +15088,13 @@ msgstr "倒在地上让你很难击中敌人。"
 
 #: src/domains/combat/melee_attack.cpp
 #, c-format
-msgid "The %s has dead batteries and will not move its arms."
-msgstr "%s的电池没电了，无法移动手臂。"
+msgid "The %s hisses as its hydraulic arm pumps forward!"
+msgstr "%s嗡嗡作响，液压臂向前挥动！"
 
 #: src/domains/combat/melee_attack.cpp
 #, c-format
-msgid "The %s hisses as its hydraulic arm pumps forward!"
-msgstr "%s嗡嗡作响，液压臂向前挥动！"
+msgid "The %s has dead batteries and will not move its arms."
+msgstr "%s的电池没电了，无法移动手臂。"
 
 #: src/domains/combat/melee_attack.cpp
 #, c-format
@@ -15190,12 +15190,12 @@ msgid "<npcname> hits something."
 msgstr "<npcname> 打中了什么东西。"
 
 #: src/domains/combat/melee_attack.cpp
-msgid "You can't reach that through the solid surface."
-msgstr "你无法穿过那里的固体表面到达那里。"
-
-#: src/domains/combat/melee_attack.cpp
 msgid "Your broken legs cannot hold you and you fall down."
 msgstr "你的断腿支撑不住你，你摔倒了。"
+
+#: src/domains/combat/melee_attack.cpp
+msgid "You can't reach that through the solid surface."
+msgstr "你无法穿过那里的固体表面到达那里。"
 
 #: src/domains/combat/melee_attack.cpp
 msgid "This weapon is too unwieldy to attack with!"
@@ -17093,6 +17093,24 @@ msgstr "%d%%已完成"
 #: src/domains/crafting/butchery_actions.cpp
 msgid "partially complete"
 msgstr "部分完成"
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d butchering</color>."
+msgstr "你最佳的工具有 <color_cyan>%d 级 屠宰</color>。"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no butchering tool."
+msgstr "你没有屠宰工具。"
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d fine cutting</color>."
+msgstr "你最佳的工具有 <color_cyan>%d 级 精工切割</color>。"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no fine cutting tool."
+msgstr "你没有精工切割工具。"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "can't see!"
@@ -33469,6 +33487,12 @@ msgid "Select storage devices:"
 msgstr "选择存储设备："
 
 #: src/domains/iuse/iuse_efile.cpp
+#: src/legacy_frontends/menus/game_inventory_ereader.cpp
+#, c-format
+msgid "You have no files to %s."
+msgstr "你没有能%s的文件。"
+
+#: src/domains/iuse/iuse_efile.cpp
 msgid "Select files:"
 msgstr "选择文件："
 
@@ -43097,6 +43121,16 @@ msgstr "在生物上显示叠加的图标"
 #: src/legacy_frontends/menus/options_graphics.cpp
 msgid "If true, show overlay icons over creatures such as effects, move mode and whether creatures can see the player."
 msgstr "开启时，在生物上显示叠加的图标，如效果、移动模式以及生物是否可以看到玩家。"
+
+#: src/domains/systems/options_reg_core.cpp
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "Character state modifiers"
+msgstr "角色状态修饰"
+
+#: src/domains/systems/options_reg_core.cpp
+#: src/legacy_frontends/menus/options_graphics.cpp
+msgid "If true, enables tileset-defined character sprite modifications based on movement state (crouching, running, etc.)."
+msgstr "开启时，贴图包定义的角色精灵图会根据移动状态（蹲下、奔跑等）改变。"
 
 #: src/domains/systems/options_reg_core.cpp
 #: src/legacy_frontends/menus/options_graphics.cpp
@@ -59010,11 +59044,6 @@ msgid ""
 msgstr ""
 "使用两个没有高速传输兼容性的设备进行相互传输会导致更长的传输时间。\n"
 "拥有同时与这两个设备兼容的外部存储设备则可以避免这种情况。"
-
-#: src/legacy_frontends/menus/game_inventory_ereader.cpp
-#, c-format
-msgid "You have no files to %s."
-msgstr "你没有能%s的文件。"
 
 #: src/legacy_frontends/menus/game_inventory_ereader.cpp
 #, c-format

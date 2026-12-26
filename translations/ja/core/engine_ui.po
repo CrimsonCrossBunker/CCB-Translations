@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-25 21:11+0000\n"
-"PO-Revision-Date: 2026-12-25 22:41\n"
+"POT-Creation-Date: 2026-12-26 10:53+0000\n"
+"PO-Revision-Date: 2026-12-26 12:45\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -14120,13 +14120,13 @@ msgstr "低い姿勢で攻撃を命中させるのは困難です。"
 
 #: src/domains/combat/melee_attack.cpp
 #, c-format
-msgid "The %s has dead batteries and will not move its arms."
-msgstr "%sはバッテリー切れのためアームが動きません。"
+msgid "The %s hisses as its hydraulic arm pumps forward!"
+msgstr "%sの油圧式アームがシュッと音を立てて突き出されました！"
 
 #: src/domains/combat/melee_attack.cpp
 #, c-format
-msgid "The %s hisses as its hydraulic arm pumps forward!"
-msgstr "%sの油圧式アームがシュッと音を立てて突き出されました！"
+msgid "The %s has dead batteries and will not move its arms."
+msgstr "%sはバッテリー切れのためアームが動きません。"
 
 #: src/domains/combat/melee_attack.cpp
 #, c-format
@@ -14215,12 +14215,12 @@ msgid "<npcname> hits something."
 msgstr "<npcname>の攻撃が何かに命中しました。"
 
 #: src/domains/combat/melee_attack.cpp
-msgid "You can't reach that through the solid surface."
-msgstr "固体表面を通り抜けられません。"
-
-#: src/domains/combat/melee_attack.cpp
 msgid "Your broken legs cannot hold you and you fall down."
 msgstr "折れた脚が身体を支えきれず、転倒しました。"
+
+#: src/domains/combat/melee_attack.cpp
+msgid "You can't reach that through the solid surface."
+msgstr "固体表面を通り抜けられません。"
 
 #: src/domains/combat/melee_attack.cpp
 msgid "This weapon is too unwieldy to attack with!"
@@ -30239,6 +30239,12 @@ msgstr "治療薬を注射しました。液体がチューブの中で暴れま
 #, c-format
 msgid "You have no eligible devices to %s."
 msgstr "%sに適したデバイスを所持していません。"
+
+#: src/domains/iuse/iuse_efile.cpp
+#: src/legacy_frontends/menus/game_inventory_ereader.cpp
+#, c-format
+msgid "You have no files to %s."
+msgstr "対象ファイルがありません: %s"
 
 #: src/domains/iuse/iuse_efile.cpp
 msgid "This device has no files!"
@@ -51137,11 +51143,6 @@ msgid ""
 msgstr ""
 "高速通信規格の互換性がないデバイス間では転送に時間が掛かります。\n"
 "双方のデバイスと互換性がある外部ストレージがあれば低速転送を回避できます。"
-
-#: src/legacy_frontends/menus/game_inventory_ereader.cpp
-#, c-format
-msgid "You have no files to %s."
-msgstr "対象ファイルがありません: %s"
 
 #: src/legacy_frontends/menus/game_inventory_ereader.cpp
 #, c-format
