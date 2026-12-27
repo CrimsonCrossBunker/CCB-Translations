@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-26 19:59+0000\n"
-"PO-Revision-Date: 2026-12-26 21:37\n"
+"POT-Creation-Date: 2026-12-27 07:52+0000\n"
+"PO-Revision-Date: 2026-12-27 08:02\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -2208,6 +2208,7 @@ msgstr "頭"
 #: data/json/ui/bodypart_status.data.lua data/json/ui/hp.data.lua
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "TORSO"
 msgstr "胴  "
 
@@ -2269,6 +2270,7 @@ msgstr "血液抜取"
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
 #: data/mods/dda/mutation_body_parts/head_and_eyes.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "HEAD"
 msgstr "頭 "
 
@@ -8540,6 +8542,11 @@ msgstr "ドアは施錠されています！"
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "%1$sの%2$sを開けました。"
+
+#: src/domains/character/avatar_action_subtile.cpp
+#: src/domains/movement/movement_walk.cpp
+msgid "You cannot board a vehicle whilst riding."
+msgstr "騎乗中は車両に搭乗できません。"
 
 #: src/domains/character/avatar_action_throw.cpp
 #: src/legacy_frontends/input/avatar_action_ui.cpp
@@ -15817,12 +15824,32 @@ msgid "By quartering a previously field dressed corpse you will acquire four par
 msgstr "内臓を摘出した死体を部位ごとに分割することで、重量と体積を減らすことができます。大型動物を運びたい時に役立つかもしれません。この解体方法は皮や毛皮などを破壊してしまうため、それらを収穫したい場合は使用しないでください。"
 
 #: src/domains/crafting/butchery_actions.cpp
+msgid "Dismember corpse"
+msgstr "切断破壊"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "If you're aiming to just destroy a body outright and don't care about harvesting it, dismembering it will hack it apart in a very short amount of time but yields little to no usable flesh."
+msgstr "死体の完全な破壊が目的であり収穫は気にしないなら、短時間で死体をバラバラに切断できます。ただし、利用できる肉類はほとんど残りません。"
+
+#: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
 msgstr "精密解体"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "By careful dissection of the corpse, you will examine it for possible bionic implants, or discrete organs and harvest them if possible.  Requires scalpel-grade cutting tools, ruins corpse, and consumes a lot of time.  Your medical knowledge is most useful here."
 msgstr "死体を注意深く解剖し、利用できそうな生体部品や個別の臓器を採取します。作業にはメスと同程度の性能をもつ道具が必要で、非常に時間がかかり、作業後の死体は破壊されます。医学的知識が非常に役立つ作業です。"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "Dissecting may yield knowledge of:"
+msgstr "精密解体による熟練習得予測:"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "missing proficiencies"
+msgstr "未知の熟練"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "already known"
+msgstr "既知の熟練"
 
 #: src/domains/crafting/butchery_actions.cpp
 #, c-format
@@ -15832,6 +15859,24 @@ msgstr "完了まで%d%%"
 #: src/domains/crafting/butchery_actions.cpp
 msgid "partially complete"
 msgstr "未完了"
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d butchering</color>."
+msgstr "<color_cyan>解体(%d)</color>が現在所持している道具の最高値です。"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no butchering tool."
+msgstr "解体に必要な道具がありません。"
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d fine cutting</color>."
+msgstr "<color_cyan>精密切断(%d)</color>が現在所持している道具の最高値です。"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no fine cutting tool."
+msgstr "精密切断に必要な道具がありません。"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "can't see!"
@@ -34402,10 +34447,6 @@ msgstr "小さな人間用のスペースに詰め込まれています。"
 #: src/domains/movement/movement_walk.cpp
 msgid "All the stuff you're carrying isn't making it any easier to move in here."
 msgstr "所持アイテムが原因で、この場所での移動が困難になっています。"
-
-#: src/domains/movement/movement_walk.cpp
-msgid "You cannot board a vehicle whilst riding."
-msgstr "騎乗中は車両に搭乗できません。"
 
 #: src/domains/movement/movement_walk_feedback.cpp
 #, c-format

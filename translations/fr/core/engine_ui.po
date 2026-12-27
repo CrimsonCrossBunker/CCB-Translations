@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-26 19:59+0000\n"
-"PO-Revision-Date: 2026-12-26 21:37\n"
+"POT-Creation-Date: 2026-12-27 07:52+0000\n"
+"PO-Revision-Date: 2026-12-27 08:02\n"
 "Last-Translator: None\n"
 "Language-Team: French\n"
 "Language: fr\n"
@@ -2193,6 +2193,7 @@ msgstr "TÊTE"
 #: data/json/ui/bodypart_status.data.lua data/json/ui/hp.data.lua
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "TORSO"
 msgstr "TORSE"
 
@@ -2254,6 +2255,7 @@ msgstr "en train de saigner"
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
 #: data/mods/dda/mutation_body_parts/head_and_eyes.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "HEAD"
 msgstr "TÊTE"
 
@@ -7599,6 +7601,11 @@ msgstr "Cette porte est verrouillée!"
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "Vous ouvrez le/la/l'%2$s du/de la %1$s."
+
+#: src/domains/character/avatar_action_subtile.cpp
+#: src/domains/movement/movement_walk.cpp
+msgid "You cannot board a vehicle whilst riding."
+msgstr "Vous ne pouvez pas rentrer dans un véhicule sur le dos de votre monture."
 
 #: src/domains/character/avatar_action_throw.cpp
 #: src/legacy_frontends/input/avatar_action_ui.cpp
@@ -14507,12 +14514,32 @@ msgid "By quartering a previously field dressed corpse you will acquire four par
 msgstr "En divisant en quartiers un cadavre ayant été éviscéré, vous obtiendrez quatre morceaux de poids et de volume réduits.  Ceci peut être pratique si vous voulez transformer du gros gibier en quelque chose de plus transportable.  Cette action détruit la peau, le cuir ou la fourrure de la carcasse, donc ne l'utilisez pas si vous souhaiter obtenir cela de votre butin."
 
 #: src/domains/crafting/butchery_actions.cpp
+msgid "Dismember corpse"
+msgstr "démembrer le corps"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "If you're aiming to just destroy a body outright and don't care about harvesting it, dismembering it will hack it apart in a very short amount of time but yields little to no usable flesh."
+msgstr "Si vous souhaitez simplement détruire un corps sans vous soucier d'en récolter quoi que ce soit, le démembrer vous permettra de le découper en très peu de temps, mais ne produira que peu ou pas de chair comestible."
+
+#: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
 msgstr "Disséquer le cadavre"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "By careful dissection of the corpse, you will examine it for possible bionic implants, or discrete organs and harvest them if possible.  Requires scalpel-grade cutting tools, ruins corpse, and consumes a lot of time.  Your medical knowledge is most useful here."
 msgstr "En disséquant soigneusement un cadavre, vous l'examinerez à la recherche d'éventuels implants bioniques ou d'organes subtils et les prélèverez si possible.  Ceci nécessite un outil de coupe très précise, idéalement un scalpel ou quelque chose de ce genre, ruine totalement la carcasse pour la boucherie et prends beaucoup de temps.  Des connaissances médicales approfondies vous seront très utiles pour ne pas faire un mauvais boulot."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "Dissecting may yield knowledge of:"
+msgstr "Disséquer ceci pourrait vous aider à apprendre:"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "missing proficiencies"
+msgstr "aptitudes manquantes"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "already known"
+msgstr "déjà appris"
 
 #: src/domains/crafting/butchery_actions.cpp
 #, c-format
@@ -14522,6 +14549,24 @@ msgstr "%d%% terminé"
 #: src/domains/crafting/butchery_actions.cpp
 msgid "partially complete"
 msgstr "Partiellement complété·e"
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d butchering</color>."
+msgstr "Votre meilleur outil a <color_cyan>%d boucherie</color>."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no butchering tool."
+msgstr "Vous ne possédez aucun outil de boucherie"
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d fine cutting</color>."
+msgstr "Votre meilleur outil a <color_cyan>%d coupe fine</color>."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no fine cutting tool."
+msgstr "Vous n'avez aucun outil de coupe fine."
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "can't see!"
@@ -32469,10 +32514,6 @@ msgstr "Vous vous cachez dans le %s."
 #: src/domains/movement/movement_walk.cpp
 msgid "You barely fit in this tiny human vehicle."
 msgstr "Vous arrivez à peine à rentrer dans ce minuscule véhicule humain."
-
-#: src/domains/movement/movement_walk.cpp
-msgid "You cannot board a vehicle whilst riding."
-msgstr "Vous ne pouvez pas rentrer dans un véhicule sur le dos de votre monture."
 
 #: src/domains/movement/movement_walk_feedback.cpp
 #, c-format

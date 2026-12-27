@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-26 19:59+0000\n"
-"PO-Revision-Date: 2026-12-26 21:37\n"
+"POT-Creation-Date: 2026-12-27 07:52+0000\n"
+"PO-Revision-Date: 2026-12-27 08:02\n"
 "Last-Translator: None\n"
 "Language-Team: Polish\n"
 "Language: pl\n"
@@ -2017,6 +2017,7 @@ msgstr "GŁOWA"
 #: data/json/ui/bodypart_status.data.lua data/json/ui/hp.data.lua
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "TORSO"
 msgstr "TUŁÓW"
 
@@ -2078,6 +2079,7 @@ msgstr "spuszczanie krwi"
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
 #: data/mods/dda/mutation_body_parts/head_and_eyes.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "HEAD"
 msgstr "GŁOWA"
 
@@ -7083,6 +7085,11 @@ msgstr "Te drzwi są zamknięte!"
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "Otwierasz %2$s pojazdu %1$s."
+
+#: src/domains/character/avatar_action_subtile.cpp
+#: src/domains/movement/movement_walk.cpp
+msgid "You cannot board a vehicle whilst riding."
+msgstr "Nie możesz wejść do pojazdu jak jeździsz na wierzchowcu."
 
 #: src/domains/character/avatar_action_throw.cpp
 #: src/legacy_frontends/input/avatar_action_ui.cpp
@@ -13204,12 +13211,24 @@ msgid "By quartering a previously field dressed corpse you will acquire four par
 msgstr "Przez poćwiartowanie wcześniej wypatroszonego ciała uzyskasz cztery części o zmniejszonej wadze i rozmiarze. Może to pomóc w przetransportowaniu większej zdobyczy. Ta metoda niszczy skórę, futro, itp., więc nie używaj jej jeśli chcesz pozyskać je później."
 
 #: src/domains/crafting/butchery_actions.cpp
+msgid "Dismember corpse"
+msgstr "Rozczłonkuj ciało"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "If you're aiming to just destroy a body outright and don't care about harvesting it, dismembering it will hack it apart in a very short amount of time but yields little to no usable flesh."
+msgstr "Jeśli twoim celem jest po prostu zniszczenia ciała i nie zależy ci na pozyskaniu z niego czegokolwiek, rozczłonkowanie rozdzieli je w bardzo krótkim czasie, dając mało albo wcale użytecznej tkanki."
+
+#: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
 msgstr "Sekcja zwłok"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "By careful dissection of the corpse, you will examine it for possible bionic implants, or discrete organs and harvest them if possible.  Requires scalpel-grade cutting tools, ruins corpse, and consumes a lot of time.  Your medical knowledge is most useful here."
 msgstr "Przez ostrożną sekcję zwłok, zbadasz je pod kątem możliwych implantów bionicznych i pozyskasz je w miarę możliwości. Wymaga narzędzi do cięcia jakości skalpela, niszczy ciało i wymaga wiele czasu. Twoja wiedza medyczna bardzo się w tym przydaje."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "already known"
+msgstr "już to wiesz"
 
 #: src/domains/crafting/butchery_actions.cpp
 #, c-format
@@ -13219,6 +13238,24 @@ msgstr "Ukończono %d%%"
 #: src/domains/crafting/butchery_actions.cpp
 msgid "partially complete"
 msgstr "ukończono częściowo"
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d butchering</color>."
+msgstr "Twoje najlepsze narzędzie ma <color_cyan>%d rzeźnictwa</color>."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no butchering tool."
+msgstr "Nie masz narzędzia do rzeźnictwa."
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d fine cutting</color>."
+msgstr "Twoje najlepsze narzędzie ma <color_cyan>%d precyzyjnego cięcia</color>."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no fine cutting tool."
+msgstr "Nie masz narzędzia precyzyjnego cięcia."
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "can't see!"
@@ -28160,10 +28197,6 @@ msgstr "Twoje macki przywierają do ziemi ale odrywasz je."
 #, c-format
 msgid "You are hiding in the %s."
 msgstr "Ukrywasz się w %s."
-
-#: src/domains/movement/movement_walk.cpp
-msgid "You cannot board a vehicle whilst riding."
-msgstr "Nie możesz wejść do pojazdu jak jeździsz na wierzchowcu."
 
 #: src/domains/movement/movement_walk_feedback.cpp
 #, c-format

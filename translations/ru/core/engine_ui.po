@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-26 19:59+0000\n"
-"PO-Revision-Date: 2026-12-26 21:37\n"
+"POT-Creation-Date: 2026-12-27 07:52+0000\n"
+"PO-Revision-Date: 2026-12-27 08:01\n"
 "Last-Translator: None\n"
 "Language-Team: Russian\n"
 "Language: ru\n"
@@ -2209,6 +2209,7 @@ msgstr "ГОЛОВА"
 #: data/json/ui/bodypart_status.data.lua data/json/ui/hp.data.lua
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "TORSO"
 msgstr "ТОРС"
 
@@ -2270,6 +2271,7 @@ msgstr "кровотечение"
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
 #: data/mods/dda/mutation_body_parts/head_and_eyes.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "HEAD"
 msgstr "ГОЛОВА"
 
@@ -8624,6 +8626,11 @@ msgstr "Эта дверь закрыта!"
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "Вы открыли %2$s (%1$s)."
+
+#: src/domains/character/avatar_action_subtile.cpp
+#: src/domains/movement/movement_walk.cpp
+msgid "You cannot board a vehicle whilst riding."
+msgstr "Нельзя сесть в транспорт верхом."
 
 #: src/domains/character/avatar_action_throw.cpp
 #: src/legacy_frontends/input/avatar_action_ui.cpp
@@ -15966,12 +15973,32 @@ msgid "By quartering a previously field dressed corpse you will acquire four par
 msgstr "Четвертовав тушу, вы получите четыре части с уменьшенным весом и объёмом.  Это облегчит транспортировку крупной добычи.  Но это действие уничтожит кожу, мех, шкуру и подобное, поэтому не используйте его, если вы хотите получить их позже."
 
 #: src/domains/crafting/butchery_actions.cpp
+msgid "Dismember corpse"
+msgstr "Расчленить труп"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "If you're aiming to just destroy a body outright and don't care about harvesting it, dismembering it will hack it apart in a very short amount of time but yields little to no usable flesh."
+msgstr "Если вам нужно просто уничтожить тело, расчленение очень быстро разрубает его на части, но в результате вы почти не получите полезной плоти."
+
+#: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
 msgstr "Вскрытие"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "By careful dissection of the corpse, you will examine it for possible bionic implants, or discrete organs and harvest them if possible.  Requires scalpel-grade cutting tools, ruins corpse, and consumes a lot of time.  Your medical knowledge is most useful here."
 msgstr "Вы аккуратно вскрываете тело и осматриваете его на наличие имплантатов или каких-то органов.  Если они присутствуют вы, возможно, получите их.  Требуются инструменты с качеством, как у скальпеля.  Этот метод уничтожает тело и занимает много времени.  Медицинские знания помогают получить лучшие результаты."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "Dissecting may yield knowledge of:"
+msgstr "Разделка может дать знания о:"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "missing proficiencies"
+msgstr "недостающие навыки"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "already known"
+msgstr "уже известные"
 
 #: src/domains/crafting/butchery_actions.cpp
 #, c-format
@@ -15981,6 +16008,24 @@ msgstr "завершено на %d%%"
 #: src/domains/crafting/butchery_actions.cpp
 msgid "partially complete"
 msgstr "частично завершено"
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d butchering</color>."
+msgstr "У вашего лучшего инструмента разделка <color_cyan>%d уровня</color>."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no butchering tool."
+msgstr "У вас нет инструмента для разделки."
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d fine cutting</color>."
+msgstr "У вашего лучшего инструмента точное разрезание <color_cyan>%d уровня</color>."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no fine cutting tool."
+msgstr "У вас нет инструмента со свойством точного разрезания."
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "can't see!"
@@ -34822,10 +34867,6 @@ msgstr "Вы едва помещаетесь в этот крошечный тр
 #: src/domains/movement/movement_walk.cpp
 msgid "All the stuff you're carrying isn't making it any easier to move in here."
 msgstr "Всё, что вы несёте, не облегчает передвижение."
-
-#: src/domains/movement/movement_walk.cpp
-msgid "You cannot board a vehicle whilst riding."
-msgstr "Нельзя сесть в транспорт верхом."
 
 #: src/domains/movement/movement_walk_feedback.cpp
 #, c-format

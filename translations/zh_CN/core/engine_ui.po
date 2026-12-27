@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-26 19:59+0000\n"
-"PO-Revision-Date: 2026-12-26 21:37\n"
+"POT-Creation-Date: 2026-12-27 07:52+0000\n"
+"PO-Revision-Date: 2026-12-27 08:03\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -2310,6 +2310,7 @@ msgstr "头部"
 #: data/json/ui/bodypart_status.data.lua data/json/ui/hp.data.lua
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "TORSO"
 msgstr "躯干"
 
@@ -2371,6 +2372,7 @@ msgstr "流血"
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
 #: data/mods/dda/mutation_body_parts/head_and_eyes.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "HEAD"
 msgstr "头部"
 
@@ -9110,6 +9112,11 @@ msgstr "%s 已上锁。"
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "你打开了%1$s的%2$s。"
+
+#: src/domains/character/avatar_action_subtile.cpp
+#: src/domains/movement/movement_walk.cpp
+msgid "You cannot board a vehicle whilst riding."
+msgstr "不能在驾驶时登上载具。"
 
 #: src/domains/character/avatar_action_subtile.cpp
 #, c-format
@@ -17072,12 +17079,32 @@ msgid "By quartering a previously field dressed corpse you will acquire four par
 msgstr "将清理内脏后的胴体进一步切割成四块重量和体积都更小的四分体，方便大型猎物的尸体运输。该行为也会破坏尸体的皮肤、生皮、毛皮等，若你仍想要这些产物则不要使用该行为。"
 
 #: src/domains/crafting/butchery_actions.cpp
+msgid "Dismember corpse"
+msgstr "肢解尸体"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "If you're aiming to just destroy a body outright and don't care about harvesting it, dismembering it will hack it apart in a very short amount of time but yields little to no usable flesh."
+msgstr "如果你只希望快速摧毁尸体而并不关心收获，那么肢解尸体能够短时间内将其分成数块，缺点是几乎不会产出可用的肉。"
+
+#: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
 msgstr "解剖尸体"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "By careful dissection of the corpse, you will examine it for possible bionic implants, or discrete organs and harvest them if possible.  Requires scalpel-grade cutting tools, ruins corpse, and consumes a lot of time.  Your medical knowledge is most useful here."
 msgstr "通过仔细解剖尸体，检查可能存在的生化插件，或分离器官并尽可能收获它们。需要手术刀等级的切割工具，会毁坏尸体、消耗大量时间。你的医疗知识在此非常重要。"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "Dissecting may yield knowledge of:"
+msgstr "解剖这具尸体可以获得以下知识："
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "missing proficiencies"
+msgstr "缺少前置专长"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "already known"
+msgstr "已习得"
 
 #: src/domains/crafting/butchery_actions.cpp
 #, c-format
@@ -38101,10 +38128,6 @@ msgstr "你勉强把自己塞进那辆小小人类才能坐的车。"
 #: src/domains/movement/movement_walk.cpp
 msgid "All the stuff you're carrying isn't making it any easier to move in here."
 msgstr "你所携带的各类物品让你没法轻易挤进这里。"
-
-#: src/domains/movement/movement_walk.cpp
-msgid "You cannot board a vehicle whilst riding."
-msgstr "不能在驾驶时登上载具。"
 
 #: src/domains/movement/movement_walk_feedback.cpp
 #, c-format

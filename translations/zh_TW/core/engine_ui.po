@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-26 19:59+0000\n"
-"PO-Revision-Date: 2026-12-26 21:37\n"
+"POT-Creation-Date: 2026-12-27 07:52+0000\n"
+"PO-Revision-Date: 2026-12-27 08:03\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh\n"
@@ -2287,6 +2287,7 @@ msgstr "頭部"
 #: data/json/ui/bodypart_status.data.lua data/json/ui/hp.data.lua
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "TORSO"
 msgstr "軀幹"
 
@@ -2348,6 +2349,7 @@ msgstr "流血"
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
 #: data/mods/dda/mutation_body_parts/head_and_eyes.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "HEAD"
 msgstr "頭部"
 
@@ -8768,6 +8770,11 @@ msgstr "門鎖住了!"
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "你打開了 %1$s 的 %2$s。"
+
+#: src/domains/character/avatar_action_subtile.cpp
+#: src/domains/movement/movement_walk.cpp
+msgid "You cannot board a vehicle whilst riding."
+msgstr "騎乘時無法登上車輛。"
 
 #: src/domains/character/avatar_action_throw.cpp
 #: src/legacy_frontends/input/avatar_action_ui.cpp
@@ -16164,12 +16171,32 @@ msgid "By quartering a previously field dressed corpse you will acquire four par
 msgstr "對經過去除內臟作業的屍體進行四等分, 你將獲得四個重量和體積較小的部件。它將有助於運輸大型獵物。這個動作會破壞皮膚、皮革、毛皮等, 因此你如果想在稍後割取它們, 就請不要使用這手法。"
 
 #: src/domains/crafting/butchery_actions.cpp
+msgid "Dismember corpse"
+msgstr "肢解屍體"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "If you're aiming to just destroy a body outright and don't care about harvesting it, dismembering it will hack it apart in a very short amount of time but yields little to no usable flesh."
+msgstr "如果你只想徹底破壞屍體而且不關心屠宰收穫，那麼肢解它會在很短時間內將其砍碎，但是隻會產出沒用的殘渣。"
+
+#: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
 msgstr "解剖屍體"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "By careful dissection of the corpse, you will examine it for possible bionic implants, or discrete organs and harvest them if possible.  Requires scalpel-grade cutting tools, ruins corpse, and consumes a lot of time.  Your medical knowledge is most useful here."
 msgstr "通過仔細解剖屍體，你將檢查屍體內是否有安裝生化插件、或與眾不同的器官，並在狀態允許下取出它們。需要手術等級的精密切割工具，過程會破壞屍體，並花費大量的時間。進行作業時，你的醫學知識是決定成果的主要因素。"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "Dissecting may yield knowledge of:"
+msgstr "解剖可能獲得以下知識："
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "missing proficiencies"
+msgstr "缺失專精"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "already known"
+msgstr "已習得"
 
 #: src/domains/crafting/butchery_actions.cpp
 #, c-format
@@ -16185,6 +16212,24 @@ msgstr "%d%%已完成"
 #: src/domains/crafting/butchery_actions.cpp
 msgid "partially complete"
 msgstr "部分完成"
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d butchering</color>."
+msgstr "你最好的工具有<color_cyan>%d級 屠宰</color>。"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no butchering tool."
+msgstr "你沒有屠宰工具。"
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d fine cutting</color>."
+msgstr "你最好的工具有<color_cyan>%d級 精密切割</color>。"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no fine cutting tool."
+msgstr "你沒有精密切割工具。"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "can't see!"
@@ -35636,10 +35681,6 @@ msgstr "你塞不進這臺小小的人類車輛。"
 #: src/domains/movement/movement_walk.cpp
 msgid "All the stuff you're carrying isn't making it any easier to move in here."
 msgstr "身上的東西多到你幾乎擠不進來。"
-
-#: src/domains/movement/movement_walk.cpp
-msgid "You cannot board a vehicle whilst riding."
-msgstr "騎乘時無法登上車輛。"
 
 #: src/domains/movement/movement_walk_feedback.cpp
 #, c-format

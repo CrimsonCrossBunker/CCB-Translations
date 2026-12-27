@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-26 19:59+0000\n"
-"PO-Revision-Date: 2026-12-26 21:37\n"
+"POT-Creation-Date: 2026-12-27 07:52+0000\n"
+"PO-Revision-Date: 2026-12-27 08:02\n"
 "Last-Translator: None\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -1893,6 +1893,7 @@ msgstr "KOPF "
 #: data/json/ui/bodypart_status.data.lua data/json/ui/hp.data.lua
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "TORSO"
 msgstr "TORSO"
 
@@ -1934,6 +1935,7 @@ msgstr "blutend"
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
 #: data/mods/dda/mutation_body_parts/head_and_eyes.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "HEAD"
 msgstr "KOPF"
 
@@ -10665,12 +10667,32 @@ msgid "By quartering a previously field dressed corpse you will acquire four par
 msgstr "Durch Vierteilung einer bereits ausgenommenen Leiche erhältst du vier Teile mit reduziertem Volumen und Gewicht. Was natürlich beim Transport von Großwild helfen kann. Diese Technik zerstört allerdings Haut, Fell usw., verwenden sie also nicht, wenn genau darauf aus bist."
 
 #: src/domains/crafting/butchery_actions.cpp
+msgid "Dismember corpse"
+msgstr "Leiche zerstückeln"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "If you're aiming to just destroy a body outright and don't care about harvesting it, dismembering it will hack it apart in a very short amount of time but yields little to no usable flesh."
+msgstr "Wenn du eine Leiche einfach nur zerstören willst und dich nicht darum kümmerst, sie zu ernten, kannst du sie in kürzester Zeit zerstückeln, aber nur wenig bis gar kein verwertbares Fleisch erhalten."
+
+#: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
 msgstr "Leiche sezieren"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "By careful dissection of the corpse, you will examine it for possible bionic implants, or discrete organs and harvest them if possible.  Requires scalpel-grade cutting tools, ruins corpse, and consumes a lot of time.  Your medical knowledge is most useful here."
 msgstr "Durch ein sorgfältiges Sezieren der Leiche untersuchst du sie nach möglichen Bionikimplantaten oder eigenständigen Organen und entnimmst sie, falls möglich. Benötigt ein Werkzeug mit Feinschnittqualität, ruiniert die Leiche und benötigt viel Zeit. Deine medizinischen Kenntnisse werden hier am nützlichsten sein."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "Dissecting may yield knowledge of:"
+msgstr "Das Sezieren kann Erkenntnisse bringen über:"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "missing proficiencies"
+msgstr "Fehlende Kompetenzen"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "already known"
+msgstr "bereits bekannt"
 
 #: src/domains/crafting/butchery_actions.cpp
 #, c-format
@@ -10680,6 +10702,24 @@ msgstr "%d%% komplett"
 #: src/domains/crafting/butchery_actions.cpp
 msgid "partially complete"
 msgstr "teilweise fertig"
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d butchering</color>."
+msgstr "Dein bestes Werkzeug hat <color_cyan>%d schlachten</color>."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no butchering tool."
+msgstr "Du hast kein Werkzeug zum Schlachten."
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d fine cutting</color>."
+msgstr "Dein bestes Werkzeug hat <color_cyan>%d Feinschnitt</color>."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no fine cutting tool."
+msgstr "Du hast kein Werkzeug mit Feinschnittqualität."
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "can't see!"

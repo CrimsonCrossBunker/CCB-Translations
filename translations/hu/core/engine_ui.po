@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-26 19:59+0000\n"
-"PO-Revision-Date: 2026-12-26 21:37\n"
+"POT-Creation-Date: 2026-12-27 07:52+0000\n"
+"PO-Revision-Date: 2026-12-27 08:01\n"
 "Last-Translator: None\n"
 "Language-Team: Hungarian\n"
 "Language: hu\n"
@@ -2079,6 +2079,7 @@ msgstr "FEJ "
 #: data/json/ui/bodypart_status.data.lua data/json/ui/hp.data.lua
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "TORSO"
 msgstr "TÖRZS"
 
@@ -2136,6 +2137,7 @@ msgstr "vérzik"
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
 #: data/mods/dda/mutation_body_parts/head_and_eyes.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "HEAD"
 msgstr "FEJ"
 
@@ -9871,12 +9873,32 @@ msgid "By quartering a previously field dressed corpse you will acquire four par
 msgstr "Egy korábban kizsigerelt tetemet négy, könnyebb és kevesebb helyet foglaló részre bontasz. Ez segíthet nagyobb zsákmány elszállításánál. Ez a technika tönkreteszi a bőrt, szőrt és szőrmét, úgyhogy ha ezekre később szükséged lenne, ne ezt válaszd."
 
 #: src/domains/crafting/butchery_actions.cpp
+msgid "Dismember corpse"
+msgstr "Tetem feldarabolása"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "If you're aiming to just destroy a body outright and don't care about harvesting it, dismembering it will hack it apart in a very short amount of time but yields little to no usable flesh."
+msgstr "Ha csak a test megsemmisítésére törekszel, és nem érdekel a szervek kinyerése,  akkor a testet nagyon rövid idő alatt feldarabolhatod, de alig vagy egyáltalán nem marad használható hús."
+
+#: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
 msgstr "Hulla felboncolása"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "By careful dissection of the corpse, you will examine it for possible bionic implants, or discrete organs and harvest them if possible.  Requires scalpel-grade cutting tools, ruins corpse, and consumes a lot of time.  Your medical knowledge is most useful here."
 msgstr "A hulla óvatos felboncolásával megkeresed benne a bionikus implantátumokat vagy a belső szerveket, és lehetőség szerint azokat betakarítod. Szike minőségű mészárló szerszámra lesz szükséged, az eljárás tönkreteszi a hullát, és rengeteg időbe kerül. Itt leginkább az elsősegély ismereteidet tudod kamatoztatni."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "Dissecting may yield knowledge of:"
+msgstr "A boncolás révén a következő ismeretek szerezhetők:"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "missing proficiencies"
+msgstr "hiányzó jártasságok"
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "already known"
+msgstr "Már ismert"
 
 #: src/domains/crafting/butchery_actions.cpp
 #, c-format
@@ -9886,6 +9908,24 @@ msgstr "%d%% elkészült"
 #: src/domains/crafting/butchery_actions.cpp
 msgid "partially complete"
 msgstr "részben elkészült"
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d butchering</color>."
+msgstr "A legjobb eszközöd <color_cyan>%d mészárlás</color>-t tartalmaz."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no butchering tool."
+msgstr "Nincsen mészárlásra alkalmas szerszámod."
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d fine cutting</color>."
+msgstr "A legjobb szerszámod <color_cyan>%d finom vágó</color>."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no fine cutting tool."
+msgstr "Nincsen finom vágásra alkalmas szerszámod."
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "can't see!"

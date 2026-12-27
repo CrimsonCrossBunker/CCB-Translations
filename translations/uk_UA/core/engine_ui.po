@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-26 19:59+0000\n"
-"PO-Revision-Date: 2026-12-26 21:36\n"
+"POT-Creation-Date: 2026-12-27 07:52+0000\n"
+"PO-Revision-Date: 2026-12-27 08:01\n"
 "Last-Translator: None\n"
 "Language-Team: Ukrainian\n"
 "Language: uk\n"
@@ -1033,6 +1033,7 @@ msgstr "ГОЛОВА"
 #: data/json/ui/bodypart_status.data.lua data/json/ui/hp.data.lua
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "TORSO"
 msgstr "ТОРС"
 
@@ -1074,6 +1075,7 @@ msgstr "знекровлювання"
 #: data/json/ui/spacebar/spacebar_body_and_health_block.data.lua
 #: data/mods/dda/bionic_body_parts.lua data/mods/dda/body_parts.lua
 #: data/mods/dda/mutation_body_parts/head_and_eyes.lua
+#: data/mods/dda/recipe_categories.lua
 msgid "HEAD"
 msgstr "ГОЛОВА"
 
@@ -4167,12 +4169,25 @@ msgid "Full butchery"
 msgstr "Повне патрання"
 
 #: src/domains/crafting/butchery_actions.cpp
+msgid "Dismember corpse"
+msgstr "Розчленувати труп"
+
+#: src/domains/crafting/butchery_actions.cpp
 msgid "Dissect corpse"
 msgstr "Провести розтин трупа"
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "By careful dissection of the corpse, you will examine it for possible bionic implants, or discrete organs and harvest them if possible.  Requires scalpel-grade cutting tools, ruins corpse, and consumes a lot of time.  Your medical knowledge is most useful here."
 msgstr "Акуратно розтинаючи труп, ви оглянете його на наявність імплантатів чи яких-небудь органів, щоб вилучити їх при молжливості. Для цього потрібні якісні інструменти рівня скальпеля. Такий розтин знищує тіло і потребує багато часу. Ваші медичні знання визначають успішність результату."
+
+#: src/domains/crafting/butchery_actions.cpp
+#, c-format
+msgid "Your best tool has <color_cyan>%d butchering</color>."
+msgstr "Ваш найкращий інструмент має <color_cyan>рівень %d патрання/розбирання</color>."
+
+#: src/domains/crafting/butchery_actions.cpp
+msgid "You have no butchering tool."
+msgstr "У вас нема інструменту для патрання/розбирання."
 
 #: src/domains/crafting/butchery_actions.cpp
 msgid "Choose type of butchery:"
