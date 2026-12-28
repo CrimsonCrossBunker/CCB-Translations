@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-27 07:52+0000\n"
-"PO-Revision-Date: 2026-12-27 22:00\n"
+"POT-Creation-Date: 2026-12-28 12:54+0000\n"
+"PO-Revision-Date: 2026-12-28 16:03\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -23494,6 +23494,10 @@ msgstr "发现了有敌意的幸存者！"
 msgid "Monsters spotted!"
 msgstr "发现了怪物！"
 
+#: src/domains/game/game_movement_auto_overmap.cpp
+msgid "The destination is outside the supported elevation range."
+msgstr "目的地超出了支持的海拔高度范围。"
+
 #: src/domains/game/game_movement_climbing.cpp
 msgid "Your skill in parkour makes up for your bad knees while climbing."
 msgstr "你的跑酷技巧让那不争气的膝盖稍微灵活了一点。"
@@ -23999,10 +24003,6 @@ msgstr "这里有个载具控制器，但你无法在骑乘时使用它。"
 #: src/domains/game/game_movement_place.cpp
 msgid "You're about to stop hauling!"
 msgstr "你停下了搬运！"
-
-#: src/domains/game/game_movement_place.cpp
-msgid "The destination is outside the supported elevation range."
-msgstr "目的地超出了支持的海拔高度范围。"
 
 #: src/domains/game/game_npcs_followers.cpp
 msgid "Faction Camp"
@@ -47327,20 +47327,20 @@ msgid "Select an indoor air conditioner"
 msgstr "选择一台室内空调机"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
-msgid "You lose control as the vehicle starts skidding."
-msgstr "你无法控制载具，开始打滑。"
-
-#: src/domains/vehicles/vehicle_autodrive_control.cpp
-msgid "Can't see a path forward."
-msgstr "无法看清前方道路。"
-
-#: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You can't see anything in front of your vehicle!"
 msgstr "你无法看清载具前方道路！"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You're about to crash into something!"
 msgstr "你即将撞上其他物体了！"
+
+#: src/domains/vehicles/vehicle_autodrive_control.cpp
+msgid "You lose control as the vehicle starts skidding."
+msgstr "你无法控制载具，开始打滑。"
+
+#: src/domains/vehicles/vehicle_autodrive_control.cpp
+msgid "Can't see a path forward."
+msgstr "无法看清前方道路。"
 
 #: src/domains/vehicles/vehicle_construct_parts.cpp
 msgid "The vehicle part you were working on has gone!"
@@ -49909,136 +49909,6 @@ msgstr "%2d x %s"
 msgctxt "crafting gui"
 msgid "NEW!"
 msgstr "新！"
-
-#: src/legacy_frontends/crafting_gui.cpp
-#: src/legacy_frontends/menus/crafting_gui_state.cpp
-msgid "Crafter"
-msgstr "制作者"
-
-#: src/legacy_frontends/crafting_gui.cpp
-#, c-format
-msgid "* %d hidden recipe - %d in category *"
-msgstr "* %d种配方被隐藏 - 分类中共%d种配方 *"
-
-#: src/legacy_frontends/crafting_gui.cpp
-#, c-format
-msgid "* %d hidden recipes - %d in category *"
-msgstr "* %d种配方被隐藏 - 分类中共%d种配方 *"
-
-#: src/legacy_frontends/crafting_gui.cpp
-#, c-format
-msgid "* No hidden recipe - %d in category *"
-msgstr "* 无隐藏配方 - 分类中共%d种配方 *"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Activate"
-msgstr "激活"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Exit nav"
-msgstr "退出浏览"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Back"
-msgstr "返回"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Craft"
-msgstr "制造"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Describe"
-msgstr "描述"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Filter"
-msgstr "筛选"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Reset filter"
-msgstr "重置筛选条件"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Read/unread"
-msgstr "切换已读"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Mark all as read"
-msgstr "全部标记已读"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Show unread recipes first"
-msgstr "置顶未读配方"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Show/hide"
-msgstr "显示/隐藏"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Related"
-msgstr "关联"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Favorite"
-msgstr "收藏"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Batch"
-msgstr "批量"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Batch +"
-msgstr "批量 +"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Batch -"
-msgstr "批量 -"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Set batch"
-msgstr "设置批量"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Choose crafter"
-msgstr "选择制作者"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Prioritize"
-msgstr "提高优先级"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Deprioritize"
-msgstr "降低优先级"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Navigate details"
-msgstr "浏览详情"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Keybindings"
-msgstr "按键设置"
 
 #: src/legacy_frontends/debug_console.cpp
 msgid "Turn back.  This door was sealed for cause."
@@ -54565,17 +54435,6 @@ msgstr "是否将该列表中配方全部标记为已读？此操作无法撤销
 msgid "Mark filtered recipes as read?  This cannot be undone.  You can mark all recipes by choosing yes and pressing %s again."
 msgstr "是否将搜索结果全部标记为已读？此操作无法撤销。确认后再次按下 %s 键标记所有配方。"
 
-#. ~ Key binding name
-#: src/legacy_frontends/menus/crafting_gui_actions.cpp
-#: data/raw/keybindings.json
-msgid "Set batch size"
-msgstr "设置批量大小"
-
-#: src/legacy_frontends/menus/crafting_gui_actions.cpp
-#, c-format
-msgid "Enter amount to craft (1-%d):"
-msgstr "输入制作数量（1-%d）："
-
 #: src/legacy_frontends/menus/crafting_gui_helpers.cpp
 #, c-format
 msgid "Minor Failure Chance: <color_%s>%2.2f%%</color>"
@@ -55257,6 +55116,11 @@ msgstr ""
 "使用 <color_red>上/下按键</color> 查看历史记录。"
 
 #: src/legacy_frontends/menus/crafting_gui_state.cpp
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgid "Crafter"
+msgstr "制作者"
+
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
 msgid "Can craft"
 msgstr "可制造"
 
@@ -55329,18 +55193,7 @@ msgstr "选择要比较的物品。"
 msgid "There are no items to compare."
 msgstr "没有可比较的项目。"
 
-#: src/legacy_frontends/menus/crafting_gui_state.cpp
-#, c-format
-msgid ""
-"Added %d components to the priority filter.\n"
-"Added: %s\n"
-"New Filter: %s"
-msgstr ""
-"增加%d配料到优先级预设。\n"
-"增加：%s\n"
-"预设更新为：%s"
-
-#: src/legacy_frontends/menus/crafting_gui_state.cpp
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
 #, c-format
 msgid ""
 "Did not find anything to add to the priority filter.\n"
@@ -55351,18 +55204,7 @@ msgstr ""
 "\n"
 "预设：%s"
 
-#: src/legacy_frontends/menus/crafting_gui_state.cpp
-#, c-format
-msgid ""
-"Removed %d components from the priority filter.\n"
-"Removed: %s\n"
-"New Filter: %s"
-msgstr ""
-"从优先级预设中移除%d配料。\n"
-"移除：%s\n"
-"预设更新为：%s"
-
-#: src/legacy_frontends/menus/crafting_gui_state.cpp
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
 #, c-format
 msgid ""
 "Did not find anything to remove from the priority filter.\n"
@@ -55371,6 +55213,142 @@ msgstr ""
 "未发现可从优先级预设移除的物品。\n"
 "\n"
 "预设：%s"
+
+#. ~ Key binding name
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+#: data/raw/keybindings.json
+msgid "Set batch size"
+msgstr "设置批量大小"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+#, c-format
+msgid "Enter amount to craft (1-%d):"
+msgstr "输入制作数量（1-%d）："
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+#, c-format
+msgid "* %d hidden recipe - %d in category *"
+msgstr "* %d种配方被隐藏 - 分类中共%d种配方 *"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+#, c-format
+msgid "* %d hidden recipes - %d in category *"
+msgstr "* %d种配方被隐藏 - 分类中共%d种配方 *"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+#, c-format
+msgid "* No hidden recipe - %d in category *"
+msgstr "* 无隐藏配方 - 分类中共%d种配方 *"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Activate"
+msgstr "激活"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Exit nav"
+msgstr "退出浏览"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Back"
+msgstr "返回"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Craft"
+msgstr "制造"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Describe"
+msgstr "描述"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Filter"
+msgstr "筛选"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Reset filter"
+msgstr "重置筛选条件"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Read/unread"
+msgstr "切换已读"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Mark all as read"
+msgstr "全部标记已读"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Show unread recipes first"
+msgstr "置顶未读配方"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Show/hide"
+msgstr "显示/隐藏"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Related"
+msgstr "关联"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Favorite"
+msgstr "收藏"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Batch"
+msgstr "批量"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Batch +"
+msgstr "批量 +"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Batch -"
+msgstr "批量 -"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Set batch"
+msgstr "设置批量"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Choose crafter"
+msgstr "选择制作者"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Prioritize"
+msgstr "提高优先级"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Deprioritize"
+msgstr "降低优先级"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Navigate details"
+msgstr "浏览详情"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Keybindings"
+msgstr "按键设置"
 
 #: src/legacy_frontends/menus/debug_menu_actions.cpp
 #, c-format
@@ -64867,6 +64845,48 @@ msgstr "区域："
 msgid "Note preview"
 msgstr "备注预览"
 
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+#, c-format
+msgid "Distance: %d %s"
+msgstr "距离目标：%d %s"
+
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+msgid "<color_red>* Random city *</color>"
+msgstr "<color_red>*随机城市*</color>"
+
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+msgid "Location: <color_white>(?,?)</color>:<color_white>(?,?)</color>"
+msgstr "地点：<color_white>(?,?)</color>:<color_white>(?,?)</color>"
+
+#. ~ "pop" refers to population count
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+msgid "(pop <color_white>?</color>)"
+msgstr "（人口：<color_white>?</color>）"
+
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+msgid "Select a starting city"
+msgstr "选择起始城市。"
+
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+#, c-format
+msgid "%s (size: %d)"
+msgstr "%s（大小：%d）"
+
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+#, c-format
+msgid "Location: <color_white>%s</color>:<color_white>%s</color>"
+msgstr "地点：<color_white>%s</color>：<color_white>%s</color>"
+
+#. ~ "pop" refers to population count
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+#, c-format
+msgid "(pop <color_white>%d</color>)"
+msgstr "（人口：<color_white>%d</color>）"
+
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+msgid "Choose Translocation Location"
+msgstr "选择传送地点"
+
 #: src/legacy_frontends/menus/overmap_ui_nav.cpp
 msgid "No overmap special args at this location."
 msgstr "此位置无大地图特殊地形参数。"
@@ -66461,6 +66481,32 @@ msgstr "低优先级"
 msgid "You don't see any items around you!"
 msgstr "你周围没有任何物品！"
 
+#. ~ Key binding name
+#: src/legacy_frontends/menus/surroundings_menu_entity_tabs.cpp
+#: data/raw/keybindings.json
+msgid "Filter monsters"
+msgstr "筛选怪物"
+
+#: src/legacy_frontends/menus/surroundings_menu_entity_tabs.cpp
+msgid "Type part of a monster's name to filter it."
+msgstr "输入怪物的部分名称以筛选。"
+
+#: src/legacy_frontends/menus/surroundings_menu_entity_tabs.cpp
+msgid "Previous terrain/furniture"
+msgstr "先前的地形/家具"
+
+#: src/legacy_frontends/menus/surroundings_menu_entity_tabs.cpp
+msgid "Next terrain/furniture"
+msgstr "下一个地形/家具"
+
+#: src/legacy_frontends/menus/surroundings_menu_entity_tabs.cpp
+msgid "Filter terrain and furniture"
+msgstr "筛选地形/家具"
+
+#: src/legacy_frontends/menus/surroundings_menu_entity_tabs.cpp
+msgid "Type part of a terrain's or furniture's name to filter it."
+msgstr "输入地形/家具的部分名称以筛选。"
+
 #: src/legacy_frontends/menus/surroundings_menu_prompts.cpp
 #, c-format
 msgid "%s (Direction button or mouse)"
@@ -66482,32 +66528,6 @@ msgstr "高优先"
 #: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
 msgid "Low priority"
 msgstr "低优先"
-
-#. ~ Key binding name
-#: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
-#: data/raw/keybindings.json
-msgid "Filter monsters"
-msgstr "筛选怪物"
-
-#: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
-msgid "Type part of a monster's name to filter it."
-msgstr "输入怪物的部分名称以筛选。"
-
-#: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
-msgid "Previous terrain/furniture"
-msgstr "先前的地形/家具"
-
-#: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
-msgid "Next terrain/furniture"
-msgstr "下一个地形/家具"
-
-#: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
-msgid "Filter terrain and furniture"
-msgstr "筛选地形/家具"
-
-#: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
-msgid "Type part of a terrain's or furniture's name to filter it."
-msgstr "输入地形/家具的部分名称以筛选。"
 
 #: src/legacy_frontends/menus/trade_ui.cpp
 msgid "Unit price"
@@ -68202,50 +68222,8 @@ msgid "%s"
 msgstr "%s"
 
 #: src/legacy_frontends/overmap_ui.cpp
-#, c-format
-msgid "Distance: %d %s"
-msgstr "距离目标：%d %s"
-
-#: src/legacy_frontends/overmap_ui.cpp
 msgid "Overmap"
 msgstr "大地图"
-
-#: src/legacy_frontends/overmap_ui.cpp
-msgid "<color_red>* Random city *</color>"
-msgstr "<color_red>*随机城市*</color>"
-
-#: src/legacy_frontends/overmap_ui.cpp
-msgid "Location: <color_white>(?,?)</color>:<color_white>(?,?)</color>"
-msgstr "地点：<color_white>(?,?)</color>:<color_white>(?,?)</color>"
-
-#. ~ "pop" refers to population count
-#: src/legacy_frontends/overmap_ui.cpp
-msgid "(pop <color_white>?</color>)"
-msgstr "（人口：<color_white>?</color>）"
-
-#: src/legacy_frontends/overmap_ui.cpp
-msgid "Select a starting city"
-msgstr "选择起始城市。"
-
-#: src/legacy_frontends/overmap_ui.cpp
-#, c-format
-msgid "%s (size: %d)"
-msgstr "%s（大小：%d）"
-
-#: src/legacy_frontends/overmap_ui.cpp
-#, c-format
-msgid "Location: <color_white>%s</color>:<color_white>%s</color>"
-msgstr "地点：<color_white>%s</color>：<color_white>%s</color>"
-
-#. ~ "pop" refers to population count
-#: src/legacy_frontends/overmap_ui.cpp
-#, c-format
-msgid "(pop <color_white>%d</color>)"
-msgstr "（人口：<color_white>%d</color>）"
-
-#: src/legacy_frontends/overmap_ui.cpp
-msgid "Choose Translocation Location"
-msgstr "选择传送地点"
 
 #: src/legacy_frontends/pet_inventory_ui.cpp
 #, c-format

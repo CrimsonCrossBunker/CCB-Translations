@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-27 07:52+0000\n"
-"PO-Revision-Date: 2026-12-27 08:03\n"
+"POT-Creation-Date: 2026-12-28 12:54+0000\n"
+"PO-Revision-Date: 2026-12-28 16:04\n"
 "Last-Translator: None\n"
 "Language-Team: Portuguese, Brazilian\n"
 "Language: pt\n"
@@ -41384,20 +41384,20 @@ msgid "Turn off"
 msgstr "Desligar"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
-msgid "You lose control as the vehicle starts skidding."
-msgstr "Você perde controle enquanto o veículo começa a derrapar."
-
-#: src/domains/vehicles/vehicle_autodrive_control.cpp
-msgid "Can't see a path forward."
-msgstr "Não se encontra um caminho em frente."
-
-#: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You can't see anything in front of your vehicle!"
 msgstr "Você não consegue ver nada em frente ao seu veículo!"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You're about to crash into something!"
 msgstr "Você está prestes a bater em alguma coisa!"
+
+#: src/domains/vehicles/vehicle_autodrive_control.cpp
+msgid "You lose control as the vehicle starts skidding."
+msgstr "Você perde controle enquanto o veículo começa a derrapar."
+
+#: src/domains/vehicles/vehicle_autodrive_control.cpp
+msgid "Can't see a path forward."
+msgstr "Não se encontra um caminho em frente."
 
 #: src/domains/vehicles/vehicle_construct_parts.cpp
 msgid "The vehicle part you were working on has gone!"
@@ -43110,131 +43110,6 @@ msgstr "Receitas"
 msgctxt "crafting gui"
 msgid "NEW!"
 msgstr "NOVO!"
-
-#: src/legacy_frontends/crafting_gui.cpp
-#: src/legacy_frontends/menus/crafting_gui_state.cpp
-msgid "Crafter"
-msgstr "Fabricante"
-
-#: src/legacy_frontends/crafting_gui.cpp
-#, c-format
-msgid "* %d hidden recipe - %d in category *"
-msgstr "* %d receita oculta - %d na categoria *"
-
-#: src/legacy_frontends/crafting_gui.cpp
-#, c-format
-msgid "* %d hidden recipes - %d in category *"
-msgstr "* %d receitas ocultas - %d na categoria *"
-
-#: src/legacy_frontends/crafting_gui.cpp
-#, c-format
-msgid "* No hidden recipe - %d in category *"
-msgstr "* Nenhuma receita oculta - %d na categoria *"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Activate"
-msgstr "Ativar"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Exit nav"
-msgstr "Sair da navegação"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Back"
-msgstr "Voltar"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Craft"
-msgstr "Fabricar"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Describe"
-msgstr "Descrever"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Filter"
-msgstr "Filtrar"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Reset filter"
-msgstr "Redefinir filtro"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Read/unread"
-msgstr "Lida/não lida"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Mark all as read"
-msgstr "Marcar todos como lidos"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Show unread recipes first"
-msgstr "Mostrar receitas não lidas primeiro"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Show/hide"
-msgstr "Exibir/ocultar"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Related"
-msgstr "Relacionado"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Favorite"
-msgstr "Favorito"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Batch"
-msgstr "Fazer em massa"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Batch +"
-msgstr "Lote +"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Batch -"
-msgstr "Lote -"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Choose crafter"
-msgstr "Escolher fabricante"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Prioritize"
-msgstr "Priorizar"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Deprioritize"
-msgstr "Despriorizar"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Navigate details"
-msgstr "Navegar detalhes"
-
-#: src/legacy_frontends/crafting_gui.cpp
-msgctxt "crafting gui"
-msgid "Keybindings"
-msgstr "Teclas"
 
 #: src/legacy_frontends/debug_console.cpp
 msgid "Turn back.  This door was sealed for cause."
@@ -46733,6 +46608,11 @@ msgstr ""
 "Use <color_red> seta para cima/ baixo</color> para percorrer o seu histórico de pesquisa."
 
 #: src/legacy_frontends/menus/crafting_gui_state.cpp
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgid "Crafter"
+msgstr "Fabricante"
+
+#: src/legacy_frontends/menus/crafting_gui_state.cpp
 msgid "Can craft"
 msgstr "Pode criar"
 
@@ -46802,18 +46682,7 @@ msgstr "Selecione o item para comparar com."
 msgid "There are no items to compare."
 msgstr "Não há itens para comparar."
 
-#: src/legacy_frontends/menus/crafting_gui_state.cpp
-#, c-format
-msgid ""
-"Added %d components to the priority filter.\n"
-"Added: %s\n"
-"New Filter: %s"
-msgstr ""
-"%d componentes adicionados ao filtro de prioridade.\n"
-"Adicionados: %s\n"
-"Novo filtro: %s"
-
-#: src/legacy_frontends/menus/crafting_gui_state.cpp
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
 #, c-format
 msgid ""
 "Did not find anything to add to the priority filter.\n"
@@ -46824,18 +46693,7 @@ msgstr ""
 "\n"
 "Filtro: %s"
 
-#: src/legacy_frontends/menus/crafting_gui_state.cpp
-#, c-format
-msgid ""
-"Removed %d components from the priority filter.\n"
-"Removed: %s\n"
-"New Filter: %s"
-msgstr ""
-"%d componentes removidos do filtro de prioridade.\n"
-"Removidos: %s\n"
-"Novo filtro: %s"
-
-#: src/legacy_frontends/menus/crafting_gui_state.cpp
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
 #, c-format
 msgid ""
 "Did not find anything to remove from the priority filter.\n"
@@ -46843,6 +46701,126 @@ msgid ""
 msgstr ""
 "Não encontrei nada para remover do filtro de prioridade.\n"
 "Filtro: %s"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+#, c-format
+msgid "* %d hidden recipe - %d in category *"
+msgstr "* %d receita oculta - %d na categoria *"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+#, c-format
+msgid "* %d hidden recipes - %d in category *"
+msgstr "* %d receitas ocultas - %d na categoria *"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+#, c-format
+msgid "* No hidden recipe - %d in category *"
+msgstr "* Nenhuma receita oculta - %d na categoria *"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Activate"
+msgstr "Ativar"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Exit nav"
+msgstr "Sair da navegação"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Back"
+msgstr "Voltar"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Craft"
+msgstr "Fabricar"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Describe"
+msgstr "Descrever"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Filter"
+msgstr "Filtrar"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Reset filter"
+msgstr "Redefinir filtro"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Read/unread"
+msgstr "Lida/não lida"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Mark all as read"
+msgstr "Marcar todos como lidos"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Show unread recipes first"
+msgstr "Mostrar receitas não lidas primeiro"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Show/hide"
+msgstr "Exibir/ocultar"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Related"
+msgstr "Relacionado"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Favorite"
+msgstr "Favorito"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Batch"
+msgstr "Fazer em massa"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Batch +"
+msgstr "Lote +"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Batch -"
+msgstr "Lote -"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Choose crafter"
+msgstr "Escolher fabricante"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Prioritize"
+msgstr "Priorizar"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Deprioritize"
+msgstr "Despriorizar"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Navigate details"
+msgstr "Navegar detalhes"
+
+#: src/legacy_frontends/menus/crafting_gui_tracking.cpp
+msgctxt "crafting gui"
+msgid "Keybindings"
+msgstr "Teclas"
 
 #: src/legacy_frontends/menus/debug_menu_actions.cpp
 #: src/legacy_frontends/menus/debug_menu_uilists.cpp
@@ -54318,6 +54296,37 @@ msgstr "Zona:"
 msgid "Note preview"
 msgstr "Prévia de nota"
 
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+#, c-format
+msgid "Distance: %d %s"
+msgstr "Distância: %d %s"
+
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+msgid "<color_red>* Random city *</color>"
+msgstr "<color_red>* Cidade aleatória * </color>"
+
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+msgid "Location: <color_white>(?,?)</color>:<color_white>(?,?)</color>"
+msgstr "Local: <color_white>(?,?)</color>:<color_white>(?,?)</color>"
+
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+msgid "Select a starting city"
+msgstr "Selecione uma cidade inicial"
+
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+#, c-format
+msgid "%s (size: %d)"
+msgstr "%s (tamanho: %d)"
+
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+#, c-format
+msgid "Location: <color_white>%s</color>:<color_white>%s</color>"
+msgstr "Local: <color_white>%s</color>:<color_white>%s</color>"
+
+#: src/legacy_frontends/menus/overmap_ui_entrypoints.cpp
+msgid "Choose Translocation Location"
+msgstr "Escolha o local de translocação"
+
 #: src/legacy_frontends/menus/overmap_ui_nav.cpp
 msgid "No overmap special args at this location."
 msgstr "Nenhum argumento especial de mapa geral neste local."
@@ -55593,6 +55602,32 @@ msgstr "BAIXA PRIORIDADE"
 msgid "You don't see any items around you!"
 msgstr "Você não vê nenhum item ao seu redor!"
 
+#. ~ Key binding name
+#: src/legacy_frontends/menus/surroundings_menu_entity_tabs.cpp
+#: data/raw/keybindings.json
+msgid "Filter monsters"
+msgstr "Filtrar monstros"
+
+#: src/legacy_frontends/menus/surroundings_menu_entity_tabs.cpp
+msgid "Type part of a monster's name to filter it."
+msgstr "Digite parte do nome de um monstro para filtrá-lo."
+
+#: src/legacy_frontends/menus/surroundings_menu_entity_tabs.cpp
+msgid "Previous terrain/furniture"
+msgstr "Terreno/mobília anterior"
+
+#: src/legacy_frontends/menus/surroundings_menu_entity_tabs.cpp
+msgid "Next terrain/furniture"
+msgstr "Próximo terreno/mobília"
+
+#: src/legacy_frontends/menus/surroundings_menu_entity_tabs.cpp
+msgid "Filter terrain and furniture"
+msgstr "Filtrar terreno e mobília"
+
+#: src/legacy_frontends/menus/surroundings_menu_entity_tabs.cpp
+msgid "Type part of a terrain's or furniture's name to filter it."
+msgstr "Digite parte do nome de um terreno ou mobília para filtrá-lo."
+
 #: src/legacy_frontends/menus/surroundings_menu_prompts.cpp
 #, c-format
 msgid "%s (Direction button or mouse)"
@@ -55614,32 +55649,6 @@ msgstr "Prioridade alta"
 #: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
 msgid "Low priority"
 msgstr "Prioridade baixa"
-
-#. ~ Key binding name
-#: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
-#: data/raw/keybindings.json
-msgid "Filter monsters"
-msgstr "Filtrar monstros"
-
-#: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
-msgid "Type part of a monster's name to filter it."
-msgstr "Digite parte do nome de um monstro para filtrá-lo."
-
-#: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
-msgid "Previous terrain/furniture"
-msgstr "Terreno/mobília anterior"
-
-#: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
-msgid "Next terrain/furniture"
-msgstr "Próximo terreno/mobília"
-
-#: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
-msgid "Filter terrain and furniture"
-msgstr "Filtrar terreno e mobília"
-
-#: src/legacy_frontends/menus/surroundings_menu_tabs.cpp
-msgid "Type part of a terrain's or furniture's name to filter it."
-msgstr "Digite parte do nome de um terreno ou mobília para filtrá-lo."
 
 #: src/legacy_frontends/menus/trade_ui.cpp
 msgid "Unit price"
@@ -56918,39 +56927,8 @@ msgid "%s (Case Sensitive)"
 msgstr "%s (Sensível à Caixa Alta/Baixa)"
 
 #: src/legacy_frontends/overmap_ui.cpp
-#, c-format
-msgid "Distance: %d %s"
-msgstr "Distância: %d %s"
-
-#: src/legacy_frontends/overmap_ui.cpp
 msgid "Overmap"
 msgstr "Mapa"
-
-#: src/legacy_frontends/overmap_ui.cpp
-msgid "<color_red>* Random city *</color>"
-msgstr "<color_red>* Cidade aleatória * </color>"
-
-#: src/legacy_frontends/overmap_ui.cpp
-msgid "Location: <color_white>(?,?)</color>:<color_white>(?,?)</color>"
-msgstr "Local: <color_white>(?,?)</color>:<color_white>(?,?)</color>"
-
-#: src/legacy_frontends/overmap_ui.cpp
-msgid "Select a starting city"
-msgstr "Selecione uma cidade inicial"
-
-#: src/legacy_frontends/overmap_ui.cpp
-#, c-format
-msgid "%s (size: %d)"
-msgstr "%s (tamanho: %d)"
-
-#: src/legacy_frontends/overmap_ui.cpp
-#, c-format
-msgid "Location: <color_white>%s</color>:<color_white>%s</color>"
-msgstr "Local: <color_white>%s</color>:<color_white>%s</color>"
-
-#: src/legacy_frontends/overmap_ui.cpp
-msgid "Choose Translocation Location"
-msgstr "Escolha o local de translocação"
 
 #. ~ 1$ = name of the limb score (ex: Balance), 2$ = current score value
 #. (colored)
