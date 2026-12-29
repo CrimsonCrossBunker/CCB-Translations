@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-29 12:08+0000\n"
-"PO-Revision-Date: 2026-12-29 14:50\n"
+"POT-Creation-Date: 2026-12-29 22:04+0000\n"
+"PO-Revision-Date: 2026-12-29 23:21\n"
 "Last-Translator: None\n"
 "Language-Team: Portuguese, Brazilian\n"
 "Language: pt\n"
@@ -11166,6 +11166,18 @@ msgid "Toggle which fault?"
 msgstr "Alternar qual defeito?"
 
 #: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Time required: <color_cyan>%s</color>\n"
+msgstr "Tempo necessário: <color_cyan>%s</color>\n"
+
+#: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Skills: %s\n"
+msgstr "Habilidades: %s\n"
+
+#: src/domains/character/character_mend.cpp
 msgid "It is damaged, but cannot be repaired."
 msgstr "Está danificado, mas não pode ser reparado."
 
@@ -21766,6 +21778,10 @@ msgid "There is a sheer drop halfway down.  Use your vines to descend?"
 msgstr "Há uma queda íngreme no meio do caminho. Usar suas vinhas para descer?"
 
 #: src/domains/game/game_wait_sleep_zones.cpp
+msgid "You effortlessly lower yourself and leave a vine rooted for future use."
+msgstr "Você desce sem esforço e deixa uma videira enraizada para uso futuro."
+
+#: src/domains/game/game_wait_sleep_zones.cpp
 #: src/domains/movement/vertical_movement.cpp
 #: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
 msgid "Detach a vine?  It'll hurt, but you'll be able to climb back up…"
@@ -21778,10 +21794,6 @@ msgstr "Você desce por suas vinhas, embora deixar uma parte de você para trás
 #: src/domains/game/game_wait_sleep_zones.cpp
 msgid "You gingerly descend using your vines."
 msgstr "Você descende cautelosamente usando suas vinhas."
-
-#: src/domains/game/game_wait_sleep_zones.cpp
-msgid "You effortlessly lower yourself and leave a vine rooted for future use."
-msgstr "Você desce sem esforço e deixa uma videira enraizada para uso futuro."
 
 #: src/domains/game/game_wait_sleep_zones.cpp
 msgid "There is a sheer drop halfway down.  Climb your grappling hook down?"
@@ -44890,15 +44902,6 @@ msgstr "tecla desconhecida %ld"
 msgid "Wait till you wake up…"
 msgstr "Espere até acordar…"
 
-#: src/legacy_frontends/legacy_game_turn_ui.cpp
-#, c-format
-msgid ""
-"\n"
-"%s to interrupt"
-msgstr ""
-"\n"
-"%s para interromper"
-
 #: src/legacy_frontends/legacy_world_globals_world.cpp
 msgid "Forest"
 msgstr "Floresta"
@@ -51804,16 +51807,6 @@ msgstr "Membros"
 #, c-format
 msgid "[<color_yellow>%s</color>] Use item [<color_yellow>%s</color>] Treat, [<color_yellow>%s</color>] Keybindings"
 msgstr "[<color_yellow>%s</color>] Usar item [<color_yellow>%s</color>] Tratar, [<color_yellow>%s</color>] Atalhos"
-
-#: src/legacy_frontends/menus/medical_ui.cpp
-#, c-format
-msgid "Time required: <color_cyan>%s</color>\n"
-msgstr "Tempo necessário: <color_cyan>%s</color>\n"
-
-#: src/legacy_frontends/menus/medical_ui.cpp
-#, c-format
-msgid "Skills: %s\n"
-msgstr "Habilidades: %s\n"
 
 #: src/legacy_frontends/menus/medical_ui.cpp
 #, c-format

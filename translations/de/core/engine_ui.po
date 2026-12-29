@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-29 12:08+0000\n"
-"PO-Revision-Date: 2026-12-29 14:50\n"
+"POT-Creation-Date: 2026-12-29 22:04+0000\n"
+"PO-Revision-Date: 2026-12-29 23:21\n"
 "Last-Translator: None\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -7645,6 +7645,18 @@ msgid "Toggle which fault?"
 msgstr "Welchen Defekt umschalten?"
 
 #: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Time required: <color_cyan>%s</color>\n"
+msgstr "Zeit erforderlich: <color_cyan>%s</color>\n"
+
+#: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Skills: %s\n"
+msgstr "Fähigkeiten: %s\n"
+
+#: src/domains/character/character_mend.cpp
 msgid "It is damaged, but cannot be repaired."
 msgstr "Es ist beschädigt, aber kann nicht repariert werden."
 
@@ -14730,6 +14742,10 @@ msgid "There is a sheer drop halfway down.  Use your vines to descend?"
 msgstr "Ab der Mitte des Weges nach unten klafft ein Abgrund. Willst du deine Lianen zum Absteigen verwenden?"
 
 #: src/domains/game/game_wait_sleep_zones.cpp
+msgid "You effortlessly lower yourself and leave a vine rooted for future use."
+msgstr "Mühelos seilst du dich ab und lässt eine Liane für spätere Verwendung angewurzelt."
+
+#: src/domains/game/game_wait_sleep_zones.cpp
 #: src/domains/movement/vertical_movement.cpp
 #: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
 msgid "Detach a vine?  It'll hurt, but you'll be able to climb back up…"
@@ -14742,10 +14758,6 @@ msgstr "Du steigst auf deinen Lianen hinab, aber du hinterlässt einen Teil von 
 #: src/domains/game/game_wait_sleep_zones.cpp
 msgid "You gingerly descend using your vines."
 msgstr "Behutsam steigst du mittels deinen Lianen ab."
-
-#: src/domains/game/game_wait_sleep_zones.cpp
-msgid "You effortlessly lower yourself and leave a vine rooted for future use."
-msgstr "Mühelos seilst du dich ab und lässt eine Liane für spätere Verwendung angewurzelt."
 
 #: src/domains/game/game_wait_sleep_zones.cpp
 msgid "There is a sheer drop halfway down.  Climb your grappling hook down?"
@@ -32904,16 +32916,6 @@ msgstr "Stärke: %s"
 #: src/legacy_frontends/menus/medical_ui.cpp
 msgid "Limbs"
 msgstr "Gliedmaßen"
-
-#: src/legacy_frontends/menus/medical_ui.cpp
-#, c-format
-msgid "Time required: <color_cyan>%s</color>\n"
-msgstr "Zeit erforderlich: <color_cyan>%s</color>\n"
-
-#: src/legacy_frontends/menus/medical_ui.cpp
-#, c-format
-msgid "Skills: %s\n"
-msgstr "Fähigkeiten: %s\n"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/messages_ui.cpp data/raw/keybindings.json

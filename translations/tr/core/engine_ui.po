@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-29 12:08+0000\n"
-"PO-Revision-Date: 2026-12-29 14:49\n"
+"POT-Creation-Date: 2026-12-29 22:04+0000\n"
+"PO-Revision-Date: 2026-12-29 23:21\n"
 "Last-Translator: None\n"
 "Language-Team: Turkish\n"
 "Language: tr\n"
@@ -10660,6 +10660,18 @@ msgid "Toggle which fault?"
 msgstr "Hangi hatayı değiştirelim?"
 
 #: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Time required: <color_cyan>%s</color>\n"
+msgstr "Gerekli süre: <color_cyan>%s</color>\n"
+
+#: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Skills: %s\n"
+msgstr "Yetenekler: %s\n"
+
+#: src/domains/character/character_mend.cpp
 msgid "It is damaged, but cannot be repaired."
 msgstr "Hasar görmüş, ancak onarılamaz."
 
@@ -20660,6 +20672,10 @@ msgid "There is a sheer drop halfway down.  Use your vines to descend?"
 msgstr "Yarısında dik bir düşüş var. Sarmaşıklarını kullanarak inmek mi?"
 
 #: src/domains/game/game_wait_sleep_zones.cpp
+msgid "You effortlessly lower yourself and leave a vine rooted for future use."
+msgstr "Kendini zahmetsizce aşağı indiriyorsun ve gelecekte kullanmak için bir sarmalı kök salıyorsun."
+
+#: src/domains/game/game_wait_sleep_zones.cpp
 #: src/domains/movement/vertical_movement.cpp
 #: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
 msgid "Detach a vine?  It'll hurt, but you'll be able to climb back up…"
@@ -20672,10 +20688,6 @@ msgstr "Sarmallarınla aşağı iniyorsun, ama geride bıraktığın bir parça 
 #: src/domains/game/game_wait_sleep_zones.cpp
 msgid "You gingerly descend using your vines."
 msgstr "Sarmallarını dikkatlice kullanarak iniyorsun."
-
-#: src/domains/game/game_wait_sleep_zones.cpp
-msgid "You effortlessly lower yourself and leave a vine rooted for future use."
-msgstr "Kendini zahmetsizce aşağı indiriyorsun ve gelecekte kullanmak için bir sarmalı kök salıyorsun."
 
 #: src/domains/game/game_wait_sleep_zones.cpp
 msgid "There is a sheer drop halfway down.  Climb your grappling hook down?"
@@ -42904,15 +42916,6 @@ msgstr "bilinmeyen tuş %ld"
 msgid "Wait till you wake up…"
 msgstr "Uyanmanı bekle..."
 
-#: src/legacy_frontends/legacy_game_turn_ui.cpp
-#, c-format
-msgid ""
-"\n"
-"%s to interrupt"
-msgstr ""
-"\n"
-"%s kesmek için"
-
 #: src/legacy_frontends/legacy_world_globals_world.cpp
 msgid "Forest"
 msgstr "Orman"
@@ -48837,16 +48840,6 @@ msgstr "Algı: %s"
 #: src/legacy_frontends/menus/medical_ui.cpp
 msgid "Limbs"
 msgstr "Uzuvlar"
-
-#: src/legacy_frontends/menus/medical_ui.cpp
-#, c-format
-msgid "Time required: <color_cyan>%s</color>\n"
-msgstr "Gerekli süre: <color_cyan>%s</color>\n"
-
-#: src/legacy_frontends/menus/medical_ui.cpp
-#, c-format
-msgid "Skills: %s\n"
-msgstr "Yetenekler: %s\n"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/messages_ui.cpp data/raw/keybindings.json

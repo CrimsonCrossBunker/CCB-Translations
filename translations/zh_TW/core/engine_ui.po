@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-29 12:08+0000\n"
-"PO-Revision-Date: 2026-12-29 14:50\n"
+"POT-Creation-Date: 2026-12-29 22:04+0000\n"
+"PO-Revision-Date: 2026-12-29 23:21\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh\n"
@@ -11570,6 +11570,32 @@ msgid "Toggle which fault?"
 msgstr "切換哪個故障?"
 
 #: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Time required: <color_cyan>%s</color>\n"
+msgstr "時間需求：<color_cyan>%s</color>\n"
+
+#: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgctxt "skill requirement"
+msgid "<color_cyan>%1$s</color> <color_green>(%2$d/%3$d)</color>"
+msgstr "<color_cyan>%1$s</color> <color_green>（%2$d/%3$d）</color>"
+
+#: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgctxt "skill requirement"
+msgid "<color_cyan>%1$s</color> <color_red>(%2$d/%3$d)</color>"
+msgstr "<color_cyan>%1$s</color> <color_red>（%2$d/%3$d）</color>"
+
+#: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Skills: %s\n"
+msgstr "技能：%s\n"
+
+#: src/domains/character/character_mend.cpp
 msgid "It is damaged, but cannot be repaired."
 msgstr "他是受損的，不過不能被修理。"
 
@@ -22690,6 +22716,10 @@ msgid "There is a sheer drop halfway down.  Use your vines to descend?"
 msgstr "這是一個陡坡, 要使用你的藤蔓降下去嗎?"
 
 #: src/domains/game/game_wait_sleep_zones.cpp
+msgid "You effortlessly lower yourself and leave a vine rooted for future use."
+msgstr "你輕鬆著陸, 並且留了一部份的藤蔓來備用。"
+
+#: src/domains/game/game_wait_sleep_zones.cpp
 #: src/domains/movement/vertical_movement.cpp
 #: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
 msgid "Detach a vine?  It'll hurt, but you'll be able to climb back up…"
@@ -22702,10 +22732,6 @@ msgstr "你使用了你的藤蔓下降, 雖然留下了一陣刺痛。"
 #: src/domains/game/game_wait_sleep_zones.cpp
 msgid "You gingerly descend using your vines."
 msgstr "你小心翼翼地使用了你的藤蔓下降。"
-
-#: src/domains/game/game_wait_sleep_zones.cpp
-msgid "You effortlessly lower yourself and leave a vine rooted for future use."
-msgstr "你輕鬆著陸, 並且留了一部份的藤蔓來備用。"
 
 #: src/domains/game/game_wait_sleep_zones.cpp
 msgid "There is a sheer drop halfway down.  Climb your grappling hook down?"
@@ -48000,15 +48026,6 @@ msgstr "%2$s中的%1$s"
 msgid "Wait till you wake up…"
 msgstr "等你醒來..."
 
-#: src/legacy_frontends/legacy_game_turn_ui.cpp
-#, c-format
-msgid ""
-"\n"
-"%s to interrupt"
-msgstr ""
-"\n"
-"%s 中斷動作"
-
 #: src/legacy_frontends/legacy_world_globals_world.cpp
 msgid "Forest"
 msgstr "森林"
@@ -55422,28 +55439,6 @@ msgstr "肢體"
 #, c-format
 msgid "[<color_yellow>%s</color>] Use item [<color_yellow>%s</color>] Treat, [<color_yellow>%s</color>] Keybindings"
 msgstr "[<color_yellow>%s</color>]使用物品[<color_yellow>%s</color>]處理，[<color_yellow>%s</color>]快捷鍵"
-
-#: src/legacy_frontends/menus/medical_ui.cpp
-#, c-format
-msgid "Time required: <color_cyan>%s</color>\n"
-msgstr "時間需求：<color_cyan>%s</color>\n"
-
-#: src/legacy_frontends/menus/medical_ui.cpp
-#, c-format
-msgid "Skills: %s\n"
-msgstr "技能：%s\n"
-
-#: src/legacy_frontends/menus/medical_ui.cpp
-#, c-format
-msgctxt "skill requirement"
-msgid "<color_cyan>%1$s</color> <color_green>(%2$d/%3$d)</color>"
-msgstr "<color_cyan>%1$s</color> <color_green>（%2$d/%3$d）</color>"
-
-#: src/legacy_frontends/menus/medical_ui.cpp
-#, c-format
-msgctxt "skill requirement"
-msgid "<color_cyan>%1$s</color> <color_red>(%2$d/%3$d)</color>"
-msgstr "<color_cyan>%1$s</color> <color_red>（%2$d/%3$d）</color>"
 
 #: src/legacy_frontends/menus/medical_ui.cpp
 #, c-format

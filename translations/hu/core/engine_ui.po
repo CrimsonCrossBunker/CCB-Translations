@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-29 12:08+0000\n"
-"PO-Revision-Date: 2026-12-29 14:49\n"
+"POT-Creation-Date: 2026-12-29 22:04+0000\n"
+"PO-Revision-Date: 2026-12-29 23:21\n"
 "Last-Translator: None\n"
 "Language-Team: Hungarian\n"
 "Language: hu\n"
@@ -7049,6 +7049,12 @@ msgid "The %s doesn't have any faults to toggle."
 msgstr "A(z) %s nem rendelkezik semmiféle átkapcsolható hibával."
 
 #: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Skills: %s\n"
+msgstr "Készségek: %s\n"
+
+#: src/domains/character/character_mend.cpp
 msgid "It is damaged, but cannot be repaired."
 msgstr "Megsérült, de nem javítható."
 
@@ -12694,6 +12700,10 @@ msgid "There is a sheer drop halfway down.  Use your vines to descend?"
 msgstr "Félúton lefele egy meredély található. Használod az indádat a lefele haladáshoz?"
 
 #: src/domains/game/game_wait_sleep_zones.cpp
+msgid "You effortlessly lower yourself and leave a vine rooted for future use."
+msgstr "Erőfeszítés nélkül leereszted magadat, és a jövőbeli használat céljából az egyik indádat hátra hagyod."
+
+#: src/domains/game/game_wait_sleep_zones.cpp
 #: src/domains/movement/vertical_movement.cpp
 #: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
 msgid "Detach a vine?  It'll hurt, but you'll be able to climb back up…"
@@ -12706,10 +12716,6 @@ msgstr "Leereszted magadat az indáidon, de azért fáj, hogy egy darabodat hát
 #: src/domains/game/game_wait_sleep_zones.cpp
 msgid "You gingerly descend using your vines."
 msgstr "Az indáid segítségével óvatosan leereszted magadat."
-
-#: src/domains/game/game_wait_sleep_zones.cpp
-msgid "You effortlessly lower yourself and leave a vine rooted for future use."
-msgstr "Erőfeszítés nélkül leereszted magadat, és a jövőbeli használat céljából az egyik indádat hátra hagyod."
 
 #: src/domains/game/game_wait_sleep_zones.cpp
 msgid "There is a sheer drop halfway down.  Climb your grappling hook down?"
@@ -29514,11 +29520,6 @@ msgstr "Érzékelés: %s"
 #: src/legacy_frontends/menus/medical_ui.cpp
 msgid "Limbs"
 msgstr "Végtagok"
-
-#: src/legacy_frontends/menus/medical_ui.cpp
-#, c-format
-msgid "Skills: %s\n"
-msgstr "Készségek: %s\n"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/messages_ui.cpp data/raw/keybindings.json

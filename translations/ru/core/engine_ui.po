@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-29 12:08+0000\n"
-"PO-Revision-Date: 2026-12-29 14:49\n"
+"POT-Creation-Date: 2026-12-29 22:04+0000\n"
+"PO-Revision-Date: 2026-12-29 23:21\n"
 "Last-Translator: None\n"
 "Language-Team: Russian\n"
 "Language: ru\n"
@@ -11412,6 +11412,18 @@ msgid "Toggle which fault?"
 msgstr "Переключить какой дефект?"
 
 #: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Time required: <color_cyan>%s</color>\n"
+msgstr "Требуется времени: <color_cyan>%s</color>\n"
+
+#: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+#, c-format
+msgid "Skills: %s\n"
+msgstr "Навыки: %s\n"
+
+#: src/domains/character/character_mend.cpp
 msgid "It is damaged, but cannot be repaired."
 msgstr "Предмет повреждён, его нельзя отремонтировать."
 
@@ -22323,6 +22335,10 @@ msgid "There is a sheer drop halfway down.  Use your vines to descend?"
 msgstr "На полпути вниз обрыв.  Использовать лианы, чтобы спуститься?"
 
 #: src/domains/game/game_wait_sleep_zones.cpp
+msgid "You effortlessly lower yourself and leave a vine rooted for future use."
+msgstr "Вы легко спускаетесь и оставляете укоренённую лиану на будущее."
+
+#: src/domains/game/game_wait_sleep_zones.cpp
 #: src/domains/movement/vertical_movement.cpp
 #: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
 msgid "Detach a vine?  It'll hurt, but you'll be able to climb back up…"
@@ -22335,10 +22351,6 @@ msgstr "Вы спускаетесь на лианах, хотя оставлят
 #: src/domains/game/game_wait_sleep_zones.cpp
 msgid "You gingerly descend using your vines."
 msgstr "Вы осторожно спускаетесь на лианах."
-
-#: src/domains/game/game_wait_sleep_zones.cpp
-msgid "You effortlessly lower yourself and leave a vine rooted for future use."
-msgstr "Вы легко спускаетесь и оставляете укоренённую лиану на будущее."
 
 #: src/domains/game/game_wait_sleep_zones.cpp
 msgid "There is a sheer drop halfway down.  Climb your grappling hook down?"
@@ -46771,15 +46783,6 @@ msgstr "неизвестная клавиша «%ld»"
 msgid "Wait till you wake up…"
 msgstr "Ожидайте, пока ваш персонаж не проснётся…"
 
-#: src/legacy_frontends/legacy_game_turn_ui.cpp
-#, c-format
-msgid ""
-"\n"
-"%s to interrupt"
-msgstr ""
-"\n"
-"%s, чтобы прервать"
-
 #: src/legacy_frontends/legacy_world_globals_world.cpp
 msgid "Forest"
 msgstr "Лес"
@@ -53811,16 +53814,6 @@ msgstr "Конечности"
 #, c-format
 msgid "[<color_yellow>%s</color>] Use item [<color_yellow>%s</color>] Treat, [<color_yellow>%s</color>] Keybindings"
 msgstr "[<color_yellow>%s</color>] Использовать предмет, [<color_yellow>%s</color>] Лечить, [<color_yellow>%s</color>] Горячие клавиши"
-
-#: src/legacy_frontends/menus/medical_ui.cpp
-#, c-format
-msgid "Time required: <color_cyan>%s</color>\n"
-msgstr "Требуется времени: <color_cyan>%s</color>\n"
-
-#: src/legacy_frontends/menus/medical_ui.cpp
-#, c-format
-msgid "Skills: %s\n"
-msgstr "Навыки: %s\n"
 
 #: src/legacy_frontends/menus/medical_ui.cpp
 #, c-format
