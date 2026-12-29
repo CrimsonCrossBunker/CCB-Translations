@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-dda CCB\n"
-"POT-Creation-Date: 2026-12-29 12:08+0000\n"
-"PO-Revision-Date: 2026-12-29 12:08+0000\n"
+"POT-Creation-Date: 2026-12-29 22:04+0000\n"
+"PO-Revision-Date: 2026-12-29 22:04+0000\n"
 "Last-Translator: None\n"
 "Language-Team: None\n"
 "Language: en\n"
@@ -13303,6 +13303,80 @@ msgstr ""
 
 #, c-format
 #: src/domains/character/character_mend.cpp
+msgid "Removes fault: <color_green>%s</color>\n"
+msgstr ""
+
+#, c-format
+#: src/domains/character/character_mend.cpp
+msgid "Removes fault: <color_light_gray>%s</color>\n"
+msgstr ""
+
+#, c-format
+#: src/domains/character/character_mend.cpp
+msgid "Adds fault: <color_yellow>%s</color>\n"
+msgstr ""
+
+#, c-format
+#: src/domains/character/character_mend.cpp
+msgid "<color_green>Repairs</color> %d damage.\n"
+msgstr ""
+
+#, c-format
+#: src/domains/character/character_mend.cpp
+msgid "<color_red>Applies</color> %d damage.\n"
+msgstr ""
+
+#, c-format
+#: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+msgid "Time required: <color_cyan>%s</color>\n"
+msgstr ""
+
+#: src/domains/character/character_mend.cpp
+msgid "Skills: <color_cyan>none</color>\n"
+msgstr ""
+
+#, c-format
+#: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+msgctxt "skill requirement"
+msgid "<color_cyan>%1$s</color> <color_green>(%2$d/%3$d)</color>"
+msgstr ""
+
+#, c-format
+#: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+msgctxt "skill requirement"
+msgid "<color_cyan>%1$s</color> <color_red>(%2$d/%3$d)</color>"
+msgstr ""
+
+#, c-format
+#: src/domains/character/character_mend.cpp
+#: src/legacy_frontends/menus/medical_ui.cpp
+msgid "Skills: %s\n"
+msgstr ""
+
+#, c-format
+#: src/domains/character/character_mend.cpp
+msgid ""
+"Repair ordinary damage; no fault is required.\n"
+"Skill: %s\n"
+"Time per attempt: %s\n"
+"Success chance: %.1f%%\n"
+"Damage chance: %.1f%%\n"
+msgstr ""
+
+#, c-format
+#: src/domains/character/character_mend.cpp
+msgid "Repair materials: %s\n"
+msgstr ""
+
+#: src/domains/character/character_mend.cpp
+msgid "The tool or required materials are currently unavailable.\n"
+msgstr ""
+
+#, c-format
+#: src/domains/character/character_mend.cpp
 msgid "Repair damage using %s"
 msgstr ""
 
@@ -14875,7 +14949,15 @@ msgid "Use scripted action"
 msgstr ""
 
 #: src/domains/character/player_session_item_use.cpp
+msgid "Run the Lua action registered for this item."
+msgstr ""
+
+#: src/domains/character/player_session_item_use.cpp
 msgid "Use relic"
+msgstr ""
+
+#: src/domains/character/player_session_item_use.cpp
+msgid "Activate this relic."
 msgstr ""
 
 #: src/domains/character/player_session_ops_core.cpp
@@ -25695,6 +25777,10 @@ msgid "There is a sheer drop halfway down.  Use your vines to descend?"
 msgstr ""
 
 #: src/domains/game/game_wait_sleep_zones.cpp
+msgid "You effortlessly lower yourself and leave a vine rooted for future use."
+msgstr ""
+
+#: src/domains/game/game_wait_sleep_zones.cpp
 #: src/domains/movement/vertical_movement.cpp
 #: src/legacy_frontends/menus/legacy_prompt_dialogs.cpp
 msgid "Detach a vine?  It'll hurt, but you'll be able to climb back up…"
@@ -25706,10 +25792,6 @@ msgstr ""
 
 #: src/domains/game/game_wait_sleep_zones.cpp
 msgid "You gingerly descend using your vines."
-msgstr ""
-
-#: src/domains/game/game_wait_sleep_zones.cpp
-msgid "You effortlessly lower yourself and leave a vine rooted for future use."
 msgstr ""
 
 #: src/domains/game/game_wait_sleep_zones.cpp
@@ -28057,6 +28139,17 @@ msgstr ""
 msgid "Light up and smoke food"
 msgstr ""
 
+#, c-format
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Light up the grain dryer and start drying.  Drying will take about %s."
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid ""
+"Light up the smoking rack and start smoking.  Smoking will take about 6 "
+"hours."
+msgstr ""
+
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "Insert food for drying… grain dryer is full"
 msgstr ""
@@ -28073,6 +28166,18 @@ msgstr ""
 #, c-format
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "Insert food for smoking… remaining capacity is %s %s"
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid ""
+"Fill the grain dryer with dehydratable food such as grain, fruit, "
+"vegetables, or raw meat."
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid ""
+"Fill the smoking rack with raw meat, fish or sausages for smoking or fruit "
+"or vegetable or smoked meat for drying."
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
@@ -28109,6 +28214,29 @@ msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
 msgid "Reload with charcoal or coal"
+msgstr ""
+
+#, c-format
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid ""
+"Minimal amount of charcoal or coal is %d charges; larger batches require "
+"more fuel."
+msgstr ""
+
+#, c-format
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid ""
+"You need %d charges of charcoal for %s %s of food.  Minimal amount of "
+"charcoal is %d charges."
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid "Quenching will stop the drying process, but also destroy all used fuel."
+msgstr ""
+
+#: src/domains/iexamine/iexamine_quern_smoker.cpp
+msgid ""
+"Quenching will stop smoking process, but also destroy all used charcoal."
 msgstr ""
 
 #: src/domains/iexamine/iexamine_quern_smoker.cpp
@@ -55569,9 +55697,7 @@ msgstr ""
 
 #, c-format
 #: src/legacy_frontends/legacy_game_turn_ui.cpp
-msgid ""
-"\n"
-"%s to interrupt"
+msgid "%s to interrupt"
 msgstr ""
 
 #: src/legacy_frontends/legacy_world_globals_mp.cpp
@@ -63849,28 +63975,6 @@ msgstr ""
 msgid ""
 "[<color_yellow>%s</color>] Use item [<color_yellow>%s</color>] Treat, "
 "[<color_yellow>%s</color>] Keybindings"
-msgstr ""
-
-#, c-format
-#: src/legacy_frontends/menus/medical_ui.cpp
-msgid "Time required: <color_cyan>%s</color>\n"
-msgstr ""
-
-#, c-format
-#: src/legacy_frontends/menus/medical_ui.cpp
-msgid "Skills: %s\n"
-msgstr ""
-
-#, c-format
-#: src/legacy_frontends/menus/medical_ui.cpp
-msgctxt "skill requirement"
-msgid "<color_cyan>%1$s</color> <color_green>(%2$d/%3$d)</color>"
-msgstr ""
-
-#, c-format
-#: src/legacy_frontends/menus/medical_ui.cpp
-msgctxt "skill requirement"
-msgid "<color_cyan>%1$s</color> <color_red>(%2$d/%3$d)</color>"
 msgstr ""
 
 #, c-format
