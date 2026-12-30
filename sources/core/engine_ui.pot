@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-dda CCB\n"
-"POT-Creation-Date: 2026-12-30 11:39+0000\n"
-"PO-Revision-Date: 2026-12-30 11:39+0000\n"
+"POT-Creation-Date: 2026-12-30 21:54+0000\n"
+"PO-Revision-Date: 2026-12-30 21:54+0000\n"
 "Last-Translator: None\n"
 "Language-Team: None\n"
 "Language: en\n"
@@ -65760,6 +65760,27 @@ msgid ""
 msgstr ""
 
 #: src/legacy_frontends/menus/options_android.cpp
+msgid "User data storage location"
+msgstr ""
+
+#: src/legacy_frontends/menus/options_android.cpp
+msgid ""
+"Choose where user data (saves, config, mods, soundpacks) is stored.  App "
+"storage uses Android/data without extra permissions.  Public Documents uses "
+"Documents/cataclysm-ccb, requests storage permission on next launch, and "
+"copies missing data from app storage on first migration without overwriting "
+"existing Documents files.  Requires restart."
+msgstr ""
+
+#: src/legacy_frontends/menus/options_android.cpp
+msgid "App storage"
+msgstr ""
+
+#: src/legacy_frontends/menus/options_android.cpp
+msgid "Public Documents"
+msgstr ""
+
+#: src/legacy_frontends/menus/options_android.cpp
 msgid "Android display options"
 msgstr ""
 
@@ -67510,6 +67531,19 @@ msgid "The window will be %d pixel tall with the selected value."
 msgid_plural "The window will be %d pixels tall with the selected value."
 msgstr[0] ""
 msgstr[1] ""
+
+#: src/legacy_frontends/menus/options_show_imgui.cpp
+msgid ""
+"User data storage will switch to Documents/cataclysm-ccb after restarting "
+"the game.  Storage permission will be requested on next launch, and missing "
+"data will be copied from Android/data on first migration."
+msgstr ""
+
+#: src/legacy_frontends/menus/options_show_imgui.cpp
+msgid ""
+"User data storage will switch to app storage (Android/data) after restarting "
+"the game.  Existing files in Documents/cataclysm-ccb will remain untouched."
+msgstr ""
 
 #: src/legacy_frontends/menus/options_show_imgui.cpp
 msgid ""
