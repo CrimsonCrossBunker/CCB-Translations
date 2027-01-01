@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-dda CCB\n"
-"POT-Creation-Date: 2026-12-31 21:46+0000\n"
-"PO-Revision-Date: 2026-12-31 21:46+0000\n"
+"POT-Creation-Date: 2027-01-01 12:20+0000\n"
+"PO-Revision-Date: 2027-01-01 12:20+0000\n"
 "Last-Translator: None\n"
 "Language-Team: None\n"
 "Language: en\n"
@@ -6584,6 +6584,23 @@ msgstr ""
 
 #: src/activities/p1_insert_item.cpp
 msgid "item would spill"
+msgstr ""
+
+#, c-format
+#: src/activities/p1_insert_item.cpp
+msgid "Wear %s first and store item"
+msgstr ""
+
+#, c-format
+#: src/activities/p1_insert_item.cpp
+msgid "Wield %s first and store item"
+msgstr ""
+
+#, c-format
+#: src/activities/p1_insert_item.cpp
+msgid ""
+"The parent container does not have enough space to fit %1$s into %2$s.  How "
+"would you like to proceed?"
 msgstr ""
 
 #, c-format
@@ -24656,6 +24673,13 @@ msgstr ""
 msgid "Background save failed: %s"
 msgstr ""
 
+#, c-format
+#: src/domains/game/game_io_load.cpp src/domains/map/mapbuffer_load.cpp
+#: src/domains/systems/cata_utility_io.cpp
+#: src/domains/worldgen/overmap_open_io.cpp
+msgid "Failed to read from \"%1$s\": %2$s"
+msgstr ""
+
 #: src/domains/game/game_io_load.cpp
 msgid ""
 "Load this character in single-player first to recover an interrupted "
@@ -38669,22 +38693,17 @@ msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr ""
 
 #, c-format
-#: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
-msgid "Failed to read from \"%1$s\": %2$s"
+#: src/domains/map/mapbuffer_io.cpp
+msgid "Please wait as the map saves [%d/%d]"
 msgstr ""
 
 #, c-format
-#: src/domains/map/mapbuffer.cpp
+#: src/domains/map/mapbuffer_load.cpp
 msgid "Failed to parse prefetched submap %1$s: %2$s"
 msgstr ""
 
-#: src/domains/map/mapbuffer.cpp
+#: src/domains/map/mapbuffer_load.cpp
 msgid "Failed to load submaps from {0}, could not open zzip."
-msgstr ""
-
-#, c-format
-#: src/domains/map/mapbuffer_io.cpp
-msgid "Please wait as the map saves [%d/%d]"
 msgstr ""
 
 #, c-format
@@ -49662,11 +49681,11 @@ msgid "Select an indoor air conditioner"
 msgstr ""
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
-msgid "You can't see anything in front of your vehicle!"
+msgid "You're about to crash into something!"
 msgstr ""
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
-msgid "You're about to crash into something!"
+msgid "You can't see anything in front of your vehicle!"
 msgstr ""
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
@@ -49675,6 +49694,10 @@ msgstr ""
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "Can't see a path forward."
+msgstr ""
+
+#: src/domains/vehicles/vehicle_autodrive_control.cpp
+msgid "Autodrive stopped because the vehicle could not make progress."
 msgstr ""
 
 #: src/domains/vehicles/vehicle_construct_parts.cpp
@@ -54930,6 +54953,11 @@ msgstr ""
 
 #: src/legacy_frontends/input/input_context_keybindings_ui.cpp
 msgid "* User customized"
+msgstr ""
+
+#: src/legacy_frontends/input/input_context_keybindings_ui.cpp
+msgid ""
+"Modifier combos such as Ctrl+, Alt+, and Ctrl+Shift+ can be bound directly."
 msgstr ""
 
 #, c-format
@@ -66035,6 +66063,17 @@ msgid "Options regarding Android gestures."
 msgstr ""
 
 #: src/legacy_frontends/menus/options_android.cpp
+msgid "Direct touch and swipe scrolling in UI panels"
+msgstr ""
+
+#: src/legacy_frontends/menus/options_android.cpp
+msgid ""
+"If true, tapping and vertical dragging inside supported UI lists and panels "
+"(such as crafting) directly selects items and scrolls the panel.  If false, "
+"screen touches continue to use the virtual joystick and legacy gestures."
+msgstr ""
+
+#: src/legacy_frontends/menus/options_android.cpp
 msgid "Long press selects a map tile"
 msgstr ""
 
@@ -70460,6 +70499,10 @@ msgstr ""
 
 #: src/legacy_frontends/menus/veh_interact_subtile.cpp
 msgid "Subtile grid"
+msgstr ""
+
+#: src/legacy_frontends/menus/veh_interact_subtile.cpp
+msgid "[mount center]"
 msgstr ""
 
 #, c-format
