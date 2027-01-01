@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-31 21:46+0000\n"
-"PO-Revision-Date: 2026-12-31 23:21\n"
+"POT-Creation-Date: 2027-01-01 12:20+0000\n"
+"PO-Revision-Date: 2027-01-01 19:41\n"
 "Last-Translator: None\n"
 "Language-Team: Turkish\n"
 "Language: tr\n"
@@ -19872,6 +19872,13 @@ msgstr "Boş."
 msgid "Loading files"
 msgstr "Dosyalar yükleniyor"
 
+#: src/domains/game/game_io_load.cpp src/domains/map/mapbuffer_load.cpp
+#: src/domains/systems/cata_utility_io.cpp
+#: src/domains/worldgen/overmap_open_io.cpp
+#, c-format
+msgid "Failed to read from \"%1$s\": %2$s"
+msgstr "\"%1$s\" içinden okuma başarısız oldu: %2$s"
+
 #: src/domains/game/game_io_load.cpp
 msgid "Master save"
 msgstr "Ana kaydet"
@@ -31253,12 +31260,7 @@ msgstr "%1$s'nın ağırlığı"
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "%1$s'nın %2$s'si %3$s'nın %4$s'si ile çarpışıyor."
 
-#: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
-#, c-format
-msgid "Failed to read from \"%1$s\": %2$s"
-msgstr "\"%1$s\" içinden okuma başarısız oldu: %2$s"
-
-#: src/domains/map/mapbuffer.cpp
+#: src/domains/map/mapbuffer_load.cpp
 msgid "Failed to load submaps from {0}, could not open zzip."
 msgstr "{0} içindeki alt haritalar yüklenemedi, zzip açılamadı."
 
@@ -39621,12 +39623,12 @@ msgid "Turn off"
 msgstr "Kapat"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
-msgid "You can't see anything in front of your vehicle!"
-msgstr "Araçınızın önünde hiçbir şey göremiyorsunuz!"
-
-#: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You're about to crash into something!"
 msgstr "Bir şeye çarpmak üzereyken!"
+
+#: src/domains/vehicles/vehicle_autodrive_control.cpp
+msgid "You can't see anything in front of your vehicle!"
+msgstr "Araçınızın önünde hiçbir şey göremiyorsunuz!"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You lose control as the vehicle starts skidding."

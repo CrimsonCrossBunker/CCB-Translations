@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-31 21:46+0000\n"
-"PO-Revision-Date: 2026-12-31 23:21\n"
+"POT-Creation-Date: 2027-01-01 12:20+0000\n"
+"PO-Revision-Date: 2027-01-01 19:41\n"
 "Last-Translator: None\n"
 "Language-Team: Russian\n"
 "Language: ru\n"
@@ -21502,6 +21502,13 @@ msgstr "Здесь пусто."
 msgid "Loading files"
 msgstr "Загрузка файлов"
 
+#: src/domains/game/game_io_load.cpp src/domains/map/mapbuffer_load.cpp
+#: src/domains/systems/cata_utility_io.cpp
+#: src/domains/worldgen/overmap_open_io.cpp
+#, c-format
+msgid "Failed to read from \"%1$s\": %2$s"
+msgstr "Ошибка чтения из «%1$s»: %2$s"
+
 #: src/domains/game/game_io_load.cpp
 msgid "Master save"
 msgstr "Главное сохранение"
@@ -33594,19 +33601,14 @@ msgstr "%1$s своим весом"
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "%2$s (%1$s) сталкивается с %4$s (%3$s)."
 
-#: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
-#, c-format
-msgid "Failed to read from \"%1$s\": %2$s"
-msgstr "Ошибка чтения из «%1$s»: %2$s"
-
-#: src/domains/map/mapbuffer.cpp
-msgid "Failed to load submaps from {0}, could not open zzip."
-msgstr "Не удалось загрузить подкарты из {0}, не удалось открыть zzip."
-
 #: src/domains/map/mapbuffer_io.cpp
 #, c-format
 msgid "Please wait as the map saves [%d/%d]"
 msgstr "Пожалуйста, подождите, карта сохраняется [%d/%d]"
+
+#: src/domains/map/mapbuffer_load.cpp
+msgid "Failed to load submaps from {0}, could not open zzip."
+msgstr "Не удалось загрузить подкарты из {0}, не удалось открыть zzip."
 
 #: src/domains/map/mapdata_common.cpp src/domains/map/mapdata_props.cpp
 #, c-format
@@ -42716,12 +42718,12 @@ msgid "Turn off"
 msgstr "Выключить"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
-msgid "You can't see anything in front of your vehicle!"
-msgstr "Вы ничего не видите перед транспортом!"
-
-#: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You're about to crash into something!"
 msgstr "Вы вот-вот что-то врежетесь!"
+
+#: src/domains/vehicles/vehicle_autodrive_control.cpp
+msgid "You can't see anything in front of your vehicle!"
+msgstr "Вы ничего не видите перед транспортом!"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You lose control as the vehicle starts skidding."

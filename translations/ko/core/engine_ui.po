@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-31 21:46+0000\n"
-"PO-Revision-Date: 2026-12-31 23:21\n"
+"POT-Creation-Date: 2027-01-01 12:20+0000\n"
+"PO-Revision-Date: 2027-01-01 19:42\n"
 "Last-Translator: None\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
@@ -20913,6 +20913,13 @@ msgstr "비어있습니다."
 msgid "Loading files"
 msgstr "파일 로딩중"
 
+#: src/domains/game/game_io_load.cpp src/domains/map/mapbuffer_load.cpp
+#: src/domains/systems/cata_utility_io.cpp
+#: src/domains/worldgen/overmap_open_io.cpp
+#, c-format
+msgid "Failed to read from \"%1$s\": %2$s"
+msgstr "\"%1$s\": %2$s 읽어오기 실패"
+
 #: src/domains/game/game_io_load.cpp
 msgid "Master save"
 msgstr "마스터 저장"
@@ -32557,11 +32564,6 @@ msgstr "%1$s의 무게"
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "%1$s의 %2$s(이)가 %3$s의 %4$s와 부딪힙니다."
 
-#: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
-#, c-format
-msgid "Failed to read from \"%1$s\": %2$s"
-msgstr "\"%1$s\": %2$s 읽어오기 실패"
-
 #: src/domains/map/mapbuffer_io.cpp
 #, c-format
 msgid "Please wait as the map saves [%d/%d]"
@@ -41264,12 +41266,12 @@ msgid "Turn off"
 msgstr "끄기"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
-msgid "You can't see anything in front of your vehicle!"
-msgstr "차량 전방을 볼 수 없습니다!"
-
-#: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You're about to crash into something!"
 msgstr "이대로는 뭔가에 충돌합니다!"
+
+#: src/domains/vehicles/vehicle_autodrive_control.cpp
+msgid "You can't see anything in front of your vehicle!"
+msgstr "차량 전방을 볼 수 없습니다!"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You lose control as the vehicle starts skidding."

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-31 21:46+0000\n"
-"PO-Revision-Date: 2026-12-31 23:21\n"
+"POT-Creation-Date: 2027-01-01 12:20+0000\n"
+"PO-Revision-Date: 2027-01-01 19:41\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -21316,6 +21316,13 @@ msgstr "何も入っていません。"
 msgid "Loading files"
 msgstr "ファイル読み込み中"
 
+#: src/domains/game/game_io_load.cpp src/domains/map/mapbuffer_load.cpp
+#: src/domains/systems/cata_utility_io.cpp
+#: src/domains/worldgen/overmap_open_io.cpp
+#, c-format
+msgid "Failed to read from \"%1$s\": %2$s"
+msgstr "\"%1$s\": %2$sからの読み込みに失敗しました"
+
 #: src/domains/game/game_io_load.cpp
 msgid "Master save"
 msgstr "マスターセーブ"
@@ -33175,19 +33182,14 @@ msgstr "%1$sの重量"
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "%1$sの%2$sは%3$sの%4$sと衝突しました。"
 
-#: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
-#, c-format
-msgid "Failed to read from \"%1$s\": %2$s"
-msgstr "\"%1$s\": %2$sからの読み込みに失敗しました"
-
-#: src/domains/map/mapbuffer.cpp
-msgid "Failed to load submaps from {0}, could not open zzip."
-msgstr "{0}からサブマップを読み込めず、zzipを開けませんでした。"
-
 #: src/domains/map/mapbuffer_io.cpp
 #, c-format
 msgid "Please wait as the map saves [%d/%d]"
 msgstr "マップをセーブ中です。しばらくお待ちください [%d/%d]"
+
+#: src/domains/map/mapbuffer_load.cpp
+msgid "Failed to load submaps from {0}, could not open zzip."
+msgstr "{0}からサブマップを読み込めず、zzipを開けませんでした。"
 
 #: src/domains/map/mapdata_common.cpp src/domains/map/mapdata_props.cpp
 #, c-format
@@ -42101,12 +42103,12 @@ msgid "Turn off"
 msgstr "オフにする"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
-msgid "You can't see anything in front of your vehicle!"
-msgstr "車両前方の視界が確保できません！"
-
-#: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You're about to crash into something!"
 msgstr "何かに衝突しそうになっています！"
+
+#: src/domains/vehicles/vehicle_autodrive_control.cpp
+msgid "You can't see anything in front of your vehicle!"
+msgstr "車両前方の視界が確保できません！"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You lose control as the vehicle starts skidding."

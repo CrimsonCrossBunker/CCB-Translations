@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-31 21:46+0000\n"
-"PO-Revision-Date: 2026-12-31 23:21\n"
+"POT-Creation-Date: 2027-01-01 12:20+0000\n"
+"PO-Revision-Date: 2027-01-01 19:41\n"
 "Last-Translator: None\n"
 "Language-Team: Hungarian\n"
 "Language: hu\n"
@@ -12135,6 +12135,13 @@ msgstr "Üres."
 msgid "Loading files"
 msgstr "Fájlok betöltése"
 
+#: src/domains/game/game_io_load.cpp src/domains/map/mapbuffer_load.cpp
+#: src/domains/systems/cata_utility_io.cpp
+#: src/domains/worldgen/overmap_open_io.cpp
+#, c-format
+msgid "Failed to read from \"%1$s\": %2$s"
+msgstr "Nem sikerült a(z) %1$s olvasása innen: %2$s"
+
 #: src/domains/game/game_io_load.cpp
 msgid "Master save"
 msgstr "Mester mentés"
@@ -18425,11 +18432,6 @@ msgstr "súly %1$s"
 #, c-format
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "A(z) %1$s %2$se összeütközik ezzel: %3$s %4$s."
-
-#: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
-#, c-format
-msgid "Failed to read from \"%1$s\": %2$s"
-msgstr "Nem sikerült a(z) %1$s olvasása innen: %2$s"
 
 #: src/domains/map/mapbuffer_io.cpp
 #, c-format

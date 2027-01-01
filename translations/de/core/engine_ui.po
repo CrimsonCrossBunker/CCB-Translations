@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-31 21:46+0000\n"
-"PO-Revision-Date: 2026-12-31 23:21\n"
+"POT-Creation-Date: 2027-01-01 12:20+0000\n"
+"PO-Revision-Date: 2027-01-01 19:41\n"
 "Last-Translator: None\n"
 "Language-Team: German\n"
 "Language: de\n"
@@ -14108,6 +14108,13 @@ msgstr "Gänzlich ohne Inhalt."
 msgid "Loading files"
 msgstr "Dateien laden"
 
+#: src/domains/game/game_io_load.cpp src/domains/map/mapbuffer_load.cpp
+#: src/domains/systems/cata_utility_io.cpp
+#: src/domains/worldgen/overmap_open_io.cpp
+#, c-format
+msgid "Failed to read from \"%1$s\": %2$s"
+msgstr "Konnte nicht aus %1$s lesen: %2$s"
+
 #: src/domains/game/game_io_load.cpp src/domains/game/init_finalize.cpp
 msgid "Finalizing"
 msgstr "Fertigstellung"
@@ -21101,11 +21108,6 @@ msgstr "Du hast ein %1$s entdeckt!"
 #, c-format
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "%2$s von %1$s kollidiert mit %4$s von %3$s."
-
-#: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
-#, c-format
-msgid "Failed to read from \"%1$s\": %2$s"
-msgstr "Konnte nicht aus %1$s lesen: %2$s"
 
 #: src/domains/map/mapbuffer_io.cpp
 #, c-format

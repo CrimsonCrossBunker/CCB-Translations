@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2026-12-31 21:46+0000\n"
-"PO-Revision-Date: 2026-12-31 23:21\n"
+"POT-Creation-Date: 2027-01-01 12:20+0000\n"
+"PO-Revision-Date: 2027-01-01 19:41\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh\n"
@@ -21765,6 +21765,13 @@ msgstr "它是空的。"
 msgid "Loading files"
 msgstr "正在讀取檔案"
 
+#: src/domains/game/game_io_load.cpp src/domains/map/mapbuffer_load.cpp
+#: src/domains/systems/cata_utility_io.cpp
+#: src/domains/worldgen/overmap_open_io.cpp
+#, c-format
+msgid "Failed to read from \"%1$s\": %2$s"
+msgstr "無法讀取 \"%1$s\": %2$s"
+
 #: src/domains/game/game_io_load.cpp
 msgid "Master save"
 msgstr "主要存檔"
@@ -34417,24 +34424,19 @@ msgstr "%1$s 的重量"
 msgid "The %1$s's %2$s collides with %3$s's %4$s."
 msgstr "%1$s 的 %2$s 碰撞到 %3$s 的 %4$s。"
 
-#: src/domains/map/mapbuffer.cpp src/domains/systems/cata_utility_io.cpp
-#, c-format
-msgid "Failed to read from \"%1$s\": %2$s"
-msgstr "無法讀取 \"%1$s\": %2$s"
-
-#: src/domains/map/mapbuffer.cpp
-#, c-format
-msgid "Failed to parse prefetched submap %1$s: %2$s"
-msgstr "無法解析預讀的子地圖 %1$s：%2$s"
-
-#: src/domains/map/mapbuffer.cpp
-msgid "Failed to load submaps from {0}, could not open zzip."
-msgstr "從 {0}加載子地圖失敗，不能打開zzip。"
-
 #: src/domains/map/mapbuffer_io.cpp
 #, c-format
 msgid "Please wait as the map saves [%d/%d]"
 msgstr "正在儲存地圖, 請稍候 [%d/%d]"
+
+#: src/domains/map/mapbuffer_load.cpp
+#, c-format
+msgid "Failed to parse prefetched submap %1$s: %2$s"
+msgstr "無法解析預讀的子地圖 %1$s：%2$s"
+
+#: src/domains/map/mapbuffer_load.cpp
+msgid "Failed to load submaps from {0}, could not open zzip."
+msgstr "從 {0}加載子地圖失敗，不能打開zzip。"
 
 #: src/domains/map/mapdata_common.cpp src/domains/map/mapdata_props.cpp
 #, c-format
@@ -43977,12 +43979,12 @@ msgid "Turn off"
 msgstr "關閉"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
-msgid "You can't see anything in front of your vehicle!"
-msgstr "你看不到車前狀況！"
-
-#: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You're about to crash into something!"
 msgstr "你即將撞上其他東西了！"
+
+#: src/domains/vehicles/vehicle_autodrive_control.cpp
+msgid "You can't see anything in front of your vehicle!"
+msgstr "你看不到車前狀況！"
 
 #: src/domains/vehicles/vehicle_autodrive_control.cpp
 msgid "You lose control as the vehicle starts skidding."
