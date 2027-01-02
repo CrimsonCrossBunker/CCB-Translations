@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2027-01-01 12:20+0000\n"
-"PO-Revision-Date: 2027-01-01 19:41\n"
+"POT-Creation-Date: 2027-01-01 22:01+0000\n"
+"PO-Revision-Date: 2027-01-02 05:40\n"
 "Last-Translator: None\n"
 "Language-Team: Spanish, Argentina\n"
 "Language: es_AR\n"
@@ -7854,15 +7854,16 @@ msgstr "¡Esa puerta está cerrada con llave!"
 
 #: src/domains/character/avatar_action_subtile.cpp src/domains/map/gates.cpp
 #: src/domains/map/gates_vehicle_subtile.cpp
+#, c-format
+msgid "That %s can only be opened from the inside."
+msgstr "Ese/a %s solo puede ser abierto/a desde adentro."
+
+#: src/domains/character/avatar_action_subtile.cpp src/domains/map/gates.cpp
+#: src/domains/map/gates_vehicle_subtile.cpp
 #: src/domains/movement/movement_avatar.cpp
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "Abrís el %2$s del %1$s."
-
-#: src/domains/character/avatar_action_subtile.cpp
-#: src/domains/movement/movement_walk.cpp
-msgid "You cannot board a vehicle whilst riding."
-msgstr "No podés subirte a un vehículo cuando estás montando."
 
 #: src/domains/character/avatar_action_throw.cpp
 #: src/legacy_frontends/input/avatar_action_ui.cpp
@@ -11920,6 +11921,17 @@ msgid "invalid"
 msgstr "no válido"
 
 #: src/domains/character/sleep.cpp
+#, c-format
+msgid "It's a little hard to get to sleep on this %2$s in %1$s."
+msgstr "Es un poco difícil dormir en este %2$s dentro de %1$s."
+
+#. ~ %1$s: vehicle name
+#: src/domains/character/sleep.cpp
+#, c-format
+msgid "It's hard to get to sleep in %1$s."
+msgstr "Es difícil dormir en %1$s."
+
+#: src/domains/character/sleep.cpp
 msgid "You cancel your alarm."
 msgstr "Cancelás tu alarma."
 
@@ -11969,18 +11981,6 @@ msgstr "Utilizás tu %s para mayor comodidad."
 #: src/domains/character/sleep.cpp
 msgid "This is a comfortable place to sleep."
 msgstr "Este es un lugar cómodo para dormir."
-
-#. ~ %1$s: vehicle name, %2$s: vehicle part name
-#: src/domains/character/sleep.cpp
-#, c-format
-msgid "It's a little hard to get to sleep on this %2$s in %1$s."
-msgstr "Es un poco difícil dormir en este %2$s dentro de %1$s."
-
-#. ~ %1$s: vehicle name
-#: src/domains/character/sleep.cpp
-#, c-format
-msgid "It's hard to get to sleep in %1$s."
-msgstr "Es difícil dormir en %1$s."
 
 #. ~ %s: terrain/furniture/trap name
 #: src/domains/character/sleep.cpp
@@ -18417,6 +18417,12 @@ msgstr "¡El %s se ahoga!"
 #, c-format
 msgid "%1$s shoves %2$s out of their way!"
 msgstr "¡%1$s empuja al %2$s y lo saca de su camino!"
+
+#: src/domains/creatures/monmove_behavior.cpp
+#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
+#: src/domains/movement/movement_actors.cpp
+msgid "crash!"
+msgstr "¡crash!"
 
 #: src/domains/creatures/monmove_combat.cpp
 #, c-format
@@ -30921,11 +30927,6 @@ msgid "Something shatters!"
 msgstr "¡Algo se destroza!"
 
 #: src/domains/map/gates.cpp
-#, c-format
-msgid "That %s can only be opened from the inside."
-msgstr "Ese/a %s solo puede ser abierto/a desde adentro."
-
-#: src/domains/map/gates.cpp
 msgid "The door is locked!"
 msgstr "¡La puerta está cerrada con llave!"
 
@@ -31242,10 +31243,6 @@ msgstr "¡tomp!"
 #: src/domains/vehicles/vehicle_damage_repair.cpp
 msgid "glass shattering."
 msgstr "cristal rompiéndose"
-
-#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
-msgid "crash!"
-msgstr "¡crash!"
 
 #: src/domains/map/map_bash_rating.cpp
 #, c-format
@@ -32908,6 +32905,10 @@ msgstr "Apenas cabes en este diminuto vehículo humano."
 #: src/domains/movement/movement_walk.cpp
 msgid "All the stuff you're carrying isn't making it any easier to move in here."
 msgstr "Todas las cosas que cargas no facilitan el moverse por aquí."
+
+#: src/domains/movement/movement_walk.cpp
+msgid "You cannot board a vehicle whilst riding."
+msgstr "No podés subirte a un vehículo cuando estás montando."
 
 #: src/domains/movement/movement_walk_feedback.cpp
 #, c-format
@@ -42295,7 +42296,7 @@ msgstr "Al azar"
 
 #: src/legacy_frontends/imgui/adaptive_character_creator.cpp
 #: src/legacy_frontends/menus/crafting_gui_state.cpp
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #: src/legacy_frontends/menus/proficiency_ui.cpp
 msgid "Search:"
 msgstr "Buscar:"
@@ -49590,7 +49591,7 @@ msgstr "<color_light_red>%s %s (Usá Mayúscula)</color>"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/legacy_prompt_helpers.cpp
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #: src/legacy_frontends/menus/wish_effects_monsters.cpp
 #: src/legacy_frontends/menus/wish_items.cpp src/legacy_frontends/wish.cpp
 #: data/raw/keybindings.json
@@ -52645,60 +52646,60 @@ msgstr "Descripción:"
 msgid "Add a Point of Interest entry to the Mission UI"
 msgstr "Añadir un Punto de Interés a la UI de Misión"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "History"
 msgstr "Historial"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Clear text"
 msgstr "Borrar texto"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Abort"
 msgstr "Cancelar"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Save"
 msgstr "Salvar"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Search term:"
 msgstr "Buscar término:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Multiple entries separated with comma (,). Excludes starting with hyphen (-)."
 msgstr "Varios registros separados con coma (,). Excluye los comenzados con guíon (-)."
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #, c-format
 msgid "No results found within %d tiles."
 msgstr "No se encontraron resultados en %d posiciones."
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Next result"
 msgstr "Siguiente resultado"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Previous result"
 msgstr "Resultado anterior"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Result:"
 msgstr "Resultado:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Results:"
 msgstr "Resultados:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Direction:"
 msgstr "Dirección:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Confirm"
 msgstr "Confirmar"
 

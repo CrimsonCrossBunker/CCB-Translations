@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2027-01-01 12:20+0000\n"
-"PO-Revision-Date: 2027-01-01 19:41\n"
+"POT-Creation-Date: 2027-01-01 22:01+0000\n"
+"PO-Revision-Date: 2027-01-02 05:40\n"
 "Last-Translator: None\n"
 "Language-Team: Japanese\n"
 "Language: ja\n"
@@ -8538,15 +8538,16 @@ msgstr "ドアは施錠されています！"
 
 #: src/domains/character/avatar_action_subtile.cpp src/domains/map/gates.cpp
 #: src/domains/map/gates_vehicle_subtile.cpp
+#, c-format
+msgid "That %s can only be opened from the inside."
+msgstr "%sは内側からしか開きません。"
+
+#: src/domains/character/avatar_action_subtile.cpp src/domains/map/gates.cpp
+#: src/domains/map/gates_vehicle_subtile.cpp
 #: src/domains/movement/movement_avatar.cpp
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "%1$sの%2$sを開けました。"
-
-#: src/domains/character/avatar_action_subtile.cpp
-#: src/domains/movement/movement_walk.cpp
-msgid "You cannot board a vehicle whilst riding."
-msgstr "騎乗中は車両に搭乗できません。"
 
 #: src/domains/character/avatar_action_throw.cpp
 #: src/legacy_frontends/input/avatar_action_ui.cpp
@@ -12744,6 +12745,17 @@ msgid "invalid"
 msgstr "無効"
 
 #: src/domains/character/sleep.cpp
+#, c-format
+msgid "It's a little hard to get to sleep on this %2$s in %1$s."
+msgstr "%2$sの%1$sで眠るのは少々困難です。"
+
+#. ~ %1$s: vehicle name
+#: src/domains/character/sleep.cpp
+#, c-format
+msgid "It's hard to get to sleep in %1$s."
+msgstr "%1$sの上で眠るのは困難です。"
+
+#: src/domains/character/sleep.cpp
 msgid "You cancel your alarm."
 msgstr "アラームの設定を解除しました。"
 
@@ -12793,18 +12805,6 @@ msgstr "快適に眠るために%sを使いました。"
 #: src/domains/character/sleep.cpp
 msgid "This is a comfortable place to sleep."
 msgstr "ここは睡眠に最適な場所です。"
-
-#. ~ %1$s: vehicle name, %2$s: vehicle part name
-#: src/domains/character/sleep.cpp
-#, c-format
-msgid "It's a little hard to get to sleep on this %2$s in %1$s."
-msgstr "%2$sの%1$sで眠るのは少々困難です。"
-
-#. ~ %1$s: vehicle name
-#: src/domains/character/sleep.cpp
-#, c-format
-msgid "It's hard to get to sleep in %1$s."
-msgstr "%1$sの上で眠るのは困難です。"
 
 #. ~ %s: terrain/furniture/trap name
 #: src/domains/character/sleep.cpp
@@ -19374,6 +19374,12 @@ msgstr "%sは溺死しました！"
 #, c-format
 msgid "%1$s shoves %2$s out of their way!"
 msgstr "%1$sは邪魔な%2$sを押し退けました！"
+
+#: src/domains/creatures/monmove_behavior.cpp
+#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
+#: src/domains/movement/movement_actors.cpp
+msgid "crash!"
+msgstr "ガチャン！"
 
 #: src/domains/creatures/monmove_combat.cpp
 #, c-format
@@ -32551,11 +32557,6 @@ msgid "Something shatters!"
 msgstr "何かが粉々になりました！"
 
 #: src/domains/map/gates.cpp
-#, c-format
-msgid "That %s can only be opened from the inside."
-msgstr "%sは内側からしか開きません。"
-
-#: src/domains/map/gates.cpp
 msgid "The door is locked!"
 msgstr "ドアは施錠されています！"
 
@@ -32777,10 +32778,6 @@ msgstr "ゴツン！"
 #: src/domains/vehicles/vehicle_damage_repair.cpp
 msgid "glass shattering."
 msgstr "[ガラスが砕ける音]"
-
-#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
-msgid "crash!"
-msgstr "ガチャン！"
 
 #: src/domains/map/map_bash_rating.cpp
 #, c-format
@@ -34476,6 +34473,10 @@ msgstr "小さな人間用のスペースに詰め込まれています。"
 #: src/domains/movement/movement_walk.cpp
 msgid "All the stuff you're carrying isn't making it any easier to move in here."
 msgstr "所持アイテムが原因で、この場所での移動が困難になっています。"
+
+#: src/domains/movement/movement_walk.cpp
+msgid "You cannot board a vehicle whilst riding."
+msgstr "騎乗中は車両に搭乗できません。"
 
 #: src/domains/movement/movement_walk_feedback.cpp
 #, c-format
@@ -44710,7 +44711,7 @@ msgstr "ランダム"
 
 #: src/legacy_frontends/imgui/adaptive_character_creator.cpp
 #: src/legacy_frontends/menus/crafting_gui_state.cpp
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #: src/legacy_frontends/menus/proficiency_ui.cpp
 msgid "Search:"
 msgstr "検索: "
@@ -52404,7 +52405,7 @@ msgstr "<color_light_red>%s %s (大小文字識別)</color>"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/legacy_prompt_helpers.cpp
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #: src/legacy_frontends/menus/wish_effects_monsters.cpp
 #: src/legacy_frontends/menus/wish_items.cpp src/legacy_frontends/wish.cpp
 #: data/raw/keybindings.json
@@ -55650,60 +55651,60 @@ msgstr "説明:"
 msgid "Add a Point of Interest entry to the Mission UI"
 msgstr "ミッション一覧にマーカーを追加"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "History"
 msgstr "履歴"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Clear text"
 msgstr "テキスト消去"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Abort"
 msgstr "中止"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Save"
 msgstr "実行"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Search term:"
 msgstr "検索語句: "
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Multiple entries separated with comma (,). Excludes starting with hyphen (-)."
 msgstr "複数の単語で検索する場合は,(コンマ)で区切る。除外する場合は語頭に-(ハイフン)を付ける。"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #, c-format
 msgid "No results found within %d tiles."
 msgstr "%dタイル内に該当するものがありません。"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Next result"
 msgstr "次へ"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Previous result"
 msgstr "前へ"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Result:"
 msgstr "結果:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Results:"
 msgstr "結果:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Direction:"
 msgstr "方向: "
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Confirm"
 msgstr "決定"
 

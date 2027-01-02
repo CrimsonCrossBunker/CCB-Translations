@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2027-01-01 12:20+0000\n"
-"PO-Revision-Date: 2027-01-01 19:41\n"
+"POT-Creation-Date: 2027-01-01 22:01+0000\n"
+"PO-Revision-Date: 2027-01-02 05:40\n"
 "Last-Translator: None\n"
 "Language-Team: Chinese Simplified\n"
 "Language: zh\n"
@@ -9108,20 +9108,16 @@ msgstr "%s 已上锁。"
 
 #: src/domains/character/avatar_action_subtile.cpp src/domains/map/gates.cpp
 #: src/domains/map/gates_vehicle_subtile.cpp
+#, c-format
+msgid "That %s can only be opened from the inside."
+msgstr "%s 只能从里面打开。"
+
+#: src/domains/character/avatar_action_subtile.cpp src/domains/map/gates.cpp
+#: src/domains/map/gates_vehicle_subtile.cpp
 #: src/domains/movement/movement_avatar.cpp
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "你打开了%1$s的%2$s。"
-
-#: src/domains/character/avatar_action_subtile.cpp
-#: src/domains/movement/movement_walk.cpp
-msgid "You cannot board a vehicle whilst riding."
-msgstr "不能在驾驶时登上载具。"
-
-#: src/domains/character/avatar_action_subtile.cpp
-#, c-format
-msgid "That seat is occupied by %s."
-msgstr "那个座位已被 %s 占用。"
 
 #: src/domains/character/avatar_action_subtile.cpp
 #, c-format
@@ -13670,6 +13666,17 @@ msgid "invalid"
 msgstr "无效"
 
 #: src/domains/character/sleep.cpp
+#, c-format
+msgid "It's a little hard to get to sleep on this %2$s in %1$s."
+msgstr "在 %1$s 内的 %2$s 上入睡可有点难度。"
+
+#. ~ %1$s: vehicle name
+#: src/domains/character/sleep.cpp
+#, c-format
+msgid "It's hard to get to sleep in %1$s."
+msgstr "在 %1$s 内会很难入睡。"
+
+#: src/domains/character/sleep.cpp
 msgid "You cancel your alarm."
 msgstr "你取消了闹钟。"
 
@@ -13735,18 +13742,6 @@ msgstr "这里有点难以入睡。"
 #: src/domains/character/sleep.cpp
 msgid "It's hard to get to sleep here."
 msgstr "这里很难入睡。"
-
-#. ~ %1$s: vehicle name, %2$s: vehicle part name
-#: src/domains/character/sleep.cpp
-#, c-format
-msgid "It's a little hard to get to sleep on this %2$s in %1$s."
-msgstr "在 %1$s 内的 %2$s 上入睡可有点难度。"
-
-#. ~ %1$s: vehicle name
-#: src/domains/character/sleep.cpp
-#, c-format
-msgid "It's hard to get to sleep in %1$s."
-msgstr "在 %1$s 内会很难入睡。"
 
 #. ~ %s: terrain/furniture/trap name
 #: src/domains/character/sleep.cpp
@@ -20901,6 +20896,12 @@ msgstr "%s淹死了！"
 #, c-format
 msgid "%1$s shoves %2$s out of their way!"
 msgstr "%1$s 把 %2$s 推开！"
+
+#: src/domains/creatures/monmove_behavior.cpp
+#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
+#: src/domains/movement/movement_actors.cpp
+msgid "crash!"
+msgstr "撞击声！"
 
 #: src/domains/creatures/monmove_combat.cpp
 #, c-format
@@ -35973,11 +35974,6 @@ msgid "Something shatters!"
 msgstr "某个东西碎裂了！"
 
 #: src/domains/map/gates.cpp
-#, c-format
-msgid "That %s can only be opened from the inside."
-msgstr "%s 只能从里面打开。"
-
-#: src/domains/map/gates.cpp
 msgid "The door is locked!"
 msgstr "门被锁住了！"
 
@@ -36324,10 +36320,6 @@ msgstr "嘭！"
 #: src/domains/vehicles/vehicle_damage_repair.cpp
 msgid "glass shattering."
 msgstr "玻璃破碎声。"
-
-#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
-msgid "crash!"
-msgstr "撞击声！"
 
 #: src/domains/map/map_bash_rating.cpp
 #, c-format
@@ -38149,6 +38141,10 @@ msgstr "你勉强把自己塞进那辆小小人类才能坐的车。"
 msgid "All the stuff you're carrying isn't making it any easier to move in here."
 msgstr "你所携带的各类物品让你没法轻易挤进这里。"
 
+#: src/domains/movement/movement_walk.cpp
+msgid "You cannot board a vehicle whilst riding."
+msgstr "不能在驾驶时登上载具。"
+
 #: src/domains/movement/movement_walk_feedback.cpp
 #, c-format
 msgid "Moving onto this %s is slow!"
@@ -38158,6 +38154,11 @@ msgstr "你放慢脚步，移动到%s。"
 #, c-format
 msgid "Moving off of this %s is slow!"
 msgstr "你放慢脚步，移动出%s。"
+
+#: src/domains/movement/movement_walk_subtile.cpp
+#, c-format
+msgid "That seat is occupied by %s."
+msgstr "那个座位已被 %s 占用。"
 
 #: src/domains/movement/vertical_movement.cpp
 msgid "Put your two-handed weapon away before climbing?"
@@ -50811,7 +50812,7 @@ msgstr "随机"
 
 #: src/legacy_frontends/imgui/adaptive_character_creator.cpp
 #: src/legacy_frontends/menus/crafting_gui_state.cpp
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #: src/legacy_frontends/menus/proficiency_ui.cpp
 msgid "Search:"
 msgstr "搜索："
@@ -60608,7 +60609,7 @@ msgstr "<color_light_red>%s%s</color>"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/legacy_prompt_helpers.cpp
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #: src/legacy_frontends/menus/wish_effects_monsters.cpp
 #: src/legacy_frontends/menus/wish_items.cpp src/legacy_frontends/wish.cpp
 #: data/raw/keybindings.json
@@ -65169,60 +65170,60 @@ msgstr "描述："
 msgid "Add a Point of Interest entry to the Mission UI"
 msgstr "在任务UI中添加兴趣点条目"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "History"
 msgstr "历史记录"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Clear text"
 msgstr "清除输入"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Abort"
 msgstr "放弃"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Save"
 msgstr "保存"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Search term:"
 msgstr "搜索词："
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Multiple entries separated with comma (,). Excludes starting with hyphen (-)."
 msgstr "使用“,”以分隔各项，使用“-”以排除该项。"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #, c-format
 msgid "No results found within %d tiles."
 msgstr "在%d格内未找到结果。"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Next result"
 msgstr "下一结果"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Previous result"
 msgstr "上一结果"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Result:"
 msgstr "结果："
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Results:"
 msgstr "结果："
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Direction:"
 msgstr "方向："
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Confirm"
 msgstr "确认"
 

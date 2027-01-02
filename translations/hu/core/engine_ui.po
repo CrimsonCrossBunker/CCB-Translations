@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2027-01-01 12:20+0000\n"
-"PO-Revision-Date: 2027-01-01 19:41\n"
+"POT-Creation-Date: 2027-01-01 22:01+0000\n"
+"PO-Revision-Date: 2027-01-02 05:40\n"
 "Last-Translator: None\n"
 "Language-Team: Hungarian\n"
 "Language: hu\n"
@@ -11207,6 +11207,12 @@ msgstr "%s használata"
 msgid "The %s drowns!"
 msgstr "A(z) %s megfullad!"
 
+#: src/domains/creatures/monmove_behavior.cpp
+#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
+#: src/domains/movement/movement_actors.cpp
+msgid "crash!"
+msgstr "csattanás!"
+
 #: src/domains/creatures/monmove_combat.cpp
 #, c-format
 msgctxt "monster movement"
@@ -18201,10 +18207,6 @@ msgstr "puffanás!"
 #: src/domains/vehicles/vehicle_damage_repair.cpp
 msgid "glass shattering."
 msgstr "üvegcsörömpölés."
-
-#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
-msgid "crash!"
-msgstr "csattanás!"
 
 #: src/domains/map/map_destroy_combat.cpp
 msgid "You are crushed by the falling debris!"
@@ -25260,7 +25262,7 @@ msgstr "Találomra"
 
 #: src/legacy_frontends/imgui/adaptive_character_creator.cpp
 #: src/legacy_frontends/menus/crafting_gui_state.cpp
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #: src/legacy_frontends/menus/proficiency_ui.cpp
 msgid "Search:"
 msgstr "Keresés:"
@@ -29208,7 +29210,7 @@ msgstr "<color_light_red>%s %s (kisbetű-nagybetű számít)</color>"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/legacy_prompt_helpers.cpp
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #: src/legacy_frontends/menus/wish_effects_monsters.cpp
 #: src/legacy_frontends/menus/wish_items.cpp src/legacy_frontends/wish.cpp
 #: data/raw/keybindings.json
@@ -31357,60 +31359,60 @@ msgstr "Leírás:"
 msgid "Add a Point of Interest entry to the Mission UI"
 msgstr "Érdekes hely bejegyzés hozzáadása a küldetés felhasználói felületéhez"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "History"
 msgstr "Korábbiak"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Clear text"
 msgstr "Töröl"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Abort"
 msgstr "Mégse"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Save"
 msgstr "Mentés"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Search term:"
 msgstr "Keresés:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Multiple entries separated with comma (,). Excludes starting with hyphen (-)."
 msgstr "Keresési feltételek elválasztása vesszővel (,), kizárása kötőjellel (-)."
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #, c-format
 msgid "No results found within %d tiles."
 msgstr "Nincs találat %d mezőn belül."
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Next result"
 msgstr "Következő találat"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Previous result"
 msgstr "Előző találat"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Result:"
 msgstr "Eredmény:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Results:"
 msgstr "Eredmény:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Direction:"
 msgstr "Irány:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Confirm"
 msgstr "Jóváhagy"
 

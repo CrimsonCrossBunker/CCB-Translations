@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2027-01-01 12:20+0000\n"
-"PO-Revision-Date: 2027-01-01 19:42\n"
+"POT-Creation-Date: 2027-01-01 22:01+0000\n"
+"PO-Revision-Date: 2027-01-02 05:40\n"
 "Last-Translator: None\n"
 "Language-Team: Korean\n"
 "Language: ko\n"
@@ -8373,15 +8373,16 @@ msgstr "문이 잠겼습니다!"
 
 #: src/domains/character/avatar_action_subtile.cpp src/domains/map/gates.cpp
 #: src/domains/map/gates_vehicle_subtile.cpp
+#, c-format
+msgid "That %s can only be opened from the inside."
+msgstr "%s(은)는 오직 안에서만 열 수 있습니다."
+
+#: src/domains/character/avatar_action_subtile.cpp src/domains/map/gates.cpp
+#: src/domains/map/gates_vehicle_subtile.cpp
 #: src/domains/movement/movement_avatar.cpp
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "%1$s의 %2$s(을)를 열었습니다."
-
-#: src/domains/character/avatar_action_subtile.cpp
-#: src/domains/movement/movement_walk.cpp
-msgid "You cannot board a vehicle whilst riding."
-msgstr "타고 있는 중에는 차량에 탑승할 수 없습니다."
 
 #: src/domains/character/avatar_action_throw.cpp
 #: src/legacy_frontends/input/avatar_action_ui.cpp
@@ -12512,6 +12513,17 @@ msgid "invalid"
 msgstr "잘못됨"
 
 #: src/domains/character/sleep.cpp
+#, c-format
+msgid "It's a little hard to get to sleep on this %2$s in %1$s."
+msgstr "%1$s 안의 %2$s 위에서는 잠을 청하기가 조금 힘듭니다."
+
+#. ~ %1$s: vehicle name
+#: src/domains/character/sleep.cpp
+#, c-format
+msgid "It's hard to get to sleep in %1$s."
+msgstr "%1$s 안에서는 잠을 청하기가 힘듭니다."
+
+#: src/domains/character/sleep.cpp
 msgid "You cancel your alarm."
 msgstr "알람을 끕니다."
 
@@ -12561,18 +12573,6 @@ msgstr "더 편안해지기 위해 %s(을)를 사용합니다."
 #: src/domains/character/sleep.cpp
 msgid "This is a comfortable place to sleep."
 msgstr "여기서는 편히 잠들 수 있을 것 같습니다."
-
-#. ~ %1$s: vehicle name, %2$s: vehicle part name
-#: src/domains/character/sleep.cpp
-#, c-format
-msgid "It's a little hard to get to sleep on this %2$s in %1$s."
-msgstr "%1$s 안의 %2$s 위에서는 잠을 청하기가 조금 힘듭니다."
-
-#. ~ %1$s: vehicle name
-#: src/domains/character/sleep.cpp
-#, c-format
-msgid "It's hard to get to sleep in %1$s."
-msgstr "%1$s 안에서는 잠을 청하기가 힘듭니다."
 
 #. ~ %s: terrain/furniture/trap name
 #: src/domains/character/sleep.cpp
@@ -19041,6 +19041,12 @@ msgstr "%s(이)가 가라앉습니다!"
 #, c-format
 msgid "%1$s shoves %2$s out of their way!"
 msgstr "%1$s(이)가 %2$s(을)를 밀쳐냅니다!"
+
+#: src/domains/creatures/monmove_behavior.cpp
+#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
+#: src/domains/movement/movement_actors.cpp
+msgid "crash!"
+msgstr "꽈지직!"
 
 #: src/domains/creatures/monmove_combat.cpp
 #, c-format
@@ -31941,11 +31947,6 @@ msgid "Something shatters!"
 msgstr "무언가가 산산조각났습니다!"
 
 #: src/domains/map/gates.cpp
-#, c-format
-msgid "That %s can only be opened from the inside."
-msgstr "%s(은)는 오직 안에서만 열 수 있습니다."
-
-#: src/domains/map/gates.cpp
 msgid "The door is locked!"
 msgstr "이 문은 잠겼습니다!"
 
@@ -32163,10 +32164,6 @@ msgstr "쿵!"
 #: src/domains/vehicles/vehicle_damage_repair.cpp
 msgid "glass shattering."
 msgstr "쨍그랑!"
-
-#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
-msgid "crash!"
-msgstr "꽈지직!"
 
 #: src/domains/map/map_bash_rating.cpp
 #, c-format
@@ -33829,6 +33826,10 @@ msgstr "당신은 이 작은 인간 차량에 간신히 들어갈 수 있을 뿐
 #: src/domains/movement/movement_walk.cpp
 msgid "All the stuff you're carrying isn't making it any easier to move in here."
 msgstr "당신이 들고 있는 모든 물건 때문에 이곳에서 움직이기가 더 어렵습니다."
+
+#: src/domains/movement/movement_walk.cpp
+msgid "You cannot board a vehicle whilst riding."
+msgstr "타고 있는 중에는 차량에 탑승할 수 없습니다."
 
 #: src/domains/movement/movement_walk_feedback.cpp
 #, c-format
@@ -43451,7 +43452,7 @@ msgstr "무작위"
 
 #: src/legacy_frontends/imgui/adaptive_character_creator.cpp
 #: src/legacy_frontends/menus/crafting_gui_state.cpp
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #: src/legacy_frontends/menus/proficiency_ui.cpp
 msgid "Search:"
 msgstr "찾기:"
@@ -49948,7 +49949,7 @@ msgstr "<color_light_red>%s %s (대소문자 식별)</color>"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/legacy_prompt_helpers.cpp
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #: src/legacy_frontends/menus/wish_effects_monsters.cpp
 #: src/legacy_frontends/menus/wish_items.cpp src/legacy_frontends/wish.cpp
 #: data/raw/keybindings.json
@@ -52995,60 +52996,60 @@ msgstr "설명:"
 msgid "Add a Point of Interest entry to the Mission UI"
 msgstr "미션 UI에 관심 지점 항목 추가"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "History"
 msgstr "역사"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Clear text"
 msgstr "입력 삭제"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Abort"
 msgstr "중단"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Save"
 msgstr "구하다"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Search term:"
 msgstr "단어 검색:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Multiple entries separated with comma (,). Excludes starting with hyphen (-)."
 msgstr "여러 항목은 쉼표 (,)로 구분합니다. 예외는 하이픈 (-)으로 시작합니다."
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #, c-format
 msgid "No results found within %d tiles."
 msgstr "%d 타일 내에서 결과가 없습니다."
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Next result"
 msgstr "다음 결과"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Previous result"
 msgstr "이전 결과"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Result:"
 msgstr "결과:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Results:"
 msgstr "결과:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Direction:"
 msgstr "방향:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Confirm"
 msgstr "결정"
 

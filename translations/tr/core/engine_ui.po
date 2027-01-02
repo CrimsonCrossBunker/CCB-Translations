@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2027-01-01 12:20+0000\n"
-"PO-Revision-Date: 2027-01-01 19:41\n"
+"POT-Creation-Date: 2027-01-01 22:01+0000\n"
+"PO-Revision-Date: 2027-01-02 05:40\n"
 "Last-Translator: None\n"
 "Language-Team: Turkish\n"
 "Language: tr\n"
@@ -8130,15 +8130,16 @@ msgstr "O kapı kilitli!"
 
 #: src/domains/character/avatar_action_subtile.cpp src/domains/map/gates.cpp
 #: src/domains/map/gates_vehicle_subtile.cpp
+#, c-format
+msgid "That %s can only be opened from the inside."
+msgstr "O %s yalnızca içeriden açılabilir."
+
+#: src/domains/character/avatar_action_subtile.cpp src/domains/map/gates.cpp
+#: src/domains/map/gates_vehicle_subtile.cpp
 #: src/domains/movement/movement_avatar.cpp
 #, c-format
 msgid "You open the %1$s's %2$s."
 msgstr "%1$s'nın %2$s'sini açıyorsun."
-
-#: src/domains/character/avatar_action_subtile.cpp
-#: src/domains/movement/movement_walk.cpp
-msgid "You cannot board a vehicle whilst riding."
-msgstr "Binerken bir araca binemezsin."
 
 #: src/domains/character/avatar_action_throw.cpp
 #: src/legacy_frontends/input/avatar_action_ui.cpp
@@ -12020,6 +12021,17 @@ msgid "invalid"
 msgstr "geçersiz"
 
 #: src/domains/character/sleep.cpp
+#, c-format
+msgid "It's a little hard to get to sleep on this %2$s in %1$s."
+msgstr "Bu %2$s üzerinde %1$s'ta uykuya dalmak biraz zor."
+
+#. ~ %1$s: vehicle name
+#: src/domains/character/sleep.cpp
+#, c-format
+msgid "It's hard to get to sleep in %1$s."
+msgstr "%1$s'ta uykuya dalmak zor."
+
+#: src/domains/character/sleep.cpp
 msgid "You cancel your alarm."
 msgstr "Alarmını iptal ettin."
 
@@ -12069,18 +12081,6 @@ msgstr "Rahatlamak için %s'nizi kullanıyorsunuz."
 #: src/domains/character/sleep.cpp
 msgid "This is a comfortable place to sleep."
 msgstr "Burada uyumak için rahat bir yer."
-
-#. ~ %1$s: vehicle name, %2$s: vehicle part name
-#: src/domains/character/sleep.cpp
-#, c-format
-msgid "It's a little hard to get to sleep on this %2$s in %1$s."
-msgstr "Bu %2$s üzerinde %1$s'ta uykuya dalmak biraz zor."
-
-#. ~ %1$s: vehicle name
-#: src/domains/character/sleep.cpp
-#, c-format
-msgid "It's hard to get to sleep in %1$s."
-msgstr "%1$s'ta uykuya dalmak zor."
 
 #: src/domains/character/suffer.cpp
 msgid "You're suddenly overcome with the urge to sleep and you pass out."
@@ -18035,6 +18035,12 @@ msgstr "%s boğuluyor!"
 #, c-format
 msgid "%1$s shoves %2$s out of their way!"
 msgstr "%1$s %2$s'yi yolundan itiyor!"
+
+#: src/domains/creatures/monmove_behavior.cpp
+#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
+#: src/domains/movement/movement_actors.cpp
+msgid "crash!"
+msgstr "kırılmak!"
 
 #: src/domains/creatures/monmove_combat.cpp
 #, c-format
@@ -30566,11 +30572,6 @@ msgid "Something shatters!"
 msgstr "Bir şey parçalanıyor!"
 
 #: src/domains/map/gates.cpp
-#, c-format
-msgid "That %s can only be opened from the inside."
-msgstr "O %s yalnızca içeriden açılabilir."
-
-#: src/domains/map/gates.cpp
 msgid "The door is locked!"
 msgstr "Kapı kilitli!"
 
@@ -30868,10 +30869,6 @@ msgstr "güm!"
 #: src/domains/vehicles/vehicle_damage_repair.cpp
 msgid "glass shattering."
 msgstr "camın parçalanması."
-
-#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
-msgid "crash!"
-msgstr "kırılmak!"
 
 #: src/domains/map/map_bash_rating.cpp
 #, c-format
@@ -32403,6 +32400,10 @@ msgstr "Bu küçük insan aracına zar zor sığıyorsunuz."
 #: src/domains/movement/movement_walk.cpp
 msgid "All the stuff you're carrying isn't making it any easier to move in here."
 msgstr "Taşıdığınız tüm eşyalar burada hareket etmeyi daha da zorlaştırıyor."
+
+#: src/domains/movement/movement_walk.cpp
+msgid "You cannot board a vehicle whilst riding."
+msgstr "Binerken bir araca binemezsin."
 
 #: src/domains/movement/movement_walk_feedback.cpp
 #, c-format
@@ -41685,7 +41686,7 @@ msgstr "Rastgeleleştir"
 
 #: src/legacy_frontends/imgui/adaptive_character_creator.cpp
 #: src/legacy_frontends/menus/crafting_gui_state.cpp
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #: src/legacy_frontends/menus/proficiency_ui.cpp
 msgid "Search:"
 msgstr "Ara:"
@@ -48506,7 +48507,7 @@ msgstr "<color_light_red>%s %s (Büyük/Küçük Harf Duyarlı)</color>"
 
 #. ~ Key binding name
 #: src/legacy_frontends/menus/legacy_prompt_helpers.cpp
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #: src/legacy_frontends/menus/wish_effects_monsters.cpp
 #: src/legacy_frontends/menus/wish_items.cpp src/legacy_frontends/wish.cpp
 #: data/raw/keybindings.json
@@ -51435,60 +51436,60 @@ msgstr "Açıklama:"
 msgid "Add a Point of Interest entry to the Mission UI"
 msgstr "Görev UI'sine bir İlgi Noktası girişi ekleyin"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "History"
 msgstr "Tarih"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Clear text"
 msgstr "Metni temizle"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Abort"
 msgstr "İptal et"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgctxt "string input"
 msgid "Save"
 msgstr "Kaydet"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Search term:"
 msgstr "Arama terimi:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Multiple entries separated with comma (,). Excludes starting with hyphen (-)."
 msgstr "Birden fazla giriş, virgülle (,) ayrılmıştır. Tire (-) ile başlamayanları hariç tutar."
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #, c-format
 msgid "No results found within %d tiles."
 msgstr "%d karoda sonuç bulunamadı."
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Next result"
 msgstr "Sonraki sonuç"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Previous result"
 msgstr "Önceki sonuç"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Result:"
 msgstr "Sonuç:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Results:"
 msgstr "Sonuçlar:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Direction:"
 msgstr "Yön:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Confirm"
 msgstr "Onayla"
 

@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: cataclysm-cleanwater-bomb\n"
-"POT-Creation-Date: 2027-01-01 12:20+0000\n"
-"PO-Revision-Date: 2027-01-01 19:41\n"
+"POT-Creation-Date: 2027-01-01 22:01+0000\n"
+"PO-Revision-Date: 2027-01-02 05:40\n"
 "Last-Translator: None\n"
 "Language-Team: Italian\n"
 "Language: it\n"
@@ -6301,6 +6301,12 @@ msgstr "Inserisci un nuovo nome per l'animale:"
 msgid "The %s drowns!"
 msgstr "Il %s annega!"
 
+#: src/domains/creatures/monmove_behavior.cpp
+#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
+#: src/domains/movement/movement_actors.cpp
+msgid "crash!"
+msgstr "crash!"
+
 #: src/domains/creatures/monmove_combat.cpp
 #: src/domains/game/game_events_effects.cpp
 #, c-format
@@ -10649,10 +10655,6 @@ msgstr "sottostante"
 msgid "an alarm go off!"
 msgstr "un allarme che è stato attivato!"
 
-#: src/domains/map/map_bash_execute.cpp src/domains/map/map_vehicle_step.cpp
-msgid "crash!"
-msgstr "crash!"
-
 #: src/domains/map/map_destroy_combat.cpp
 msgid "You are crushed by the falling debris!"
 msgstr "Sei rimasto schiacciato dalle macerie!"
@@ -14882,7 +14884,7 @@ msgstr "Gruppo Sanguigno:"
 
 #: src/legacy_frontends/imgui/adaptive_character_creator.cpp
 #: src/legacy_frontends/menus/crafting_gui_state.cpp
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 #: src/legacy_frontends/menus/proficiency_ui.cpp
 msgid "Search:"
 msgstr "Cerca:"
@@ -17774,11 +17776,11 @@ msgstr "Alcune di queste opzioni porteranno a risultati inaspettati se cambiate.
 msgid "Really delete note?"
 msgstr "Vuoi cancellare questo promemoria?"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Search term:"
 msgstr "Termine di ricerca:"
 
-#: src/legacy_frontends/menus/overmap_ui_notes.cpp
+#: src/legacy_frontends/menus/overmap_ui_search.cpp
 msgid "Result:"
 msgstr "Risultato:"
 
